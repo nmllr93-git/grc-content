@@ -35,7 +35,9 @@ public sealed class EcfrLoader(IFetcher fetcher, string baseUrl = "https://www.e
             .DefaultIfEmpty(upToDate)
             .Max(StringComparer.Ordinal)!;
 
-        var url = $"{baseUrl}/api/versioner/v1/full/{latest}/title-{spec.Title}.xml?{scope}";
+        // Fetch the text as of today's eCFR date: it is the same text as on the last amendment date,
+        // and point-in-time text only goes back to January 2017, so older dates return 404.
+        var url = $"{baseUrl}/api/versioner/v1/full/{upToDate}/title-{spec.Title}.xml?{scope}";
         var bytes = await fetcher.GetBytesAsync(url, ct);
 
         return new CitationSet

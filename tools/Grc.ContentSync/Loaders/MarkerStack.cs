@@ -59,7 +59,7 @@ public sealed class MarkerStack(params MarkerType[] levels)
         return Path;
     }
 
-    private static bool Fits(MarkerType type, string m) => type switch
+    internal static bool Fits(MarkerType type, string m) => type switch
     {
         // Letters run a..z, then aa..zz, then aaa..zzz.
         MarkerType.Lower => m.Length is >= 1 and <= 3 && m.All(char.IsAsciiLetterLower) && m.All(c => c == m[0]),
@@ -69,7 +69,7 @@ public sealed class MarkerStack(params MarkerType[] levels)
         _ => false,
     };
 
-    private static bool IsFirst(MarkerType type, string m) => type switch
+    internal static bool IsFirst(MarkerType type, string m) => type switch
     {
         MarkerType.Lower => m == "a",
         MarkerType.Upper => m == "A",

@@ -14,11 +14,8 @@ public static partial class EcfrParser
     private static readonly MarkerType[] SectionLevels =
         [MarkerType.Lower, MarkerType.Digit, MarkerType.Roman, MarkerType.Upper, MarkerType.Digit, MarkerType.Roman];
 
-    private static readonly MarkerType[] AppendixLevels =
-        [MarkerType.Upper, MarkerType.Digit, MarkerType.Lower, MarkerType.Roman];
-
     // Elements that are metadata about a division, not its text.
-    private static readonly HashSet<string> Skip = ["HEAD", "CITA", "AUTH", "SOURCE", "EDNOTE", "APPRO", "SECAUTH", "FTNT", "EFFDNOT", "CROSSREF"];
+    private static readonly HashSet<string> Skip = ["HEAD", "CITA", "AUTH", "SOURCE", "EDNOTE", "APPRO", "SECAUTH", "FTNT", "EFFDNOT", "CROSSREF", "XREF"];
 
     public static List<Citation> Parse(string xml)
     {
@@ -189,6 +186,11 @@ public static partial class EcfrParser
 
     private static void Appendix(XElement div, string? parent, string? head, Context ctx)
     {
+        if (InterpretationsRegex().Match((string?)div.Attribute("N") ?? "") is { Success: true } interp)
+        {
+            Interpretations(div, parent, head, interp.Groups[1].Value, ctx);
+            return;
+        }
         // N="Appendix A to Part 748" → id "12 CFR Part 748, Appendix A"
         var n = (string?)div.Attribute("N") ?? head ?? "Appendix";
         var part = AppendixPartRegex().Match(n);
@@ -199,7 +201,7 @@ public static partial class EcfrParser
 
         // Heading levels HD1..HD3 form the top of the outline; numbered paragraphs nest under the latest heading.
         var headings = new List<Citation>();
-        var stack = new MarkerStack(AppendixLevels);
+        var stack = new OutlineStack();
         Citation current = appendix, root = appendix;
         var inContents = false;
 
@@ -270,8 +272,117 @@ public static partial class EcfrParser
         }
     }
 
+    /// <summary>
+    /// "Supplement I to Part 1026—Official Interpretations". Comments are cited the way examiners cite them:
+    /// "comment 2(c)(1)(ii)-1", with sub-items "-1.i" and "-1.i.A". Headings name the regulation paragraph a
+    /// comment interprets ("2(c) Adverse action." or "Paragraph 2(c)(1)(ii)."), and nest under each other.
+    /// Interpretations explain the rules; they are not requirements, so they are never mappable.
+    /// </summary>
+    private static void Interpretations(XElement div, string? parent, string? head, string part, Context ctx)
+    {
+        var title = TitleNumber(div);
+        var rootId = $"{title} CFR Part {part}, Supplement I";
+        var root = ctx.Add(rootId, parent, "interpretation", rootId, AfterDash(head) ?? "Official Interpretations", null);
+        AddNotes(div, root);
+
+        // Open anchors, outermost first: (key, citation). A key is the cited paragraph, e.g. "2", "2(c)", "2(c)(1)(i)".
+        var anchors = new List<(string Key, Citation Item)>();
+        Citation current = root;
+        var stack = new OutlineStack();
+
+        Citation Anchor(string key, string? anchorTitle, bool isSection)
+        {
+            while (anchors.Count > 0 && !IsWithin(key, anchors[^1].Key)) anchors.RemoveAt(anchors.Count - 1);
+            var p = anchors.Count > 0 ? anchors[^1].Item : root;
+            var id = isSection ? $"{rootId}, Section {part}.{key}" : $"{rootId}, {key}";
+            var item = ctx.Add(id, p.Id, "heading", isSection ? $"Section {part}.{key}" : key, anchorTitle, null);
+            anchors.Add((key, item));
+            stack.Clear();
+            return item;
+        }
+
+        foreach (var el in div.Elements())
+        {
+            var name = el.Name.LocalName;
+            if (Skip.Contains(name) || IsDiv(el)) continue;
+            var (text, italics) = TextOf(el);
+            if (text.Length == 0) continue;
+            var isHeading = name is "HD1" or "HD2" or "HD3";
+            var allItalic = name is "P" or "FP" && italics.Count > 0 && string.Concat(italics).Replace(" ", "") == text.Replace(" ", "");
+
+            if (isHeading || allItalic)
+            {
+                var sec = InterpSectionRegex().Match(text);
+                var anc = InterpAnchorRegex().Match(text);
+                var app = InterpAppendixRegex().Match(text);
+                if (sec.Success && sec.Groups[1].Value == part)
+                {
+                    anchors.Clear();
+                    current = Anchor(sec.Groups[2].Value, AfterDash(text), true);
+                    continue;
+                }
+                if (anc.Success)
+                {
+                    var rest = text[anc.Length..].Trim().TrimEnd('.');
+                    current = Anchor(anc.Groups[1].Value, rest.Length == 0 ? null : rest, false);
+                    continue;
+                }
+                if (app.Success)
+                {
+                    anchors.Clear();
+                    current = Anchor($"app. {app.Groups[1].Value}", AfterDash(text), false);
+                    continue;
+                }
+                if (isHeading)
+                {
+                    // "Introduction", "Subpart A—General": a plain heading that resets the anchors.
+                    anchors.Clear();
+                    var key = BeforeDash(text);
+                    current = ctx.Add($"{rootId}, {key}", root.Id, "heading", key, AfterDash(text) == key ? null : AfterDash(text), null);
+                    anchors.Add((key, current));
+                    stack.Clear();
+                    continue;
+                }
+            }
+
+            var anchorKey = anchors.Count > 0 ? anchors[^1].Key : "Introduction";
+            var anchorItem = anchors.Count > 0 ? anchors[^1].Item : root;
+            var m = OutlineMarkerRegex().Match(text);
+            if (m.Success && name is "P" or "FP")
+            {
+                string IdOf(IEnumerable<string> path) => $"{rootId}, comment {anchorKey}-{string.Join(".", path)}";
+                var body = text;
+                var first = true;
+                while (m.Success)
+                {
+                    var marker = m.Groups[1].Value;
+                    if (!first && !OpensChild(stack, marker)) break;
+                    var path = stack.Push(marker);
+                    var oid = IdOf(path);
+                    var oparent = path.Count == 1 ? anchorItem.Id : IdOf(path.Take(path.Count - 1));
+                    if (!ctx.Has(oparent)) oparent = anchorItem.Id;
+                    var (otitle, rest) = SplitTitle(body[m.Length..].Trim(), italics);
+                    var next = otitle is null ? Match.Empty : OutlineMarkerRegex().Match(rest);
+                    current = ctx.Add(oid, oparent, "comment", $"{anchorKey}-{string.Join(".", path)}", otitle,
+                        next.Success && OpensChild(stack, next.Groups[1].Value) || rest.Length == 0 ? null : rest);
+                    body = rest;
+                    m = next;
+                    first = false;
+                }
+            }
+            else
+            {
+                current.Text = current.Text is null ? text : current.Text + "\n" + text;
+            }
+        }
+    }
+
+    /// <summary>"2(c)(1)" is within "2(c)" and "2", but "20(a)" is not within "2".</summary>
+    private static bool IsWithin(string key, string outer) =>
+        key.StartsWith(outer, StringComparison.Ordinal) && (key.Length == outer.Length || key[outer.Length] == '(');
+
     /// <summary>True when the marker is the first item one level below the current one ("1." under "C.").</summary>
-    private static bool OpensChild(MarkerStack stack, string marker)
+    private static bool OpensChild(OutlineStack stack, string marker)
     {
         var probe = stack.Clone();
         var before = probe.Path.Count;
@@ -407,6 +518,21 @@ public static partial class EcfrParser
 
     [GeneratedRegex(@"^(Supplement [A-Z0-9]+) to Appendix")]
     private static partial Regex SupplementRegex();
+
+    [GeneratedRegex(@"^Supplement I to Part (\d+[A-Za-z]?)$")]
+    private static partial Regex InterpretationsRegex();
+
+    // "Section 1026.2—Definitions" → part 1026, section 2
+    [GeneratedRegex(@"^Section (\d+)\.(\d+[a-z]?)\b")]
+    private static partial Regex InterpSectionRegex();
+
+    // "2(c) Adverse action.", "Paragraph 2(c)(1)(ii).", "Paragraphs 5(b)(1) and (2)." → 2(c), 2(c)(1)(ii), 5(b)(1)
+    [GeneratedRegex(@"^(?:Paragraphs?\s+)?(\d+[a-z]?(?:\([a-zA-Z0-9]{1,5}\))+)")]
+    private static partial Regex InterpAnchorRegex();
+
+    // "Appendix J—Annual Percentage Rate Computations" → J
+    [GeneratedRegex(@"^Appendix ([A-Z0-9-]+)\b")]
+    private static partial Regex InterpAppendixRegex();
 
     [GeneratedRegex(@"title-(\d+)")]
     private static partial Regex TitleRegex();
