@@ -1,0 +1,13 @@
+id: securities
+name: Securities and investment
+description: Broker-dealers, investment advisers, public companies and futures firms. SEC Regs S-P, S-ID, SCI, cyber disclosure, recordkeeping; CFTC Part 162; FINRA.
+sources:
+  - us-17cfr248-subpart-a
+  - us-17cfr248-subpart-c
+  - us-17cfr229-106
+  - us-17cfr242-reg-sci
+  - us-17cfr240-17a-4
+  - us-17cfr275-204-2
+  - us-17cfr275-206-4-7
+  - us-17cfr162
+  - finra-rules

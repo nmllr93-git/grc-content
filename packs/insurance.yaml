@@ -1,0 +1,7 @@
+id: insurance
+name: Insurance
+description: Insurers, agencies and producers. State insurance data security laws based on NAIC model #668, and NYDFS 500. GLBA applies to insurers through state insurance law, not Reg P or the FTC Safeguards Rule, so those are not in this pack.
+sources:
+  - naic-model-668
+  - us-state-insurance-data-security
+  - nydfs-23nycrr500

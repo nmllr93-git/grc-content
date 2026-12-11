@@ -1,0 +1,10 @@
+id: finra-rules
+name: "FINRA Rules (cybersecurity, supervision, books and records)"
+owner: Financial Industry Regulatory Authority (FINRA)
+jurisdiction: US (broker-dealers)
+content-level: reference
+status: planned
+official-url: https://www.finra.org/rules-guidance/rulebooks/finra-rules
+notes: "Free to read online; reuse terms need the lawyer check before any text ships. Start with rule IDs only (e.g. 3110, 4370, 4511)."
+loader:
+  type: manual

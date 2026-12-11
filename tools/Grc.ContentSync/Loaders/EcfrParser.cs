@@ -57,6 +57,9 @@ public static partial class EcfrParser
             case ("DIV6", "SUBPART"):
             {
                 var id = citation ?? head ?? "part";
+                // Undesignated subparts get generated names ("Subpart ECFRe106e84e67e2bc9"); use the heading instead.
+                if ((string?)div.Attribute("N") is { } subN && subN.StartsWith("ECFR", StringComparison.Ordinal) && citation is not null && citation.Contains(" Subpart ", StringComparison.Ordinal) && head is not null)
+                    id = $"{citation[..citation.IndexOf(" Subpart ", StringComparison.Ordinal)]}, {BeforeDash(head)}";
                 var item = ctx.Add(id, parent, type!.ToLowerInvariant(), id, AfterDash(head), null);
                 AddNotes(div, item);
                 foreach (var child in div.Elements()) if (IsDiv(child)) Division(child, item.Id, ctx);
@@ -323,6 +326,12 @@ public static partial class EcfrParser
         return (i >= 0 ? head[(i + 1)..] : head).Trim().TrimEnd('.');
     }
 
+    private static string BeforeDash(string head)
+    {
+        var i = head.IndexOf('—');
+        return (i >= 0 ? head[..i] : head).Trim();
+    }
+
     internal static string? Clean(string? s)
     {
         if (s is null) return null;
@@ -345,7 +354,7 @@ public static partial class EcfrParser
     [GeneratedRegex(@"^([IVXLC]+|[A-Z]|\d{1,3})\.\s+(.+)$")]
     private static partial Regex HeadingMarkerRegex();
 
-    [GeneratedRegex(@"^§+\s*[\d.A-Za-z-]+\s*")]
+    [GeneratedRegex(@"^§+\s*[\d.A-Za-z()-]+\s*")]
     private static partial Regex SectionHeadRegex();
 
     [GeneratedRegex(@"^(Appendix [A-Z0-9-]+) to Part ([\dA-Za-z]+)")]

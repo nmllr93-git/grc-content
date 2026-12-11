@@ -42,6 +42,7 @@ public sealed class LoaderSpec
     public string? Part { get; set; }
     public string? Subpart { get; set; }
     public string? Appendix { get; set; }
+    public string? Section { get; set; }
 }
 
 /// <summary>packs/{id}.yaml: a set of sources a customer switches on together.</summary>

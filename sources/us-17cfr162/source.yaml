@@ -1,0 +1,13 @@
+id: us-17cfr162
+name: "CFTC Protection of Consumer Information (17 CFR Part 162)"
+owner: Commodity Futures Trading Commission (CFTC)
+jurisdiction: US federal regulation
+content-level: full
+status: planned
+official-url: https://www.ecfr.gov/current/title-17/part-162
+license: US federal regulation, public domain
+notes: "CFTC equivalents of Reg S-P and S-ID for futures firms."
+loader:
+  type: ecfr
+  title: 17
+  part: "162"

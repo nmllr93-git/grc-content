@@ -1,0 +1,14 @@
+id: us-45cfr164-subpart-c
+name: "HIPAA Security Rule (45 CFR Part 164 Subpart C)"
+owner: HHS Office for Civil Rights (OCR)
+jurisdiction: US federal regulation
+content-level: full
+status: planned
+official-url: https://www.ecfr.gov/current/title-45/part-164/subpart-C
+license: US federal regulation, public domain
+notes: "Proposed overhaul (Jan 2025) now projected for July 2027; the nightly sync will pick it up when final."
+loader:
+  type: ecfr
+  title: 45
+  part: "164"
+  subpart: "C"

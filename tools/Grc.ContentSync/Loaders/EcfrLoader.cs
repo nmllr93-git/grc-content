@@ -18,6 +18,7 @@ public sealed class EcfrLoader(IFetcher fetcher, string baseUrl = "https://www.e
         var scope = $"part={Uri.EscapeDataString(spec.Part)}";
         if (!string.IsNullOrWhiteSpace(spec.Subpart)) scope += $"&subpart={Uri.EscapeDataString(spec.Subpart)}";
         if (!string.IsNullOrWhiteSpace(spec.Appendix)) scope += $"&appendix={Uri.EscapeDataString(spec.Appendix)}";
+        if (!string.IsNullOrWhiteSpace(spec.Section)) scope += $"&section={Uri.EscapeDataString(spec.Section)}";
 
         // How current the eCFR is for this title.
         using var titles = JsonDocument.Parse(await fetcher.GetBytesAsync($"{baseUrl}/api/versioner/v1/titles.json", ct));

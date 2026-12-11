@@ -1,0 +1,14 @@
+id: us-45cfr164-subpart-e
+name: "HIPAA Privacy Rule (45 CFR Part 164 Subpart E)"
+owner: HHS Office for Civil Rights (OCR)
+jurisdiction: US federal regulation
+content-level: full
+status: planned
+official-url: https://www.ecfr.gov/current/title-45/part-164/subpart-E
+license: US federal regulation, public domain
+notes: "Uses and disclosures of PHI, patient rights, notices of privacy practices."
+loader:
+  type: ecfr
+  title: 45
+  part: "164"
+  subpart: "E"
