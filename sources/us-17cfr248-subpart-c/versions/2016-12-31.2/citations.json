@@ -1,0 +1,978 @@
+{
+  "source": "us-17cfr248-subpart-c",
+  "version": "2016-12-31.2",
+  "upstream": {
+    "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-09/title-17.xml?part=248&subpart=C",
+    "sha256": "be59c959906ea454ea65fc48e01f07196f6c04a4477a1d1b5f9105a834bbc39b",
+    "retrievedAt": "2026-12-11T01:33:16.9173935+00:00",
+    "publisherVersion": "eCFR up to date as of 2026-12-09"
+  },
+  "items": [
+    {
+      "id": "17 CFR Part 248 Subpart C",
+      "kind": "subpart",
+      "label": "17 CFR Part 248 Subpart C",
+      "title": "Regulation S-ID: Identity Theft Red Flags",
+      "order": 1,
+      "props": {
+        "source-note": "78 FR 23663, Apr. 17, 2013, unless otherwise noted."
+      }
+    },
+    {
+      "id": "17 CFR 248.201",
+      "parent": "17 CFR Part 248 Subpart C",
+      "kind": "section",
+      "label": "17 CFR 248.201",
+      "title": "Duties regarding the detection, prevention, and mitigation of identity theft",
+      "order": 2
+    },
+    {
+      "id": "17 CFR 248.201(a)",
+      "parent": "17 CFR 248.201",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(a)",
+      "title": "Scope",
+      "text": "This section applies to a financial institution or creditor, as defined in the Fair Credit Reporting Act (15 U.S.C. 1681), that is:",
+      "order": 3
+    },
+    {
+      "id": "17 CFR 248.201(a)(1)",
+      "parent": "17 CFR 248.201(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(a)(1)",
+      "text": "A broker, dealer or any other person that is registered or required to be registered under the Securities Exchange Act of 1934;",
+      "order": 4
+    },
+    {
+      "id": "17 CFR 248.201(a)(2)",
+      "parent": "17 CFR 248.201(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(a)(2)",
+      "text": "An investment company that is registered or required to be registered under the Investment Company Act of 1940, that has elected to be regulated as a business development company under that Act, or that operates as an employees' securities company under that Act; or",
+      "order": 5
+    },
+    {
+      "id": "17 CFR 248.201(a)(3)",
+      "parent": "17 CFR 248.201(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(a)(3)",
+      "text": "An investment adviser that is registered or required to be registered under the Investment Advisers Act of 1940.",
+      "order": 6
+    },
+    {
+      "id": "17 CFR 248.201(b)",
+      "parent": "17 CFR 248.201",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(b)",
+      "title": "Definitions",
+      "text": "For purposes of this subpart, and Appendix A of this subpart, the following definitions apply:",
+      "order": 7
+    },
+    {
+      "id": "17 CFR 248.201(b)(1)",
+      "parent": "17 CFR 248.201(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(b)(1)",
+      "text": "Account means a continuing relationship established by a person with a financial institution or creditor to obtain a product or service for personal, family, household or business purposes. Account includes a brokerage account, a mutual fund account (i.e., an account with an open-end investment company), and an investment advisory account.",
+      "order": 8
+    },
+    {
+      "id": "17 CFR 248.201(b)(2)",
+      "parent": "17 CFR 248.201(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(b)(2)",
+      "text": "The term board of directors includes:",
+      "order": 9
+    },
+    {
+      "id": "17 CFR 248.201(b)(2)(i)",
+      "parent": "17 CFR 248.201(b)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(b)(2)(i)",
+      "text": "In the case of a branch or agency of a foreign financial institution or creditor, the managing official of that branch or agency; and",
+      "order": 10
+    },
+    {
+      "id": "17 CFR 248.201(b)(2)(ii)",
+      "parent": "17 CFR 248.201(b)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(b)(2)(ii)",
+      "text": "In the case of a financial institution or creditor that does not have a board of directors, a designated employee at the level of senior management.",
+      "order": 11
+    },
+    {
+      "id": "17 CFR 248.201(b)(3)",
+      "parent": "17 CFR 248.201(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(b)(3)",
+      "text": "Covered account means:",
+      "order": 12
+    },
+    {
+      "id": "17 CFR 248.201(b)(3)(i)",
+      "parent": "17 CFR 248.201(b)(3)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(b)(3)(i)",
+      "text": "An account that a financial institution or creditor offers or maintains, primarily for personal, family, or household purposes, that involves or is designed to permit multiple payments or transactions, such as a brokerage account with a broker-dealer or an account maintained by a mutual fund (or its agent) that permits wire transfers or other payments to third parties; and",
+      "order": 13
+    },
+    {
+      "id": "17 CFR 248.201(b)(3)(ii)",
+      "parent": "17 CFR 248.201(b)(3)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(b)(3)(ii)",
+      "text": "Any other account that the financial institution or creditor offers or maintains for which there is a reasonably foreseeable risk to customers or to the safety and soundness of the financial institution or creditor from identity theft, including financial, operational, compliance, reputation, or litigation risks.",
+      "order": 14
+    },
+    {
+      "id": "17 CFR 248.201(b)(4)",
+      "parent": "17 CFR 248.201(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(b)(4)",
+      "text": "Credit has the same meaning as in 15 U.S.C. 1681a(r)(5).",
+      "order": 15
+    },
+    {
+      "id": "17 CFR 248.201(b)(5)",
+      "parent": "17 CFR 248.201(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(b)(5)",
+      "text": "Creditor has the same meaning as in 15 U.S.C. 1681m(e)(4).",
+      "order": 16
+    },
+    {
+      "id": "17 CFR 248.201(b)(6)",
+      "parent": "17 CFR 248.201(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(b)(6)",
+      "text": "Customer means a person that has a covered account with a financial institution or creditor.",
+      "order": 17
+    },
+    {
+      "id": "17 CFR 248.201(b)(7)",
+      "parent": "17 CFR 248.201(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(b)(7)",
+      "text": "Financial institution has the same meaning as in 15 U.S.C. 1681a(t).",
+      "order": 18
+    },
+    {
+      "id": "17 CFR 248.201(b)(8)",
+      "parent": "17 CFR 248.201(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(b)(8)",
+      "text": "Identifying information means any name or number that may be used, alone or in conjunction with any other information, to identify a specific person, including any—",
+      "order": 19
+    },
+    {
+      "id": "17 CFR 248.201(b)(8)(i)",
+      "parent": "17 CFR 248.201(b)(8)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(b)(8)(i)",
+      "text": "Name, Social Security number, date of birth, official State or government issued driver's license or identification number, alien registration number, government passport number, employer or taxpayer identification number;",
+      "order": 20
+    },
+    {
+      "id": "17 CFR 248.201(b)(8)(ii)",
+      "parent": "17 CFR 248.201(b)(8)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(b)(8)(ii)",
+      "text": "Unique biometric data, such as fingerprint, voice print, retina or iris image, or other unique physical representation;",
+      "order": 21
+    },
+    {
+      "id": "17 CFR 248.201(b)(8)(iii)",
+      "parent": "17 CFR 248.201(b)(8)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(b)(8)(iii)",
+      "text": "Unique electronic identification number, address, or routing code; or",
+      "order": 22
+    },
+    {
+      "id": "17 CFR 248.201(b)(8)(iv)",
+      "parent": "17 CFR 248.201(b)(8)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(b)(8)(iv)",
+      "text": "Telecommunication identifying information or access device (as defined in 18 U.S.C. 1029(e)).",
+      "order": 23
+    },
+    {
+      "id": "17 CFR 248.201(b)(9)",
+      "parent": "17 CFR 248.201(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(b)(9)",
+      "text": "Identity theft means a fraud committed or attempted using the identifying information of another person without authority.",
+      "order": 24
+    },
+    {
+      "id": "17 CFR 248.201(b)(10)",
+      "parent": "17 CFR 248.201(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(b)(10)",
+      "text": "Red Flag means a pattern, practice, or specific activity that indicates the possible existence of identity theft.",
+      "order": 25
+    },
+    {
+      "id": "17 CFR 248.201(b)(11)",
+      "parent": "17 CFR 248.201(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(b)(11)",
+      "text": "Service provider means a person that provides a service directly to the financial institution or creditor.",
+      "order": 26
+    },
+    {
+      "id": "17 CFR 248.201(b)(12)",
+      "parent": "17 CFR 248.201(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(b)(12)",
+      "title": "Other definitions",
+      "order": 27
+    },
+    {
+      "id": "17 CFR 248.201(b)(12)(i)",
+      "parent": "17 CFR 248.201(b)(12)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(b)(12)(i)",
+      "text": "Broker has the same meaning as in section 3(a)(4) of the Securities Exchange Act of 1934 (15 U.S.C. 78c(a)(4)).",
+      "order": 28
+    },
+    {
+      "id": "17 CFR 248.201(b)(12)(ii)",
+      "parent": "17 CFR 248.201(b)(12)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(b)(12)(ii)",
+      "text": "Commission means the Securities and Exchange Commission.",
+      "order": 29
+    },
+    {
+      "id": "17 CFR 248.201(b)(12)(iii)",
+      "parent": "17 CFR 248.201(b)(12)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(b)(12)(iii)",
+      "text": "Dealer has the same meaning as in section 3(a)(5) of the Securities Exchange Act of 1934 (15 U.S.C. 78c(a)(5)).",
+      "order": 30
+    },
+    {
+      "id": "17 CFR 248.201(b)(12)(iv)",
+      "parent": "17 CFR 248.201(b)(12)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(b)(12)(iv)",
+      "text": "Investment adviser has the same meaning as in section 202(a)(11) of the Investment Advisers Act of 1940 (15 U.S.C. 80b-2(a)(11)).",
+      "order": 31
+    },
+    {
+      "id": "17 CFR 248.201(b)(12)(v)",
+      "parent": "17 CFR 248.201(b)(12)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(b)(12)(v)",
+      "text": "Investment company has the same meaning as in section 3 of the Investment Company Act of 1940 (15 U.S.C. 80a-3), and includes a separate series of the investment company.",
+      "order": 32
+    },
+    {
+      "id": "17 CFR 248.201(b)(12)(vi)",
+      "parent": "17 CFR 248.201(b)(12)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(b)(12)(vi)",
+      "text": "Other terms not defined in this subpart have the same meaning as in the Fair Credit Reporting Act (15 U.S.C. 1681 et seq.).",
+      "order": 33
+    },
+    {
+      "id": "17 CFR 248.201(c)",
+      "parent": "17 CFR 248.201",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(c)",
+      "title": "Periodic identification of covered accounts",
+      "text": "Each financial institution or creditor must periodically determine whether it offers or maintains covered accounts. As a part of this determination, a financial institution or creditor must conduct a risk assessment to determine whether it offers or maintains covered accounts described in paragraph (b)(3)(ii) of this section, taking into consideration:",
+      "order": 34
+    },
+    {
+      "id": "17 CFR 248.201(c)(1)",
+      "parent": "17 CFR 248.201(c)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(c)(1)",
+      "text": "The methods it provides to open its accounts;",
+      "order": 35
+    },
+    {
+      "id": "17 CFR 248.201(c)(2)",
+      "parent": "17 CFR 248.201(c)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(c)(2)",
+      "text": "The methods it provides to access its accounts; and",
+      "order": 36
+    },
+    {
+      "id": "17 CFR 248.201(c)(3)",
+      "parent": "17 CFR 248.201(c)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(c)(3)",
+      "text": "Its previous experiences with identity theft.",
+      "order": 37
+    },
+    {
+      "id": "17 CFR 248.201(d)",
+      "parent": "17 CFR 248.201",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(d)",
+      "title": "Establishment of an Identity Theft Prevention Program",
+      "order": 38
+    },
+    {
+      "id": "17 CFR 248.201(d)(1)",
+      "parent": "17 CFR 248.201(d)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(d)(1)",
+      "title": "Program requirement",
+      "text": "Each financial institution or creditor that offers or maintains one or more covered accounts must develop and implement a written Identity Theft Prevention Program (Program) that is designed to detect, prevent, and mitigate identity theft in connection with the opening of a covered account or any existing covered account. The Program must be appropriate to the size and complexity of the financial institution or creditor and the nature and scope of its activities.",
+      "order": 39
+    },
+    {
+      "id": "17 CFR 248.201(d)(2)",
+      "parent": "17 CFR 248.201(d)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(d)(2)",
+      "title": "Elements of the Program",
+      "text": "The Program must include reasonable policies and procedures to:",
+      "order": 40
+    },
+    {
+      "id": "17 CFR 248.201(d)(2)(i)",
+      "parent": "17 CFR 248.201(d)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(d)(2)(i)",
+      "text": "Identify relevant Red Flags for the covered accounts that the financial institution or creditor offers or maintains, and incorporate those Red Flags into its Program;",
+      "order": 41
+    },
+    {
+      "id": "17 CFR 248.201(d)(2)(ii)",
+      "parent": "17 CFR 248.201(d)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(d)(2)(ii)",
+      "text": "Detect Red Flags that have been incorporated into the Program of the financial institution or creditor;",
+      "order": 42
+    },
+    {
+      "id": "17 CFR 248.201(d)(2)(iii)",
+      "parent": "17 CFR 248.201(d)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(d)(2)(iii)",
+      "text": "Respond appropriately to any Red Flags that are detected pursuant to paragraph (d)(2)(ii) of this section to prevent and mitigate identity theft; and",
+      "order": 43
+    },
+    {
+      "id": "17 CFR 248.201(d)(2)(iv)",
+      "parent": "17 CFR 248.201(d)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(d)(2)(iv)",
+      "text": "Ensure the Program (including the Red Flags determined to be relevant) is updated periodically, to reflect changes in risks to customers and to the safety and soundness of the financial institution or creditor from identity theft.",
+      "order": 44
+    },
+    {
+      "id": "17 CFR 248.201(e)",
+      "parent": "17 CFR 248.201",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(e)",
+      "title": "Administration of the Program",
+      "text": "Each financial institution or creditor that is required to implement a Program must provide for the continued administration of the Program and must:",
+      "order": 45
+    },
+    {
+      "id": "17 CFR 248.201(e)(1)",
+      "parent": "17 CFR 248.201(e)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(e)(1)",
+      "text": "Obtain approval of the initial written Program from either its board of directors or an appropriate committee of the board of directors;",
+      "order": 46
+    },
+    {
+      "id": "17 CFR 248.201(e)(2)",
+      "parent": "17 CFR 248.201(e)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(e)(2)",
+      "text": "Involve the board of directors, an appropriate committee thereof, or a designated employee at the level of senior management in the oversight, development, implementation and administration of the Program;",
+      "order": 47
+    },
+    {
+      "id": "17 CFR 248.201(e)(3)",
+      "parent": "17 CFR 248.201(e)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(e)(3)",
+      "text": "Train staff, as necessary, to effectively implement the Program; and",
+      "order": 48
+    },
+    {
+      "id": "17 CFR 248.201(e)(4)",
+      "parent": "17 CFR 248.201(e)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(e)(4)",
+      "text": "Exercise appropriate and effective oversight of service provider arrangements.",
+      "order": 49
+    },
+    {
+      "id": "17 CFR 248.201(f)",
+      "parent": "17 CFR 248.201",
+      "kind": "paragraph",
+      "label": "17 CFR 248.201(f)",
+      "title": "Guidelines",
+      "text": "Each financial institution or creditor that is required to implement a Program must consider the guidelines in Appendix A to this subpart and include in its Program those guidelines that are appropriate.",
+      "order": 50
+    },
+    {
+      "id": "17 CFR 248.202",
+      "parent": "17 CFR Part 248 Subpart C",
+      "kind": "section",
+      "label": "17 CFR 248.202",
+      "title": "Duties of card issuers regarding changes of address",
+      "order": 51
+    },
+    {
+      "id": "17 CFR 248.202(a)",
+      "parent": "17 CFR 248.202",
+      "kind": "paragraph",
+      "label": "17 CFR 248.202(a)",
+      "title": "Scope",
+      "text": "This section applies to a person described in § 248.201(a) that issues a credit or debit card (card issuer).",
+      "order": 52
+    },
+    {
+      "id": "17 CFR 248.202(b)",
+      "parent": "17 CFR 248.202",
+      "kind": "paragraph",
+      "label": "17 CFR 248.202(b)",
+      "title": "Definitions",
+      "text": "For purposes of this section:",
+      "order": 53
+    },
+    {
+      "id": "17 CFR 248.202(b)(1)",
+      "parent": "17 CFR 248.202(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.202(b)(1)",
+      "text": "Cardholder means a consumer who has been issued a credit card or debit card as defined in 15 U.S.C. 1681a(r).",
+      "order": 54
+    },
+    {
+      "id": "17 CFR 248.202(b)(2)",
+      "parent": "17 CFR 248.202(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.202(b)(2)",
+      "text": "Clear and conspicuous means reasonably understandable and designed to call attention to the nature and significance of the information presented.",
+      "order": 55
+    },
+    {
+      "id": "17 CFR 248.202(b)(3)",
+      "parent": "17 CFR 248.202(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.202(b)(3)",
+      "text": "Other terms not defined in this subpart have the same meaning as in the Fair Credit Reporting Act (15 U.S.C. 1681 et seq.).",
+      "order": 56
+    },
+    {
+      "id": "17 CFR 248.202(c)",
+      "parent": "17 CFR 248.202",
+      "kind": "paragraph",
+      "label": "17 CFR 248.202(c)",
+      "title": "Address validation requirements",
+      "text": "A card issuer must establish and implement reasonable written policies and procedures to assess the validity of a change of address if it receives notification of a change of address for a consumer's debit or credit card account and, within a short period of time afterwards (during at least the first 30 days after it receives such notification), the card issuer receives a request for an additional or replacement card for the same account. Under these circumstances, the card issuer may not issue an additional or replacement card, until, in accordance with its reasonable policies and procedures and for the purpose of assessing the validity of the change of address, the card issuer:",
+      "order": 57
+    },
+    {
+      "id": "17 CFR 248.202(c)(1)",
+      "parent": "17 CFR 248.202(c)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.202(c)(1)",
+      "order": 58
+    },
+    {
+      "id": "17 CFR 248.202(c)(1)(i)",
+      "parent": "17 CFR 248.202(c)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.202(c)(1)(i)",
+      "text": "Notifies the cardholder of the request:",
+      "order": 59
+    },
+    {
+      "id": "17 CFR 248.202(c)(1)(i)(A)",
+      "parent": "17 CFR 248.202(c)(1)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.202(c)(1)(i)(A)",
+      "text": "At the cardholder's former address; or",
+      "order": 60
+    },
+    {
+      "id": "17 CFR 248.202(c)(1)(i)(B)",
+      "parent": "17 CFR 248.202(c)(1)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.202(c)(1)(i)(B)",
+      "text": "By any other means of communication that the card issuer and the cardholder have previously agreed to use; and",
+      "order": 61
+    },
+    {
+      "id": "17 CFR 248.202(c)(1)(ii)",
+      "parent": "17 CFR 248.202(c)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.202(c)(1)(ii)",
+      "text": "Provides to the cardholder a reasonable means of promptly reporting incorrect address changes; or",
+      "order": 62
+    },
+    {
+      "id": "17 CFR 248.202(c)(2)",
+      "parent": "17 CFR 248.202(c)",
+      "kind": "paragraph",
+      "label": "17 CFR 248.202(c)(2)",
+      "text": "Otherwise assesses the validity of the change of address in accordance with the policies and procedures the card issuer has established pursuant to § 248.201.",
+      "order": 63
+    },
+    {
+      "id": "17 CFR 248.202(d)",
+      "parent": "17 CFR 248.202",
+      "kind": "paragraph",
+      "label": "17 CFR 248.202(d)",
+      "title": "Alternative timing of address validation",
+      "text": "A card issuer may satisfy the requirements of paragraph (c) of this section if it validates an address pursuant to the methods in paragraph (c)(1) or (c)(2) of this section when it receives an address change notification, before it receives a request for an additional or replacement card.",
+      "order": 64
+    },
+    {
+      "id": "17 CFR 248.202(e)",
+      "parent": "17 CFR 248.202",
+      "kind": "paragraph",
+      "label": "17 CFR 248.202(e)",
+      "title": "Form of notice",
+      "text": "Any written or electronic notice that the card issuer provides under this paragraph must be clear and conspicuous and be provided separately from its regular correspondence with the cardholder.",
+      "order": 65
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248",
+      "parent": "17 CFR Part 248 Subpart C",
+      "kind": "appendix",
+      "label": "Appendix A to Subpart C of Part 248",
+      "title": "Interagency Guidelines on Identity Theft Detection, Prevention, and Mitigation",
+      "text": "Section 248.201 requires each financial institution and creditor that offers or maintains one or more covered accounts, as defined in § 248.201(b)(3), to develop and provide for the continued administration of a written Program to detect, prevent, and mitigate identity theft in connection with the opening of a covered account or any existing covered account. These guidelines are intended to assist financial institutions and creditors in the formulation and maintenance of a Program that satisfies the requirements of § 248.201.",
+      "order": 66
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, I",
+      "parent": "Appendix A to Subpart C of Part 248",
+      "kind": "heading",
+      "label": "Appendix A to Subpart C of Part 248, I",
+      "title": "The Program",
+      "text": "In designing its Program, a financial institution or creditor may incorporate, as appropriate, its existing policies, procedures, and other arrangements that control reasonably foreseeable risks to customers or to the safety and soundness of the financial institution or creditor from identity theft.",
+      "order": 67
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, II",
+      "parent": "Appendix A to Subpart C of Part 248",
+      "kind": "heading",
+      "label": "Appendix A to Subpart C of Part 248, II",
+      "title": "Identifying Relevant Red Flags",
+      "text": "(a) Risk Factors. A financial institution or creditor should consider the following factors in identifying relevant Red Flags for covered accounts, as appropriate:\n(1) The types of covered accounts it offers or maintains;\n(2) The methods it provides to open its covered accounts;\n(3) The methods it provides to access its covered accounts; and\n(4) Its previous experiences with identity theft.\n(b) Sources of Red Flags. Financial institutions and creditors should incorporate relevant Red Flags from sources such as:\n(1) Incidents of identity theft that the financial institution or creditor has experienced;\n(2) Methods of identity theft that the financial institution or creditor has identified that reflect changes in identity theft risks; and\n(3) Applicable regulatory guidance.\n(c) Categories of Red Flags. The Program should include relevant Red Flags from the following categories, as appropriate. Examples of Red Flags from each of these categories are appended as Supplement A to this Appendix A.\n(1) Alerts, notifications, or other warnings received from consumer reporting agencies or service providers, such as fraud detection services;\n(2) The presentation of suspicious documents;\n(3) The presentation of suspicious personal identifying information, such as a suspicious address change;\n(4) The unusual use of, or other suspicious activity related to, a covered account; and\n(5) Notice from customers, victims of identity theft, law enforcement authorities, or other persons regarding possible identity theft in connection with covered accounts held by the financial institution or creditor.",
+      "order": 68
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, III",
+      "parent": "Appendix A to Subpart C of Part 248",
+      "kind": "heading",
+      "label": "Appendix A to Subpart C of Part 248, III",
+      "title": "Detecting Red Flags",
+      "text": "The Program's policies and procedures should address the detection of Red Flags in connection with the opening of covered accounts and existing covered accounts, such as by:\n(a) Obtaining identifying information about, and verifying the identity of, a person opening a covered account, for example, using the policies and procedures regarding identification and verification set forth in the Customer Identification Program rules implementing 31 U.S.C. 5318(l) (31 CFR 1023.220 (broker-dealers) and 1024.220 (mutual funds)); and\n(b) Authenticating customers, monitoring transactions, and verifying the validity of change of address requests, in the case of existing covered accounts.",
+      "order": 69
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, IV",
+      "parent": "Appendix A to Subpart C of Part 248",
+      "kind": "heading",
+      "label": "Appendix A to Subpart C of Part 248, IV",
+      "title": "Preventing and Mitigating Identity Theft",
+      "text": "The Program's policies and procedures should provide for appropriate responses to the Red Flags the financial institution or creditor has detected that are commensurate with the degree of risk posed. In determining an appropriate response, a financial institution or creditor should consider aggravating factors that may heighten the risk of identity theft, such as a data security incident that results in unauthorized access to a customer's account records held by the financial institution, creditor, or third party, or notice that a customer has provided information related to a covered account held by the financial institution or creditor to someone fraudulently claiming to represent the financial institution or creditor or to a fraudulent Web site. Appropriate responses may include the following:\n(a) Monitoring a covered account for evidence of identity theft;\n(b) Contacting the customer;\n(c) Changing any passwords, security codes, or other security devices that permit access to a covered account;\n(d) Reopening a covered account with a new account number;\n(e) Not opening a new covered account;\n(f) Closing an existing covered account;\n(g) Not attempting to collect on a covered account or not selling a covered account to a debt collector;\n(h) Notifying law enforcement; or\n(i) Determining that no response is warranted under the particular circumstances.",
+      "order": 70
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, V",
+      "parent": "Appendix A to Subpart C of Part 248",
+      "kind": "heading",
+      "label": "Appendix A to Subpart C of Part 248, V",
+      "title": "Updating the Program",
+      "text": "Financial institutions and creditors should update the Program (including the Red Flags determined to be relevant) periodically, to reflect changes in risks to customers or to the safety and soundness of the financial institution or creditor from identity theft, based on factors such as:\n(a) The experiences of the financial institution or creditor with identity theft;\n(b) Changes in methods of identity theft;\n(c) Changes in methods to detect, prevent, and mitigate identity theft;\n(d) Changes in the types of accounts that the financial institution or creditor offers or maintains; and\n(e) Changes in the business arrangements of the financial institution or creditor, including mergers, acquisitions, alliances, joint ventures, and service provider arrangements.",
+      "order": 71
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, VI",
+      "parent": "Appendix A to Subpart C of Part 248",
+      "kind": "heading",
+      "label": "Appendix A to Subpart C of Part 248, VI",
+      "title": "Methods for Administering the Program",
+      "text": "(a) Oversight of Program. Oversight by the board of directors, an appropriate committee of the board, or a designated employee at the level of senior management should include:\n(1) Assigning specific responsibility for the Program's implementation;\n(2) Reviewing reports prepared by staff regarding compliance by the financial institution or creditor with § 248.201; and\n(3) Approving material changes to the Program as necessary to address changing identity theft risks.\n(b) Reports. (1) In general. Staff of the financial institution or creditor responsible for development, implementation, and administration of its Program should report to the board of directors, an appropriate committee of the board, or a designated employee at the level of senior management, at least annually, on compliance by the financial institution or creditor with § 248.201.\n(2) Contents of report. The report should address material matters related to the Program and evaluate issues such as: The effectiveness of the policies and procedures of the financial institution or creditor in addressing the risk of identity theft in connection with the opening of covered accounts and with respect to existing covered accounts; service provider arrangements; significant incidents involving identity theft and management's response; and recommendations for material changes to the Program.\n(c) Oversight of service provider arrangements. Whenever a financial institution or creditor engages a service provider to perform an activity in connection with one or more covered accounts the financial institution or creditor should take steps to ensure that the activity of the service provider is conducted in accordance with reasonable policies and procedures designed to detect, prevent, and mitigate the risk of identity theft. For example, a financial institution or creditor could require the service provider by contract to have policies and procedures to detect relevant Red Flags that may arise in the performance of the service provider's activities, and either report the Red Flags to the financial institution or creditor, or to take appropriate steps to prevent or mitigate identity theft.",
+      "order": 72
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, VII",
+      "parent": "Appendix A to Subpart C of Part 248",
+      "kind": "heading",
+      "label": "Appendix A to Subpart C of Part 248, VII",
+      "title": "Other Applicable Legal Requirements",
+      "text": "Financial institutions and creditors should be mindful of other related legal requirements that may be applicable, such as:\n(a) For financial institutions and creditors that are subject to 31 U.S.C. 5318(g), filing a Suspicious Activity Report in accordance with applicable law and regulation;\n(b) Implementing any requirements under 15 U.S.C. 1681c-1(h) regarding the circumstances under which credit may be extended when the financial institution or creditor detects a fraud or active duty alert;\n(c) Implementing any requirements for furnishers of information to consumer reporting agencies under 15 U.S.C. 1681s-2, for example, to correct or update inaccurate or incomplete information, and to not report information that the furnisher has reasonable cause to believe is inaccurate; and\n(d) Complying with the prohibitions in 15 U.S.C. 1681m on the sale, transfer, and placement for collection of certain debts resulting from identity theft.",
+      "order": 73
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A",
+      "parent": "Appendix A to Subpart C of Part 248",
+      "kind": "supplement",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A",
+      "title": "Supplement A to Appendix A",
+      "text": "In addition to incorporating Red Flags from the sources recommended in section II.b. of the Guidelines in Appendix A to this subpart, each financial institution or creditor may consider incorporating into its Program, whether singly or in combination, Red Flags from the following illustrative examples in connection with covered accounts:",
+      "order": 74
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A",
+      "kind": "heading",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar",
+      "title": "Alerts, Notifications or Warnings From a Consumer Reporting Agency",
+      "order": 75
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.1",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.1",
+      "text": "A fraud or active duty alert is included with a consumer report.",
+      "order": 76
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.2",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.2",
+      "text": "A consumer reporting agency provides a notice of credit freeze in response to a request for a consumer report.",
+      "order": 77
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.3",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.3",
+      "text": "A consumer reporting agency provides a notice of address discrepancy, as referenced in Sec. 605(h) of the Fair Credit Reporting Act (15 U.S.C. 1681c(h)).",
+      "order": 78
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.4",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.4",
+      "text": "A consumer report indicates a pattern of activity that is inconsistent with the history and usual pattern of activity of an applicant or customer, such as:",
+      "order": 79
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.4.a",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.4",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.4.a",
+      "text": "A recent and significant increase in the volume of inquiries;",
+      "order": 80
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.4.b",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.4",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.4.b",
+      "text": "An unusual number of recently established credit relationships;",
+      "order": 81
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.4.c",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.4",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.4.c",
+      "text": "A material change in the use of credit, especially with respect to recently established credit relationships; or",
+      "order": 82
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.4.d",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.4",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.4.d",
+      "text": "An account that was closed for cause or identified for abuse of account privileges by a financial institution or creditor.",
+      "order": 83
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar",
+      "kind": "heading",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments",
+      "title": "Suspicious Documents",
+      "order": 84
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.5",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.5",
+      "text": "Documents provided for identification appear to have been altered or forged.",
+      "order": 85
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.6",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.6",
+      "text": "The photograph or physical description on the identification is not consistent with the appearance of the applicant or customer presenting the identification.",
+      "order": 86
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.7",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.7",
+      "text": "Other information on the identification is not consistent with information provided by the person opening a new covered account or customer presenting the identification.",
+      "order": 87
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.8",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.8",
+      "text": "Other information on the identification is not consistent with readily accessible information that is on file with the financial institution or creditor, such as a signature card or a recent check.",
+      "order": 88
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.9",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.9",
+      "text": "An application appears to have been altered or forged, or gives the appearance of having been destroyed and reassembled.",
+      "order": 89
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments",
+      "kind": "heading",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti",
+      "title": "Suspicious Personal Identifying Information",
+      "order": 90
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.10",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.10",
+      "text": "Personal identifying information provided is inconsistent when compared against external information sources used by the financial institution or creditor. For example:",
+      "order": 91
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.10.a",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.10",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.10.a",
+      "text": "The address does not match any address in the consumer report; or",
+      "order": 92
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.10.b",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.10",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.10.b",
+      "text": "The Social Security Number (SSN) has not been issued, or is listed on the Social Security Administration's Death Master File.",
+      "order": 93
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.11",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.11",
+      "text": "Personal identifying information provided by the customer is not consistent with other personal identifying information provided by the customer. For example, there is a lack of correlation between the SSN range and date of birth.",
+      "order": 94
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.12",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.12",
+      "text": "Personal identifying information provided is associated with known fraudulent activity as indicated by internal or third-party sources used by the financial institution or creditor. For example:",
+      "order": 95
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.12.a",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.12",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.12.a",
+      "text": "The address on an application is the same as the address provided on a fraudulent application; or",
+      "order": 96
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.12.b",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.12",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.12.b",
+      "text": "The phone number on an application is the same as the number provided on a fraudulent application.",
+      "order": 97
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.13",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.13",
+      "text": "Personal identifying information provided is of a type commonly associated with fraudulent activity as indicated by internal or third-party sources used by the financial institution or creditor. For example:",
+      "order": 98
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.13.a",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.13",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.13.a",
+      "text": "The address on an application is fictitious, a mail drop, or a prison; or",
+      "order": 99
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.13.b",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.13",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.13.b",
+      "text": "The phone number is invalid, or is associated with a pager or answering service.",
+      "order": 100
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.14",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.14",
+      "text": "The SSN provided is the same as that submitted by other persons opening an account or other customers.",
+      "order": 101
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.15",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.15",
+      "text": "The address or telephone number provided is the same as or similar to the address or telephone number submitted by an unusually large number of other persons opening accounts or by other customers.",
+      "order": 102
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.16",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.16",
+      "text": "The person opening the covered account or the customer fails to provide all required personal identifying information on an application or in response to notification that the application is incomplete.",
+      "order": 103
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.17",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.17",
+      "text": "Personal identifying information provided is not consistent with personal identifying information that is on file with the financial institution or creditor.",
+      "order": 104
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.18",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.18",
+      "text": "For financial institutions and creditors that use challenge questions, the person opening the covered account or the customer cannot provide authenticating information beyond that which generally would be available from a wallet or consumer report.",
+      "order": 105
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments",
+      "kind": "heading",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious",
+      "title": "Unusual Use of, or Suspicious Activity Related to, the Covered Account",
+      "order": 106
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.19",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.19",
+      "text": "Shortly following the notice of a change of address for a covered account, the institution or creditor receives a request for a new, additional, or replacement means of accessing the account or for the addition of an authorized user on the account.",
+      "order": 107
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.20",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.20",
+      "text": "A covered account is used in a manner that is not consistent with established patterns of activity on the account. There is, for example:",
+      "order": 108
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.20.a",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.20",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.20.a",
+      "text": "Nonpayment when there is no history of late or missed payments;",
+      "order": 109
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.20.b",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.20",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.20.b",
+      "text": "A material increase in the use of available credit;",
+      "order": 110
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.20.c",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.20",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.20.c",
+      "text": "A material change in purchasing or spending patterns; or",
+      "order": 111
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.20.d",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.20",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.20.d",
+      "text": "A material change in electronic fund transfer patterns in connection with a deposit account.",
+      "order": 112
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.21",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.21",
+      "text": "A covered account that has been inactive for a reasonably lengthy period of time is used (taking into consideration the type of account, the expected pattern of usage and other relevant factors).",
+      "order": 113
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.22",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.22",
+      "text": "Mail sent to the customer is returned repeatedly as undeliverable although transactions continue to be conducted in connection with the customer's covered account.",
+      "order": 114
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.23",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.23",
+      "text": "The financial institution or creditor is notified that the customer is not receiving paper account statements.",
+      "order": 115
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.24",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.24",
+      "text": "The financial institution or creditor is notified of unauthorized charges or transactions in connection with a customer's covered account.",
+      "order": 116
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.NoticeFromCustomersVicti",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments",
+      "kind": "heading",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.NoticeFromCustomersVicti",
+      "title": "Notice From Customers, Victims of Identity Theft, Law Enforcement Authorities, or Other Persons Regarding Possible Identity Theft in Connection With Covered Accounts Held by the Financial Institution or Creditor",
+      "order": 117
+    },
+    {
+      "id": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.NoticeFromCustomersVicti.25",
+      "parent": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.NoticeFromCustomersVicti",
+      "kind": "paragraph",
+      "label": "Appendix A to Subpart C of Part 248, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.NoticeFromCustomersVicti.25",
+      "text": "The financial institution or creditor is notified by a customer, a victim of identity theft, a law enforcement authority, or any other person that it has opened a fraudulent account for a person engaged in identity theft.",
+      "order": 118
+    }
+  ]
+}

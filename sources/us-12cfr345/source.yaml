@@ -3,7 +3,7 @@ name: "FDIC Community Reinvestment (12 CFR Part 345)"
 owner: Federal Deposit Insurance Corporation (FDIC)
 jurisdiction: US federal regulation
 content-level: full
-status: planned
+status: active
 official-url: https://www.ecfr.gov/current/title-12/part-345
 license: US federal regulation, public domain
 notes: "CRA for state nonmember banks."

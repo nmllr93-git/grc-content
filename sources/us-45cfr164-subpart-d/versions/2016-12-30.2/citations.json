@@ -1,0 +1,522 @@
+{
+  "source": "us-45cfr164-subpart-d",
+  "version": "2016-12-30.2",
+  "upstream": {
+    "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-09/title-45.xml?part=164&subpart=D",
+    "sha256": "3ea6f9e9836e0b7f8a6e300089312460abeeb53c4c20b39f1718b35f34c96949",
+    "retrievedAt": "2026-12-11T01:33:38.2415301+00:00",
+    "publisherVersion": "eCFR up to date as of 2026-12-09"
+  },
+  "items": [
+    {
+      "id": "45 CFR Part 164 Subpart D",
+      "kind": "subpart",
+      "label": "45 CFR Part 164 Subpart D",
+      "title": "Notification in the Case of Breach of Unsecured Protected Health Information",
+      "order": 1,
+      "props": {
+        "source-note": "74 FR 42767, Aug. 24, 2009, unless otherwise noted."
+      }
+    },
+    {
+      "id": "45 CFR 164.400",
+      "parent": "45 CFR Part 164 Subpart D",
+      "kind": "section",
+      "label": "45 CFR 164.400",
+      "title": "Applicability",
+      "text": "The requirements of this subpart shall apply with respect to breaches of protected health information occurring on or after September 23, 2009.",
+      "order": 2
+    },
+    {
+      "id": "45 CFR 164.402",
+      "parent": "45 CFR Part 164 Subpart D",
+      "kind": "section",
+      "label": "45 CFR 164.402",
+      "title": "Definitions",
+      "text": "As used in this subpart, the following terms have the following meanings:",
+      "order": 3,
+      "props": {
+        "source-note": "78 FR 5695, Jan. 25, 2013"
+      }
+    },
+    {
+      "id": "45 CFR 164.402 \"Breach\"",
+      "parent": "45 CFR 164.402",
+      "kind": "definition",
+      "label": "45 CFR 164.402 \"Breach\"",
+      "title": "Breach",
+      "text": "Breach means the acquisition, access, use, or disclosure of protected health information in a manner not permitted under subpart E of this part which compromises the security or privacy of the protected health information.",
+      "order": 4
+    },
+    {
+      "id": "45 CFR 164.402 \"Breach\"(1)",
+      "parent": "45 CFR 164.402 \"Breach\"",
+      "kind": "paragraph",
+      "label": "45 CFR 164.402 \"Breach\"(1)",
+      "text": "Breach excludes:",
+      "order": 5
+    },
+    {
+      "id": "45 CFR 164.402 \"Breach\"(1)(i)",
+      "parent": "45 CFR 164.402 \"Breach\"(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.402 \"Breach\"(1)(i)",
+      "text": "Any unintentional acquisition, access, or use of protected health information by a workforce member or person acting under the authority of a covered entity or a business associate, if such acquisition, access, or use was made in good faith and within the scope of authority and does not result in further use or disclosure in a manner not permitted under subpart E of this part.",
+      "order": 6
+    },
+    {
+      "id": "45 CFR 164.402 \"Breach\"(1)(ii)",
+      "parent": "45 CFR 164.402 \"Breach\"(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.402 \"Breach\"(1)(ii)",
+      "text": "Any inadvertent disclosure by a person who is authorized to access protected health information at a covered entity or business associate to another person authorized to access protected health information at the same covered entity or business associate, or organized health care arrangement in which the covered entity participates, and the information received as a result of such disclosure is not further used or disclosed in a manner not permitted under subpart E of this part.",
+      "order": 7
+    },
+    {
+      "id": "45 CFR 164.402 \"Breach\"(1)(iii)",
+      "parent": "45 CFR 164.402 \"Breach\"(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.402 \"Breach\"(1)(iii)",
+      "text": "A disclosure of protected health information where a covered entity or business associate has a good faith belief that an unauthorized person to whom the disclosure was made would not reasonably have been able to retain such information.",
+      "order": 8
+    },
+    {
+      "id": "45 CFR 164.402 \"Breach\"(2)",
+      "parent": "45 CFR 164.402 \"Breach\"",
+      "kind": "paragraph",
+      "label": "45 CFR 164.402 \"Breach\"(2)",
+      "text": "Except as provided in paragraph (1) of this definition, an acquisition, access, use, or disclosure of protected health information in a manner not permitted under subpart E is presumed to be a breach unless the covered entity or business associate, as applicable, demonstrates that there is a low probability that the protected health information has been compromised based on a risk assessment of at least the following factors:",
+      "order": 9
+    },
+    {
+      "id": "45 CFR 164.402 \"Breach\"(2)(i)",
+      "parent": "45 CFR 164.402 \"Breach\"(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.402 \"Breach\"(2)(i)",
+      "text": "The nature and extent of the protected health information involved, including the types of identifiers and the likelihood of re-identification;",
+      "order": 10
+    },
+    {
+      "id": "45 CFR 164.402 \"Breach\"(2)(ii)",
+      "parent": "45 CFR 164.402 \"Breach\"(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.402 \"Breach\"(2)(ii)",
+      "text": "The unauthorized person who used the protected health information or to whom the disclosure was made;",
+      "order": 11
+    },
+    {
+      "id": "45 CFR 164.402 \"Breach\"(2)(iii)",
+      "parent": "45 CFR 164.402 \"Breach\"(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.402 \"Breach\"(2)(iii)",
+      "text": "Whether the protected health information was actually acquired or viewed; and",
+      "order": 12
+    },
+    {
+      "id": "45 CFR 164.402 \"Breach\"(2)(iv)",
+      "parent": "45 CFR 164.402 \"Breach\"(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.402 \"Breach\"(2)(iv)",
+      "text": "The extent to which the risk to the protected health information has been mitigated.",
+      "order": 13
+    },
+    {
+      "id": "45 CFR 164.402 \"Unsecured protected health information\"",
+      "parent": "45 CFR 164.402",
+      "kind": "definition",
+      "label": "45 CFR 164.402 \"Unsecured protected health information\"",
+      "title": "Unsecured protected health information",
+      "text": "Unsecured protected health information means protected health information that is not rendered unusable, unreadable, or indecipherable to unauthorized persons through the use of a technology or methodology specified by the Secretary in the guidance issued under section 13402(h)(2) of Public Law 111-5.",
+      "order": 14
+    },
+    {
+      "id": "45 CFR 164.404",
+      "parent": "45 CFR Part 164 Subpart D",
+      "kind": "section",
+      "label": "45 CFR 164.404",
+      "title": "Notification to individuals",
+      "order": 15
+    },
+    {
+      "id": "45 CFR 164.404(a)",
+      "parent": "45 CFR 164.404",
+      "kind": "paragraph",
+      "label": "45 CFR 164.404(a)",
+      "title": "Standard",
+      "order": 16
+    },
+    {
+      "id": "45 CFR 164.404(a)(1)",
+      "parent": "45 CFR 164.404(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.404(a)(1)",
+      "title": "General rule",
+      "text": "A covered entity shall, following the discovery of a breach of unsecured protected health information, notify each individual whose unsecured protected health information has been, or is reasonably believed by the covered entity to have been, accessed, acquired, used, or disclosed as a result of such breach.",
+      "order": 17
+    },
+    {
+      "id": "45 CFR 164.404(a)(2)",
+      "parent": "45 CFR 164.404(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.404(a)(2)",
+      "title": "Breaches treated as discovered",
+      "text": "For purposes of paragraph (a)(1) of this section, §§ 164.406(a), and 164.408(a), a breach shall be treated as discovered by a covered entity as of the first day on which such breach is known to the covered entity, or, by exercising reasonable diligence would have been known to the covered entity. A covered entity shall be deemed to have knowledge of a breach if such breach is known, or by exercising reasonable diligence would have been known, to any person, other than the person committing the breach, who is a workforce member or agent of the covered entity (determined in accordance with the federal common law of agency).",
+      "order": 18
+    },
+    {
+      "id": "45 CFR 164.404(b)",
+      "parent": "45 CFR 164.404",
+      "kind": "paragraph",
+      "label": "45 CFR 164.404(b)",
+      "title": "Implementation specification: Timeliness of notification",
+      "text": "Except as provided in § 164.412, a covered entity shall provide the notification required by paragraph (a) of this section without unreasonable delay and in no case later than 60 calendar days after discovery of a breach.",
+      "order": 19
+    },
+    {
+      "id": "45 CFR 164.404(c)",
+      "parent": "45 CFR 164.404",
+      "kind": "paragraph",
+      "label": "45 CFR 164.404(c)",
+      "title": "Implementation specifications: Content of notification",
+      "order": 20
+    },
+    {
+      "id": "45 CFR 164.404(c)(1)",
+      "parent": "45 CFR 164.404(c)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.404(c)(1)",
+      "title": "Elements",
+      "text": "The notification required by paragraph (a) of this section shall include, to the extent possible:",
+      "order": 21
+    },
+    {
+      "id": "45 CFR 164.404(c)(1)(A)",
+      "parent": "45 CFR 164.404(c)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.404(c)(1)(A)",
+      "text": "A brief description of what happened, including the date of the breach and the date of the discovery of the breach, if known;",
+      "order": 22
+    },
+    {
+      "id": "45 CFR 164.404(c)(1)(B)",
+      "parent": "45 CFR 164.404(c)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.404(c)(1)(B)",
+      "text": "A description of the types of unsecured protected health information that were involved in the breach (such as whether full name, social security number, date of birth, home address, account number, diagnosis, disability code, or other types of information were involved);",
+      "order": 23
+    },
+    {
+      "id": "45 CFR 164.404(c)(1)(C)",
+      "parent": "45 CFR 164.404(c)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.404(c)(1)(C)",
+      "text": "Any steps individuals should take to protect themselves from potential harm resulting from the breach;",
+      "order": 24
+    },
+    {
+      "id": "45 CFR 164.404(c)(1)(D)",
+      "parent": "45 CFR 164.404(c)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.404(c)(1)(D)",
+      "text": "A brief description of what the covered entity involved is doing to investigate the breach, to mitigate harm to individuals, and to protect against any further breaches; and",
+      "order": 25
+    },
+    {
+      "id": "45 CFR 164.404(c)(1)(E)",
+      "parent": "45 CFR 164.404(c)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.404(c)(1)(E)",
+      "text": "Contact procedures for individuals to ask questions or learn additional information, which shall include a toll-free telephone number, an e-mail address, Web site, or postal address.",
+      "order": 26
+    },
+    {
+      "id": "45 CFR 164.404(c)(2)",
+      "parent": "45 CFR 164.404(c)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.404(c)(2)",
+      "title": "Plain language requirement",
+      "text": "The notification required by paragraph (a) of this section shall be written in plain language.",
+      "order": 27
+    },
+    {
+      "id": "45 CFR 164.404(d)",
+      "parent": "45 CFR 164.404",
+      "kind": "paragraph",
+      "label": "45 CFR 164.404(d)",
+      "title": "Implementation specifications: Methods of individual notification",
+      "text": "The notification required by paragraph (a) of this section shall be provided in the following form:",
+      "order": 28
+    },
+    {
+      "id": "45 CFR 164.404(d)(1)",
+      "parent": "45 CFR 164.404(d)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.404(d)(1)",
+      "title": "Written notice",
+      "order": 29
+    },
+    {
+      "id": "45 CFR 164.404(d)(1)(i)",
+      "parent": "45 CFR 164.404(d)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.404(d)(1)(i)",
+      "text": "Written notification by first-class mail to the individual at the last known address of the individual or, if the individual agrees to electronic notice and such agreement has not been withdrawn, by electronic mail. The notification may be provided in one or more mailings as information is available.",
+      "order": 30
+    },
+    {
+      "id": "45 CFR 164.404(d)(1)(ii)",
+      "parent": "45 CFR 164.404(d)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.404(d)(1)(ii)",
+      "text": "If the covered entity knows the individual is deceased and has the address of the next of kin or personal representative of the individual (as specified under § 164.502(g)(4) of subpart E), written notification by first-class mail to either the next of kin or personal representative of the individual. The notification may be provided in one or more mailings as information is available.",
+      "order": 31
+    },
+    {
+      "id": "45 CFR 164.404(d)(2)",
+      "parent": "45 CFR 164.404(d)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.404(d)(2)",
+      "title": "Substitute notice",
+      "text": "In the case in which there is insufficient or out-of-date contact information that precludes written notification to the individual under paragraph (d)(1)(i) of this section, a substitute form of notice reasonably calculated to reach the individual shall be provided. Substitute notice need not be provided in the case in which there is insufficient or out-of-date contact information that precludes written notification to the next of kin or personal representative of the individual under paragraph (d)(1)(ii).",
+      "order": 32
+    },
+    {
+      "id": "45 CFR 164.404(d)(2)(i)",
+      "parent": "45 CFR 164.404(d)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.404(d)(2)(i)",
+      "text": "In the case in which there is insufficient or out-of-date contact information for fewer than 10 individuals, then such substitute notice may be provided by an alternative form of written notice, telephone, or other means.",
+      "order": 33
+    },
+    {
+      "id": "45 CFR 164.404(d)(2)(ii)",
+      "parent": "45 CFR 164.404(d)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.404(d)(2)(ii)",
+      "text": "In the case in which there is insufficient or out-of-date contact information for 10 or more individuals, then such substitute notice shall:",
+      "order": 34
+    },
+    {
+      "id": "45 CFR 164.404(d)(2)(ii)(A)",
+      "parent": "45 CFR 164.404(d)(2)(ii)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.404(d)(2)(ii)(A)",
+      "text": "Be in the form of either a conspicuous posting for a period of 90 days on the home page of the Web site of the covered entity involved, or conspicuous notice in major print or broadcast media in geographic areas where the individuals affected by the breach likely reside; and",
+      "order": 35
+    },
+    {
+      "id": "45 CFR 164.404(d)(2)(ii)(B)",
+      "parent": "45 CFR 164.404(d)(2)(ii)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.404(d)(2)(ii)(B)",
+      "text": "Include a toll-free phone number that remains active for at least 90 days where an individual can learn whether the individual's unsecured protected health information may be included in the breach.",
+      "order": 36
+    },
+    {
+      "id": "45 CFR 164.404(d)(3)",
+      "parent": "45 CFR 164.404(d)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.404(d)(3)",
+      "title": "Additional notice in urgent situations",
+      "text": "In any case deemed by the covered entity to require urgency because of possible imminent misuse of unsecured protected health information, the covered entity may provide information to individuals by telephone or other means, as appropriate, in addition to notice provided under paragraph (d)(1) of this section.",
+      "order": 37
+    },
+    {
+      "id": "45 CFR 164.406",
+      "parent": "45 CFR Part 164 Subpart D",
+      "kind": "section",
+      "label": "45 CFR 164.406",
+      "title": "Notification to the media",
+      "order": 38,
+      "props": {
+        "source-note": "74 FR 42767, Aug. 24, 2009, as amended at 78 FR 5695, Jan. 25, 2013"
+      }
+    },
+    {
+      "id": "45 CFR 164.406(a)",
+      "parent": "45 CFR 164.406",
+      "kind": "paragraph",
+      "label": "45 CFR 164.406(a)",
+      "title": "Standard",
+      "text": "For a breach of unsecured protected health information involving more than 500 residents of a State or jurisdiction, a covered entity shall, following the discovery of the breach as provided in § 164.404(a)(2), notify prominent media outlets serving the State or jurisdiction.",
+      "order": 39
+    },
+    {
+      "id": "45 CFR 164.406(b)",
+      "parent": "45 CFR 164.406",
+      "kind": "paragraph",
+      "label": "45 CFR 164.406(b)",
+      "title": "Implementation specification: Timeliness of notification",
+      "text": "Except as provided in § 164.412, a covered entity shall provide the notification required by paragraph (a) of this section without unreasonable delay and in no case later than 60 calendar days after discovery of a breach.",
+      "order": 40
+    },
+    {
+      "id": "45 CFR 164.406(c)",
+      "parent": "45 CFR 164.406",
+      "kind": "paragraph",
+      "label": "45 CFR 164.406(c)",
+      "title": "Implementation specifications: Content of notification",
+      "text": "The notification required by paragraph (a) of this section shall meet the requirements of § 164.404(c).",
+      "order": 41
+    },
+    {
+      "id": "45 CFR 164.408",
+      "parent": "45 CFR Part 164 Subpart D",
+      "kind": "section",
+      "label": "45 CFR 164.408",
+      "title": "Notification to the Secretary",
+      "order": 42,
+      "props": {
+        "source-note": "74 FR 42767, Aug. 24, 2009, as amended at 78 FR 5695, Jan. 25, 2013"
+      }
+    },
+    {
+      "id": "45 CFR 164.408(a)",
+      "parent": "45 CFR 164.408",
+      "kind": "paragraph",
+      "label": "45 CFR 164.408(a)",
+      "title": "Standard",
+      "text": "A covered entity shall, following the discovery of a breach of unsecured protected health information as provided in § 164.404(a)(2), notify the Secretary.",
+      "order": 43
+    },
+    {
+      "id": "45 CFR 164.408(b)",
+      "parent": "45 CFR 164.408",
+      "kind": "paragraph",
+      "label": "45 CFR 164.408(b)",
+      "title": "Implementation specifications: Breaches involving 500 or more individuals",
+      "text": "For breaches of unsecured protected health information involving 500 or more individuals, a covered entity shall, except as provided in § 164.412, provide the notification required by paragraph (a) of this section contemporaneously with the notice required by § 164.404(a) and in the manner specified on the HHS Web site.",
+      "order": 44
+    },
+    {
+      "id": "45 CFR 164.408(c)",
+      "parent": "45 CFR 164.408",
+      "kind": "paragraph",
+      "label": "45 CFR 164.408(c)",
+      "title": "Implementation specifications: Breaches involving less than 500 individuals",
+      "text": "For breaches of unsecured protected health information involving less than 500 individuals, a covered entity shall maintain a log or other documentation of such breaches and, not later than 60 days after the end of each calendar year, provide the notification required by paragraph (a) of this section for breaches discovered during the preceding calendar year, in the manner specified on the HHS web site.",
+      "order": 45
+    },
+    {
+      "id": "45 CFR 164.410",
+      "parent": "45 CFR Part 164 Subpart D",
+      "kind": "section",
+      "label": "45 CFR 164.410",
+      "title": "Notification by a business associate",
+      "order": 46,
+      "props": {
+        "source-note": "74 FR 42767, Aug. 24, 2009, as amended at 78 FR 5695, Jan. 25, 2013"
+      }
+    },
+    {
+      "id": "45 CFR 164.410(a)",
+      "parent": "45 CFR 164.410",
+      "kind": "paragraph",
+      "label": "45 CFR 164.410(a)",
+      "title": "Standard",
+      "order": 47
+    },
+    {
+      "id": "45 CFR 164.410(a)(1)",
+      "parent": "45 CFR 164.410(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.410(a)(1)",
+      "title": "General rule",
+      "text": "A business associate shall, following the discovery of a breach of unsecured protected health information, notify the covered entity of such breach.",
+      "order": 48
+    },
+    {
+      "id": "45 CFR 164.410(a)(2)",
+      "parent": "45 CFR 164.410(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.410(a)(2)",
+      "title": "Breaches treated as discovered",
+      "text": "For purposes of paragraph (a)(1) of this section, a breach shall be treated as discovered by a business associate as of the first day on which such breach is known to the business associate or, by exercising reasonable diligence, would have been known to the business associate. A business associate shall be deemed to have knowledge of a breach if the breach is known, or by exercising reasonable diligence would have been known, to any person, other than the person committing the breach, who is an employee, officer, or other agent of the business associate (determined in accordance with the Federal common law of agency).",
+      "order": 49
+    },
+    {
+      "id": "45 CFR 164.410(b)",
+      "parent": "45 CFR 164.410",
+      "kind": "paragraph",
+      "label": "45 CFR 164.410(b)",
+      "title": "Implementation specifications: Timeliness of notification",
+      "text": "Except as provided in § 164.412, a business associate shall provide the notification required by paragraph (a) of this section without unreasonable delay and in no case later than 60 calendar days after discovery of a breach.",
+      "order": 50
+    },
+    {
+      "id": "45 CFR 164.410(c)",
+      "parent": "45 CFR 164.410",
+      "kind": "paragraph",
+      "label": "45 CFR 164.410(c)",
+      "title": "Implementation specifications: Content of notification",
+      "order": 51
+    },
+    {
+      "id": "45 CFR 164.410(c)(1)",
+      "parent": "45 CFR 164.410(c)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.410(c)(1)",
+      "text": "The notification required by paragraph (a) of this section shall include, to the extent possible, the identification of each individual whose unsecured protected health information has been, or is reasonably believed by the business associate to have been, accessed, acquired, used, or disclosed during the breach.",
+      "order": 52
+    },
+    {
+      "id": "45 CFR 164.410(c)(2)",
+      "parent": "45 CFR 164.410(c)",
+      "kind": "paragraph",
+      "label": "45 CFR 164.410(c)(2)",
+      "text": "A business associate shall provide the covered entity with any other available information that the covered entity is required to include in notification to the individual under § 164.404(c) at the time of the notification required by paragraph (a) of this section or promptly thereafter as information becomes available.",
+      "order": 53
+    },
+    {
+      "id": "45 CFR 164.412",
+      "parent": "45 CFR Part 164 Subpart D",
+      "kind": "section",
+      "label": "45 CFR 164.412",
+      "title": "Law enforcement delay",
+      "text": "If a law enforcement official states to a covered entity or business associate that a notification, notice, or posting required under this subpart would impede a criminal investigation or cause damage to national security, a covered entity or business associate shall:",
+      "order": 54
+    },
+    {
+      "id": "45 CFR 164.412(a)",
+      "parent": "45 CFR 164.412",
+      "kind": "paragraph",
+      "label": "45 CFR 164.412(a)",
+      "text": "If the statement is in writing and specifies the time for which a delay is required, delay such notification, notice, or posting for the time period specified by the official; or",
+      "order": 55
+    },
+    {
+      "id": "45 CFR 164.412(b)",
+      "parent": "45 CFR 164.412",
+      "kind": "paragraph",
+      "label": "45 CFR 164.412(b)",
+      "text": "If the statement is made orally, document the statement, including the identity of the official making the statement, and delay the notification, notice, or posting temporarily and no longer than 30 days from the date of the oral statement, unless a written statement as described in paragraph (a) of this section is submitted during that time.",
+      "order": 56
+    },
+    {
+      "id": "45 CFR 164.414",
+      "parent": "45 CFR Part 164 Subpart D",
+      "kind": "section",
+      "label": "45 CFR 164.414",
+      "title": "Administrative requirements and burden of proof",
+      "order": 57
+    },
+    {
+      "id": "45 CFR 164.414(a)",
+      "parent": "45 CFR 164.414",
+      "kind": "paragraph",
+      "label": "45 CFR 164.414(a)",
+      "title": "Administrative requirements",
+      "text": "A covered entity is required to comply with the administrative requirements of § 164.530(b), (d), (e), (g), (h), (i), and (j) with respect to the requirements of this subpart.",
+      "order": 58
+    },
+    {
+      "id": "45 CFR 164.414(b)",
+      "parent": "45 CFR 164.414",
+      "kind": "paragraph",
+      "label": "45 CFR 164.414(b)",
+      "title": "Burden of proof",
+      "text": "In the event of a use or disclosure in violation of subpart E, the covered entity or business associate, as applicable, shall have the burden of demonstrating that all notifications were made as required by this subpart or that the use or disclosure did not constitute a breach, as defined at § 164.402.",
+      "order": 59
+    }
+  ]
+}

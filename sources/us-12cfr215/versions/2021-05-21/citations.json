@@ -1,0 +1,1690 @@
+{
+  "source": "us-12cfr215",
+  "version": "2021-05-21",
+  "upstream": {
+    "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-09/title-12.xml?part=215",
+    "sha256": "119f727f471a384aaf1e930e2aa4dc1e5a48109e6092add9c67ad5b2ae03e6ae",
+    "retrievedAt": "2026-12-11T01:31:51.7018825+00:00",
+    "publisherVersion": "eCFR up to date as of 2026-12-09"
+  },
+  "items": [
+    {
+      "id": "12 CFR Part 215",
+      "kind": "part",
+      "label": "12 CFR Part 215",
+      "title": "LOANS TO EXECUTIVE OFFICERS, DIRECTORS, AND PRINCIPAL SHAREHOLDERS OF MEMBER BANKS (REGULATION O)",
+      "order": 1,
+      "props": {
+        "authority": "12 U.S.C. 248(a), 375a(10), 375b(9) and (10), 1468, 1817(k), 5412; and Pub. L. 102-242, 105 Stat. 2236 (1991) (12 U.S.C. 1811 note).",
+        "source-note": "Reg. O, 59 FR 8837, Feb. 24, 1994, unless otherwise noted."
+      }
+    },
+    {
+      "id": "12 CFR 215.1",
+      "parent": "12 CFR Part 215",
+      "kind": "section",
+      "label": "12 CFR 215.1",
+      "title": "Authority, purpose, and scope",
+      "order": 2,
+      "props": {
+        "source-note": "Reg. O, 71 FR 71474, Dec. 11, 2006, as amended at 76 FR 56530, Sept. 13, 2011"
+      }
+    },
+    {
+      "id": "12 CFR 215.1(a)",
+      "parent": "12 CFR 215.1",
+      "kind": "paragraph",
+      "label": "12 CFR 215.1(a)",
+      "title": "Authority",
+      "text": "This part is issued pursuant to sections 11(a), 22(g), and 22(h) of the Federal Reserve Act (12 U.S.C. 248(a), 375a, and 375b), 12 U.S.C. 1817(k), section 306 of the Federal Deposit Insurance Corporation Improvement Act of 1991 (Pub. L. 102-242, 105 Stat. 2236 (1991)), section 11 of the Home Owners' Loan Act (12 U.S.C. 1468), and section 312(b)(2)(A) of the Dodd-Frank Wall Street Reform and Consumer Protection Act (12 U.S.C. 5412).",
+      "order": 3
+    },
+    {
+      "id": "12 CFR 215.1(b)",
+      "parent": "12 CFR 215.1",
+      "kind": "paragraph",
+      "label": "12 CFR 215.1(b)",
+      "title": "Purpose and scope",
+      "order": 4
+    },
+    {
+      "id": "12 CFR 215.1(b)(1)",
+      "parent": "12 CFR 215.1(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.1(b)(1)",
+      "text": "This part governs any extension of credit made by a member bank to an executive officer, director, or principal shareholder of the member bank, of any company of which the member bank is a subsidiary, and of any other subsidiary of that company.",
+      "order": 5
+    },
+    {
+      "id": "12 CFR 215.1(b)(2)",
+      "parent": "12 CFR 215.1(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.1(b)(2)",
+      "text": "This part also applies to any extension of credit made by a member bank to a company controlled by such a person, or to a political or campaign committee that benefits or is controlled by such a person.",
+      "order": 6
+    },
+    {
+      "id": "12 CFR 215.1(b)(3)",
+      "parent": "12 CFR 215.1(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.1(b)(3)",
+      "text": "This part also implements the reporting requirements of 12 U.S.C. 1817(k) concerning extensions of credit by a member bank to its executive officers or principal shareholders (or to the related interests of such persons).",
+      "order": 7
+    },
+    {
+      "id": "12 CFR 215.1(b)(4)",
+      "parent": "12 CFR 215.1(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.1(b)(4)",
+      "text": "Extensions of credit made to an executive officer, director, or principal shareholder of a bank (or to a related interest of such person) by a correspondent bank also are subject to restrictions set forth in 12 U.S.C. 1972(2).",
+      "order": 8
+    },
+    {
+      "id": "12 CFR 215.2",
+      "parent": "12 CFR Part 215",
+      "kind": "section",
+      "label": "12 CFR 215.2",
+      "title": "Definitions",
+      "text": "For purposes of this part, the following definitions apply unless otherwise specified:",
+      "order": 9,
+      "props": {
+        "footnotes": "The term is not intended to include persons who may have official titles and may exercise a certain measure of discretion in the performance of their duties, including discretion in the making of loans, but who do not participate in the determination of major policies of the bank or company and whose decisions are limited by policy standards fixed by the senior management of the bank or company. For example, the term does not include a manager or assistant manager of a branch of a bank unless that individual participates, or is authorized to participate, in major policymaking functions of the bank or company.\nWhere State law establishes a lending limit for a State member bank that is lower than the amount permitted in section 5200 of the Revised Statutes, the lending limit established by applicable State laws shall be the lending limit for the State member bank.",
+        "source-note": "Reg. O, 59 FR 8837, Feb. 24, 1994; 59 FR 37930, July 26, 1994, as amended at 60 FR 31054, June 13, 1995; 61 FR 57770, Nov. 8, 1996; 62 FR 13298, Mar. 20, 1997; 71 FR 71474, Dec. 11, 2006; 84 FR 4241, Feb. 14, 2019; 84 FR 61797, Nov. 13, 2019"
+      }
+    },
+    {
+      "id": "12 CFR 215.2(a)",
+      "parent": "12 CFR 215.2",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(a)",
+      "text": "Affiliate means any company of which a member bank is a subsidiary or any other subsidiary of that company.",
+      "order": 10
+    },
+    {
+      "id": "12 CFR 215.2(b)",
+      "parent": "12 CFR 215.2",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(b)",
+      "text": "Company means any corporation, partnership, trust (business or otherwise), association, joint venture, pool syndicate, sole proprietorship, unincorporated organization, or any other form of business entity not specifically listed herein. However, the term does not include:",
+      "order": 11
+    },
+    {
+      "id": "12 CFR 215.2(b)(1)",
+      "parent": "12 CFR 215.2(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(b)(1)",
+      "text": "An insured depository institution (as defined in 12 U.S.C. 1813); or",
+      "order": 12
+    },
+    {
+      "id": "12 CFR 215.2(b)(2)",
+      "parent": "12 CFR 215.2(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(b)(2)",
+      "text": "A corporation the majority of the shares of which are owned by the United States or by any State.",
+      "order": 13
+    },
+    {
+      "id": "12 CFR 215.2(c)",
+      "parent": "12 CFR 215.2",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(c)",
+      "order": 14
+    },
+    {
+      "id": "12 CFR 215.2(c)(1)",
+      "parent": "12 CFR 215.2(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(c)(1)",
+      "text": "Control of a company or bank means that a person directly or indirectly, or acting through or in concert with one or more persons:",
+      "order": 15
+    },
+    {
+      "id": "12 CFR 215.2(c)(1)(i)",
+      "parent": "12 CFR 215.2(c)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(c)(1)(i)",
+      "text": "Owns, controls, or has the power to vote 25 percent or more of any class of voting securities of the company or bank;",
+      "order": 16
+    },
+    {
+      "id": "12 CFR 215.2(c)(1)(ii)",
+      "parent": "12 CFR 215.2(c)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(c)(1)(ii)",
+      "text": "Controls in any manner the election of a majority of the directors of the company or bank; or",
+      "order": 17
+    },
+    {
+      "id": "12 CFR 215.2(c)(1)(iii)",
+      "parent": "12 CFR 215.2(c)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(c)(1)(iii)",
+      "text": "Has the power to exercise a controlling influence over the management or policies of the company or bank.",
+      "order": 18
+    },
+    {
+      "id": "12 CFR 215.2(c)(2)",
+      "parent": "12 CFR 215.2(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(c)(2)",
+      "text": "A person is presumed to have control, including the power to exercise a controlling influence over the management or policies, of a company or bank if:",
+      "order": 19
+    },
+    {
+      "id": "12 CFR 215.2(c)(2)(i)",
+      "parent": "12 CFR 215.2(c)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(c)(2)(i)",
+      "text": "The person is:",
+      "order": 20
+    },
+    {
+      "id": "12 CFR 215.2(c)(2)(i)(A)",
+      "parent": "12 CFR 215.2(c)(2)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(c)(2)(i)(A)",
+      "text": "An executive officer or director of the company or bank; and",
+      "order": 21
+    },
+    {
+      "id": "12 CFR 215.2(c)(2)(i)(B)",
+      "parent": "12 CFR 215.2(c)(2)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(c)(2)(i)(B)",
+      "text": "Directly or indirectly owns, controls, or has the power to vote more than 10 percent of any class of voting securities of the company or bank; or",
+      "order": 22
+    },
+    {
+      "id": "12 CFR 215.2(c)(2)(ii)",
+      "parent": "12 CFR 215.2(c)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(c)(2)(ii)",
+      "order": 23
+    },
+    {
+      "id": "12 CFR 215.2(c)(2)(ii)(A)",
+      "parent": "12 CFR 215.2(c)(2)(ii)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(c)(2)(ii)(A)",
+      "text": "The person directly or indirectly owns, controls, or has the power to vote more than 10 percent of any class of voting securities of the company or bank; and",
+      "order": 24
+    },
+    {
+      "id": "12 CFR 215.2(c)(2)(ii)(B)",
+      "parent": "12 CFR 215.2(c)(2)(ii)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(c)(2)(ii)(B)",
+      "text": "No other person owns, controls, or has the power to vote a greater percentage of that class of voting securities.",
+      "order": 25
+    },
+    {
+      "id": "12 CFR 215.2(c)(3)",
+      "parent": "12 CFR 215.2(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(c)(3)",
+      "text": "An individual is not considered to have control, including the power to exercise a controlling influence over the management or policies, of a company or bank solely by virtue of the individual's position as an officer or director of the company or bank.",
+      "order": 26
+    },
+    {
+      "id": "12 CFR 215.2(c)(4)",
+      "parent": "12 CFR 215.2(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(c)(4)",
+      "text": "A person may rebut a presumption established by paragraph (c)(2) of this section by submitting to the appropriate Federal banking agency (as defined in 12 U.S.C. 1813(q)) written materials that, in the agency's judgment, demonstrate an absence of control.",
+      "order": 27
+    },
+    {
+      "id": "12 CFR 215.2(d)",
+      "parent": "12 CFR 215.2",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(d)",
+      "order": 28
+    },
+    {
+      "id": "12 CFR 215.2(d)(1)",
+      "parent": "12 CFR 215.2(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(d)(1)",
+      "text": "Director of a company or bank means any director of the company or bank, whether or not receiving compensation. An advisory director is not considered a director if the advisory director:",
+      "order": 29
+    },
+    {
+      "id": "12 CFR 215.2(d)(1)(i)",
+      "parent": "12 CFR 215.2(d)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(d)(1)(i)",
+      "text": "Is not elected by the shareholders of the company or bank;",
+      "order": 30
+    },
+    {
+      "id": "12 CFR 215.2(d)(1)(ii)",
+      "parent": "12 CFR 215.2(d)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(d)(1)(ii)",
+      "text": "Is not authorized to vote on matters before the board of directors; and",
+      "order": 31
+    },
+    {
+      "id": "12 CFR 215.2(d)(1)(iii)",
+      "parent": "12 CFR 215.2(d)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(d)(1)(iii)",
+      "text": "Provides solely general policy advice to the board of directors.",
+      "order": 32
+    },
+    {
+      "id": "12 CFR 215.2(d)(2)",
+      "parent": "12 CFR 215.2(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(d)(2)",
+      "text": "Extensions of credit to a director of an affiliate of a bank are not subject to §§ 215.4, 215.6, and 215.8 if—",
+      "order": 33
+    },
+    {
+      "id": "12 CFR 215.2(d)(2)(i)",
+      "parent": "12 CFR 215.2(d)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(d)(2)(i)",
+      "text": "The director of the affiliate is excluded, by resolution of the board of directors or by the bylaws of the bank, from participation in major policymaking functions of the bank, and the director does not actually participate in such functions;",
+      "order": 34
+    },
+    {
+      "id": "12 CFR 215.2(d)(2)(ii)",
+      "parent": "12 CFR 215.2(d)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(d)(2)(ii)",
+      "text": "The affiliate does not control the bank;",
+      "order": 35
+    },
+    {
+      "id": "12 CFR 215.2(d)(2)(iii)",
+      "parent": "12 CFR 215.2(d)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(d)(2)(iii)",
+      "text": "As determined annually, the assets of the affiliate do not constitute more than 10 percent of the consolidated assets of the company that—",
+      "order": 36
+    },
+    {
+      "id": "12 CFR 215.2(d)(2)(iii)(A)",
+      "parent": "12 CFR 215.2(d)(2)(iii)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(d)(2)(iii)(A)",
+      "text": "Controls the bank; and",
+      "order": 37
+    },
+    {
+      "id": "12 CFR 215.2(d)(2)(iii)(B)",
+      "parent": "12 CFR 215.2(d)(2)(iii)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(d)(2)(iii)(B)",
+      "text": "Is not controlled by any other company; and",
+      "order": 38
+    },
+    {
+      "id": "12 CFR 215.2(d)(2)(iv)",
+      "parent": "12 CFR 215.2(d)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(d)(2)(iv)",
+      "text": "The director of the affiliate is not otherwise subject to §§ 215.4, 215.6, and 215.8.",
+      "order": 39
+    },
+    {
+      "id": "12 CFR 215.2(d)(3)",
+      "parent": "12 CFR 215.2(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(d)(3)",
+      "text": "For purposes of paragraph (d)(2)(i) of this section, a resolution of the board of directors or a corporate bylaw may—",
+      "order": 40
+    },
+    {
+      "id": "12 CFR 215.2(d)(3)(i)",
+      "parent": "12 CFR 215.2(d)(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(d)(3)(i)",
+      "text": "Include the director (by name or by title) in a list of persons excluded from participation in such functions; or",
+      "order": 41
+    },
+    {
+      "id": "12 CFR 215.2(d)(3)(ii)",
+      "parent": "12 CFR 215.2(d)(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(d)(3)(ii)",
+      "text": "Not include the director in a list of persons authorized (by name or by title) to participate in such functions.",
+      "order": 42
+    },
+    {
+      "id": "12 CFR 215.2(e)",
+      "parent": "12 CFR 215.2",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(e)",
+      "order": 43
+    },
+    {
+      "id": "12 CFR 215.2(e)(1)",
+      "parent": "12 CFR 215.2(e)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(e)(1)",
+      "text": "Executive officer of a company or bank means a person who participates or has authority to participate (other than in the capacity of a director) in major policymaking functions of the company or bank, whether or not: the officer has an official title; the title designates the officer an assistant; or the officer is serving without salary or other compensation.\nThe chairman of the board, the president, every vice president, the cashier, the secretary, and the treasurer of a company or bank are considered executive officers, unless the officer is excluded, by resolution of the board of directors or by the bylaws of the bank or company, from participation (other than in the capacity of a director) in major policymaking functions of the bank or company, and the officer does not actually participate therein.",
+      "order": 44
+    },
+    {
+      "id": "12 CFR 215.2(e)(2)",
+      "parent": "12 CFR 215.2(e)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(e)(2)",
+      "text": "Extensions of credit to an executive officer of an affiliate of a bank are not subject to §§ 215.4, 215.6, and 215.8 if—",
+      "order": 45
+    },
+    {
+      "id": "12 CFR 215.2(e)(2)(i)",
+      "parent": "12 CFR 215.2(e)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(e)(2)(i)",
+      "text": "The executive officer is excluded, by resolution of the board of directors or by the bylaws of the bank, from participation in major policymaking functions of the bank, and the executive officer does not actually participate in such functions;",
+      "order": 46
+    },
+    {
+      "id": "12 CFR 215.2(e)(2)(ii)",
+      "parent": "12 CFR 215.2(e)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(e)(2)(ii)",
+      "text": "The affiliate does not control the bank;",
+      "order": 47
+    },
+    {
+      "id": "12 CFR 215.2(e)(2)(iii)",
+      "parent": "12 CFR 215.2(e)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(e)(2)(iii)",
+      "text": "As determined annually, the assets of the affiliate do not constitute more than 10 percent of the consolidated assets of the company that—",
+      "order": 48
+    },
+    {
+      "id": "12 CFR 215.2(e)(2)(iii)(A)",
+      "parent": "12 CFR 215.2(e)(2)(iii)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(e)(2)(iii)(A)",
+      "text": "Controls the bank; and",
+      "order": 49
+    },
+    {
+      "id": "12 CFR 215.2(e)(2)(iii)(B)",
+      "parent": "12 CFR 215.2(e)(2)(iii)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(e)(2)(iii)(B)",
+      "text": "Is not controlled by any other company; and",
+      "order": 50
+    },
+    {
+      "id": "12 CFR 215.2(e)(2)(iv)",
+      "parent": "12 CFR 215.2(e)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(e)(2)(iv)",
+      "text": "The executive officer of the affiliate is not otherwise subject to §§ 215.4, 215.6, and 215.8.",
+      "order": 51
+    },
+    {
+      "id": "12 CFR 215.2(e)(3)",
+      "parent": "12 CFR 215.2(e)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(e)(3)",
+      "text": "For purposes of paragraphs (e)(1) and (e)(2)(i) of this section, a resolution of the board of directors or a corporate bylaw may—",
+      "order": 52
+    },
+    {
+      "id": "12 CFR 215.2(e)(3)(i)",
+      "parent": "12 CFR 215.2(e)(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(e)(3)(i)",
+      "text": "Include the executive officer (by name or by title) in a list of persons excluded from participation in such functions; or",
+      "order": 53
+    },
+    {
+      "id": "12 CFR 215.2(e)(3)(ii)",
+      "parent": "12 CFR 215.2(e)(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(e)(3)(ii)",
+      "text": "Not include the executive officer in a list of persons authorized (by name or by title) to participate in such functions.",
+      "order": 54
+    },
+    {
+      "id": "12 CFR 215.2(f)",
+      "parent": "12 CFR 215.2",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(f)",
+      "text": "Foreign bank has the meaning given in 12 U.S.C. 3101(7).",
+      "order": 55
+    },
+    {
+      "id": "12 CFR 215.2(g)",
+      "parent": "12 CFR 215.2",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(g)",
+      "text": "Immediate family means the spouse of an individual, the individual's minor children, and any of the individual's children (including adults) residing in the individual's home.",
+      "order": 56
+    },
+    {
+      "id": "12 CFR 215.2(h)",
+      "parent": "12 CFR 215.2",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(h)",
+      "text": "Insider means an executive officer, director, or principal shareholder, and includes any related interest of such a person.",
+      "order": 57
+    },
+    {
+      "id": "12 CFR 215.2(i)",
+      "parent": "12 CFR 215.2",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(i)",
+      "title": "Lending limit",
+      "text": "The lending limit for a member bank is an amount equal to the limit of loans to a single borrower established by section 5200 of the Revised Statutes,\n12 U.S.C. 84. This amount is 15 percent of the bank's unimpaired capital and unimpaired surplus in the case of loans that are not fully secured, and an additional 10 percent of the bank's unimpaired capital and unimpaired surplus in the case of loans that are fully secured by readily marketable collateral having a market value, as determined by reliable and continuously available price quotations, at least equal to the amount of the loan. The lending limit also includes any higher amounts that are permitted by section 5200 of the Revised Statutes for the types of obligations listed therein as exceptions to the limit. A member bank's unimpaired capital and unimpaired surplus equals:",
+      "order": 58
+    },
+    {
+      "id": "12 CFR 215.2(i)(1)",
+      "parent": "12 CFR 215.2(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(i)(1)",
+      "text": "The bank's tier 1 and tier 2 capital included in the bank's risk-based capital under the capital rule of the appropriate Federal banking agency, based on the bank's most recent consolidated report of condition filed under 12 U.S.C. 1817(a)(3); and",
+      "order": 59
+    },
+    {
+      "id": "12 CFR 215.2(i)(2)",
+      "parent": "12 CFR 215.2(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(i)(2)",
+      "text": "The balance of the bank's allowance for loan and lease losses or adjusted allowance for credit losses, as applicable, not included in the bank's tier 2 capital for purposes of the calculation of risk-based capital under the capital rule of the appropriate Federal banking agency, based on the bank's most recent consolidated reports of condition filed under 12 U.S.C. 1817(a)(3).",
+      "order": 60
+    },
+    {
+      "id": "12 CFR 215.2(i)(3)",
+      "parent": "12 CFR 215.2(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(i)(3)",
+      "text": "Notwithstanding paragraphs (i)(1) and (2) of this section, for a member bank that is a qualifying community banking organization (as defined in § 217.12 of this chapter) that is subject to the community bank leverage ratio framework (as defined in § 217.12 of this chapter), unimpaired capital and unimpaired surplus equals Tier 1 capital (as defined in § 217.12 of this chapter and calculated in accordance with § 217.12(b) of this chapter) plus allowances for loan and lease losses or adjusted allowance for credit losses, as applicable.",
+      "order": 61
+    },
+    {
+      "id": "12 CFR 215.2(j)",
+      "parent": "12 CFR 215.2",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(j)",
+      "text": "Member bank means any banking institution that is a member of the Federal Reserve System, including any subsidiary of a member bank. The term does not include any foreign bank that maintains a branch in the United States, whether or not the branch is insured (within the meaning of 12 U.S.C. 1813(s)) and regardless of the operation of 12 U.S.C. 1813(h) and 12 U.S.C. 1828(j)(3)(B).",
+      "order": 62
+    },
+    {
+      "id": "12 CFR 215.2(k)",
+      "parent": "12 CFR 215.2",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(k)",
+      "text": "Pay an overdraft on an account means to pay an amount upon the order of an account holder in excess of funds on deposit in the account.",
+      "order": 63
+    },
+    {
+      "id": "12 CFR 215.2(l)",
+      "parent": "12 CFR 215.2",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(l)",
+      "text": "Person means an individual or a company.",
+      "order": 64
+    },
+    {
+      "id": "12 CFR 215.2(m)",
+      "parent": "12 CFR 215.2",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(m)",
+      "order": 65
+    },
+    {
+      "id": "12 CFR 215.2(m)(1)",
+      "parent": "12 CFR 215.2(m)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(m)(1)",
+      "text": "Principal shareholder means a person (other than an insured bank) that directly or indirectly, or acting through or in concert with one or more persons, owns, controls, or has the power to vote more than 10 percent of any class of voting securities of a member bank or company. Shares owned or controlled by a member of an individual's immediate family are considered to be held by the individual.",
+      "order": 66
+    },
+    {
+      "id": "12 CFR 215.2(m)(2)",
+      "parent": "12 CFR 215.2(m)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(m)(2)",
+      "text": "A principal shareholder of a member bank does not include a company of which a member bank is a subsidiary.",
+      "order": 67
+    },
+    {
+      "id": "12 CFR 215.2(n)",
+      "parent": "12 CFR 215.2",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(n)",
+      "text": "Related interest of a person means:",
+      "order": 68
+    },
+    {
+      "id": "12 CFR 215.2(n)(1)",
+      "parent": "12 CFR 215.2(n)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(n)(1)",
+      "text": "A company that is controlled by that person; or",
+      "order": 69
+    },
+    {
+      "id": "12 CFR 215.2(n)(2)",
+      "parent": "12 CFR 215.2(n)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(n)(2)",
+      "text": "A political or campaign committee that is controlled by that person or the funds or services of which will benefit that person.",
+      "order": 70
+    },
+    {
+      "id": "12 CFR 215.2(o)",
+      "parent": "12 CFR 215.2",
+      "kind": "paragraph",
+      "label": "12 CFR 215.2(o)",
+      "text": "Subsidiary has the meaning given in 12 U.S.C. 1841(d), but does not include a subsidiary of a member bank.",
+      "order": 71
+    },
+    {
+      "id": "12 CFR 215.3",
+      "parent": "12 CFR Part 215",
+      "kind": "section",
+      "label": "12 CFR 215.3",
+      "title": "Extension of credit",
+      "order": 72,
+      "props": {
+        "source-note": "Reg. O, 59 FR 8837, Feb. 24, 1994; 59 FR 37930, July 26, 1994; 63 FR 58621, Nov. 2, 1998; 85 FR 22349, Apr. 22, 2020; 85 FR 43121, July 16, 2020; 86 FR 9839, Feb. 17, 2021; 86 FR 27509, May 21, 2021"
+      }
+    },
+    {
+      "id": "12 CFR 215.3(a)",
+      "parent": "12 CFR 215.3",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(a)",
+      "text": "An extension of credit is a making or renewal of any loan, a granting of a line of credit, or an extending of credit in any manner whatsoever, and includes:",
+      "order": 73
+    },
+    {
+      "id": "12 CFR 215.3(a)(1)",
+      "parent": "12 CFR 215.3(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(a)(1)",
+      "text": "A purchase under repurchase agreement of securities, other assets, or obligations;",
+      "order": 74
+    },
+    {
+      "id": "12 CFR 215.3(a)(2)",
+      "parent": "12 CFR 215.3(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(a)(2)",
+      "text": "An advance by means of an overdraft, cash item, or otherwise;",
+      "order": 75
+    },
+    {
+      "id": "12 CFR 215.3(a)(3)",
+      "parent": "12 CFR 215.3(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(a)(3)",
+      "text": "Issuance of a standby letter of credit (or other similar arrangement regardless of name or description) or an ineligible acceptance, as those terms are defined in § 208.24 of this chapter;",
+      "order": 76
+    },
+    {
+      "id": "12 CFR 215.3(a)(4)",
+      "parent": "12 CFR 215.3(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(a)(4)",
+      "text": "An acquisition by discount, purchase, exchange, or otherwise of any note, draft, bill of exchange, or other evidence of indebtedness upon which an insider may be liable as maker, drawer, endorser, guarantor, or surety;",
+      "order": 77
+    },
+    {
+      "id": "12 CFR 215.3(a)(5)",
+      "parent": "12 CFR 215.3(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(a)(5)",
+      "text": "An increase of an existing indebtedness, but not if the additional funds are advanced by the bank for its own protection for:",
+      "order": 78
+    },
+    {
+      "id": "12 CFR 215.3(a)(5)(i)",
+      "parent": "12 CFR 215.3(a)(5)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(a)(5)(i)",
+      "text": "Accrued interest; or",
+      "order": 79
+    },
+    {
+      "id": "12 CFR 215.3(a)(5)(ii)",
+      "parent": "12 CFR 215.3(a)(5)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(a)(5)(ii)",
+      "text": "Taxes, insurance, or other expenses incidental to the existing indebtedness;",
+      "order": 80
+    },
+    {
+      "id": "12 CFR 215.3(a)(6)",
+      "parent": "12 CFR 215.3(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(a)(6)",
+      "text": "An advance of unearned salary or other unearned compensation for a period in excess of 30 days; and",
+      "order": 81
+    },
+    {
+      "id": "12 CFR 215.3(a)(7)",
+      "parent": "12 CFR 215.3(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(a)(7)",
+      "text": "Any other similar transaction as a result of which a person becomes obligated to pay money (or its equivalent) to a bank, whether the obligation arises directly or indirectly, or because of an endorsement on an obligation or otherwise, or by any means whatsoever.",
+      "order": 82
+    },
+    {
+      "id": "12 CFR 215.3(b)",
+      "parent": "12 CFR 215.3",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(b)",
+      "text": "An extension of credit does not include:",
+      "order": 83
+    },
+    {
+      "id": "12 CFR 215.3(b)(1)",
+      "parent": "12 CFR 215.3(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(b)(1)",
+      "text": "An advance against accrued salary or other accrued compensation, or an advance for the payment of authorized travel or other expenses incurred or to be incurred on behalf of the bank;",
+      "order": 84
+    },
+    {
+      "id": "12 CFR 215.3(b)(2)",
+      "parent": "12 CFR 215.3(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(b)(2)",
+      "text": "A receipt by a bank of a check deposited in or delivered to the bank in the usual course of business unless it results in the carrying of a cash item for or the granting of an overdraft (other than an inadvertent overdraft in a limited amount that is promptly repaid, as described in § 215.4(e) of this part);",
+      "order": 85
+    },
+    {
+      "id": "12 CFR 215.3(b)(3)",
+      "parent": "12 CFR 215.3(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(b)(3)",
+      "text": "An acquisition of a note, draft, bill of exchange, or other evidence of indebtedness through:",
+      "order": 86
+    },
+    {
+      "id": "12 CFR 215.3(b)(3)(i)",
+      "parent": "12 CFR 215.3(b)(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(b)(3)(i)",
+      "text": "A merger or consolidation of banks or a similar transaction by which a bank acquires assets and assumes liabilities of another bank or similar organization; or",
+      "order": 87
+    },
+    {
+      "id": "12 CFR 215.3(b)(3)(ii)",
+      "parent": "12 CFR 215.3(b)(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(b)(3)(ii)",
+      "text": "Foreclosure on collateral or similar proceeding for the protection of the bank, provided that such indebtedness is not held for a period of more than three years from the date of the acquisition, subject to extension by the appropriate Federal banking agency for good cause;",
+      "order": 88
+    },
+    {
+      "id": "12 CFR 215.3(b)(4)",
+      "parent": "12 CFR 215.3(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(b)(4)",
+      "order": 89
+    },
+    {
+      "id": "12 CFR 215.3(b)(4)(i)",
+      "parent": "12 CFR 215.3(b)(4)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(b)(4)(i)",
+      "text": "An endorsement or guarantee for the protection of a bank of any loan or other asset previously acquired by the bank in good faith; or",
+      "order": 90
+    },
+    {
+      "id": "12 CFR 215.3(b)(4)(ii)",
+      "parent": "12 CFR 215.3(b)(4)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(b)(4)(ii)",
+      "text": "Any indebtedness to a bank for the purpose of protecting the bank against loss or of giving financial assistance to it;",
+      "order": 91
+    },
+    {
+      "id": "12 CFR 215.3(b)(5)",
+      "parent": "12 CFR 215.3(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(b)(5)",
+      "text": "Indebtedness of $15,000 or less arising by reason of any general arrangement by which a bank:",
+      "order": 92
+    },
+    {
+      "id": "12 CFR 215.3(b)(5)(i)",
+      "parent": "12 CFR 215.3(b)(5)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(b)(5)(i)",
+      "text": "Acquires charge or time credit accounts; or",
+      "order": 93
+    },
+    {
+      "id": "12 CFR 215.3(b)(5)(ii)",
+      "parent": "12 CFR 215.3(b)(5)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(b)(5)(ii)",
+      "text": "Makes payments to or on behalf of participants in a bank credit card plan, check credit plan, or similar open-end credit plan, provided:",
+      "order": 94
+    },
+    {
+      "id": "12 CFR 215.3(b)(5)(ii)(A)",
+      "parent": "12 CFR 215.3(b)(5)(ii)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(b)(5)(ii)(A)",
+      "text": "The indebtedness does not involve prior individual clearance or approval by the bank other than for the purposes of determining authority to participate in the arrangement and compliance with any dollar limit under the arrangement; and",
+      "order": 95
+    },
+    {
+      "id": "12 CFR 215.3(b)(5)(ii)(B)",
+      "parent": "12 CFR 215.3(b)(5)(ii)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(b)(5)(ii)(B)",
+      "text": "The indebtedness is incurred under terms that are not more favorable than those offered to the general public;",
+      "order": 96
+    },
+    {
+      "id": "12 CFR 215.3(b)(6)",
+      "parent": "12 CFR 215.3(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(b)(6)",
+      "text": "Indebtedness of $5,000 or less arising by reason of an interest-bearing overdraft credit plan of the type specified in § 215.4(e);",
+      "order": 97
+    },
+    {
+      "id": "12 CFR 215.3(b)(7)",
+      "parent": "12 CFR 215.3(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(b)(7)",
+      "text": "A discount of promissory notes, bills of exchange, conditional sales contracts, or similar paper, without recourse; or",
+      "order": 98
+    },
+    {
+      "id": "12 CFR 215.3(b)(8)",
+      "parent": "12 CFR 215.3(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(b)(8)",
+      "text": "Except for purposes of § 215.5 of this part, a loan:",
+      "order": 99
+    },
+    {
+      "id": "12 CFR 215.3(b)(8)(i)",
+      "parent": "12 CFR 215.3(b)(8)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(b)(8)(i)",
+      "text": "Made pursuant to the “Paycheck Protection Program” in which the participation by the Small Business Administration on a deferred basis is 100 percent;",
+      "order": 100
+    },
+    {
+      "id": "12 CFR 215.3(b)(8)(ii)",
+      "parent": "12 CFR 215.3(b)(8)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(b)(8)(ii)",
+      "text": "For which material terms, including the maturity and the interest rate, are set by the Small Business Administration;",
+      "order": 101
+    },
+    {
+      "id": "12 CFR 215.3(b)(8)(iii)",
+      "parent": "12 CFR 215.3(b)(8)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(b)(8)(iii)",
+      "text": "That is made during the “covered period,” as that term is defined in 15 U.S.C. 636(a)(36)(A)(iii), but in no case later than March 31, 2022; and",
+      "order": 102
+    },
+    {
+      "id": "12 CFR 215.3(b)(8)(iv)",
+      "parent": "12 CFR 215.3(b)(8)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(b)(8)(iv)",
+      "text": "That would not be prohibited by 13 CFR 120.110(o) or rules or interpretations thereof issued by the Small Business Administration.",
+      "order": 103
+    },
+    {
+      "id": "12 CFR 215.3(c)",
+      "parent": "12 CFR 215.3",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(c)",
+      "text": "Non-interest-bearing deposits to the credit of a bank are not considered loans, advances, or extensions of credit to the bank of deposit; nor is the giving of immediate credit to a bank upon uncollected items received in the ordinary course of business considered to be a loan, advance or extension of credit to the depositing bank.",
+      "order": 104
+    },
+    {
+      "id": "12 CFR 215.3(d)",
+      "parent": "12 CFR 215.3",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(d)",
+      "text": "For purposes of § 215.4 of this part, an extension of credit by a member bank is considered to have been made at the time the bank enters into a binding commitment to make the extension of credit.",
+      "order": 105
+    },
+    {
+      "id": "12 CFR 215.3(e)",
+      "parent": "12 CFR 215.3",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(e)",
+      "text": "A participation without recourse is considered to be an extension of credit by the participating bank, not by the originating bank.",
+      "order": 106
+    },
+    {
+      "id": "12 CFR 215.3(f)",
+      "parent": "12 CFR 215.3",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(f)",
+      "title": "Tangible economic benefit rule",
+      "order": 107
+    },
+    {
+      "id": "12 CFR 215.3(f)(1)",
+      "parent": "12 CFR 215.3(f)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(f)(1)",
+      "title": "In general",
+      "text": "An extension of credit is considered made to an insider to the extent that the proceeds are transferred to the insider or are used for the tangible economic benefit of the insider.",
+      "order": 108
+    },
+    {
+      "id": "12 CFR 215.3(f)(2)",
+      "parent": "12 CFR 215.3(f)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(f)(2)",
+      "title": "Exception",
+      "text": "An extension of credit is not considered made to an insider under paragraph (f)(1) of this section if:",
+      "order": 109
+    },
+    {
+      "id": "12 CFR 215.3(f)(2)(i)",
+      "parent": "12 CFR 215.3(f)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(f)(2)(i)",
+      "text": "The credit is extended on terms that would satisfy the standard set forth in § 215.4(a) of this part for extensions of credit to insiders; and",
+      "order": 110
+    },
+    {
+      "id": "12 CFR 215.3(f)(2)(ii)",
+      "parent": "12 CFR 215.3(f)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.3(f)(2)(ii)",
+      "text": "The proceeds of the extension of credit are used in a bona fide transaction to acquire property, goods, or services from the insider.",
+      "order": 111
+    },
+    {
+      "id": "12 CFR 215.4",
+      "parent": "12 CFR Part 215",
+      "kind": "section",
+      "label": "12 CFR 215.4",
+      "title": "General prohibitions",
+      "order": 112,
+      "props": {
+        "footnotes": "This prohibition does not apply to the payment by a member bank of an overdraft of a principal shareholder of the member bank, unless the principal shareholder is also an executive officer or director. This prohibition also does not apply to the payment by a member bank of an overdraft of a related interest of an executive officer, director, or principal shareholder of the member bank or executive officer, director, or principal shareholder of its affiliates.",
+        "source-note": "Reg. O, 59 FR 8837, Feb. 24, 1994; 59 FR 37930, July 26, 1994, as amended at 61 FR 57770, Nov. 8, 1996; 62 FR 13298, Mar. 20, 1997"
+      }
+    },
+    {
+      "id": "12 CFR 215.4(a)",
+      "parent": "12 CFR 215.4",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(a)",
+      "title": "Terms and creditworthiness",
+      "order": 113
+    },
+    {
+      "id": "12 CFR 215.4(a)(1)",
+      "parent": "12 CFR 215.4(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(a)(1)",
+      "title": "In general",
+      "text": "No member bank may extend credit to any insider of the bank or insider of its affiliates unless the extension of credit:",
+      "order": 114
+    },
+    {
+      "id": "12 CFR 215.4(a)(1)(i)",
+      "parent": "12 CFR 215.4(a)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(a)(1)(i)",
+      "text": "Is made on substantially the same terms (including interest rates and collateral) as, and following credit underwriting procedures that are not less stringent than, those prevailing at the time for comparable transactions by the bank with other persons that are not covered by this part and who are not employed by the bank; and",
+      "order": 115
+    },
+    {
+      "id": "12 CFR 215.4(a)(1)(ii)",
+      "parent": "12 CFR 215.4(a)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(a)(1)(ii)",
+      "text": "Does not involve more than the normal risk of repayment or present other unfavorable features.",
+      "order": 116
+    },
+    {
+      "id": "12 CFR 215.4(a)(2)",
+      "parent": "12 CFR 215.4(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(a)(2)",
+      "title": "Exception",
+      "text": "Nothing in this paragraph (a) or paragraph (e)(2)(ii) of this section shall prohibit any extension of credit made pursuant to a benefit or compensation program—",
+      "order": 117
+    },
+    {
+      "id": "12 CFR 215.4(a)(2)(i)",
+      "parent": "12 CFR 215.4(a)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(a)(2)(i)",
+      "text": "That is widely available to employees of the member bank and, in the case of extensions of credit to an insider of its affiliates, is widely available to employees of the affiliates at which that person is an insider; and",
+      "order": 118
+    },
+    {
+      "id": "12 CFR 215.4(a)(2)(ii)",
+      "parent": "12 CFR 215.4(a)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(a)(2)(ii)",
+      "text": "That does not give preference to any insider of the member bank over other employees of the member bank and, in the case of extensions of credit to an insider of its affiliates, does not give preference to any insider of its affiliates over other employees of the affiliates at which that person is an insider.",
+      "order": 119
+    },
+    {
+      "id": "12 CFR 215.4(b)",
+      "parent": "12 CFR 215.4",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(b)",
+      "title": "Prior approval",
+      "order": 120
+    },
+    {
+      "id": "12 CFR 215.4(b)(1)",
+      "parent": "12 CFR 215.4(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(b)(1)",
+      "text": "No member bank may extend credit (which term includes granting a line of credit) to any insider of the bank or insider of its affiliates in an amount that, when aggregated with the amount of all other extensions of credit to that person and to all related interests of that person, exceeds the higher of $25,000 or 5 percent of the member bank's unimpaired capital and unimpaired surplus, unless:",
+      "order": 121
+    },
+    {
+      "id": "12 CFR 215.4(b)(1)(i)",
+      "parent": "12 CFR 215.4(b)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(b)(1)(i)",
+      "text": "The extension of credit has been approved in advance by a majority of the entire board of directors of that bank; and",
+      "order": 122
+    },
+    {
+      "id": "12 CFR 215.4(b)(1)(ii)",
+      "parent": "12 CFR 215.4(b)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(b)(1)(ii)",
+      "text": "The interested party has abstained from participating directly or indirectly in the voting.",
+      "order": 123
+    },
+    {
+      "id": "12 CFR 215.4(b)(2)",
+      "parent": "12 CFR 215.4(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(b)(2)",
+      "text": "In no event may a member bank extend credit to any insider of the bank or insider of its affiliates in an amount that, when aggregated with all other extensions of credit to that person, and all related interests of that person, exceeds $500,000, except by complying with the requirements of this paragraph (b).",
+      "order": 124
+    },
+    {
+      "id": "12 CFR 215.4(b)(3)",
+      "parent": "12 CFR 215.4(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(b)(3)",
+      "text": "Approval by the board of directors under paragraphs (b)(1) and (b)(2) of this section is not required for an extension of credit that is made pursuant to a line of credit that was approved under paragraph (b)(1) of this section within 14 months of the date of the extension of credit. The extension of credit must also be in compliance with the requirements of § 215.4(a) of this part.",
+      "order": 125
+    },
+    {
+      "id": "12 CFR 215.4(b)(4)",
+      "parent": "12 CFR 215.4(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(b)(4)",
+      "text": "Participation in the discussion, or any attempt to influence the voting, by the board of directors regarding an extension of credit constitutes indirect participation in the voting by the board of directors on an extension of credit.",
+      "order": 126
+    },
+    {
+      "id": "12 CFR 215.4(c)",
+      "parent": "12 CFR 215.4",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(c)",
+      "title": "Individual lending limit",
+      "text": "No member bank may extend credit to any insider of the bank or insider of its affiliates in an amount that, when aggregated with the amount of all other extensions of credit by the member bank to that person and to all related interests of that person, exceeds the lending limit of the member bank specified in § 215.2(i) of this part. This prohibition does not apply to an extension of credit by a member bank to a company of which the member bank is a subsidiary or to any other subsidiary of that company.",
+      "order": 127
+    },
+    {
+      "id": "12 CFR 215.4(d)",
+      "parent": "12 CFR 215.4",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(d)",
+      "title": "Aggregate lending limit",
+      "order": 128
+    },
+    {
+      "id": "12 CFR 215.4(d)(1)",
+      "parent": "12 CFR 215.4(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(d)(1)",
+      "title": "General limit",
+      "text": "A member bank may not extend credit to any insider of the bank or insider of its affiliates unless the extension of credit is in an amount that, when aggregated with the amount of all outstanding extensions of credit by that bank to all such insiders, does not exceed the bank's unimpaired capital and unimpaired surplus (as defined in § 215.2(i) of this part).",
+      "order": 129
+    },
+    {
+      "id": "12 CFR 215.4(d)(2)",
+      "parent": "12 CFR 215.4(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(d)(2)",
+      "title": "Member banks with deposits of less than $100,000,000",
+      "order": 130
+    },
+    {
+      "id": "12 CFR 215.4(d)(2)(i)",
+      "parent": "12 CFR 215.4(d)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(d)(2)(i)",
+      "text": "A member bank with deposits of less than $100,000,000 may by an annual resolution of its board of directors increase the general limit specified in paragraph (d)(1) of this section to a level not to exceed two times the bank's unimpaired capital and unimpaired surplus, if:",
+      "order": 131
+    },
+    {
+      "id": "12 CFR 215.4(d)(2)(i)(A)",
+      "parent": "12 CFR 215.4(d)(2)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(d)(2)(i)(A)",
+      "text": "The board of directors determines that such higher limit is consistent with prudent, safe, and sound banking practices in light of the bank's experience in lending to its insiders and is necessary to attract or retain directors or to prevent restricting the availability of credit in small communities;",
+      "order": 132
+    },
+    {
+      "id": "12 CFR 215.4(d)(2)(i)(B)",
+      "parent": "12 CFR 215.4(d)(2)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(d)(2)(i)(B)",
+      "text": "The resolution sets forth the facts and reasoning on which the board of directors bases the finding, including the amount of the bank's lending to its insiders as a percentage of the bank's unimpaired capital and unimpaired surplus as of the date of the resolution;",
+      "order": 133
+    },
+    {
+      "id": "12 CFR 215.4(d)(2)(i)(C)",
+      "parent": "12 CFR 215.4(d)(2)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(d)(2)(i)(C)",
+      "text": "The bank meets or exceeds, on a fully-phased in basis, all applicable capital requirements established by the appropriate Federal banking agency; and",
+      "order": 134
+    },
+    {
+      "id": "12 CFR 215.4(d)(2)(i)(D)",
+      "parent": "12 CFR 215.4(d)(2)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(d)(2)(i)(D)",
+      "text": "The bank received a satisfactory composite rating in its most recent report of examination.",
+      "order": 135
+    },
+    {
+      "id": "12 CFR 215.4(d)(2)(ii)",
+      "parent": "12 CFR 215.4(d)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(d)(2)(ii)",
+      "text": "If a member bank has adopted a resolution authorizing a higher limit pursuant to paragraph (d)(2)(i) of this section and subsequently fails to meet the requirements of paragraph (d)(2)(i)(C) or (d)(2)(i)(D) of this section, the member bank shall not extend any additional credit (including a renewal of any existing extension of credit) to any insider of the bank or its affiliates unless such extension or renewal is consistent with the general limit in paragraph (d)(1) of this section.",
+      "order": 136
+    },
+    {
+      "id": "12 CFR 215.4(d)(3)",
+      "parent": "12 CFR 215.4(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(d)(3)",
+      "title": "Exceptions",
+      "order": 137
+    },
+    {
+      "id": "12 CFR 215.4(d)(3)(i)",
+      "parent": "12 CFR 215.4(d)(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(d)(3)(i)",
+      "text": "The general limit specified in paragraph (d)(1) of this section does not apply to the following:",
+      "order": 138
+    },
+    {
+      "id": "12 CFR 215.4(d)(3)(i)(A)",
+      "parent": "12 CFR 215.4(d)(3)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(d)(3)(i)(A)",
+      "text": "Extensions of credit secured by a perfected security interest in bonds, notes, certificates of indebtedness, or Treasury bills of the United States or in other such obligations fully guaranteed as to principal and interest by the United States;",
+      "order": 139
+    },
+    {
+      "id": "12 CFR 215.4(d)(3)(i)(B)",
+      "parent": "12 CFR 215.4(d)(3)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(d)(3)(i)(B)",
+      "text": "Extensions of credit to or secured by unconditional takeout commitments or guarantees of any department, agency, bureau, board, commission or establishment of the United States or any corporation wholly owned directly or indirectly by the United States;",
+      "order": 140
+    },
+    {
+      "id": "12 CFR 215.4(d)(3)(i)(C)",
+      "parent": "12 CFR 215.4(d)(3)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(d)(3)(i)(C)",
+      "text": "Extensions of credit secured by a perfected security interest in a segregated deposit account in the lending bank; or",
+      "order": 141
+    },
+    {
+      "id": "12 CFR 215.4(d)(3)(i)(D)",
+      "parent": "12 CFR 215.4(d)(3)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(d)(3)(i)(D)",
+      "text": "Extensions of credit arising from the discount of negotiable or nonnegotiable installment consumer paper that is acquired from an insider and carries a full or partial recourse endorsement or guarantee by the insider, provided that:",
+      "order": 142
+    },
+    {
+      "id": "12 CFR 215.4(d)(3)(i)(D)(1)",
+      "parent": "12 CFR 215.4(d)(3)(i)(D)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(d)(3)(i)(D)(1)",
+      "text": "The financial condition of each maker of such consumer paper is reasonably documented in the bank's files or known to its officers;",
+      "order": 143
+    },
+    {
+      "id": "12 CFR 215.4(d)(3)(i)(D)(2)",
+      "parent": "12 CFR 215.4(d)(3)(i)(D)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(d)(3)(i)(D)(2)",
+      "text": "An officer of the bank designated for that purpose by the board of directors of the bank certifies in writing that the bank is relying primarily upon the responsibility of each maker for payment of the obligation and not upon any endorsement or guarantee by the insider; and",
+      "order": 144
+    },
+    {
+      "id": "12 CFR 215.4(d)(3)(i)(D)(3)",
+      "parent": "12 CFR 215.4(d)(3)(i)(D)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(d)(3)(i)(D)(3)",
+      "text": "The maker of the instrument is not an insider.",
+      "order": 145
+    },
+    {
+      "id": "12 CFR 215.4(d)(3)(ii)",
+      "parent": "12 CFR 215.4(d)(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(d)(3)(ii)",
+      "text": "The exceptions in paragraphs (d)(3)(i)(A) through (d)(3)(i)(C) of this section apply only to the amounts of such extensions of credit that are secured in the manner described therein.",
+      "order": 146
+    },
+    {
+      "id": "12 CFR 215.4(e)",
+      "parent": "12 CFR 215.4",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(e)",
+      "title": "Overdrafts",
+      "order": 147
+    },
+    {
+      "id": "12 CFR 215.4(e)(1)",
+      "parent": "12 CFR 215.4(e)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(e)(1)",
+      "text": "No member bank may pay an overdraft of an executive officer or director of the bank or executive officer or director of its affiliates\non an account at the bank, unless the payment of funds is made in accordance with:",
+      "order": 148
+    },
+    {
+      "id": "12 CFR 215.4(e)(1)(i)",
+      "parent": "12 CFR 215.4(e)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(e)(1)(i)",
+      "text": "A written, preauthorized, interest-bearing extension of credit plan that specifies a method of repayment; or",
+      "order": 149
+    },
+    {
+      "id": "12 CFR 215.4(e)(1)(ii)",
+      "parent": "12 CFR 215.4(e)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(e)(1)(ii)",
+      "text": "A written, preauthorized transfer of funds from another account of the account holder at the bank.",
+      "order": 150
+    },
+    {
+      "id": "12 CFR 215.4(e)(2)",
+      "parent": "12 CFR 215.4(e)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(e)(2)",
+      "text": "The prohibition in paragraph (e)(1) of this section does not apply to payment of inadvertent overdrafts on an account in an aggregate amount of $1,000 or less, provided:",
+      "order": 151
+    },
+    {
+      "id": "12 CFR 215.4(e)(2)(i)",
+      "parent": "12 CFR 215.4(e)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(e)(2)(i)",
+      "text": "The account is not overdrawn for more than 5 business days; and",
+      "order": 152
+    },
+    {
+      "id": "12 CFR 215.4(e)(2)(ii)",
+      "parent": "12 CFR 215.4(e)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.4(e)(2)(ii)",
+      "text": "The member bank charges the executive officer or director the same fee charged any other customer of the bank in similar circumstances.",
+      "order": 153
+    },
+    {
+      "id": "12 CFR 215.5",
+      "parent": "12 CFR Part 215",
+      "kind": "section",
+      "label": "12 CFR 215.5",
+      "title": "Additional restrictions on loans to executive officers of member banks",
+      "text": "The following restrictions on extensions of credit by a member bank to any of its executive officers apply in addition to any restrictions on extensions of credit by a member bank to insiders of itself or its affiliates set forth elsewhere in this part. The restrictions of this section apply only to executive officers of the member bank and not to executive officers of its affiliates.",
+      "order": 154,
+      "props": {
+        "source-note": "Reg. O, 59 FR 8837, Feb. 24, 1994; 59 FR 37930, July 26, 1994; 60 FR 17636, Apr. 7, 1995"
+      }
+    },
+    {
+      "id": "12 CFR 215.5(a)",
+      "parent": "12 CFR 215.5",
+      "kind": "paragraph",
+      "label": "12 CFR 215.5(a)",
+      "text": "No member bank may extend credit to any of its executive officers, and no executive officer of a member bank shall borrow from or otherwise become indebted to the bank, except in the amounts, for the purposes, and upon the conditions specified in paragraphs (c) and (d) of this section.",
+      "order": 155
+    },
+    {
+      "id": "12 CFR 215.5(b)",
+      "parent": "12 CFR 215.5",
+      "kind": "paragraph",
+      "label": "12 CFR 215.5(b)",
+      "text": "No member bank may extend credit in an aggregate amount greater than the amount permitted in paragraph (c)(4) of this section to a partnership in which one or more of the bank's executive officers are partners and, either individually or together, hold a majority interest. For the purposes of paragraph (c)(4) of this section, the total amount of credit extended by a member bank to such partnership is considered to be extended to each executive officer of the member bank who is a member of the partnership.",
+      "order": 156
+    },
+    {
+      "id": "12 CFR 215.5(c)",
+      "parent": "12 CFR 215.5",
+      "kind": "paragraph",
+      "label": "12 CFR 215.5(c)",
+      "text": "A member bank is authorized to extend credit to any executive officer of the bank:",
+      "order": 157
+    },
+    {
+      "id": "12 CFR 215.5(c)(1)",
+      "parent": "12 CFR 215.5(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.5(c)(1)",
+      "text": "In any amount to finance the education of the executive officer's children;",
+      "order": 158
+    },
+    {
+      "id": "12 CFR 215.5(c)(2)",
+      "parent": "12 CFR 215.5(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.5(c)(2)",
+      "text": "In any amount to finance or refinance the purchase, construction, maintenance, or improvement of a residence of the executive officer, provided:",
+      "order": 159
+    },
+    {
+      "id": "12 CFR 215.5(c)(2)(i)",
+      "parent": "12 CFR 215.5(c)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.5(c)(2)(i)",
+      "text": "The extension of credit is secured by a first lien on the residence and the residence is owned (or expected to be owned after the extension of credit) by the executive officer; and",
+      "order": 160
+    },
+    {
+      "id": "12 CFR 215.5(c)(2)(ii)",
+      "parent": "12 CFR 215.5(c)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.5(c)(2)(ii)",
+      "text": "In the case of a refinancing, that only the amount thereof used to repay the original extension of credit, together with the closing costs of the refinancing, and any additional amount thereof used for any of the purposes enumerated in this paragraph (c)(2), are included within this category of credit;",
+      "order": 161
+    },
+    {
+      "id": "12 CFR 215.5(c)(3)",
+      "parent": "12 CFR 215.5(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.5(c)(3)",
+      "text": "In any amount, if the extension of credit is secured in a manner described in § 215.4(d)(3)(i)(A) through (d)(3)(i)(C) of this part; and",
+      "order": 162
+    },
+    {
+      "id": "12 CFR 215.5(c)(4)",
+      "parent": "12 CFR 215.5(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.5(c)(4)",
+      "text": "For any other purpose not specified in paragraphs (c)(1) through (c)(3) of this section, if the aggregate amount of extensions of credit to that executive officer under this paragraph does not exceed at any one time the higher of 2.5 per cent of the bank's unimpaired capital and unimpaired surplus or $25,000, but in no event more than $100,000.",
+      "order": 163
+    },
+    {
+      "id": "12 CFR 215.5(d)",
+      "parent": "12 CFR 215.5",
+      "kind": "paragraph",
+      "label": "12 CFR 215.5(d)",
+      "text": "Any extension of credit by a member bank to any of its executive officers shall be:",
+      "order": 164
+    },
+    {
+      "id": "12 CFR 215.5(d)(1)",
+      "parent": "12 CFR 215.5(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.5(d)(1)",
+      "text": "Promptly reported to the member bank's board of directors;",
+      "order": 165
+    },
+    {
+      "id": "12 CFR 215.5(d)(2)",
+      "parent": "12 CFR 215.5(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.5(d)(2)",
+      "text": "In compliance with the requirements of § 215.4(a) of this part;",
+      "order": 166
+    },
+    {
+      "id": "12 CFR 215.5(d)(3)",
+      "parent": "12 CFR 215.5(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.5(d)(3)",
+      "text": "Preceded by the submission of a detailed current financial statement of the executive officer; and",
+      "order": 167
+    },
+    {
+      "id": "12 CFR 215.5(d)(4)",
+      "parent": "12 CFR 215.5(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.5(d)(4)",
+      "text": "Made subject to the condition in writing that the extension of credit will, at the option of the member bank, become due and payable at any time that the officer is indebted to any other bank or banks in an aggregate amount greater than the amount specified for a category of credit in paragraph (c) of this section.",
+      "order": 168
+    },
+    {
+      "id": "12 CFR 215.6",
+      "parent": "12 CFR Part 215",
+      "kind": "section",
+      "label": "12 CFR 215.6",
+      "title": "Prohibition on knowingly receiving unauthorized extension of credit",
+      "text": "No executive officer, director, or principal shareholder of a member bank or any of its affiliates shall knowingly receive (or knowingly permit any of that person's related interests to receive) from a member bank, directly or indirectly, any extension of credit not authorized under this part.",
+      "order": 169
+    },
+    {
+      "id": "12 CFR 215.7",
+      "parent": "12 CFR Part 215",
+      "kind": "section",
+      "label": "12 CFR 215.7",
+      "title": "Extensions of credit outstanding on March 10, 1979",
+      "order": 170
+    },
+    {
+      "id": "12 CFR 215.7(a)",
+      "parent": "12 CFR 215.7",
+      "kind": "paragraph",
+      "label": "12 CFR 215.7(a)",
+      "text": "Any extension of credit that was outstanding on March 10, 1979, and that would, if made on or after March 10, 1979, violate § 215.4(c) of this part, shall be reduced in amount by March 10, 1980, to be in compliance with the lending limit in § 215.4(c) of this part. Any renewal or extension of such an extension of credit on or after March 10, 1979, shall be made only on terms that will bring the extension of credit into compliance with the lending limit of § 215.4(c) of this part by March 10, 1980. However, any extension of credit made before March 10, 1979, that bears a specific maturity date of March 10, 1980, or later, shall be repaid in accordance with its repayment schedule in existence on or before March 10, 1979.",
+      "order": 171
+    },
+    {
+      "id": "12 CFR 215.7(b)",
+      "parent": "12 CFR 215.7",
+      "kind": "paragraph",
+      "label": "12 CFR 215.7(b)",
+      "text": "If a member bank is unable to bring all extensions of credit outstanding on March 10, 1979, into compliance as required by paragraph (a) of this section, the member bank shall promptly report that fact to the Comptroller of the Currency, in the case of a national bank, or to the appropriate Federal Reserve Bank, in the case of a State member bank, and explain the reasons why all the extensions of credit cannot be brought into compliance. The Comptroller or the Reserve Bank, as the case may be, is authorized, on the basis of good cause shown, to extend the March 10, 1980, date for compliance for any extension of credit for not more than two additional one-year periods.",
+      "order": 172
+    },
+    {
+      "id": "12 CFR 215.8",
+      "parent": "12 CFR Part 215",
+      "kind": "section",
+      "label": "12 CFR 215.8",
+      "title": "Records of member banks",
+      "order": 173
+    },
+    {
+      "id": "12 CFR 215.8(a)",
+      "parent": "12 CFR 215.8",
+      "kind": "paragraph",
+      "label": "12 CFR 215.8(a)",
+      "title": "In general",
+      "text": "Each member bank shall maintain records necessary for compliance with the requirements of this part.",
+      "order": 174
+    },
+    {
+      "id": "12 CFR 215.8(b)",
+      "parent": "12 CFR 215.8",
+      "kind": "paragraph",
+      "label": "12 CFR 215.8(b)",
+      "title": "Recordkeeping for insiders of the member bank",
+      "text": "Any recordkeeping method adopted by a member bank shall:",
+      "order": 175
+    },
+    {
+      "id": "12 CFR 215.8(b)(1)",
+      "parent": "12 CFR 215.8(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.8(b)(1)",
+      "text": "Identify, through an annual survey, all insiders of the bank itself; and",
+      "order": 176
+    },
+    {
+      "id": "12 CFR 215.8(b)(2)",
+      "parent": "12 CFR 215.8(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.8(b)(2)",
+      "text": "Maintain records of all extensions of credit to insiders of the bank itself, including the amount and terms of each such extension of credit.",
+      "order": 177
+    },
+    {
+      "id": "12 CFR 215.8(c)",
+      "parent": "12 CFR 215.8",
+      "kind": "paragraph",
+      "label": "12 CFR 215.8(c)",
+      "title": "Recordkeeping for insiders of the member bank's affiliates",
+      "text": "Any recordkeeping method adopted by a member bank shall maintain records of extensions of credit to insiders of the member bank's affiliates by:",
+      "order": 178
+    },
+    {
+      "id": "12 CFR 215.8(c)(1)",
+      "parent": "12 CFR 215.8(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.8(c)(1)",
+      "title": "Survey method",
+      "order": 179
+    },
+    {
+      "id": "12 CFR 215.8(c)(1)(i)",
+      "parent": "12 CFR 215.8(c)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.8(c)(1)(i)",
+      "text": "Identifying, through an annual survey, each insider of the member bank's affiliates; and",
+      "order": 180
+    },
+    {
+      "id": "12 CFR 215.8(c)(1)(ii)",
+      "parent": "12 CFR 215.8(c)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.8(c)(1)(ii)",
+      "text": "Maintaining records of the amount and terms of each extension of credit by the member bank to such insiders; or",
+      "order": 181
+    },
+    {
+      "id": "12 CFR 215.8(c)(2)",
+      "parent": "12 CFR 215.8(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.8(c)(2)",
+      "title": "Borrower inquiry method",
+      "order": 182
+    },
+    {
+      "id": "12 CFR 215.8(c)(2)(i)",
+      "parent": "12 CFR 215.8(c)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.8(c)(2)(i)",
+      "text": "Requiring as part of each extension of credit that the borrower indicate whether the borrower is an insider of an affiliate of the member bank; and",
+      "order": 183
+    },
+    {
+      "id": "12 CFR 215.8(c)(2)(ii)",
+      "parent": "12 CFR 215.8(c)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.8(c)(2)(ii)",
+      "text": "Maintaining records that identify the amount and terms of each extension of credit by the member bank to borrowers so identifying themselves.",
+      "order": 184
+    },
+    {
+      "id": "12 CFR 215.8(c)(3)",
+      "parent": "12 CFR 215.8(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.8(c)(3)",
+      "title": "Alternative recordkeeping methods for insiders of affiliates",
+      "text": "A member bank may employ a recordkeeping method other than those identified in paragraphs (c)(1) and (c)(2) of this section if the appropriate Federal banking agency determines that the bank's method is at least as effective as the identified methods.",
+      "order": 185
+    },
+    {
+      "id": "12 CFR 215.8(d)",
+      "parent": "12 CFR 215.8",
+      "kind": "paragraph",
+      "label": "12 CFR 215.8(d)",
+      "title": "Special rule for non-commercial lenders",
+      "text": "A member bank that is prohibited by law or by an express resolution of the board of directors of the bank from making an extension of credit to any company or other entity that is covered by this part as a company is not required to maintain any records of the related interests of the insiders of the bank or its affiliates or to inquire of borrowers whether they are related interests of the insiders of the bank or its affiliates.",
+      "order": 186
+    },
+    {
+      "id": "12 CFR 215.9",
+      "parent": "12 CFR Part 215",
+      "kind": "section",
+      "label": "12 CFR 215.9",
+      "title": "Disclosure of credit from member banks to executive officers and principal shareholders",
+      "order": 187,
+      "props": {
+        "source-note": "Reg. O, 59 FR 8837, Feb. 24, 1994; 59 FR 37930, July 26, 1994. Redesignated and amended at 71 FR 71474, Dec. 11, 2006, as amended at 76 FR 56530, Sept. 13, 2011"
+      }
+    },
+    {
+      "id": "12 CFR 215.9(a)",
+      "parent": "12 CFR 215.9",
+      "kind": "paragraph",
+      "label": "12 CFR 215.9(a)",
+      "title": "Definitions",
+      "text": "For the purposes of this section, the following definitions apply:",
+      "order": 188
+    },
+    {
+      "id": "12 CFR 215.9(a)(1)",
+      "parent": "12 CFR 215.9(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.9(a)(1)",
+      "text": "Principal shareholder of a member bank means any person other than an insured bank, or a foreign bank as defined in 12 U.S.C. 3101(7), that, directly or indirectly, owns, controls, or has power to vote more than 10 percent of any class of voting securities of the member bank. The term includes a person that controls a principal shareholder (e.g., a person that controls a bank holding company). Shares of a bank (including a foreign bank), bank holding company, savings and loan holding company or other company owned or controlled by a member of an individual's immediate family are presumed to be owned or controlled by the individual for the purposes of determining principal shareholder status.",
+      "order": 189
+    },
+    {
+      "id": "12 CFR 215.9(a)(2)",
+      "parent": "12 CFR 215.9(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.9(a)(2)",
+      "text": "Related interest means:",
+      "order": 190
+    },
+    {
+      "id": "12 CFR 215.9(a)(2)(i)",
+      "parent": "12 CFR 215.9(a)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.9(a)(2)(i)",
+      "text": "Any company controlled by a person; or",
+      "order": 191
+    },
+    {
+      "id": "12 CFR 215.9(a)(2)(ii)",
+      "parent": "12 CFR 215.9(a)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.9(a)(2)(ii)",
+      "text": "Any political or campaign committee the funds or services of which will benefit a person or that is controlled by a person. For the purpose of this section, a related interest does not include a bank or a foreign bank (as defined in 12 U.S.C. 3101(7)).",
+      "order": 192
+    },
+    {
+      "id": "12 CFR 215.9(b)",
+      "parent": "12 CFR 215.9",
+      "kind": "paragraph",
+      "label": "12 CFR 215.9(b)",
+      "title": "Public disclosure",
+      "order": 193
+    },
+    {
+      "id": "12 CFR 215.9(b)(1)",
+      "parent": "12 CFR 215.9(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.9(b)(1)",
+      "text": "Upon receipt of a written request from the public, a member bank shall make available the names of each of its executive officers and each of its principal shareholders to whom, or to whose related interests, the member bank had outstanding as of the end of the latest previous quarter of the year, an extension of credit that, when aggregated with all other outstanding extensions of credit at such time from the member bank to such person and to all related interests of such person, equaled or exceeded 5 percent of the member bank's capital and unimpaired surplus or $500,000, whichever amount is less. No disclosure under this paragraph is required if the aggregate amount of all extensions of credit outstanding at such time from the member bank to the executive officer or principal shareholder of the member bank and to all related interests of such a person does not exceed $25,000.",
+      "order": 194
+    },
+    {
+      "id": "12 CFR 215.9(b)(2)",
+      "parent": "12 CFR 215.9(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 215.9(b)(2)",
+      "text": "A member bank is not required to disclose the specific amounts of individual extensions of credit.",
+      "order": 195
+    },
+    {
+      "id": "12 CFR 215.9(c)",
+      "parent": "12 CFR 215.9",
+      "kind": "paragraph",
+      "label": "12 CFR 215.9(c)",
+      "title": "Maintaining records",
+      "text": "Each member bank shall maintain records of all requests for the information described in paragraph (b) of this section and the disposition of such requests. These records may be disposed of after two years from the date of the request.",
+      "order": 196
+    },
+    {
+      "id": "12 CFR 215.10",
+      "parent": "12 CFR Part 215",
+      "kind": "section",
+      "label": "12 CFR 215.10",
+      "title": "Reporting requirement for credit secured by certain bank stock",
+      "text": "Each executive officer or director of a member bank the shares of which are not publicly traded shall report annually to the board of directors of the member bank the outstanding amount of any credit that was extended to the executive officer or director and that is secured by shares of the member bank.",
+      "order": 197,
+      "props": {
+        "source-note": "Reg. O, 59 FR 8837, Feb. 24, 1994. Redesignated at 71 FR 71474, Dec. 11, 2006"
+      }
+    },
+    {
+      "id": "12 CFR 215.11",
+      "parent": "12 CFR Part 215",
+      "kind": "section",
+      "label": "12 CFR 215.11",
+      "title": "Civil penalties",
+      "text": "Any member bank, or any officer, director, employee, agent, or other person participating in the conduct of the affairs of the bank, that violates any provision of this part (other than § 215.9) is subject to civil penalties as specified in section 29 of the Federal Reserve Act (12 U.S.C. 504).",
+      "order": 198,
+      "props": {
+        "source-note": "Reg. O, 71 FR 71475, Dec. 11, 2006"
+      }
+    },
+    {
+      "id": "12 CFR 215.12",
+      "parent": "12 CFR Part 215",
+      "kind": "section",
+      "label": "12 CFR 215.12",
+      "title": "Application to savings associations",
+      "text": "The requirements of this part apply to savings associations, as defined in 12 CFR 238.2(l) (including any subsidiary of a savings association), in the same manner and to the same extent as if the savings association were a member bank; provided that a savings association's unimpaired capital and unimpaired surplus will be determined under regulatory capital rules applicable to that savings association.",
+      "order": 199,
+      "props": {
+        "source-note": "Reg. O, 76 FR 56530, Sept. 13, 2011"
+      }
+    },
+    {
+      "id": "Appendix to Part 215",
+      "parent": "12 CFR Part 215",
+      "kind": "appendix",
+      "label": "Appendix to Part 215",
+      "title": "Section 5200 of the Revised Statutes Total Loans and Extensions of Credit",
+      "text": "(a)(1) The total loans and extensions of credit by a national banking association to a person outstanding at one time and not fully secured, as determined in a manner consistent with paragraph (2) of this subsection, by collateral having a market value at least equal to the amount of the loan or extension of credit shall not exceed 15 per centum of the unimpaired capital and unimpaired surplus of the association.\n(2) The total loans and extensions of credit by a national banking association to a person outstanding at one time and fully secured by readily marketable collateral having a market value, as determined by reliable and continuously available price quotations, at least equal to the amount of the funds outstanding shall not exceed 10 per centum of the unimpaired capital and unimpaired surplus of the association. This limitation shall be separate from and in addition to the limitations contained in paragraph (1) of this subsection.",
+      "order": 200,
+      "props": {
+        "source-note": "48 FR 42806, Sept. 20, 1983"
+      }
+    },
+    {
+      "id": "Appendix to Part 215, Definitions",
+      "parent": "Appendix to Part 215",
+      "kind": "heading",
+      "label": "Appendix to Part 215, Definitions",
+      "title": "Definitions",
+      "text": "(b) For the purposes of this section—\n(1) The term loans and extensions of credit shall include all direct or indirect advances of funds to a person made on the basis of any obligation of that person to repay the funds or repayable from specific property pledged by or on behalf of the person, and to the extent specified by the Comptroller of the Currency, such term shall also include any liability of a national banking association to advance funds to or on behalf of a person pursuant to a contractual commitment; and\n(2) The term person shall include an individual, sole proprietorship, partnership, joint venture, association, trust, estate, business trust, corporation, sovereign government, or agency, instrumentality, or political subdivision thereof, or any similar entity or organization.",
+      "order": 201
+    },
+    {
+      "id": "Appendix to Part 215, Exceptions",
+      "parent": "Appendix to Part 215",
+      "kind": "heading",
+      "label": "Appendix to Part 215, Exceptions",
+      "title": "Exceptions",
+      "text": "(c) The limitations contained in subsection (a) of this section shall be subject to the following exceptions:\n(1) Loans or extensions of credit arising from the discount of commercial or business paper evidencing an obligation to the person negotiating it with recourse shall not be subject to any limitation based on capital and surplus.\n(2) The purchase of bankers' acceptances of the kind described in section 372 of this title and issued by other banks shall not be subject to any limitation based on capital and surplus.\n(3) Loans and extensions of credit secured by bills of lading, warehouse receipts, or similar documents transferring or securing title to readily marketable staples shall be subject to a limitation of 35 per centum of capital and surplus in addition to the general limitations if the market value of the staples securing each additional loan or extension of credit at all times equals or exceeds 115 per centum of the outstanding amount of such loan or extension of credit. The staples shall be fully covered by insurance whenever it is customary to insure such staples.\n(4) Loans or extensions of credit secured by bonds, notes, certificates of indebtedness, or Treasury bills of the United States or by other such obligations fully guaranteed as to principal and interest by the United States shall not be subject to any limitation based on capital and surplus.\n(5) Loans or extensions of credit to or secured by unconditional takeout commitments or guarantees of any department, agency, bureau, board, commission, or establishment of the United States or any corporation wholly owned directly or indirectly by the United States shall not be subject to any limitation based on capital and surplus.\n(6) Loans or extensions of credit secured by a segregated deposit account in the lending bank shall not be subject to any limitation based on capital and surplus.\n(7) Loans or extensions of credit to any financial institution or to any receiver, conservator, superintendent of banks, or other agent in charge of the business and property of such financial institution, when such loans or extensions of credit are approved by the Comptroller of the Currency, shall not be subject to any limitation based on capital and surplus.\n(8)(A) Loans and extensions of credit arising from the discount of negotiable or nonnegotiable installment consumer paper which carries a full recourse endorsement or unconditional guarantee by the person transferring the paper shall be subject under this section to a maximum limitation equal to 25 per centum of such capital and surplus, notwithstanding the collateral requirements set forth in subsection (a)(2) of this section.\n(B) If the bank's files or the knowledge of its officers of the financial condition of each maker of such consumer paper is reasonably adequate, and an officer of the bank designated for that purpose by the board of directors of the bank certifies in writing that the bank is relying primarily upon the responsibility of each maker for payment of such loans or extensions of credit and not upon any full or partial recourse endorsement or guarantee by the transferor, the limitations of this section as to the loans or extensions of credit of each such maker shall be the sole applicable loan limitations.\n(9)(A) Loans and extensions of credit secured by shipping documents or instruments transferring or securing title covering livestock or giving a lien on livestock when the market value of the livestock securing the obligation is not at any time less than 115 per centum of the face amount of the note covered, shall be subject under this section notwithstanding the collateral requirements set forth in subsection (a)(2) of this section, to a maximum limitation equal to 25 per centum of such capital and surplus.\n(B) Loans and extensions of credit which arise from the discount by dealers in dairy cattle of paper given in payment for dairy cattle, which paper carries a full recourse endorsement or unconditional guarantee of the seller, and which are secured by the cattle being sold, shall be subject under this section, notwithstanding the collateral requirements set forth in paragraph (a)(2) of this section, to a limitation of 25 per centum of such capital and surplus.\n(10) Loans or extensions of credit to the Student Loan Marketing Association shall not be subject to any limitation based on capital and surplus.",
+      "order": 202
+    },
+    {
+      "id": "Appendix to Part 215, AuthorityofComptrollerof",
+      "parent": "Appendix to Part 215",
+      "kind": "heading",
+      "label": "Appendix to Part 215, AuthorityofComptrollerof",
+      "title": "Authority of Comptroller of the Currency",
+      "text": "(d)(1) The Comptroller of the Currency may prescribe rules and regulations to administer and carry out the purposes of this section, including rules or regulations to define or further define terms used in this section and to establish limits or requirements other than those specified in this section for particular classes or categories of loans or extensions of credit.\n(2) The Comptroller of the Currency also shall have authority to determine when a loan putatively made to a person shall for purposes of this section be attributed to another person.",
+      "order": 203
+    }
+  ]
+}

@@ -1,0 +1,1185 @@
+{
+  "source": "us-12cfr760",
+  "version": "2019-07-01",
+  "upstream": {
+    "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-09/title-12.xml?part=760",
+    "sha256": "3ea826486d25d8c14ab10662d651ab2edcd005b61f7647161890664144c9345f",
+    "retrievedAt": "2026-12-11T01:32:51.2349442+00:00",
+    "publisherVersion": "eCFR up to date as of 2026-12-09"
+  },
+  "items": [
+    {
+      "id": "12 CFR Part 760",
+      "kind": "part",
+      "label": "12 CFR Part 760",
+      "title": "LOANS IN AREAS HAVING SPECIAL FLOOD HAZARDS",
+      "order": 1,
+      "props": {
+        "authority": "12 U.S.C. 1757, 1784(e), 1789; 42 U.S.C. 4012a, 4104a, 4104b, 4106, and 4128.",
+        "source-note": "80 FR 43259, July 21, 2015, unless otherwise noted."
+      }
+    },
+    {
+      "id": "12 CFR 760.1",
+      "parent": "12 CFR Part 760",
+      "kind": "section",
+      "label": "12 CFR 760.1",
+      "title": "Authority, purpose, and scope",
+      "order": 2
+    },
+    {
+      "id": "12 CFR 760.1(a)",
+      "parent": "12 CFR 760.1",
+      "kind": "paragraph",
+      "label": "12 CFR 760.1(a)",
+      "title": "Authority",
+      "text": "This part is issued pursuant to 12 U.S.C. 1757, 1789 and 42 U.S.C. 4012a, 4104a, 4104b, 4106, 4128.",
+      "order": 3
+    },
+    {
+      "id": "12 CFR 760.1(b)",
+      "parent": "12 CFR 760.1",
+      "kind": "paragraph",
+      "label": "12 CFR 760.1(b)",
+      "title": "Purpose",
+      "text": "The purpose of this part is to implement the requirements of the National Flood Insurance Act of 1968 and the Flood Disaster Protection Act of 1973, as amended (42 U.S.C. 4001-4129).",
+      "order": 4
+    },
+    {
+      "id": "12 CFR 760.1(c)",
+      "parent": "12 CFR 760.1",
+      "kind": "paragraph",
+      "label": "12 CFR 760.1(c)",
+      "title": "Scope",
+      "text": "This part, except for §§ 760.6 and 760.8, applies to loans secured by buildings or mobile homes located or to be located in areas determined by the Administrator of the Federal Emergency Management Agency to have special flood hazards. Sections 760.6 and 760.8 apply to loans secured by buildings or mobile homes, regardless of location.",
+      "order": 5
+    },
+    {
+      "id": "12 CFR 760.2",
+      "parent": "12 CFR Part 760",
+      "kind": "section",
+      "label": "12 CFR 760.2",
+      "title": "Definitions",
+      "text": "As used in this part:",
+      "order": 6,
+      "props": {
+        "source-note": "80 FR 43259, July 21, 2015, as amended at 84 FR 4974, Feb. 20, 2019"
+      }
+    },
+    {
+      "id": "12 CFR 760.2 \"Act\"",
+      "parent": "12 CFR 760.2",
+      "kind": "definition",
+      "label": "12 CFR 760.2 \"Act\"",
+      "title": "Act",
+      "text": "Act means the National Flood Insurance Act of 1968, as amended (42 U.S.C. 4001-4129).",
+      "order": 7
+    },
+    {
+      "id": "12 CFR 760.2 \"Administrator of FEMA\"",
+      "parent": "12 CFR 760.2",
+      "kind": "definition",
+      "label": "12 CFR 760.2 \"Administrator of FEMA\"",
+      "title": "Administrator of FEMA",
+      "text": "Administrator of FEMA means the Administrator of the Federal Emergency Management Agency.",
+      "order": 8
+    },
+    {
+      "id": "12 CFR 760.2 \"Building\"",
+      "parent": "12 CFR 760.2",
+      "kind": "definition",
+      "label": "12 CFR 760.2 \"Building\"",
+      "title": "Building",
+      "text": "Building means a walled and roofed structure, other than a gas or liquid storage tank, that is principally above ground and affixed to a permanent site, and a walled and roofed structure while in the course of construction, alteration, or repair.",
+      "order": 9
+    },
+    {
+      "id": "12 CFR 760.2 \"Community\"",
+      "parent": "12 CFR 760.2",
+      "kind": "definition",
+      "label": "12 CFR 760.2 \"Community\"",
+      "title": "Community",
+      "text": "Community means a State or a political subdivision of a State that has zoning and building code jurisdiction over a particular area having special flood hazards.",
+      "order": 10
+    },
+    {
+      "id": "12 CFR 760.2 \"Credit union\"",
+      "parent": "12 CFR 760.2",
+      "kind": "definition",
+      "label": "12 CFR 760.2 \"Credit union\"",
+      "title": "Credit union",
+      "text": "Credit union means a Federal or State-chartered credit union that is insured by the National Credit Union Share Insurance Fund.",
+      "order": 11
+    },
+    {
+      "id": "12 CFR 760.2 \"Designated loan\"",
+      "parent": "12 CFR 760.2",
+      "kind": "definition",
+      "label": "12 CFR 760.2 \"Designated loan\"",
+      "title": "Designated loan",
+      "text": "Designated loan means a loan secured by a building or mobile home that is located or to be located in a special flood hazard area in which flood insurance is available under the Act.",
+      "order": 12
+    },
+    {
+      "id": "12 CFR 760.2 \"Mobile home\"",
+      "parent": "12 CFR 760.2",
+      "kind": "definition",
+      "label": "12 CFR 760.2 \"Mobile home\"",
+      "title": "Mobile home",
+      "text": "Mobile home means a structure, transportable in one or more sections, that is built on a permanent chassis and designed for use with or without a permanent foundation when attached to the required utilities. The term mobile home does not include a recreational vehicle. For purposes of this part, the term mobile home means a mobile home on a permanent foundation. The term mobile home includes a manufactured home as that term is used in the NFIP.",
+      "order": 13
+    },
+    {
+      "id": "12 CFR 760.2 \"Mutual aid society\"",
+      "parent": "12 CFR 760.2",
+      "kind": "definition",
+      "label": "12 CFR 760.2 \"Mutual aid society\"",
+      "title": "Mutual aid society",
+      "text": "Mutual aid society means an organization—",
+      "order": 14
+    },
+    {
+      "id": "12 CFR 760.2 \"Mutual aid society\"(1)",
+      "parent": "12 CFR 760.2 \"Mutual aid society\"",
+      "kind": "paragraph",
+      "label": "12 CFR 760.2 \"Mutual aid society\"(1)",
+      "text": "Whose members share a common religious, charitable, educational, or fraternal bond;",
+      "order": 15
+    },
+    {
+      "id": "12 CFR 760.2 \"Mutual aid society\"(2)",
+      "parent": "12 CFR 760.2 \"Mutual aid society\"",
+      "kind": "paragraph",
+      "label": "12 CFR 760.2 \"Mutual aid society\"(2)",
+      "text": "That covers losses caused by damage to members' property pursuant to an agreement, including damage caused by flooding, in accordance with this common bond; and",
+      "order": 16
+    },
+    {
+      "id": "12 CFR 760.2 \"Mutual aid society\"(3)",
+      "parent": "12 CFR 760.2 \"Mutual aid society\"",
+      "kind": "paragraph",
+      "label": "12 CFR 760.2 \"Mutual aid society\"(3)",
+      "text": "That has a demonstrated history of fulfilling the terms of agreements to cover losses to members' property caused by flooding.",
+      "order": 17
+    },
+    {
+      "id": "12 CFR 760.2 \"NFIP\"",
+      "parent": "12 CFR 760.2",
+      "kind": "definition",
+      "label": "12 CFR 760.2 \"NFIP\"",
+      "title": "NFIP",
+      "text": "NFIP means the National Flood Insurance Program authorized under the Act.",
+      "order": 18
+    },
+    {
+      "id": "12 CFR 760.2 \"Private flood insurance\"",
+      "parent": "12 CFR 760.2",
+      "kind": "definition",
+      "label": "12 CFR 760.2 \"Private flood insurance\"",
+      "title": "Private flood insurance",
+      "text": "Private flood insurance means an insurance policy that:",
+      "order": 19
+    },
+    {
+      "id": "12 CFR 760.2 \"Private flood insurance\"(1)",
+      "parent": "12 CFR 760.2 \"Private flood insurance\"",
+      "kind": "paragraph",
+      "label": "12 CFR 760.2 \"Private flood insurance\"(1)",
+      "text": "Is issued by an insurance company that is:",
+      "order": 20
+    },
+    {
+      "id": "12 CFR 760.2 \"Private flood insurance\"(1)(i)",
+      "parent": "12 CFR 760.2 \"Private flood insurance\"(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.2 \"Private flood insurance\"(1)(i)",
+      "text": "Licensed, admitted, or otherwise approved to engage in the business of insurance by the insurance regulator of the State or jurisdiction in which the property to be insured is located; or",
+      "order": 21
+    },
+    {
+      "id": "12 CFR 760.2 \"Private flood insurance\"(1)(ii)",
+      "parent": "12 CFR 760.2 \"Private flood insurance\"(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.2 \"Private flood insurance\"(1)(ii)",
+      "text": "Recognized, or not disapproved, as a surplus lines insurer by the insurance regulator of the State or jurisdiction in which the property to be insured is located in the case of a policy of difference in conditions, multiple peril, all risk, or other blanket coverage insuring nonresidential commercial property;",
+      "order": 22
+    },
+    {
+      "id": "12 CFR 760.2 \"Private flood insurance\"(2)",
+      "parent": "12 CFR 760.2 \"Private flood insurance\"",
+      "kind": "paragraph",
+      "label": "12 CFR 760.2 \"Private flood insurance\"(2)",
+      "text": "Provides flood insurance coverage that is at least as broad as the coverage provided under an SFIP for the same type of property, including when considering deductibles, exclusions, and conditions offered by the insurer. To be at least as broad as the coverage provided under an SFIP, the policy must, at a minimum:",
+      "order": 23
+    },
+    {
+      "id": "12 CFR 760.2 \"Private flood insurance\"(2)(i)",
+      "parent": "12 CFR 760.2 \"Private flood insurance\"(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.2 \"Private flood insurance\"(2)(i)",
+      "text": "Define the term “flood” to include the events defined as a “flood” in an SFIP;",
+      "order": 24
+    },
+    {
+      "id": "12 CFR 760.2 \"Private flood insurance\"(2)(ii)",
+      "parent": "12 CFR 760.2 \"Private flood insurance\"(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.2 \"Private flood insurance\"(2)(ii)",
+      "text": "Contain the coverage specified in an SFIP, including that relating to building property coverage; personal property coverage, if purchased by the insured mortgagor(s); other coverages; and increased cost of compliance coverage;",
+      "order": 25
+    },
+    {
+      "id": "12 CFR 760.2 \"Private flood insurance\"(2)(iii)",
+      "parent": "12 CFR 760.2 \"Private flood insurance\"(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.2 \"Private flood insurance\"(2)(iii)",
+      "text": "Contain deductibles no higher than the specified maximum, and include similar non-applicability provisions, as under an SFIP, for any total policy coverage amount up to the maximum available under the NFIP at the time the policy is provided to the lender;",
+      "order": 26
+    },
+    {
+      "id": "12 CFR 760.2 \"Private flood insurance\"(2)(iv)",
+      "parent": "12 CFR 760.2 \"Private flood insurance\"(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.2 \"Private flood insurance\"(2)(iv)",
+      "text": "Provide coverage for direct physical loss caused by a flood and may only exclude other causes of loss that are excluded in an SFIP. Any exclusions other than those in an SFIP may pertain only to coverage that is in addition to the amount and type of coverage that could be provided by an SFIP or have the effect of providing broader coverage to the policyholder; and",
+      "order": 27
+    },
+    {
+      "id": "12 CFR 760.2 \"Private flood insurance\"(2)(v)",
+      "parent": "12 CFR 760.2 \"Private flood insurance\"(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.2 \"Private flood insurance\"(2)(v)",
+      "text": "Not contain conditions that narrow the coverage provided in an SFIP;",
+      "order": 28
+    },
+    {
+      "id": "12 CFR 760.2 \"Private flood insurance\"(3)",
+      "parent": "12 CFR 760.2 \"Private flood insurance\"",
+      "kind": "paragraph",
+      "label": "12 CFR 760.2 \"Private flood insurance\"(3)",
+      "text": "Includes all of the following:",
+      "order": 29
+    },
+    {
+      "id": "12 CFR 760.2 \"Private flood insurance\"(3)(i)",
+      "parent": "12 CFR 760.2 \"Private flood insurance\"(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.2 \"Private flood insurance\"(3)(i)",
+      "text": "A requirement for the insurer to give written notice 45 days before cancellation or non-renewal of flood insurance coverage to:",
+      "order": 30
+    },
+    {
+      "id": "12 CFR 760.2 \"Private flood insurance\"(3)(i)(A)",
+      "parent": "12 CFR 760.2 \"Private flood insurance\"(3)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.2 \"Private flood insurance\"(3)(i)(A)",
+      "text": "The insured; and",
+      "order": 31
+    },
+    {
+      "id": "12 CFR 760.2 \"Private flood insurance\"(3)(i)(B)",
+      "parent": "12 CFR 760.2 \"Private flood insurance\"(3)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.2 \"Private flood insurance\"(3)(i)(B)",
+      "text": "The credit union that made the designated loan secured by the property covered by the flood insurance, or the servicer acting on its behalf;",
+      "order": 32
+    },
+    {
+      "id": "12 CFR 760.2 \"Private flood insurance\"(3)(ii)",
+      "parent": "12 CFR 760.2 \"Private flood insurance\"(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.2 \"Private flood insurance\"(3)(ii)",
+      "text": "Information about the availability of flood insurance coverage under the NFIP;",
+      "order": 33
+    },
+    {
+      "id": "12 CFR 760.2 \"Private flood insurance\"(3)(iii)",
+      "parent": "12 CFR 760.2 \"Private flood insurance\"(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.2 \"Private flood insurance\"(3)(iii)",
+      "text": "A mortgage interest clause similar to the clause contained in an SFIP; and",
+      "order": 34
+    },
+    {
+      "id": "12 CFR 760.2 \"Private flood insurance\"(3)(iv)",
+      "parent": "12 CFR 760.2 \"Private flood insurance\"(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.2 \"Private flood insurance\"(3)(iv)",
+      "text": "A provision requiring an insured to file suit not later than one year after the date of a written denial of all or part of a claim under the policy; and",
+      "order": 35
+    },
+    {
+      "id": "12 CFR 760.2 \"Private flood insurance\"(4)",
+      "parent": "12 CFR 760.2 \"Private flood insurance\"",
+      "kind": "paragraph",
+      "label": "12 CFR 760.2 \"Private flood insurance\"(4)",
+      "text": "Contains cancellation provisions that are as restrictive as the provisions contained in an SFIP.",
+      "order": 36
+    },
+    {
+      "id": "12 CFR 760.2 \"Residential improved real estate\"",
+      "parent": "12 CFR 760.2",
+      "kind": "definition",
+      "label": "12 CFR 760.2 \"Residential improved real estate\"",
+      "title": "Residential improved real estate",
+      "text": "Residential improved real estate means real estate upon which a home or other residential building is located or to be located.",
+      "order": 37
+    },
+    {
+      "id": "12 CFR 760.2 \"Servicer\"",
+      "parent": "12 CFR 760.2",
+      "kind": "definition",
+      "label": "12 CFR 760.2 \"Servicer\"",
+      "title": "Servicer",
+      "text": "Servicer means the person responsible for:",
+      "order": 38
+    },
+    {
+      "id": "12 CFR 760.2 \"Servicer\"(1)",
+      "parent": "12 CFR 760.2 \"Servicer\"",
+      "kind": "paragraph",
+      "label": "12 CFR 760.2 \"Servicer\"(1)",
+      "text": "Receiving any scheduled, periodic payments from a borrower under the terms of a loan, including amounts for taxes, insurance premiums, and other charges with respect to the property securing the loan; and",
+      "order": 39
+    },
+    {
+      "id": "12 CFR 760.2 \"Servicer\"(2)",
+      "parent": "12 CFR 760.2 \"Servicer\"",
+      "kind": "paragraph",
+      "label": "12 CFR 760.2 \"Servicer\"(2)",
+      "text": "Making payments of principal and interest and any other payments from the amounts received from the borrower as may be required under the terms of the loan.",
+      "order": 40
+    },
+    {
+      "id": "12 CFR 760.2 \"SFIP\"",
+      "parent": "12 CFR 760.2",
+      "kind": "definition",
+      "label": "12 CFR 760.2 \"SFIP\"",
+      "title": "SFIP",
+      "text": "SFIP means, for purposes of § 760.2, a standard flood insurance policy issued under the NFIP in effect as of the date private flood insurance is provided to a credit union.",
+      "order": 41
+    },
+    {
+      "id": "12 CFR 760.2 \"Special flood hazard area\"",
+      "parent": "12 CFR 760.2",
+      "kind": "definition",
+      "label": "12 CFR 760.2 \"Special flood hazard area\"",
+      "title": "Special flood hazard area",
+      "text": "Special flood hazard area means the land in the flood plain within a community having at least a one percent chance of flooding in any given year, as designated by the Administrator of FEMA.",
+      "order": 42
+    },
+    {
+      "id": "12 CFR 760.2 \"Table funding\"",
+      "parent": "12 CFR 760.2",
+      "kind": "definition",
+      "label": "12 CFR 760.2 \"Table funding\"",
+      "title": "Table funding",
+      "text": "Table funding means a settlement at which a loan is funded by a contemporaneous advance of loan funds and an assignment of the loan to the person advancing the funds.",
+      "order": 43
+    },
+    {
+      "id": "12 CFR 760.3",
+      "parent": "12 CFR Part 760",
+      "kind": "section",
+      "label": "12 CFR 760.3",
+      "title": "Requirement to purchase flood insurance where available",
+      "order": 44,
+      "props": {
+        "source-note": "80 FR 43259, July 21, 2015, as amended at 84 FR 4974, Feb. 20, 2019"
+      }
+    },
+    {
+      "id": "12 CFR 760.3(a)",
+      "parent": "12 CFR 760.3",
+      "kind": "paragraph",
+      "label": "12 CFR 760.3(a)",
+      "title": "In general",
+      "text": "A credit union shall not make, increase, extend, or renew any designated loan unless the building or mobile home and any personal property securing the loan is covered by flood insurance for the term of the loan. The amount of insurance must be at least equal to the lesser of the outstanding principal balance of the designated loan or the maximum limit of coverage available for the particular type of property under the Act. Flood insurance coverage under the Act is limited to the building or mobile home and any personal property that secures a loan and not the land itself.",
+      "order": 45
+    },
+    {
+      "id": "12 CFR 760.3(b)",
+      "parent": "12 CFR 760.3",
+      "kind": "paragraph",
+      "label": "12 CFR 760.3(b)",
+      "title": "Table funded loan",
+      "text": "A credit union that acquires a loan from a mortgage broker or other entity through table funding shall be considered to be making a loan for the purposes of this part.",
+      "order": 46
+    },
+    {
+      "id": "12 CFR 760.3(c)",
+      "parent": "12 CFR 760.3",
+      "kind": "paragraph",
+      "label": "12 CFR 760.3(c)",
+      "title": "Private flood insurance",
+      "order": 47
+    },
+    {
+      "id": "12 CFR 760.3(c)(1)",
+      "parent": "12 CFR 760.3(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.3(c)(1)",
+      "title": "Mandatory acceptance",
+      "text": "A credit union must accept private flood insurance, as defined in § 760.2, in satisfaction of the flood insurance purchase requirement in paragraph (a) of this section if the policy meets the requirements for coverage in paragraph (a) of this section.",
+      "order": 48
+    },
+    {
+      "id": "12 CFR 760.3(c)(2)",
+      "parent": "12 CFR 760.3(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.3(c)(2)",
+      "title": "Compliance aid for mandatory acceptance",
+      "text": "A credit union may determine that a policy meets the definition of private flood insurance in § 760.2, without further review of the policy, if the following statement is included within the policy or as an endorsement to the policy: “This policy meets the definition of private flood insurance contained in 42 U.S.C. 4012a(b)(7) and the corresponding regulation.”",
+      "order": 49
+    },
+    {
+      "id": "12 CFR 760.3(c)(3)",
+      "parent": "12 CFR 760.3(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.3(c)(3)",
+      "title": "Discretionary acceptance",
+      "text": "A credit union may accept a flood insurance policy issued by a private insurer that is not issued under the NFIP and that does not meet the definition of private flood insurance in § 760.2 in satisfaction of the flood insurance purchase requirement in paragraph (a) of this section if the policy:",
+      "order": 50
+    },
+    {
+      "id": "12 CFR 760.3(c)(3)(i)",
+      "parent": "12 CFR 760.3(c)(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.3(c)(3)(i)",
+      "text": "Provides coverage in the amount required by paragraph (a) of this section;",
+      "order": 51
+    },
+    {
+      "id": "12 CFR 760.3(c)(3)(ii)",
+      "parent": "12 CFR 760.3(c)(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.3(c)(3)(ii)",
+      "text": "Is issued by an insurer that is licensed, admitted, or otherwise approved to engage in the business of insurance by the insurance regulator of the State or jurisdiction in which the property to be insured is located; or in the case of a policy of difference in conditions, multiple peril, all risk, or other blanket coverage insuring nonresidential commercial property, is issued by a surplus lines insurer recognized, or not disapproved, by the insurance regulator of the State or jurisdiction where the property to be insured is located;",
+      "order": 52
+    },
+    {
+      "id": "12 CFR 760.3(c)(3)(iii)",
+      "parent": "12 CFR 760.3(c)(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.3(c)(3)(iii)",
+      "text": "Covers both the mortgagor(s) and the mortgagee(s) as loss payees, except in the case of a policy that is provided by a condominium association, cooperative, homeowners association, or other applicable group and for which the premium is paid by the condominium association, cooperative, homeowners association, or other applicable group as a common expense; and",
+      "order": 53
+    },
+    {
+      "id": "12 CFR 760.3(c)(3)(iv)",
+      "parent": "12 CFR 760.3(c)(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.3(c)(3)(iv)",
+      "text": "Provides sufficient protection of the designated loan, consistent with general safety and soundness principles, and the credit union documents its conclusion regarding sufficiency of the protection of the loan in writing.",
+      "order": 54
+    },
+    {
+      "id": "12 CFR 760.3(c)(4)",
+      "parent": "12 CFR 760.3(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.3(c)(4)",
+      "title": "Mutual aid societies",
+      "text": "Notwithstanding the requirements of paragraph (c)(3) of this section, a credit union may accept a plan issued by a mutual aid society, as defined in § 760.2, in satisfaction of the flood insurance purchase requirement in paragraph (a) of this section if:",
+      "order": 55
+    },
+    {
+      "id": "12 CFR 760.3(c)(4)(i)",
+      "parent": "12 CFR 760.3(c)(4)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.3(c)(4)(i)",
+      "text": "The NCUA has determined that such plans qualify as flood insurance for purposes of the Act;",
+      "order": 56
+    },
+    {
+      "id": "12 CFR 760.3(c)(4)(ii)",
+      "parent": "12 CFR 760.3(c)(4)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.3(c)(4)(ii)",
+      "text": "The plan provides coverage in the amount required by paragraph (a) of this section;",
+      "order": 57
+    },
+    {
+      "id": "12 CFR 760.3(c)(4)(iii)",
+      "parent": "12 CFR 760.3(c)(4)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.3(c)(4)(iii)",
+      "text": "The plan covers both the mortgagor(s) and the mortgagee(s) as loss payees; and",
+      "order": 58
+    },
+    {
+      "id": "12 CFR 760.3(c)(4)(iv)",
+      "parent": "12 CFR 760.3(c)(4)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.3(c)(4)(iv)",
+      "text": "The plan provides sufficient protection of the designated loan, consistent with general safety and soundness principles, and the credit union documents its conclusion regarding sufficiency of the protection of the loan in writing.",
+      "order": 59
+    },
+    {
+      "id": "12 CFR 760.4",
+      "parent": "12 CFR Part 760",
+      "kind": "section",
+      "label": "12 CFR 760.4",
+      "title": "Exemptions",
+      "text": "The flood insurance requirement prescribed by § 760.3 does not apply with respect to:",
+      "order": 60
+    },
+    {
+      "id": "12 CFR 760.4(a)",
+      "parent": "12 CFR 760.4",
+      "kind": "paragraph",
+      "label": "12 CFR 760.4(a)",
+      "text": "Any State-owned property covered under a policy of self-insurance satisfactory to the Administrator of FEMA, who publishes and periodically revises the list of States falling within this exemption;",
+      "order": 61
+    },
+    {
+      "id": "12 CFR 760.4(b)",
+      "parent": "12 CFR 760.4",
+      "kind": "paragraph",
+      "label": "12 CFR 760.4(b)",
+      "text": "Property securing any loan with an original principal balance of $5,000 or less and a repayment term of one year or less; or",
+      "order": 62
+    },
+    {
+      "id": "12 CFR 760.4(c)",
+      "parent": "12 CFR 760.4",
+      "kind": "paragraph",
+      "label": "12 CFR 760.4(c)",
+      "text": "Any structure that is a part of any residential property but is detached from the primary residential structure of such property and does not serve as a residence. For purposes of this paragraph (c):",
+      "order": 63
+    },
+    {
+      "id": "12 CFR 760.4(c)(1)",
+      "parent": "12 CFR 760.4(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.4(c)(1)",
+      "text": "“A structure that is a part of a residential property” is a structure used primarily for personal, family, or household purposes, and not used primarily for agricultural, commercial, industrial, or other business purposes;",
+      "order": 64
+    },
+    {
+      "id": "12 CFR 760.4(c)(2)",
+      "parent": "12 CFR 760.4(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.4(c)(2)",
+      "text": "A structure is “detached” from the primary residential structure if it is not joined by any structural connection to that structure; and",
+      "order": 65
+    },
+    {
+      "id": "12 CFR 760.4(c)(3)",
+      "parent": "12 CFR 760.4(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.4(c)(3)",
+      "text": "“Serve as a residence” shall be based upon the good faith determination of the credit union that the structure is intended for use or actually used as a residence, which generally includes sleeping, bathroom, or kitchen facilities.",
+      "order": 66
+    },
+    {
+      "id": "12 CFR 760.5",
+      "parent": "12 CFR Part 760",
+      "kind": "section",
+      "label": "12 CFR 760.5",
+      "title": "Escrow requirement",
+      "order": 67,
+      "props": {
+        "source-note": "80 FR 43261, July 21, 2015"
+      }
+    },
+    {
+      "id": "12 CFR 760.5(a)",
+      "parent": "12 CFR 760.5",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(a)",
+      "title": "In general",
+      "order": 68
+    },
+    {
+      "id": "12 CFR 760.5(a)(1)",
+      "parent": "12 CFR 760.5(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(a)(1)",
+      "title": "Applicability",
+      "text": "Except as provided in paragraphs (a)(2) or (c) of this section, a credit union, or a servicer acting on behalf of the credit union, shall require the escrow of all premiums and fees for any flood insurance required under § 760.3(a) for any designated loan secured by residential improved real estate or a mobile home that is made, increased, extended, or renewed on or after January 1, 2016, payable with the same frequency as payments on the designated loan are required to be made for the duration of the loan.",
+      "order": 69
+    },
+    {
+      "id": "12 CFR 760.5(a)(2)",
+      "parent": "12 CFR 760.5(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(a)(2)",
+      "title": "Exceptions",
+      "text": "Paragraph (a)(1) of this section does not apply if:",
+      "order": 70
+    },
+    {
+      "id": "12 CFR 760.5(a)(2)(i)",
+      "parent": "12 CFR 760.5(a)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(a)(2)(i)",
+      "text": "The loan is an extension of credit primarily for business, commercial, or agricultural purposes;",
+      "order": 71
+    },
+    {
+      "id": "12 CFR 760.5(a)(2)(ii)",
+      "parent": "12 CFR 760.5(a)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(a)(2)(ii)",
+      "text": "The loan is in a subordinate position to a senior lien secured by the same residential improved real estate or mobile home for which the borrower has obtained flood insurance coverage that meets the requirements of § 760.3(a);",
+      "order": 72
+    },
+    {
+      "id": "12 CFR 760.5(a)(2)(iii)",
+      "parent": "12 CFR 760.5(a)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(a)(2)(iii)",
+      "text": "Flood insurance coverage for the residential improved real estate or mobile home is provided by a policy that:",
+      "order": 73
+    },
+    {
+      "id": "12 CFR 760.5(a)(2)(iii)(A)",
+      "parent": "12 CFR 760.5(a)(2)(iii)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(a)(2)(iii)(A)",
+      "text": "Meets the requirements of § 760.3(a);",
+      "order": 74
+    },
+    {
+      "id": "12 CFR 760.5(a)(2)(iii)(B)",
+      "parent": "12 CFR 760.5(a)(2)(iii)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(a)(2)(iii)(B)",
+      "text": "Is provided by a condominium association, cooperative, homeowners association, or other applicable group; and",
+      "order": 75
+    },
+    {
+      "id": "12 CFR 760.5(a)(2)(iii)(C)",
+      "parent": "12 CFR 760.5(a)(2)(iii)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(a)(2)(iii)(C)",
+      "text": "The premium for which is paid by the condominium association, cooperative, homeowners association, or other applicable group as a common expense;",
+      "order": 76
+    },
+    {
+      "id": "12 CFR 760.5(a)(2)(iv)",
+      "parent": "12 CFR 760.5(a)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(a)(2)(iv)",
+      "text": "The loan is a home equity line of credit;",
+      "order": 77
+    },
+    {
+      "id": "12 CFR 760.5(a)(2)(v)",
+      "parent": "12 CFR 760.5(a)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(a)(2)(v)",
+      "text": "The loan is a nonperforming loan, which is a loan that is 90 or more days past due and remains nonperforming until it is permanently modified or until the entire amount past due, including principal, accrued interest, and penalty interest incurred as the result of past due status, is collected or otherwise discharged in full; or",
+      "order": 78
+    },
+    {
+      "id": "12 CFR 760.5(a)(2)(vi)",
+      "parent": "12 CFR 760.5(a)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(a)(2)(vi)",
+      "text": "The loan has a term of not longer than 12 months.",
+      "order": 79
+    },
+    {
+      "id": "12 CFR 760.5(a)(3)",
+      "parent": "12 CFR 760.5(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(a)(3)",
+      "title": "Duration of exception",
+      "text": "If a credit union, or a servicer acting on behalf of the credit union, determines at any time during the term of a designated loan secured by residential improved real estate or a mobile home that is made, increased, extended, or renewed on or after January 1, 2016, that an exception under paragraph (a)(2) of this section does not apply, then the credit union or its servicer shall require the escrow of all premiums and fees for any flood insurance required under § 760.3(a) as soon as reasonably practicable and, if applicable, shall provide any disclosure required under section 10 of the Real Estate Settlement Procedures Act of 1974 (12 U.S.C. 2609) (RESPA).",
+      "order": 80
+    },
+    {
+      "id": "12 CFR 760.5(a)(4)",
+      "parent": "12 CFR 760.5(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(a)(4)",
+      "title": "Escrow account",
+      "text": "The credit union, or a servicer acting on behalf of the credit union, shall deposit the flood insurance premiums and fees on behalf of the borrower in an escrow account. This escrow account will be subject to escrow requirements adopted pursuant to section 10 of RESPA, which generally limits the amount that may be maintained in escrow accounts for certain types of loans and requires escrow account statements for those accounts, only if the loan is otherwise subject to RESPA. Following receipt of a notice from the Administrator of FEMA or other provider of flood insurance that premiums are due, the credit union, or a servicer acting on behalf of the credit union, shall pay the amount owed to the insurance provider from the escrow account by the date when such premiums are due.",
+      "order": 81
+    },
+    {
+      "id": "12 CFR 760.5(b)",
+      "parent": "12 CFR 760.5",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(b)",
+      "title": "Notice",
+      "text": "For any loan for which a credit union is required to escrow under paragraph (a) or paragraph (c)(2) of this section or may be required to escrow under paragraph (a)(3) of this section during the term of the loan, the credit union, or a servicer acting on behalf of the credit union, shall mail or deliver a written notice with the notice provided under § 760.9 informing the borrower that the credit union is required to escrow all premiums and fees for required flood insurance, using language that is substantially similar to model clauses on the escrow requirement in appendix A.",
+      "order": 82
+    },
+    {
+      "id": "12 CFR 760.5(c)",
+      "parent": "12 CFR 760.5",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(c)",
+      "title": "Small lender exception",
+      "order": 83
+    },
+    {
+      "id": "12 CFR 760.5(c)(1)",
+      "parent": "12 CFR 760.5(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(c)(1)",
+      "title": "Qualification",
+      "text": "Except as may be required under applicable State law, paragraphs (a), (b) and (d) of this section do not apply to a credit union:",
+      "order": 84
+    },
+    {
+      "id": "12 CFR 760.5(c)(1)(i)",
+      "parent": "12 CFR 760.5(c)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(c)(1)(i)",
+      "text": "That has total assets of less than $1 billion as of December 31 of either of the two prior calendar years; and",
+      "order": 85
+    },
+    {
+      "id": "12 CFR 760.5(c)(1)(ii)",
+      "parent": "12 CFR 760.5(c)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(c)(1)(ii)",
+      "text": "On or before July 6, 2012:",
+      "order": 86
+    },
+    {
+      "id": "12 CFR 760.5(c)(1)(ii)(A)",
+      "parent": "12 CFR 760.5(c)(1)(ii)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(c)(1)(ii)(A)",
+      "text": "Was not required under Federal or State law to deposit taxes, insurance premiums, fees, or any other charges in an escrow account for the entire term of any loan secured by residential improved real estate or a mobile home; and",
+      "order": 87
+    },
+    {
+      "id": "12 CFR 760.5(c)(1)(ii)(B)",
+      "parent": "12 CFR 760.5(c)(1)(ii)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(c)(1)(ii)(B)",
+      "text": "Did not have a policy of consistently and uniformly requiring the deposit of taxes, insurance premiums, fees, or any other charges in an escrow account for any loans secured by residential improved real estate or a mobile home.",
+      "order": 88
+    },
+    {
+      "id": "12 CFR 760.5(c)(2)",
+      "parent": "12 CFR 760.5(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(c)(2)",
+      "title": "Change in status",
+      "text": "If a credit union previously qualified for the exception in paragraph (c)(1) of this section, but no longer qualifies for the exception because it had assets of $1 billion or more for two consecutive calendar year ends, the credit union must escrow premiums and fees for flood insurance pursuant to paragraph (a) of this section for any designated loan made, increased, extended, or renewed on or after July 1 of the first calendar year of changed status.",
+      "order": 89
+    },
+    {
+      "id": "12 CFR 760.5(d)",
+      "parent": "12 CFR 760.5",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(d)",
+      "title": "Option to escrow",
+      "order": 90
+    },
+    {
+      "id": "12 CFR 760.5(d)(1)",
+      "parent": "12 CFR 760.5(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(d)(1)",
+      "title": "In general",
+      "text": "A credit union, or a servicer acting on behalf of the credit union, shall offer and make available to the borrower the option to escrow all premiums and fees for any flood insurance required under § 760.3 for any loan secured by residential improved real estate or a mobile home that is outstanding on January 1, 2016, or July 1 of the first calendar year in which the credit union has had a change in status pursuant to paragraph (c)(2) of this section, unless:",
+      "order": 91
+    },
+    {
+      "id": "12 CFR 760.5(d)(1)(i)",
+      "parent": "12 CFR 760.5(d)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(d)(1)(i)",
+      "text": "The credit union or the loan qualifies for an exception from the escrow requirement under paragraphs (a)(2) or (c) of this section, respectively;",
+      "order": 92
+    },
+    {
+      "id": "12 CFR 760.5(d)(1)(ii)",
+      "parent": "12 CFR 760.5(d)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(d)(1)(ii)",
+      "text": "The borrower is already escrowing all premiums and fees for flood insurance for the loan; or",
+      "order": 93
+    },
+    {
+      "id": "12 CFR 760.5(d)(1)(iii)",
+      "parent": "12 CFR 760.5(d)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(d)(1)(iii)",
+      "text": "The credit union is required to escrow flood insurance premiums and fees pursuant to paragraph (a) of this section.",
+      "order": 94
+    },
+    {
+      "id": "12 CFR 760.5(d)(2)",
+      "parent": "12 CFR 760.5(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(d)(2)",
+      "title": "Notice",
+      "text": "For any loan subject to paragraph (d) of this section, the credit union, or a servicer acting on behalf of the credit union, shall mail or deliver to the borrower no later than June 30, 2016, or September 30 of the first calendar year in which the credit union has had a change in status pursuant to paragraph (c)(2) of this section, a notice in writing, or if the borrower agrees, electronically, informing the borrower of the option to escrow all premiums and fees for any required flood insurance and the method(s) by which the borrower may request the escrow, using language similar to the model clause in appendix B to this part.",
+      "order": 95
+    },
+    {
+      "id": "12 CFR 760.5(d)(3)",
+      "parent": "12 CFR 760.5(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.5(d)(3)",
+      "title": "Timing",
+      "text": "The credit union or servicer must begin escrowing premiums and fees for flood insurance as soon as reasonably practicable after the credit union or servicer receives the borrower's request to escrow.",
+      "order": 96
+    },
+    {
+      "id": "12 CFR 760.6",
+      "parent": "12 CFR Part 760",
+      "kind": "section",
+      "label": "12 CFR 760.6",
+      "title": "Required use of standard flood hazard determination form",
+      "order": 97
+    },
+    {
+      "id": "12 CFR 760.6(a)",
+      "parent": "12 CFR 760.6",
+      "kind": "paragraph",
+      "label": "12 CFR 760.6(a)",
+      "title": "Use of form",
+      "text": "A credit union shall use the standard flood hazard determination form developed by the Administrator of FEMA when determining whether the building or mobile home offered as collateral security for a loan is or will be located in a special flood hazard area in which flood insurance is available under the Act. The standard flood hazard determination form may be used in a printed, computerized, or electronic manner. A credit union may obtain the standard flood hazard determination form from FEMA's Web site at www.fema.gov.",
+      "order": 98
+    },
+    {
+      "id": "12 CFR 760.6(b)",
+      "parent": "12 CFR 760.6",
+      "kind": "paragraph",
+      "label": "12 CFR 760.6(b)",
+      "title": "Retention of form",
+      "text": "A credit union shall retain a copy of the completed standard flood hazard determination form, in either hard copy or electronic form, for the period of time the credit union owns the loan.",
+      "order": 99
+    },
+    {
+      "id": "12 CFR 760.7",
+      "parent": "12 CFR Part 760",
+      "kind": "section",
+      "label": "12 CFR 760.7",
+      "title": "Force placement of flood insurance",
+      "order": 100
+    },
+    {
+      "id": "12 CFR 760.7(a)",
+      "parent": "12 CFR 760.7",
+      "kind": "paragraph",
+      "label": "12 CFR 760.7(a)",
+      "title": "Notice and purchase of coverage",
+      "text": "If a credit union, or a servicer acting on behalf of the credit union, determines at any time during the term of a designated loan, that the building or mobile home and any personal property securing the designated loan is not covered by flood insurance or is covered by flood insurance in an amount less than the amount required under § 760.3, then the credit union or its servicer shall notify the borrower that the borrower should obtain flood insurance, at the borrower's expense, in an amount at least equal to the amount required under § 760.3, for the remaining term of the loan. If the borrower fails to obtain flood insurance within 45 days after notification, then the credit union or its servicer shall purchase insurance on the borrower's behalf. The credit union or its servicer may charge the borrower for the cost of premiums and fees incurred in purchasing the insurance, including premiums or fees incurred for coverage beginning on the date on which flood insurance coverage lapsed or did not provide a sufficient coverage amount.",
+      "order": 101
+    },
+    {
+      "id": "12 CFR 760.7(b)",
+      "parent": "12 CFR 760.7",
+      "kind": "paragraph",
+      "label": "12 CFR 760.7(b)",
+      "title": "Termination of force-placed insurance",
+      "order": 102
+    },
+    {
+      "id": "12 CFR 760.7(b)(1)",
+      "parent": "12 CFR 760.7(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.7(b)(1)",
+      "title": "Termination and refund",
+      "text": "Within 30 days of receipt by a credit union, or a servicer acting on behalf of the credit union, of a confirmation of a borrower's existing flood insurance coverage, the credit union or its servicer shall:",
+      "order": 103
+    },
+    {
+      "id": "12 CFR 760.7(b)(1)(i)",
+      "parent": "12 CFR 760.7(b)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.7(b)(1)(i)",
+      "text": "Notify the insurance provider to terminate any insurance purchased by the credit union or its servicer under paragraph (a) of this section; and",
+      "order": 104
+    },
+    {
+      "id": "12 CFR 760.7(b)(1)(ii)",
+      "parent": "12 CFR 760.7(b)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.7(b)(1)(ii)",
+      "text": "Refund to the borrower all premiums paid by the borrower for any insurance purchased by the credit union or its servicer under paragraph (a) of this section during any period during which the borrower's flood insurance coverage and the insurance coverage purchased by the credit union or its servicer were each in effect, and any related fees charged to the borrower with respect to the insurance purchased by the credit union or its servicer during such period.",
+      "order": 105
+    },
+    {
+      "id": "12 CFR 760.7(b)(2)",
+      "parent": "12 CFR 760.7(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.7(b)(2)",
+      "title": "Sufficiency of demonstration",
+      "text": "For purposes of confirming a borrower's existing flood insurance coverage under paragraph (b) of this section, a credit union or its servicer shall accept from the borrower an insurance policy declarations page that includes the existing flood insurance policy number and the identity of, and contact information for, the insurance company or agent.",
+      "order": 106
+    },
+    {
+      "id": "12 CFR 760.8",
+      "parent": "12 CFR Part 760",
+      "kind": "section",
+      "label": "12 CFR 760.8",
+      "title": "Determination fees",
+      "order": 107
+    },
+    {
+      "id": "12 CFR 760.8(a)",
+      "parent": "12 CFR 760.8",
+      "kind": "paragraph",
+      "label": "12 CFR 760.8(a)",
+      "title": "General",
+      "text": "Notwithstanding any Federal or State law other than the Flood Disaster Protection Act of 1973, as amended (42 U.S.C. 4001-4129), any credit union, or a servicer acting on behalf of the credit union, may charge a reasonable fee for determining whether the building or mobile home securing the loan is located or will be located in a special flood hazard area. A determination fee may also include, but is not limited to, a fee for life-of-loan monitoring.",
+      "order": 108
+    },
+    {
+      "id": "12 CFR 760.8(b)",
+      "parent": "12 CFR 760.8",
+      "kind": "paragraph",
+      "label": "12 CFR 760.8(b)",
+      "title": "Borrower fee",
+      "text": "The determination fee authorized by paragraph (a) of this section may be charged to the borrower if the determination:",
+      "order": 109
+    },
+    {
+      "id": "12 CFR 760.8(b)(1)",
+      "parent": "12 CFR 760.8(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.8(b)(1)",
+      "text": "Is made in connection with a making, increasing, extending, or renewing of the loan that is initiated by the borrower;",
+      "order": 110
+    },
+    {
+      "id": "12 CFR 760.8(b)(2)",
+      "parent": "12 CFR 760.8(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.8(b)(2)",
+      "text": "Reflects the Administrator of FEMA's revision or updating of floodplain areas or flood-risk zones;",
+      "order": 111
+    },
+    {
+      "id": "12 CFR 760.8(b)(3)",
+      "parent": "12 CFR 760.8(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.8(b)(3)",
+      "text": "Reflects the Administrator of FEMA's publication of a notice or compendium that:",
+      "order": 112
+    },
+    {
+      "id": "12 CFR 760.8(b)(3)(i)",
+      "parent": "12 CFR 760.8(b)(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.8(b)(3)(i)",
+      "text": "Affects the area in which the building or mobile home securing the loan is located; or",
+      "order": 113
+    },
+    {
+      "id": "12 CFR 760.8(b)(3)(ii)",
+      "parent": "12 CFR 760.8(b)(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.8(b)(3)(ii)",
+      "text": "By determination of the Administrator of FEMA, may reasonably require a determination whether the building or mobile home securing the loan is located in a special flood hazard area; or",
+      "order": 114
+    },
+    {
+      "id": "12 CFR 760.8(b)(4)",
+      "parent": "12 CFR 760.8(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.8(b)(4)",
+      "text": "Results in the purchase of flood insurance coverage by the credit union or its servicer on behalf of the borrower under § 760.7.",
+      "order": 115
+    },
+    {
+      "id": "12 CFR 760.8(c)",
+      "parent": "12 CFR 760.8",
+      "kind": "paragraph",
+      "label": "12 CFR 760.8(c)",
+      "title": "Purchaser or transferee fee",
+      "text": "The determination fee authorized by paragraph (a) of this section may be charged to the purchaser or transferee of a loan in the case of the sale or transfer of the loan.",
+      "order": 116
+    },
+    {
+      "id": "12 CFR 760.9",
+      "parent": "12 CFR Part 760",
+      "kind": "section",
+      "label": "12 CFR 760.9",
+      "title": "Notice of special flood hazards and availability of Federal disaster relief assistance",
+      "order": 117,
+      "props": {
+        "source-note": "80 FR 43259, July 21, 2015, as amended at 80 FR 43262, July 21, 2015"
+      }
+    },
+    {
+      "id": "12 CFR 760.9(a)",
+      "parent": "12 CFR 760.9",
+      "kind": "paragraph",
+      "label": "12 CFR 760.9(a)",
+      "title": "Notice requirement",
+      "text": "When a credit union makes, increases, extends, or renews a loan secured by a building or a mobile home located or to be located in a special flood hazard area, the credit union shall mail or deliver a written notice to the borrower and to the servicer in all cases whether or not flood insurance is available under the Act for the collateral securing the loan.",
+      "order": 118
+    },
+    {
+      "id": "12 CFR 760.9(b)",
+      "parent": "12 CFR 760.9",
+      "kind": "paragraph",
+      "label": "12 CFR 760.9(b)",
+      "title": "Contents of notice",
+      "text": "The written notice must include the following information:",
+      "order": 119
+    },
+    {
+      "id": "12 CFR 760.9(b)(1)",
+      "parent": "12 CFR 760.9(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.9(b)(1)",
+      "text": "A warning, in a form approved by the Administrator of FEMA, that the building or the mobile home is or will be located in a special flood hazard area;",
+      "order": 120
+    },
+    {
+      "id": "12 CFR 760.9(b)(2)",
+      "parent": "12 CFR 760.9(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.9(b)(2)",
+      "text": "A description of the flood insurance purchase requirements set forth in section 102(b) of the Flood Disaster Protection Act of 1973, as amended (42 U.S.C. 4012a(b));",
+      "order": 121
+    },
+    {
+      "id": "12 CFR 760.9(b)(3)",
+      "parent": "12 CFR 760.9(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.9(b)(3)",
+      "text": "A statement, where applicable, that flood insurance coverage is available from private insurance companies that issue standard flood insurance policies on behalf of the NFIP or directly from the NFIP;",
+      "order": 122
+    },
+    {
+      "id": "12 CFR 760.9(b)(4)",
+      "parent": "12 CFR 760.9(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.9(b)(4)",
+      "text": "A statement that flood insurance that provides the same level of coverage as a standard flood insurance policy under the NFIP may also be available from a private insurance company that issues policies on behalf of the company;",
+      "order": 123
+    },
+    {
+      "id": "12 CFR 760.9(b)(5)",
+      "parent": "12 CFR 760.9(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.9(b)(5)",
+      "text": "A statement that the borrower is encouraged to compare the flood insurance coverage, deductibles, exclusions, conditions, and premiums associated with flood insurance policies issued on behalf of the NFIP and policies issued on behalf of private insurance companies and that the borrower should direct inquiries regarding the availability, cost, and comparisons of flood insurance coverage to an insurance agent; and",
+      "order": 124
+    },
+    {
+      "id": "12 CFR 760.9(b)(6)",
+      "parent": "12 CFR 760.9(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 760.9(b)(6)",
+      "text": "A statement whether Federal disaster relief assistance may be available in the event of damage to the building or mobile home caused by flooding in a Federally declared disaster.",
+      "order": 125
+    },
+    {
+      "id": "12 CFR 760.9(c)",
+      "parent": "12 CFR 760.9",
+      "kind": "paragraph",
+      "label": "12 CFR 760.9(c)",
+      "title": "Timing of notice",
+      "text": "The credit union shall provide the notice required by paragraph (a) of this section to the borrower within a reasonable time before the completion of the transaction, and to the servicer as promptly as practicable after the credit union provides notice to the borrower and in any event no later than the time the credit union provides other similar notices to the servicer concerning hazard insurance and taxes. Notice to the servicer may be made electronically or may take the form of a copy of the notice to the borrower.",
+      "order": 126
+    },
+    {
+      "id": "12 CFR 760.9(d)",
+      "parent": "12 CFR 760.9",
+      "kind": "paragraph",
+      "label": "12 CFR 760.9(d)",
+      "title": "Record of receipt",
+      "text": "The credit union shall retain a record of the receipt of the notices by the borrower and the servicer for the period of time the credit union owns the loan.",
+      "order": 127
+    },
+    {
+      "id": "12 CFR 760.9(e)",
+      "parent": "12 CFR 760.9",
+      "kind": "paragraph",
+      "label": "12 CFR 760.9(e)",
+      "title": "Alternate method of notice",
+      "text": "Instead of providing the notice to the borrower required by paragraph (a) of this section, a credit union may obtain satisfactory written assurance from a seller or lessor that, within a reasonable time before the completion of the sale or lease transaction, the seller or lessor has provided such notice to the purchaser or lessee. The credit union shall retain a record of the written assurance from the seller or lessor for the period of time the credit union owns the loan.",
+      "order": 128
+    },
+    {
+      "id": "12 CFR 760.9(f)",
+      "parent": "12 CFR 760.9",
+      "kind": "paragraph",
+      "label": "12 CFR 760.9(f)",
+      "title": "Use of sample form of notice",
+      "text": "A credit union will be considered to be in compliance with the requirement for notice to the borrower of this section by providing written notice to the borrower containing the language presented in appendix A to this part within a reasonable time before the completion of the transaction. The notice presented in appendix A to this part satisfies the borrower notice requirements of the Act.",
+      "order": 129
+    },
+    {
+      "id": "12 CFR 760.10",
+      "parent": "12 CFR Part 760",
+      "kind": "section",
+      "label": "12 CFR 760.10",
+      "title": "Notice of servicer's identity",
+      "order": 130
+    },
+    {
+      "id": "12 CFR 760.10(a)",
+      "parent": "12 CFR 760.10",
+      "kind": "paragraph",
+      "label": "12 CFR 760.10(a)",
+      "title": "Notice requirement",
+      "text": "When a credit union makes, increases, extends, renews, sells, or transfers a loan secured by a building or mobile home located or to be located in a special flood hazard area, the credit union shall notify the Administrator of FEMA (or the Administrator of FEMA's designee) in writing of the identity of the servicer of the loan. The Administrator of FEMA has designated the insurance provider to receive the credit union's notice of the servicer's identity. This notice may be provided electronically if electronic transmission is satisfactory to the Administrator of FEMA's designee.",
+      "order": 131
+    },
+    {
+      "id": "12 CFR 760.10(b)",
+      "parent": "12 CFR 760.10",
+      "kind": "paragraph",
+      "label": "12 CFR 760.10(b)",
+      "title": "Transfer of servicing rights",
+      "text": "The credit union shall notify the Administrator of FEMA (or the Administrator of FEMA's designee) of any change in the servicer of a loan described in paragraph (a) of this section within 60 days after the effective date of the change. This notice may be provided electronically if electronic transmission is satisfactory to the Administrator or his or her designee. Upon any change in the servicing of a loan described in paragraph (a) of this section, the duty to provide notice under this paragraph (b) shall transfer to the transferee servicer.",
+      "order": 132
+    },
+    {
+      "id": "12 CFR Part 760, Appendix A",
+      "parent": "12 CFR Part 760",
+      "kind": "appendix",
+      "label": "12 CFR Part 760, Appendix A",
+      "title": "Sample Form of Notice of Special Flood Hazards and Availability of Federal Disaster Relief Assistance",
+      "text": "We are giving you this notice to inform you that:\nThe building or mobile home securing the loan for which you have applied is or will be located in an area with special flood hazards.\nThe area has been identified by the Administrator of the Federal Emergency Management Agency (FEMA) as a special flood hazard area using FEMA's Flood Insurance Rate Map or the Flood Hazard Boundary Map for the following community: ______. This area has a one percent (1%) chance of a flood equal to or exceeding the base flood elevation (a 100-year flood) in any given year. During the life of a 30-year mortgage loan, the risk of a 100-year flood in a special flood hazard area is 26 percent (26%).\nFederal law allows a lender and borrower jointly to request the Administrator of FEMA to review the determination of whether the property securing the loan is located in a special flood hazard area. If you would like to make such a request, please contact us for further information.\n____The community in which the property securing the loan is located participates in the National Flood Insurance Program (NFIP). Federal law will not allow us to make you the loan that you have applied for if you do not purchase flood insurance. The flood insurance must be maintained for the life of the loan. If you fail to purchase or renew flood insurance on the property, Federal law authorizes and requires us to purchase the flood insurance for you at your expense.\n• At a minimum, flood insurance purchased must cover the lesser of:\n(1) The outstanding principal balance of the loan; or\n(2) the maximum amount of coverage allowed for the type of property under the NFIP.\nFlood insurance coverage under the NFIP is limited to the building or mobile home and any personal property that secures your loan and not the land itself.\n• Federal disaster relief assistance (usually in the form of a low-interest loan) may be available for damages incurred in excess of your flood insurance if your community's participation in the NFIP is in accordance with NFIP requirements.\n• Although you may not be required to maintain flood insurance on all structures, you may still wish to do so, and your mortgage lender may still require you to do so to protect the collateral securing the mortgage. If you choose not to maintain flood insurance on a structure and it floods, you are responsible for all flood losses relating to that structure.",
+      "order": 133,
+      "props": {
+        "source-note": "80 FR 43262, July 21, 2015"
+      }
+    },
+    {
+      "id": "12 CFR Part 760, Appendix A, AvailabilityofPrivateFlo",
+      "parent": "12 CFR Part 760, Appendix A",
+      "kind": "heading",
+      "label": "12 CFR Part 760, Appendix A, AvailabilityofPrivateFlo",
+      "title": "Availability of Private Flood Insurance Coverage",
+      "text": "Flood insurance coverage under the NFIP may be purchased through an insurance agent who will obtain the policy either directly through the NFIP or through an insurance company that participates in the NFIP. Flood insurance that provides the same level of coverage as a standard flood insurance policy under the NFIP may be available from private insurers that do not participate in the NFIP. You should compare the flood insurance coverage, deductibles, exclusions, conditions, and premiums associated with flood insurance policies issued on behalf of the NFIP and policies issued on behalf of private insurance companies and contact an insurance agent as to the availability, cost, and comparisons of flood insurance coverage.",
+      "order": 134
+    },
+    {
+      "id": "12 CFR Part 760, Appendix A, AvailabilityofPrivateFlo.EscrowRequirementforResi",
+      "parent": "12 CFR Part 760, Appendix A, AvailabilityofPrivateFlo",
+      "kind": "heading",
+      "label": "12 CFR Part 760, Appendix A, AvailabilityofPrivateFlo.EscrowRequirementforResi",
+      "title": "[Escrow Requirement for Residential Loans",
+      "text": "Federal law may require a lender or its servicer to escrow all premiums and fees for flood insurance that covers any residential building or mobile home securing a loan that is located in an area with special flood hazards. If your lender notifies you that an escrow account is required for your loan, then you must pay your flood insurance premiums and fees to the lender or its servicer with the same frequency as you make loan payments for the duration of your loan. These premiums and fees will be deposited in the escrow account, which will be used to pay the flood insurance provider.]\n____Flood insurance coverage under the NFIP is not available for the property securing the loan because the community in which the property is located does not participate in the NFIP. In addition, if the non-participating community has been identified for at least one year as containing a special flood hazard area, properties located in the community will not be eligible for Federal disaster relief assistance in the event of a Federally declared flood disaster.",
+      "order": 135
+    },
+    {
+      "id": "12 CFR Part 760, Appendix B",
+      "parent": "12 CFR Part 760",
+      "kind": "appendix",
+      "label": "12 CFR Part 760, Appendix B",
+      "title": "Sample Clause for Option to Escrow for Outstanding Loans",
+      "order": 136,
+      "props": {
+        "source-note": "80 FR 43263, July 21, 2015"
+      }
+    },
+    {
+      "id": "12 CFR Part 760, Appendix B, EscrowOptionClause",
+      "parent": "12 CFR Part 760, Appendix B",
+      "kind": "heading",
+      "label": "12 CFR Part 760, Appendix B, EscrowOptionClause",
+      "title": "Escrow Option Clause",
+      "text": "You have the option to escrow all premiums and fees for the payment on your flood insurance policy that covers any residential building or mobile home that is located in an area with special flood hazards and that secures your loan. If you choose this option:\n• Your payments will be deposited in an escrow account to be paid to the flood insurance provider.\n• The escrow amount for flood insurance will be added to the regular mortgage payment that you make to your lender or its servicer.\n• The payments you make into the escrow account will accumulate over time and the funds will be used to pay your flood insurance policy when your lender or servicer receives a notice from your flood insurance provider that the flood insurance premium is due.\nTo choose this option, follow the instructions below. If you have any questions about the option, contact [Insert Name of Lender or Servicer] at [Insert Contact Information].\n[Insert Instructions for Selecting to Escrow]",
+      "order": 137
+    }
+  ]
+}
