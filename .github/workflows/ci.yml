@@ -1,5 +1,7 @@
 # Runs on every pull request: unit tests, library validation, and a dry run of every
 # automated loader against the live upstream APIs (nothing is committed by this workflow).
+# Runs on the self-hosted runner (no Actions minutes); see the runner guide in the grc repo,
+# docs/ci/self-hosted-runner.md.
 name: CI
 
 on:
@@ -10,12 +12,18 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux]
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-dotnet@v6
+        env:
+          DOTNET_INSTALL_DIR: ${{ runner.tool_cache }}/dotnet
         with:
           global-json-file: global.json
       - name: Unit tests
@@ -24,10 +32,12 @@ jobs:
         run: dotnet run --project tools/Grc.ContentSync -- validate
 
   upstream-dry-run:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux]
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-dotnet@v6
+        env:
+          DOTNET_INSTALL_DIR: ${{ runner.tool_cache }}/dotnet
         with:
           global-json-file: global.json
       - name: Load every automated source from upstream
