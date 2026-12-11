@@ -1,0 +1,57 @@
+# Nightly: pull every automated source (eCFR, NIST OSCAL). If any text changed, open a pull
+# request with the diff. Merging that pull request is the human approval step.
+#
+# One-time repo setting needed: Settings > Actions > General > Workflow permissions >
+# "Allow GitHub Actions to create and approve pull requests".
+name: Nightly content sync
+
+on:
+  schedule:
+    - cron: "30 7 * * *" # 07:30 UTC, after the eCFR's overnight update
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: content-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v6
+        with:
+          global-json-file: global.json
+      - name: Sync upstream sources
+        id: sync
+        run: dotnet run --project tools/Grc.ContentSync -- sync
+        continue-on-error: true
+      - name: Validate
+        run: dotnet run --project tools/Grc.ContentSync -- validate
+      - name: Open a pull request if anything changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain sources)" ]; then
+            echo "No upstream changes."
+            exit 0
+          fi
+          branch="content-sync/$(date -u +%Y-%m-%d)"
+          git config user.name "grc-content-sync"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add sources
+          git commit -m "Content sync $(date -u +%Y-%m-%d)"
+          git push --force-with-lease -u origin "$branch"
+          gh pr create --base main --head "$branch" \
+            --title "Content sync $(date -u +%Y-%m-%d)" \
+            --body-file sync-summary.md || echo "::warning::Branch $branch pushed, but the pull request could not be opened. Check the repo setting in this workflow's header."
+      - name: Fail if a loader failed
+        if: steps.sync.outcome == 'failure'
+        run: |
+          echo "::error::At least one source failed to load. See the sync step log."
+          exit 1

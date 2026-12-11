@@ -1,0 +1,17 @@
+id: nist-sp800-53-r5
+name: "NIST SP 800-53 Rev. 5 Security and Privacy Controls"
+owner: National Institute of Standards and Technology (NIST)
+jurisdiction: US (federal systems; widely used voluntarily)
+content-level: full
+status: active
+edition: Rev. 5
+official-url: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
+license: US government work, public domain in the US
+notes: "Includes SP 800-53B Low, Moderate and High baselines as a baselines detail on each control."
+loader:
+  type: oscal
+  catalog-url: https://raw.githubusercontent.com/usnistgov/oscal-content/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json
+  baselines:
+    low: https://raw.githubusercontent.com/usnistgov/oscal-content/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_LOW-baseline_profile.json
+    moderate: https://raw.githubusercontent.com/usnistgov/oscal-content/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_MODERATE-baseline_profile.json
+    high: https://raw.githubusercontent.com/usnistgov/oscal-content/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_HIGH-baseline_profile.json

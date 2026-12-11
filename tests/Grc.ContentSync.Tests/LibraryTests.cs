@@ -1,0 +1,90 @@
+using Grc.ContentSync;
+
+namespace Grc.ContentSync.Tests;
+
+public class DifferTests
+{
+    private static CitationSet Set(string version, params Citation[] items) => new()
+    {
+        Source = "s", Version = version, Items = [.. items],
+        Upstream = new Upstream { Url = "u", Sha256 = "x", RetrievedAt = DateTimeOffset.UnixEpoch },
+    };
+
+    private static Citation C(string id, string text) => new() { Id = id, Kind = "section", Label = id, Text = text, Order = 1 };
+
+    [Fact]
+    public void Finds_added_changed_and_removed_by_id()
+    {
+        var diff = Differ.Compare(Set("1", C("a", "one"), C("b", "two")), Set("2", C("a", "one!"), C("c", "three")));
+        Assert.Equal(["a"], diff.Changed.Select(c => c.Id));
+        Assert.Equal("text", diff.Changed[0].What);
+        Assert.Equal(["c"], diff.Added.Select(c => c.Id));
+        Assert.Equal(["b"], diff.Removed.Select(c => c.Id));
+    }
+
+    [Fact]
+    public void Same_items_hash_the_same_even_if_upstream_metadata_differs()
+    {
+        var a = Set("1", C("a", "one"));
+        var b = Set("2", C("a", "one"));
+        Assert.Equal(a.ContentHash, b.ContentHash);
+        Assert.False(Differ.Compare(a, b).Any);
+    }
+}
+
+public class ValidatorTests : IDisposable
+{
+    private readonly string _root = Path.Combine(Path.GetTempPath(), "grc-content-test-" + Guid.NewGuid().ToString("N"));
+
+    public ValidatorTests()
+    {
+        Directory.CreateDirectory(Path.Combine(_root, "sources"));
+        Directory.CreateDirectory(Path.Combine(_root, "packs"));
+    }
+
+    public void Dispose() => Directory.Delete(_root, recursive: true);
+
+    private void Source(string id, string level, string status = "planned")
+    {
+        var dir = Path.Combine(_root, "sources", id);
+        Directory.CreateDirectory(dir);
+        File.WriteAllText(Path.Combine(dir, "source.yaml"),
+            $"id: {id}\nname: Example {id}\nowner: Example body\njurisdiction: US\ncontent-level: {level}\nstatus: {status}\nofficial-url: https://example.test/{id}\n");
+    }
+
+    private void Pack(params string[] sources) =>
+        File.WriteAllText(Path.Combine(_root, "packs", "core.yaml"), "id: core\nname: Core\ndescription: test\nsources:\n" + string.Concat(sources.Select(s => $"  - {s}\n")));
+
+    [Fact]
+    public void Valid_library_has_no_errors()
+    {
+        Source("one", "full");
+        Pack("one");
+        Assert.Empty(Validator.Run(new ContentRepo(_root)));
+    }
+
+    [Fact]
+    public void Reference_sources_may_not_carry_official_text()
+    {
+        Source("iso", "reference", "active");
+        Pack("iso");
+        var repo = new ContentRepo(_root);
+        repo.Write(new CitationSet
+        {
+            Source = "iso", Version = "2022-10-25",
+            Upstream = new Upstream { Url = "manual", Sha256 = "x", RetrievedAt = DateTimeOffset.UnixEpoch },
+            Items = [new Citation { Id = "A.5.1", Kind = "control", Label = "A.5.1", Text = "copied text", Order = 1 }],
+        }, "");
+        Assert.Contains(Validator.Run(repo), e => e.Contains("has official text"));
+    }
+
+    [Fact]
+    public void Unknown_pack_sources_and_orphan_sources_are_reported()
+    {
+        Source("one", "full");
+        Pack("missing");
+        var errors = Validator.Run(new ContentRepo(_root));
+        Assert.Contains(errors, e => e.Contains("unknown source 'missing'"));
+        Assert.Contains(errors, e => e.Contains("not in any pack"));
+    }
+}

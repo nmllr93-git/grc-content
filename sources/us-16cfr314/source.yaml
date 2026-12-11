@@ -1,0 +1,13 @@
+id: us-16cfr314
+name: "FTC Safeguards Rule (16 CFR Part 314)"
+owner: Federal Trade Commission (FTC)
+jurisdiction: US federal regulation
+content-level: full
+status: planned
+official-url: https://www.ecfr.gov/current/title-16/part-314
+license: US federal regulation, public domain
+notes: "GLBA safeguards for non-bank financial institutions; also a good baseline for any SMB."
+loader:
+  type: ecfr
+  title: 16
+  part: "314"

@@ -1,0 +1,14 @@
+id: us-12cfr225-subpart-n
+name: "Computer-Security Incident Notification (Federal Reserve, 12 CFR Part 225 Subpart N)"
+owner: Board of Governors of the Federal Reserve System
+jurisdiction: US federal regulation
+content-level: full
+status: planned
+official-url: https://www.ecfr.gov/current/title-12/part-225/subpart-N
+license: US federal regulation, public domain
+notes: "36-hour incident notification rule."
+loader:
+  type: ecfr
+  title: 12
+  part: "225"
+  subpart: "N"

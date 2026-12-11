@@ -1,0 +1,14 @@
+id: core
+name: Core library
+description: Cross-industry frameworks and laws every customer gets. NIST CSF 2.0 is the hub that everything else maps to.
+sources:
+  - nist-csf-2
+  - nist-sp800-53-r5
+  - cisa-cpg
+  - cis-controls-v8
+  - iso-27001-2022
+  - aicpa-soc2-tsc
+  - pci-dss-v4
+  - us-state-breach-laws
+  - us-state-privacy-laws
+  - us-16cfr314

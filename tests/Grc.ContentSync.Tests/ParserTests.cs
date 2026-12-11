@@ -1,0 +1,173 @@
+using System.Text.Json;
+using Grc.ContentSync;
+using Grc.ContentSync.Loaders;
+
+namespace Grc.ContentSync.Tests;
+
+public class MarkerStackTests
+{
+    [Fact]
+    public void Cfr_paragraph_levels_follow_letter_number_roman_capital()
+    {
+        var s = new MarkerStack(MarkerType.Lower, MarkerType.Digit, MarkerType.Roman, MarkerType.Upper, MarkerType.Digit, MarkerType.Roman);
+        Assert.Equal(["a"], s.Push("a"));
+        Assert.Equal(["a", "1"], s.Push("1"));
+        Assert.Equal(["a", "1", "i"], s.Push("i"));
+        Assert.Equal(["a", "1", "i", "A"], s.Push("A"));
+        Assert.Equal(["a", "1", "ii"], s.Push("ii"));
+        Assert.Equal(["a", "2"], s.Push("2"));
+        Assert.Equal(["b"], s.Push("b"));
+    }
+
+    [Fact]
+    public void Letter_i_after_h_is_a_letter_not_a_roman_numeral()
+    {
+        var s = new MarkerStack(MarkerType.Lower, MarkerType.Digit, MarkerType.Roman);
+        foreach (var m in new[] { "a", "b", "c", "d", "e", "f", "g", "h" }) s.Push(m);
+        Assert.Equal(["i"], s.Push("i"));
+        Assert.Equal(["i", "1"], s.Push("1"));
+        Assert.Equal(["i", "1", "i"], s.Push("i"));
+        Assert.Equal(["i", "1", "ii"], s.Push("ii"));
+        Assert.Equal(["j"], s.Push("j"));
+    }
+
+    [Theory]
+    [InlineData(MarkerType.Lower, "z", "aa")]
+    [InlineData(MarkerType.Digit, "9", "10")]
+    [InlineData(MarkerType.Roman, "iv", "v")]
+    [InlineData(MarkerType.Roman, "viii", "ix")]
+    public void Next_marker(MarkerType type, string current, string next) => Assert.Equal(next, MarkerStack.Next(type, current));
+}
+
+public class EcfrParserTests
+{
+    private static readonly List<Citation> Items = EcfrParser.Parse(File.ReadAllText(Path.Combine(AppContext.BaseDirectory, "Fixtures", "ecfr-part.xml")));
+
+    private static Citation Get(string id) => Items.Single(i => i.Id == id);
+
+    [Fact]
+    public void Part_and_section_use_official_citations()
+    {
+        var part = Get("12 CFR Part 999");
+        Assert.Equal("EXAMPLE SECURITY PROGRAM", part.Title);
+        Assert.Equal("12 U.S.C. 0000.", part.Props!["authority"]);
+
+        var section = Get("12 CFR 999.1");
+        Assert.Equal("12 CFR Part 999", section.Parent);
+        Assert.Equal("Reports", section.Title);
+        Assert.Equal("00 FR 0000, Jan. 1, 2000", section.Props!["source-note"]);
+    }
+
+    [Fact]
+    public void Paragraphs_nest_and_take_italic_headings_as_titles()
+    {
+        var b = Get("12 CFR 999.1(b)");
+        Assert.Equal("Incident report", b.Title);
+        Assert.Equal("Each institution must notify the regulator within 72 hours.", b.Text);
+
+        var b1 = Get("12 CFR 999.1(b)(1)");
+        Assert.Equal("Reportable incident", b1.Title);
+        Assert.Null(b1.Text);
+
+        var b1i = Get("12 CFR 999.1(b)(1)(i)");
+        Assert.Equal("12 CFR 999.1(b)(1)", b1i.Parent);
+        Assert.Equal("A reportable incident is any incident that leads to:", b1i.Text);
+        Assert.Equal("12 CFR 999.1(b)(1)(i)", Get("12 CFR 999.1(b)(1)(i)(A)").Parent);
+        Assert.Equal("12 CFR 999.1(b)(1)", Get("12 CFR 999.1(b)(1)(ii)").Parent);
+    }
+
+    [Fact]
+    public void Unmarked_paragraphs_join_the_paragraph_above()
+    {
+        Assert.Equal("For purposes of this part:\nDisruption means an unplanned outage.", Get("12 CFR 999.1(b)(2)").Text);
+    }
+
+    [Fact]
+    public void Em_dash_headings_and_combined_markers()
+    {
+        Assert.Equal("Filing procedures", Get("12 CFR 999.1(b)(3)").Title);
+        var timing = Get("12 CFR 999.1(b)(3)(i)");
+        Assert.Equal("Timing", timing.Title);
+        Assert.Equal("File within 30 days.", timing.Text);
+
+        Assert.Equal("Keep records for five years.", Get("12 CFR 999.1(c)(1)").Text);
+        Assert.Equal("12 CFR 999.1(c)", Get("12 CFR 999.1(c)(2)").Parent);
+        Assert.Equal("12 CFR 999.1", Get("12 CFR 999.1(i)").Parent);
+    }
+
+    [Fact]
+    public void Appendix_skips_table_of_contents_and_nests_outline()
+    {
+        var app = Get("12 CFR Part 999, Appendix A");
+        Assert.Equal("Example Guidelines", app.Title);
+        Assert.Equal("Example footnote.", app.Props!["footnotes"]);
+
+        Assert.Equal("These guidelines set standards.", Get("12 CFR Part 999, Appendix A, I").Text);
+        Assert.Equal("Involve the Board", Get("12 CFR Part 999, Appendix A, II.A").Title);
+        Assert.Equal("12 CFR Part 999, Appendix A, II.A", Get("12 CFR Part 999, Appendix A, II.A.2").Parent);
+        Assert.Equal("Encryption.", Get("12 CFR Part 999, Appendix A, II.B.1.b").Text);
+        Assert.Equal("Deliver notice by mail.", Get("12 CFR Part 999, Appendix A, II.C.1").Text);
+        Assert.DoesNotContain(Items, i => i.Title == "Scope");
+    }
+
+    [Fact]
+    public void Ids_are_unique_and_parents_come_first()
+    {
+        var seen = new HashSet<string>();
+        foreach (var i in Items)
+        {
+            Assert.True(seen.Add(i.Id), i.Id);
+            if (i.Parent is not null) Assert.Contains(i.Parent, seen);
+        }
+    }
+}
+
+public class OscalLoaderTests
+{
+    private static readonly List<Citation> Items;
+
+    static OscalLoaderTests()
+    {
+        using var doc = JsonDocument.Parse(File.ReadAllText(Path.Combine(AppContext.BaseDirectory, "Fixtures", "oscal-catalog.json")));
+        var baselines = new Dictionary<string, SortedSet<string>> { ["xx-1"] = ["low", "moderate"] };
+        Items = OscalLoader.Flatten(doc.RootElement.GetProperty("catalog"), baselines);
+    }
+
+    private static Citation Get(string id) => Items.Single(i => i.Id == id);
+
+    [Fact]
+    public void Control_text_fills_assignments_and_selections()
+    {
+        var c = Get("xx-1");
+        Assert.Equal("control", c.Kind);
+        Assert.Equal("XX-1", c.Label);
+        Assert.Equal("xx", c.Parent);
+        Assert.Equal(
+            "a. Develop and disseminate to [Assignment: organization-defined personnel or roles]:\n  1. [Selection (one or more): organization-level; system-level] policy; and",
+            c.Text);
+        Assert.Equal("Policies address the family.", c.Guidance);
+        Assert.Equal("low, moderate", c.Props!["baselines"]);
+    }
+
+    [Fact]
+    public void Enhancements_and_withdrawn_controls()
+    {
+        Assert.Equal("enhancement", Get("xx-1.1").Kind);
+        Assert.Equal("xx-1", Get("xx-1.1").Parent);
+        var old = Get("xx-1.2");
+        Assert.Equal("withdrawn", old.Props!["status"]);
+        Assert.Equal("xx-1", old.Props["withdrawn-to"]);
+    }
+
+    [Fact]
+    public void Csf_style_catalog_keeps_its_own_level_names()
+    {
+        Assert.Equal("function", Get("GV").Kind);
+        Assert.Equal("category", Get("GV.OC").Kind);
+        var sub = Get("GV.OC-01");
+        Assert.Equal("subcategory", sub.Kind);
+        Assert.Null(sub.Title); // title only repeats the ID
+        Assert.Equal("The mission is understood", sub.Text);
+        Assert.Equal("- Share the mission\n- Review the mission", sub.Guidance);
+    }
+}

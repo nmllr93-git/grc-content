@@ -1,0 +1,10 @@
+id: ffiec-it-handbook
+name: "FFIEC IT Examination Handbook"
+owner: Federal Financial Institutions Examination Council (FFIEC)
+jurisdiction: US (examination guidance)
+content-level: full
+status: planned
+official-url: https://ithandbook.ffiec.gov/
+notes: "No API. Needs a web page loader with change detection (next step)."
+loader:
+  type: manual

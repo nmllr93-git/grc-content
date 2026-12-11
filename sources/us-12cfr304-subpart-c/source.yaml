@@ -1,0 +1,14 @@
+id: us-12cfr304-subpart-c
+name: "Computer-Security Incident Notification (FDIC, 12 CFR Part 304 Subpart C)"
+owner: Federal Deposit Insurance Corporation (FDIC)
+jurisdiction: US federal regulation
+content-level: full
+status: planned
+official-url: https://www.ecfr.gov/current/title-12/part-304/subpart-C
+license: US federal regulation, public domain
+notes: "36-hour incident notification rule."
+loader:
+  type: ecfr
+  title: 12
+  part: "304"
+  subpart: "C"

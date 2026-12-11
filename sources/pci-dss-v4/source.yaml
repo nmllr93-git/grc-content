@@ -1,0 +1,10 @@
+id: pci-dss-v4
+name: "PCI DSS v4.0.1"
+owner: PCI Security Standards Council
+jurisdiction: Global (card payments)
+content-level: reference
+status: planned
+official-url: https://www.pcisecuritystandards.org/document_library/
+notes: "Requirement IDs and our own titles only."
+loader:
+  type: manual

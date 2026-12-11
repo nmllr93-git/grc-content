@@ -1,0 +1,21 @@
+id: financial
+name: Financial institutions
+description: Banks and credit unions. GLBA safeguards and privacy, incident notification, BSA/AML, FFIEC and NCUA guidance.
+sources:
+  - us-12cfr30-appb
+  - us-12cfr208-appd2
+  - us-12cfr364-appb
+  - us-12cfr748
+  - us-12cfr1016
+  - us-12cfr53
+  - us-12cfr225-subpart-n
+  - us-12cfr304-subpart-c
+  - us-31cfr1010
+  - us-31cfr1020
+  - ffiec-it-handbook
+  - ffiec-bsa-aml-manual
+  - ncua-acet
+  - interagency-tprm-2023
+  - nydfs-23nycrr500
+  - cri-profile
+  - nacha-rules

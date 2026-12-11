@@ -1,0 +1,10 @@
+id: ncua-acet
+name: "NCUA Automated Cybersecurity Examination Tool (ACET)"
+owner: National Credit Union Administration (NCUA)
+jurisdiction: US (credit unions)
+content-level: full
+status: planned
+official-url: https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/automated-cybersecurity-evaluation-toolbox
+notes: "Excel workbook; still supported after the FFIEC CAT sunset."
+loader:
+  type: manual

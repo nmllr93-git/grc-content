@@ -1,0 +1,31 @@
+# Builds the release file the product imports and attaches it to a GitHub release.
+# Run it by hand after merging content changes; version format yyyy.mm.n, e.g. 2026.12.0.
+name: Content release
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Release version, e.g. 2026.12.0"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v6
+        with:
+          global-json-file: global.json
+      - name: Build release file
+        run: dotnet run --project tools/Grc.ContentSync -- release --version "${{ inputs.version }}"
+      - name: Publish GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "content-${{ inputs.version }}" "dist/grc-content-${{ inputs.version }}.zip" \
+            --title "Content ${{ inputs.version }}" \
+            --notes "Authoritative sources library release ${{ inputs.version }}. See manifest.json inside for source versions and checksums."

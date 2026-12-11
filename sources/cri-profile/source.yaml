@@ -1,0 +1,10 @@
+id: cri-profile
+name: "CRI Profile v2.1"
+owner: Cyber Risk Institute
+jurisdiction: US financial sector (voluntary)
+content-level: licensed
+status: planned
+official-url: https://cyberriskinstitute.org/the-profile/
+notes: "Free download; vendor terms must be checked before bundling."
+loader:
+  type: manual

@@ -1,0 +1,14 @@
+id: us-12cfr208-appd2
+name: "Interagency Guidelines Establishing Information Security Standards (Federal Reserve, 12 CFR Part 208 Appendix D-2)"
+owner: Board of Governors of the Federal Reserve System
+jurisdiction: US federal regulation
+content-level: full
+status: planned
+official-url: https://www.ecfr.gov/current/title-12/part-208/appendix-Appendix%20D-2%20to%20Part%20208
+license: US federal regulation, public domain
+notes: "GLBA information security standards for state member banks."
+loader:
+  type: ecfr
+  title: 12
+  part: "208"
+  appendix: "Appendix D-2 to Part 208"

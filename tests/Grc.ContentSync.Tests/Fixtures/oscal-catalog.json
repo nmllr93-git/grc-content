@@ -1,0 +1,56 @@
+{
+  "catalog": {
+    "uuid": "00000000-0000-4000-8000-000000000000",
+    "metadata": { "title": "Synthetic catalog", "last-modified": "2026-01-02T00:00:00Z", "version": "1.0", "oscal-version": "1.1.2" },
+    "groups": [
+      {
+        "id": "xx", "class": "family", "title": "Example Family",
+        "controls": [
+          {
+            "id": "xx-1", "class": "SP800-53", "title": "Policy",
+            "params": [
+              { "id": "xx-1_prm_1", "label": "personnel or roles" },
+              { "id": "xx-1_prm_2", "select": { "how-many": "one-or-more", "choice": ["organization-level", "system-level"] } }
+            ],
+            "props": [ { "name": "label", "value": "XX-1" }, { "name": "label", "value": "XX-01", "class": "sp800-53a" } ],
+            "parts": [
+              { "id": "xx-1_smt", "name": "statement", "parts": [
+                { "id": "xx-1_smt.a", "name": "item", "props": [ { "name": "label", "value": "a." } ],
+                  "prose": "Develop and disseminate to {{ insert: param, xx-1_prm_1 }}:",
+                  "parts": [
+                    { "id": "xx-1_smt.a.1", "name": "item", "props": [ { "name": "label", "value": "1." } ], "prose": "{{ insert: param, xx-1_prm_2 }} policy; and" }
+                  ] }
+              ] },
+              { "id": "xx-1_gdn", "name": "guidance", "prose": "Policies address the family." }
+            ],
+            "controls": [
+              { "id": "xx-1.1", "class": "SP800-53-enhancement", "title": "Automation",
+                "props": [ { "name": "label", "value": "XX-1(1)" } ],
+                "parts": [ { "id": "xx-1.1_smt", "name": "statement", "prose": "Automate the policy." } ] },
+              { "id": "xx-1.2", "class": "SP800-53-enhancement", "title": "Old Enhancement",
+                "props": [ { "name": "label", "value": "XX-1(2)" }, { "name": "status", "value": "withdrawn" } ],
+                "links": [ { "href": "#xx-1", "rel": "incorporated-into" } ] }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "GV", "class": "function", "title": "GOVERN",
+        "controls": [
+          { "id": "GV.OC", "class": "category", "title": "Organizational Context",
+            "props": [ { "name": "label", "value": "Organizational Context (GV.OC)" } ],
+            "parts": [ { "id": "GV.OC_statement", "name": "statement", "prose": "Context is understood" } ],
+            "controls": [
+              { "id": "GV.OC-01", "class": "subcategory", "title": "GV.OC-01",
+                "props": [ { "name": "label", "value": "GV.OC-01" } ],
+                "parts": [
+                  { "id": "GV.OC-01_statement", "name": "statement", "prose": "The mission is understood" },
+                  { "id": "GV.OC-01.001", "name": "guidance", "class": "example", "prose": "Share the mission" },
+                  { "id": "GV.OC-01.002", "name": "guidance", "class": "example", "prose": "Review the mission" }
+                ] }
+            ] }
+        ]
+      }
+    ]
+  }
+}

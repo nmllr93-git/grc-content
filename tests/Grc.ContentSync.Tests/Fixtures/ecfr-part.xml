@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+<!-- Synthetic fixture shaped like an eCFR part response (structure only; the wording is made up). -->
+<DIV5 N="999" TYPE="PART" VOLUME="1" hierarchy_metadata="{&amp;quot;path&amp;quot;:&amp;quot;/on/_SUBSTITUTE_DATE_/title-12/part-999&amp;quot;,&amp;quot;citation&amp;quot;:&amp;quot;12 CFR Part 999&amp;quot;}">
+<HEAD>PART 999&#x2014;EXAMPLE SECURITY PROGRAM
+</HEAD>
+<AUTH>
+<HED>Authority:</HED><PSPACE>12 U.S.C. 0000.
+</PSPACE></AUTH>
+<DIV8 N="999.1" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-12/section-999.1&quot;,&quot;citation&quot;:&quot;12 CFR 999.1&quot;}">
+<HEAD>&#xA7; 999.1 Reports.</HEAD>
+<P>(a) Each institution must keep a written program.</P>
+<P>(b) <I>Incident report.</I> Each institution must notify the regulator within 72 hours.</P>
+<P>(1) <I>Reportable incident.</I> (i) A reportable incident is any incident that leads to:</P>
+<P>(A) A loss of availability.</P>
+<P>(B) A disruption of operations.</P>
+<P>(ii) An authorized test is not a reportable incident.</P>
+<P>(2) <I>Definitions.</I> For purposes of this part:</P>
+<P><I>Disruption</I> means an unplanned outage.</P>
+<P>(3) <I>Filing procedures</I>&#x2014;(i) <I>Timing.</I> File within 30 days.</P>
+<P>(ii) <I>Content.</I> Use the current form.</P>
+<P>(c)(1) Keep records for five years.</P>
+<P>(2) Make records available on request.</P>
+<P>(d) Letter after c.</P>
+<P>(e) e</P><P>(f) f</P><P>(g) g</P><P>(h) h</P>
+<P>(i) Letter i, not roman one.</P>
+<CITA TYPE="N">[00 FR 0000, Jan. 1, 2000]
+</CITA>
+</DIV8>
+<DIV9 N="Appendix A to Part 999" TYPE="APPENDIX" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-12/part-999/appendix-Appendix A to Part 999&quot;,&quot;citation&quot;:&quot;Appendix A to Part 999, Title 12&quot;}">
+<HEAD>Appendix A to Part 999&#x2014;Example Guidelines
+</HEAD>
+<HD1>Table of Contents
+</HD1>
+<FP>I. Introduction
+</FP>
+<FP1-2>A. Scope
+</FP1-2>
+<HD1>I. Introduction
+</HD1>
+<P>These guidelines set standards.<SU>1</SU></P>
+<FTNT><P><SU>1</SU>Example footnote.</P></FTNT>
+<HD1>II. Development of the Program
+</HD1>
+<P>A. <I>Involve the Board.</I> The board should:</P>
+<P>1. Approve the program; and</P>
+<P>2. Oversee the program.</P>
+<P>B. <I>Manage Risk.</I> Each institution should:</P>
+<P>1. Design controls, such as:</P>
+<P>a. Access controls;</P>
+<P>b. Encryption.</P>
+<HD2>C. Delivery
+</HD2>
+<P>1. Deliver notice by mail.</P>
+<CITA TYPE="N">[00 FR 0000, Jan. 1, 2000]
+</CITA>
+</DIV9>
+</DIV5>

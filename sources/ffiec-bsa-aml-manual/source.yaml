@@ -1,0 +1,10 @@
+id: ffiec-bsa-aml-manual
+name: "FFIEC BSA/AML Examination Manual"
+owner: Federal Financial Institutions Examination Council (FFIEC)
+jurisdiction: US (examination guidance)
+content-level: full
+status: planned
+official-url: https://bsaaml.ffiec.gov/manual
+notes: "No API. Web page loader."
+loader:
+  type: manual

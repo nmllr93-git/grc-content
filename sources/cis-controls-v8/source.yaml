@@ -1,0 +1,10 @@
+id: cis-controls-v8
+name: "CIS Critical Security Controls v8.1"
+owner: Center for Internet Security (CIS)
+jurisdiction: Global (voluntary)
+content-level: reference
+status: planned
+official-url: https://www.cisecurity.org/controls/v8-1
+notes: "Reference level until a CIS Supporter or vendor license is signed; then switch to licensed."
+loader:
+  type: manual

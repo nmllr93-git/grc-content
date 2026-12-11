@@ -1,0 +1,11 @@
+bin/
+obj/
+TestResults/
+*.trx
+.vs/
+.idea/
+.DS_Store
+# Built by the release workflow, never committed
+dist/
+# Written by each sync run for the pull request body
+sync-summary.md

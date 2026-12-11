@@ -1,0 +1,10 @@
+id: us-state-breach-laws
+name: "US state data breach notification laws"
+owner: State legislatures
+jurisdiction: US states, DC and territories
+content-level: summary
+status: planned
+official-url: https://www.ncsl.org/technology-and-communication/security-breach-notification-laws
+notes: "Our own summary per state (trigger, timeline, regulator notice) with a link to the statute. Needs a not-legal-advice notice and review date."
+loader:
+  type: manual

@@ -1,0 +1,10 @@
+id: interagency-tprm-2023
+name: "Interagency Guidance on Third-Party Relationships: Risk Management (June 2023)"
+owner: OCC, Federal Reserve, FDIC
+jurisdiction: US (banks)
+content-level: full
+status: planned
+official-url: https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management
+notes: "Federal Register loader (next step)."
+loader:
+  type: manual
