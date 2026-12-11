@@ -1,0 +1,219 @@
+{
+  "source": "us-12cfr53",
+  "version": "2022-04-01",
+  "upstream": {
+    "url": "https://www.ecfr.gov/api/versioner/v1/full/2022-04-01/title-12.xml?part=53",
+    "sha256": "fcb1b553e25a6678e88645aba0e32f62c6d7158df6f34b60cef6b564865be0bd",
+    "retrievedAt": "2026-12-11T00:20:14.0812386+00:00",
+    "publisherVersion": "eCFR up to date as of 2026-12-09"
+  },
+  "items": [
+    {
+      "id": "12 CFR Part 53",
+      "kind": "part",
+      "label": "12 CFR Part 53",
+      "title": "PART 53 - COMPUTER-SECURITY INCIDENT NOTIFICATION",
+      "order": 1,
+      "props": {
+        "authority": "12 U.S.C. 1, 93a, 161, 481, 1463, 1464, 1861-1867, and 3102.",
+        "source-note": "86 FR 66442, Nov. 23, 2021, unless otherwise noted."
+      }
+    },
+    {
+      "id": "12 CFR 53.1",
+      "parent": "12 CFR Part 53",
+      "kind": "section",
+      "label": "12 CFR 53.1",
+      "title": "Authority, purpose, and scope",
+      "order": 2
+    },
+    {
+      "id": "12 CFR 53.1(a)",
+      "parent": "12 CFR 53.1",
+      "kind": "paragraph",
+      "label": "12 CFR 53.1(a)",
+      "title": "Authority",
+      "text": "This part is issued under the authority of 12 U.S.C. 1, 93a, 161, 481, 1463, 1464, 1861-1867, and 3102.",
+      "order": 3
+    },
+    {
+      "id": "12 CFR 53.1(b)",
+      "parent": "12 CFR 53.1",
+      "kind": "paragraph",
+      "label": "12 CFR 53.1(b)",
+      "title": "Purpose",
+      "text": "This part promotes the timely notification of computer-security incidents that may materially and adversely affect Office of the Comptroller of the Currency (OCC)-supervised institutions.",
+      "order": 4
+    },
+    {
+      "id": "12 CFR 53.1(c)",
+      "parent": "12 CFR 53.1",
+      "kind": "paragraph",
+      "label": "12 CFR 53.1(c)",
+      "title": "Scope",
+      "text": "This part applies to all national banks, Federal savings associations, and Federal branches and agencies of foreign banks. This part also applies to their bank service providers as defined in § 53.2(b)(2).",
+      "order": 5
+    },
+    {
+      "id": "12 CFR 53.2",
+      "parent": "12 CFR Part 53",
+      "kind": "section",
+      "label": "12 CFR 53.2",
+      "title": "Definitions",
+      "order": 6
+    },
+    {
+      "id": "12 CFR 53.2(a)",
+      "parent": "12 CFR 53.2",
+      "kind": "paragraph",
+      "label": "12 CFR 53.2(a)",
+      "text": "Except as modified in this part, or unless the context otherwise requires, the terms used in this part have the same meanings as set forth in 12 U.S.C. 1813.",
+      "order": 7
+    },
+    {
+      "id": "12 CFR 53.2(b)",
+      "parent": "12 CFR 53.2",
+      "kind": "paragraph",
+      "label": "12 CFR 53.2(b)",
+      "text": "For purposes of this part, the following definitions apply.",
+      "order": 8
+    },
+    {
+      "id": "12 CFR 53.2(b)(1)",
+      "parent": "12 CFR 53.2(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 53.2(b)(1)",
+      "text": "Banking organization means a national bank, Federal savings association, or Federal branch or agency of a foreign bank; provided, however, that no designated financial market utility shall be considered a banking organization.",
+      "order": 9
+    },
+    {
+      "id": "12 CFR 53.2(b)(2)",
+      "parent": "12 CFR 53.2(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 53.2(b)(2)",
+      "text": "Bank service provider means a bank service company or other person that performs covered services; provided, however, that no designated financial market utility shall be considered a bank service provider.",
+      "order": 10
+    },
+    {
+      "id": "12 CFR 53.2(b)(3)",
+      "parent": "12 CFR 53.2(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 53.2(b)(3)",
+      "text": "Business line means a product or service offered by a banking organization to serve its customers or support other business needs.",
+      "order": 11
+    },
+    {
+      "id": "12 CFR 53.2(b)(4)",
+      "parent": "12 CFR 53.2(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 53.2(b)(4)",
+      "text": "Computer-security incident is an occurrence that results in actual harm to the confidentiality, integrity, or availability of an information system or the information that the system processes, stores, or transmits.",
+      "order": 12
+    },
+    {
+      "id": "12 CFR 53.2(b)(5)",
+      "parent": "12 CFR 53.2(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 53.2(b)(5)",
+      "text": "Covered services are services performed, by a person, that are subject to the Bank Service Company Act (12 U.S.C. 1861-1867).",
+      "order": 13
+    },
+    {
+      "id": "12 CFR 53.2(b)(6)",
+      "parent": "12 CFR 53.2(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 53.2(b)(6)",
+      "text": "Designated financial market utility has the same meaning as set forth at 12 U.S.C. 5462(4).",
+      "order": 14
+    },
+    {
+      "id": "12 CFR 53.2(b)(7)",
+      "parent": "12 CFR 53.2(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 53.2(b)(7)",
+      "text": "Notification incident is a computer-security incident that has materially disrupted or degraded, or is reasonably likely to materially disrupt or degrade, a banking organization's—",
+      "order": 15
+    },
+    {
+      "id": "12 CFR 53.2(b)(7)(i)",
+      "parent": "12 CFR 53.2(b)(7)",
+      "kind": "paragraph",
+      "label": "12 CFR 53.2(b)(7)(i)",
+      "text": "Ability to carry out banking operations, activities, or processes, or deliver banking products and services to a material portion of its customer base, in the ordinary course of business;",
+      "order": 16
+    },
+    {
+      "id": "12 CFR 53.2(b)(7)(ii)",
+      "parent": "12 CFR 53.2(b)(7)",
+      "kind": "paragraph",
+      "label": "12 CFR 53.2(b)(7)(ii)",
+      "text": "Business line(s), including associated operations, services, functions, and support, that upon failure would result in a material loss of revenue, profit, or franchise value; or",
+      "order": 17
+    },
+    {
+      "id": "12 CFR 53.2(b)(7)(iii)",
+      "parent": "12 CFR 53.2(b)(7)",
+      "kind": "paragraph",
+      "label": "12 CFR 53.2(b)(7)(iii)",
+      "text": "Operations, including associated services, functions and support, as applicable, the failure or discontinuance of which would pose a threat to the financial stability of the United States.",
+      "order": 18
+    },
+    {
+      "id": "12 CFR 53.2(b)(8)",
+      "parent": "12 CFR 53.2(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 53.2(b)(8)",
+      "text": "Person has the same meaning as set forth at 12 U.S.C. 1817(j)(8)(A).",
+      "order": 19
+    },
+    {
+      "id": "12 CFR 53.3",
+      "parent": "12 CFR Part 53",
+      "kind": "section",
+      "label": "12 CFR 53.3",
+      "title": "Notification",
+      "text": "A banking organization must notify the appropriate OCC supervisory office, or OCC-designated point of contact, about a notification incident through email, telephone, or other similar methods that the OCC may prescribe. The OCC must receive this notification from the banking organization as soon as possible and no later than 36 hours after the banking organization determines that a notification incident has occurred.",
+      "order": 20
+    },
+    {
+      "id": "12 CFR 53.4",
+      "parent": "12 CFR Part 53",
+      "kind": "section",
+      "label": "12 CFR 53.4",
+      "title": "Bank service provider notification",
+      "order": 21
+    },
+    {
+      "id": "12 CFR 53.4(a)",
+      "parent": "12 CFR 53.4",
+      "kind": "paragraph",
+      "label": "12 CFR 53.4(a)",
+      "text": "A bank service provider is required to notify at least one bank-designated point of contact at each affected banking organization customer as soon as possible when the bank service provider determines that it has experienced a computer-security incident that has materially disrupted or degraded, or is reasonably likely to materially disrupt or degrade, covered services provided to such banking organization for four or more hours.",
+      "order": 22
+    },
+    {
+      "id": "12 CFR 53.4(a)(1)",
+      "parent": "12 CFR 53.4(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 53.4(a)(1)",
+      "text": "A bank-designated point of contact is an email address, phone number, or any other contact(s), previously provided to the bank service provider by the banking organization customer.",
+      "order": 23
+    },
+    {
+      "id": "12 CFR 53.4(a)(2)",
+      "parent": "12 CFR 53.4(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 53.4(a)(2)",
+      "text": "If the banking organization customer has not previously provided a bank-designated point of contact, such notification shall be made to the Chief Executive Officer and Chief Information Officer of the banking organization customer, or two individuals of comparable responsibilities, through any reasonable means.",
+      "order": 24
+    },
+    {
+      "id": "12 CFR 53.4(b)",
+      "parent": "12 CFR 53.4",
+      "kind": "paragraph",
+      "label": "12 CFR 53.4(b)",
+      "text": "The notification requirement in paragraph (a) of this section does not apply to any scheduled maintenance, testing, or software update previously communicated to a banking organization customer.",
+      "order": 25
+    }
+  ]
+}
