@@ -1,0 +1,12 @@
+id: aicpa-soc2-tsc__nist-sp800-53-r5
+name: "SOC 2 Trust Services Criteria to NIST SP 800-53 (AICPA mapping)"
+from: aicpa-soc2-tsc
+to: nist-sp800-53-r5
+publisher: AICPA & CIMA
+official-url: https://www.aicpa-cima.com/resources/download/mapping-2017-trust-services-criteria-to-nist-800-53
+license: "AICPA copyright; free download with an AICPA account, no redistribution"
+distribution: customer-import
+status: active
+notes: "Customers download AICPA's workbook and load it with the product's crosswalk import. Check which 800-53 revision the workbook uses before loading. AICPA's TSC to CSF mapping is for CSF 1.1, not 2.0."
+loader:
+  type: manual

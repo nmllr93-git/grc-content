@@ -58,6 +58,82 @@ public static class Validator
         foreach (var s in sources.Where(s => !inPacks.Contains(s.Id)))
             errors.Add($"sources/{s.Folder}: not in any pack, so no customer could switch it on.");
 
+        errors.AddRange(CheckCrosswalks(repo, sources));
+        return errors;
+    }
+
+    /// <summary>
+    /// Crosswalks: both sources exist, the licensing rules hold (only bundled crosswalks carry links;
+    /// a customer-import one must never have a versions folder), and every link points at a citation
+    /// that exists in the latest version of its source.
+    /// </summary>
+    private static List<string> CheckCrosswalks(ContentRepo repo, List<SourceManifest> sources)
+    {
+        var errors = new List<string>();
+        var byId = sources.ToDictionary(s => s.Id, StringComparer.Ordinal);
+        var citationIds = new Dictionary<string, HashSet<string>?>(StringComparer.Ordinal);
+        HashSet<string>? Citations(string sourceId)
+        {
+            if (!citationIds.TryGetValue(sourceId, out var set))
+            {
+                try { set = repo.Latest(sourceId)?.Items.Select(i => i.Id).ToHashSet(StringComparer.Ordinal); }
+                catch (Exception) { set = null; } // CheckVersion already reports unreadable files.
+                citationIds[sourceId] = set;
+            }
+            return set;
+        }
+
+        foreach (var x in repo.LoadCrosswalks())
+        {
+            var at = $"crosswalks/{x.Folder}/crosswalk.yaml";
+            if (x.Id != x.Folder) errors.Add($"{at}: id '{x.Id}' must match its folder name.");
+            if (x.Id != $"{x.From}__{x.To}") errors.Add($"{at}: id must be '{{from}}__{{to}}' ('{x.From}__{x.To}').");
+            if (string.IsNullOrWhiteSpace(x.Name)) errors.Add($"{at}: name is required.");
+            if (string.IsNullOrWhiteSpace(x.Publisher)) errors.Add($"{at}: publisher is required (it is shown as each link's mapping source).");
+            if (string.IsNullOrWhiteSpace(x.OfficialUrl)) errors.Add($"{at}: official-url is required.");
+            if (!SourceManifest.Statuses.Contains(x.Status)) errors.Add($"{at}: status must be one of {string.Join(", ", SourceManifest.Statuses)}.");
+            if (!CrosswalkManifest.Distributions.Contains(x.Distribution)) errors.Add($"{at}: distribution must be one of {string.Join(", ", CrosswalkManifest.Distributions)}.");
+            foreach (var side in new[] { x.From, x.To })
+                if (!byId.ContainsKey(side)) errors.Add($"{at}: unknown source '{side}'.");
+
+            var versions = repo.CrosswalkVersions(x.Folder);
+            if (x.Distribution == "customer-import")
+            {
+                // Licensing guard: the publisher's mapping (CIS, AICPA...) is never stored here.
+                if (versions.Count > 0) errors.Add($"{at}: customer-import crosswalks must not have versions (the publisher's mapping can't be shipped).");
+                if (x.Loader is { Type: not "manual" }) errors.Add($"{at}: customer-import crosswalks can't have an automated loader.");
+                continue;
+            }
+            if (x.Distribution != "bundled") continue;
+            if (string.IsNullOrWhiteSpace(x.License)) errors.Add($"{at}: bundled crosswalks must say which license lets us ship them.");
+            if (x.Loader?.Type is not ("olir-xlsx" or "manual")) errors.Add($"{at}: loader type must be olir-xlsx or manual.");
+            if (x.Loader?.Type == "olir-xlsx" && (string.IsNullOrWhiteSpace(x.Loader.Url) || x.Loader.FromColumn is null || x.Loader.ToColumn is null))
+                errors.Add($"{at}: olir-xlsx loader needs url, from-column and to-column.");
+            if (x.Status == "active" && versions.Count == 0) errors.Add($"{at}: status is active but no version has been loaded.");
+
+            foreach (var v in versions)
+            {
+                var vat = $"crosswalks/{x.Folder}/versions/{v}/links.json";
+                CrosswalkSet set;
+                try { set = repo.ReadCrosswalk(x.Folder, v); }
+                catch (Exception ex) { errors.Add($"{vat}: cannot be read ({ex.Message})."); continue; }
+                if (set.Crosswalk != x.Id || set.From != x.From || set.To != x.To) errors.Add($"{vat}: crosswalk, from or to doesn't match crosswalk.yaml.");
+                if (set.Version != v) errors.Add($"{vat}: version is '{set.Version}', expected '{v}'.");
+                if (set.Links.Count == 0) errors.Add($"{vat}: has no links.");
+                foreach (var l in set.Links.Where(l => !CrosswalkManifest.Relationships.Contains(l.Relationship)))
+                    errors.Add($"{vat}: '{l.From} -> {l.To}' has unknown relationship '{l.Relationship}'.");
+                if (v != versions[^1]) continue; // Older versions may point at citations a newer source version dropped.
+                var fromIds = Citations(x.From);
+                var toIds = Citations(x.To);
+                var missing = set.Links.SelectMany(l => new[]
+                    {
+                        fromIds is not null && !fromIds.Contains(l.From) ? $"{x.From} {l.From}" : null,
+                        toIds is not null && !toIds.Contains(l.To) ? $"{x.To} {l.To}" : null,
+                    }).OfType<string>().Distinct().ToList();
+                if (missing.Count > 0) errors.Add($"{vat}: {missing.Count} citation(s) not in the latest source versions: {string.Join(", ", missing.Take(10))}.");
+                if (fromIds is null || toIds is null) errors.Add($"{vat}: both sources need a loaded version before the crosswalk can ship.");
+            }
+        }
         return errors;
     }
 

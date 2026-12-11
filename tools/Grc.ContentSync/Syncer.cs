@@ -4,7 +4,7 @@ using Grc.ContentSync.Loaders;
 namespace Grc.ContentSync;
 
 /// <summary>Runs every automated loader, writes new versions where the text changed, and summarizes.</summary>
-public sealed class Syncer(ContentRepo repo, Func<string, ILoader?> loaderFor, TextWriter log)
+public sealed class Syncer(ContentRepo repo, Func<string, ILoader?> loaderFor, TextWriter log, OlirXlsxLoader? crosswalkLoader = null)
 {
     public async Task<(int Changed, int Failed, string Summary)> RunAsync(string? only, CancellationToken ct = default)
     {
@@ -51,7 +51,76 @@ public sealed class Syncer(ContentRepo repo, Func<string, ILoader?> loaderFor, T
                 log.WriteLine($"{source.Id}: FAILED: {ex.Message}");
             }
         }
+
+        // Bundled crosswalks with an automated loader (customer-import ones are never fetched).
+        foreach (var crosswalk in repo.LoadCrosswalks())
+        {
+            if (only is not null && crosswalk.Id != only) continue;
+            if (crosswalkLoader is null || crosswalk.Status == "archived" || crosswalk.Distribution != "bundled" || crosswalk.Loader?.Type != "olir-xlsx") continue;
+            try
+            {
+                log.WriteLine($"{crosswalk.Id}: loading...");
+                var current = await crosswalkLoader.LoadAsync(crosswalk, ct);
+                var previous = repo.LatestCrosswalk(crosswalk.Id);
+                if (previous is not null && previous.ContentHash == current.ContentHash)
+                {
+                    log.WriteLine($"{crosswalk.Id}: no change (version {previous.Version}).");
+                    continue;
+                }
+                if (previous is not null && string.CompareOrdinal(current.Version, previous.Version) <= 0)
+                {
+                    var suffix = repo.CrosswalkVersions(crosswalk.Id).Count(v => v.StartsWith(current.Version, StringComparison.Ordinal)) + 1;
+                    current = new CrosswalkSet
+                    {
+                        Crosswalk = current.Crosswalk, Version = $"{current.Version}.{suffix}", From = current.From, To = current.To,
+                        Upstream = current.Upstream, Links = current.Links,
+                    };
+                }
+                var md = CrosswalkChanges(crosswalk, previous, current);
+                repo.WriteCrosswalk(current, md);
+                if (crosswalk.Status == "planned") repo.SetStatus(crosswalk, "active");
+                changed++;
+                summary.AppendLine(md).AppendLine();
+                log.WriteLine($"{crosswalk.Id}: new version {current.Version} ({current.Links.Count} links).");
+            }
+            catch (Exception ex) when (ex is not OperationCanceledException)
+            {
+                failed++;
+                summary.AppendLine($"**{crosswalk.Id} failed:** {ex.Message}").AppendLine();
+                log.WriteLine($"{crosswalk.Id}: FAILED: {ex.Message}");
+            }
+        }
         return (changed, failed, summary.ToString());
+    }
+
+    /// <summary>changes.md for a crosswalk version: counts, then the links added and removed.</summary>
+    internal static string CrosswalkChanges(CrosswalkManifest crosswalk, CrosswalkSet? previous, CrosswalkSet current, int maxRows = 150)
+    {
+        var sb = new StringBuilder();
+        sb.AppendLine($"# {crosswalk.Name}: version {current.Version}").AppendLine();
+        static string Key(CrosswalkLink l) => $"{l.From} -> {l.To} ({l.Relationship})";
+        if (previous is null)
+        {
+            sb.AppendLine($"First load: {current.Links.Count} links.").AppendLine();
+        }
+        else
+        {
+            var before = previous.Links.Select(Key).ToHashSet(StringComparer.Ordinal);
+            var now = current.Links.Select(Key).ToHashSet(StringComparer.Ordinal);
+            var added = now.Where(k => !before.Contains(k)).ToList();
+            var removed = before.Where(k => !now.Contains(k)).ToList();
+            sb.AppendLine($"Compared with version {previous.Version}: {added.Count} added, {removed.Count} removed ({current.Links.Count} links in total).").AppendLine();
+            var rows = added.Select(k => (k, "added")).Concat(removed.Select(k => (k, "removed"))).ToList();
+            if (rows.Count > 0)
+            {
+                sb.AppendLine("| Link | Change |").AppendLine("| --- | --- |");
+                foreach (var (k, what) in rows.Take(maxRows)) sb.AppendLine($"| {k} | {what} |");
+                if (rows.Count > maxRows) sb.AppendLine($"| ...and {rows.Count - maxRows} more | |");
+                sb.AppendLine();
+            }
+        }
+        sb.AppendLine($"Upstream: {current.Upstream.Url}");
+        return sb.ToString();
     }
 
     private static CitationSet With(CitationSet s, string version) => new()

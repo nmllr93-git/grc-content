@@ -12,7 +12,7 @@ Citations apps. Plan and research: see the "Authoritative sources library" desig
 | `sources/{id}/versions/{date}/citations.json` | One loaded version, flattened to citations (part, section, paragraph, control...). Never edited by hand. |
 | `sources/{id}/versions/{date}/changes.md` | What changed compared with the version before. |
 | `packs/*.yaml` | Sets of sources a customer switches on together (core, financial, defense). |
-| `crosswalks/` | Mappings between sources, with NIST OLIR relationship types. Empty for now. |
+| `crosswalks/{from}__{to}/` | Published mappings between sources (NIST OLIR relationship types) and whether we may ship them. See `crosswalks/README.md`. |
 | `summaries/` | Reserved for our own plain-language summaries. Not used in v1 (state laws ship as links). |
 | `tools/Grc.ContentSync` | The `grc-content` command-line tool: loaders, differ, validator, release builder. |
 

@@ -1,5 +1,5 @@
-# Nightly: pull every automated source (eCFR, NIST OSCAL). If any text changed, open a pull
-# request with the diff. Merging that pull request is the human approval step.
+# Nightly: pull every automated source (eCFR, NIST OSCAL) and bundled crosswalk (NIST OLIR).
+# If any text changed, open a pull request with the diff. Merging that pull request is the human approval step.
 #
 # Runs on the self-hosted runner (needs git and the gh CLI there). If that machine is off at
 # 07:30 UTC the run waits for it (up to a day).
@@ -41,7 +41,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ -z "$(git status --porcelain sources)" ]; then
+          if [ -z "$(git status --porcelain sources crosswalks)" ]; then
             echo "No upstream changes."
             exit 0
           fi
@@ -49,7 +49,7 @@ jobs:
           git config user.name "grc-content-sync"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "$branch"
-          git add sources
+          git add sources crosswalks
           git commit -m "Content sync $(date -u +%Y-%m-%d)"
           # The branch belongs to this workflow, so a second run on the same day replaces it.
           git push --force -u origin "$branch"

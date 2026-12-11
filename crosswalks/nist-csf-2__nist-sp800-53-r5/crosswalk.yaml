@@ -1,0 +1,19 @@
+id: nist-csf-2__nist-sp800-53-r5
+name: "NIST CSF 2.0 to SP 800-53 Rev. 5.2.0 (NIST concept crosswalk)"
+from: nist-csf-2
+to: nist-sp800-53-r5
+publisher: "NIST (OLIR informative reference: CSF 2.0 to SP 800-53 Rev. 5.2.0)"
+official-url: https://csrc.nist.gov/projects/olir/informative-reference-catalog/details?referenceId=186
+license: US government work, public domain in the US
+distribution: bundled
+status: planned
+notes: "NIST's own mapping. It lists pairs without an OLIR relationship type, so every link is 'related'. A few rows point at a CSF category (RS.MA, RC.RP) or an 800-53 family (PT, CP, IR) rather than a subcategory or control."
+loader:
+  type: olir-xlsx
+  url: https://csrc.nist.gov/csrc/media/projects/olir/documents/submissions/Cybersecurity_Framework_v2-0_Concept_Crosswalk_800-53_5_2_0_draft.xlsx
+  from-column: Focal Document Element
+  to-column: Reference Document Element
+  relationship-column: Relationship
+  default-relationship: related
+  from-ids: as-is
+  to-ids: sp800-53
