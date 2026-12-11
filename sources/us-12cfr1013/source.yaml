@@ -1,0 +1,13 @@
+id: us-12cfr1013
+name: "Regulation M: Consumer Leasing (12 CFR Part 1013)"
+owner: Consumer Financial Protection Bureau (CFPB)
+jurisdiction: US federal regulation
+content-level: full
+status: planned
+official-url: https://www.ecfr.gov/current/title-12/part-1013
+license: US federal regulation, public domain
+notes: "Disclosures for consumer leases of personal property."
+loader:
+  type: ecfr
+  title: 12
+  part: "1013"

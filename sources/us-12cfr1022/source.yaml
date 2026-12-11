@@ -1,0 +1,13 @@
+id: us-12cfr1022
+name: "Regulation V: Fair Credit Reporting (12 CFR Part 1022)"
+owner: Consumer Financial Protection Bureau (CFPB)
+jurisdiction: US federal regulation
+content-level: full
+status: planned
+official-url: https://www.ecfr.gov/current/title-12/part-1022
+license: US federal regulation, public domain
+notes: "FCRA duties of furnishers, affiliate marketing, risk-based pricing notices."
+loader:
+  type: ecfr
+  title: 12
+  part: "1022"

@@ -1,0 +1,13 @@
+id: us-12cfr1024
+name: "Regulation X: Real Estate Settlement Procedures (12 CFR Part 1024)"
+owner: Consumer Financial Protection Bureau (CFPB)
+jurisdiction: US federal regulation
+content-level: full
+status: planned
+official-url: https://www.ecfr.gov/current/title-12/part-1024
+license: US federal regulation, public domain
+notes: "RESPA: settlement costs, escrow, mortgage servicing rules."
+loader:
+  type: ecfr
+  title: 12
+  part: "1024"

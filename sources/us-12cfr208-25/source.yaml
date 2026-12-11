@@ -1,0 +1,14 @@
+id: us-12cfr208-25
+name: "Federal Reserve Loans in Areas Having Special Flood Hazards (12 CFR 208.25)"
+owner: Board of Governors of the Federal Reserve System
+jurisdiction: US federal regulation
+content-level: full
+status: planned
+official-url: https://www.ecfr.gov/current/title-12/section-208.25
+license: US federal regulation, public domain
+notes: "Flood insurance requirements for state member banks."
+loader:
+  type: ecfr
+  title: 12
+  part: "208"
+  section: "208.25"

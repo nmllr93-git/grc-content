@@ -1,0 +1,13 @@
+id: us-12cfr707
+name: "NCUA Truth in Savings (12 CFR Part 707)"
+owner: National Credit Union Administration (NCUA)
+jurisdiction: US federal regulation
+content-level: full
+status: planned
+official-url: https://www.ecfr.gov/current/title-12/part-707
+license: US federal regulation, public domain
+notes: "Credit union version of Regulation DD."
+loader:
+  type: ecfr
+  title: 12
+  part: "707"

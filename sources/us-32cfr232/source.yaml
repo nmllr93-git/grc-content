@@ -1,0 +1,13 @@
+id: us-32cfr232
+name: "Military Lending Act (32 CFR Part 232)"
+owner: Department of Defense
+jurisdiction: US federal regulation
+content-level: full
+status: planned
+official-url: https://www.ecfr.gov/current/title-32/part-232
+license: US federal regulation, public domain
+notes: "Limits on consumer credit to service members and dependents (36% MAPR, covered borrower checks)."
+loader:
+  type: ecfr
+  title: 32
+  part: "232"

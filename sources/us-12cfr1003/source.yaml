@@ -1,0 +1,13 @@
+id: us-12cfr1003
+name: "Regulation C: Home Mortgage Disclosure (12 CFR Part 1003)"
+owner: Consumer Financial Protection Bureau (CFPB)
+jurisdiction: US federal regulation
+content-level: full
+status: planned
+official-url: https://www.ecfr.gov/current/title-12/part-1003
+license: US federal regulation, public domain
+notes: "HMDA data collection and reporting for mortgage lenders above the thresholds."
+loader:
+  type: ecfr
+  title: 12
+  part: "1003"

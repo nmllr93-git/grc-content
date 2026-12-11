@@ -1,0 +1,13 @@
+id: us-12cfr229
+name: "Regulation CC: Availability of Funds and Collection of Checks (12 CFR Part 229)"
+owner: Board of Governors of the Federal Reserve System
+jurisdiction: US federal regulation
+content-level: full
+status: planned
+official-url: https://www.ecfr.gov/current/title-12/part-229
+license: US federal regulation, public domain
+notes: "Funds availability schedules, holds and check collection."
+loader:
+  type: ecfr
+  title: 12
+  part: "229"

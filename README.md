@@ -13,7 +13,7 @@ Citations apps. Plan and research: see the "Authoritative sources library" desig
 | `sources/{id}/versions/{date}/changes.md` | What changed compared with the version before. |
 | `packs/*.yaml` | Sets of sources a customer switches on together (core, financial, defense). |
 | `crosswalks/` | Mappings between sources, with NIST OLIR relationship types. Empty for now. |
-| `summaries/` | Our own plain-language summaries (state laws). Empty for now. |
+| `summaries/` | Reserved for our own plain-language summaries. Not used in v1 (state laws ship as links). |
 | `tools/Grc.ContentSync` | The `grc-content` command-line tool: loaders, differ, validator, release builder. |
 
 ## Content levels (licensing)

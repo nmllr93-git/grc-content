@@ -1,0 +1,13 @@
+id: us-12cfr1005
+name: "Regulation E: Electronic Fund Transfers (12 CFR Part 1005)"
+owner: Consumer Financial Protection Bureau (CFPB)
+jurisdiction: US federal regulation
+content-level: full
+status: planned
+official-url: https://www.ecfr.gov/current/title-12/part-1005
+license: US federal regulation, public domain
+notes: "EFT disclosures, error resolution, overdraft opt-in, remittance transfers, gift cards."
+loader:
+  type: ecfr
+  title: 12
+  part: "1005"
