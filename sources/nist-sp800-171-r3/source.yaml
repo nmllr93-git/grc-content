@@ -11,3 +11,5 @@ notes: "CMMC Level 2 still assesses against Rev. 2; add Rev. 2 with the defense 
 loader:
   type: oscal
   catalog-url: https://raw.githubusercontent.com/usnistgov/oscal-content/main/nist.gov/SP800-171/rev3/json/NIST_SP800-171_rev3_catalog.json
+mappable:
+  kinds: [control]

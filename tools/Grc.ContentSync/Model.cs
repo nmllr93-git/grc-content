@@ -49,6 +49,11 @@ public sealed class Citation
     public string? Guidance { get; set; }
     public required int Order { get; init; }
     public SortedDictionary<string, string>? Props { get; set; }
+    /// <summary>
+    /// Set only in release files, never in versions/ (it is our editorial call, not upstream text).
+    /// True when controls, policies and questions may map to this citation.
+    /// </summary>
+    public bool? Mappable { get; set; }
 }
 
 public static class Json

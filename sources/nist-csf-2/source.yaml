@@ -11,3 +11,5 @@ notes: "Hub framework. Every other source maps to CSF 2.0 subcategories."
 loader:
   type: oscal
   catalog-url: https://raw.githubusercontent.com/usnistgov/oscal-content/main/nist.gov/CSF/v2.0/json/NIST_CSF_v2.0_catalog.json
+mappable:
+  kinds: [subcategory]
