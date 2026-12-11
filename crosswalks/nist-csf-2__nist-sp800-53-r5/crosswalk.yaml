@@ -6,7 +6,7 @@ publisher: "NIST (OLIR informative reference: CSF 2.0 to SP 800-53 Rev. 5.2.0)"
 official-url: https://csrc.nist.gov/projects/olir/informative-reference-catalog/details?referenceId=186
 license: US government work, public domain in the US
 distribution: bundled
-status: planned
+status: active
 notes: "NIST's own mapping. It lists pairs without an OLIR relationship type, so every link is 'related'. A few rows point at a CSF category (RS.MA, RC.RP) or an 800-53 family (PT, CP, IR) rather than a subcategory or control."
 loader:
   type: olir-xlsx
