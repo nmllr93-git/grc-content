@@ -31,6 +31,7 @@ jobs:
         with:
           global-json-file: global.json
       - name: Load every automated source from upstream
+        shell: bash # bash -eo pipefail, so a failed loader fails the job even through tee
         run: dotnet run --project tools/Grc.ContentSync -- sync | tee sync.log
       - name: Validate what was loaded
         run: dotnet run --project tools/Grc.ContentSync -- validate

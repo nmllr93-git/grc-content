@@ -15,6 +15,8 @@ public sealed class HttpFetcher : IFetcher, IDisposable
         _http = new HttpClient { Timeout = TimeSpan.FromMinutes(5) };
         // Generic client name: no customer or user details go to upstream services.
         _http.DefaultRequestHeaders.UserAgent.ParseAdd("grc-content-sync/1.0");
+        // eCFR answers 406 Not Acceptable when a request has no Accept header.
+        _http.DefaultRequestHeaders.Accept.ParseAdd("application/json, application/xml;q=0.9, text/xml;q=0.9, */*;q=0.8");
     }
 
     public async Task<byte[]> GetBytesAsync(string url, CancellationToken ct = default)
@@ -24,10 +26,15 @@ public sealed class HttpFetcher : IFetcher, IDisposable
             try
             {
                 using var resp = await _http.GetAsync(url, ct);
-                resp.EnsureSuccessStatusCode();
-                return await resp.Content.ReadAsByteArrayAsync(ct);
+                var body = await resp.Content.ReadAsByteArrayAsync(ct);
+                if (!resp.IsSuccessStatusCode)
+                {
+                    var snippet = System.Text.Encoding.UTF8.GetString(body, 0, Math.Min(body.Length, 200)).ReplaceLineEndings(" ");
+                    throw new HttpRequestException($"{(int)resp.StatusCode} {resp.ReasonPhrase} from {url}: {snippet}", null, resp.StatusCode);
+                }
+                return body;
             }
-            catch (HttpRequestException) when (attempt < 4)
+            catch (HttpRequestException ex) when (attempt < 4 && ex.StatusCode is null or >= System.Net.HttpStatusCode.InternalServerError or System.Net.HttpStatusCode.TooManyRequests)
             {
                 await Task.Delay(TimeSpan.FromSeconds(2 << attempt), ct);
             }
