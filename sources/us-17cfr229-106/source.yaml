@@ -3,7 +3,7 @@ name: "SEC Cybersecurity Disclosure, Regulation S-K Item 106 (17 CFR 229.106)"
 owner: Securities and Exchange Commission (SEC)
 jurisdiction: US federal regulation
 content-level: full
-status: planned
+status: active
 official-url: https://www.ecfr.gov/current/title-17/section-229.106
 license: US federal regulation, public domain
 notes: "Annual 10-K cyber risk management and governance disclosure. The 4-business-day Form 8-K Item 1.05 incident disclosure lives in the form instructions, not this section."

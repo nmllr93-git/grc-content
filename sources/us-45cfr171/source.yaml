@@ -3,7 +3,7 @@ name: "Information Blocking (45 CFR Part 171)"
 owner: HHS Assistant Secretary for Technology Policy (ONC)
 jurisdiction: US federal regulation
 content-level: full
-status: planned
+status: active
 official-url: https://www.ecfr.gov/current/title-45/part-171
 license: US federal regulation, public domain
 notes: "Applies to health IT developers, health information networks and providers."

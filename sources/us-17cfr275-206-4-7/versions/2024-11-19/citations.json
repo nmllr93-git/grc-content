@@ -1,0 +1,50 @@
+{
+  "source": "us-17cfr275-206-4-7",
+  "version": "2024-11-19",
+  "upstream": {
+    "url": "https://www.ecfr.gov/api/versioner/v1/full/2024-11-19/title-17.xml?part=275&section=275.206%284%29-7",
+    "sha256": "7b8360a71bf236c17f18c6e5f4eea3005e9daf5eac560cdf63839eb5615f2c1f",
+    "retrievedAt": "2026-12-11T01:02:08.423309+00:00",
+    "publisherVersion": "eCFR up to date as of 2026-12-09"
+  },
+  "items": [
+    {
+      "id": "17 CFR 275.206(4)-7",
+      "kind": "section",
+      "label": "17 CFR 275.206(4)-7",
+      "title": "Compliance procedures and practices",
+      "text": "If you are an investment adviser registered or required to be registered under section 203 of the Investment Advisers Act of 1940 (15 U.S.C. 80b-3), it shall be unlawful within the meaning of section 206 of the Act (15 U.S.C. 80b-6) for you to provide investment advice to clients unless you:",
+      "order": 1,
+      "props": {
+        "source-note": "68 FR 74730, Dec. 24, 2003, as amended at 88 FR 63386, Sept. 14, 2023; 89 FR 91253, Nov. 19, 2024"
+      }
+    },
+    {
+      "id": "17 CFR 275.206(4)-7(a)",
+      "parent": "17 CFR 275.206(4)-7",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-7(a)",
+      "title": "Policies and procedures",
+      "text": "Adopt and implement written policies and procedures reasonably designed to prevent violation, by you and your supervised persons, of the Act and the rules that the Commission has adopted under the Act;",
+      "order": 2
+    },
+    {
+      "id": "17 CFR 275.206(4)-7(b)",
+      "parent": "17 CFR 275.206(4)-7",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-7(b)",
+      "title": "Annual review",
+      "text": "Review, no less frequently than annually, the adequacy of the policies and procedures established pursuant to this section and the effectiveness of their implementation; and",
+      "order": 3
+    },
+    {
+      "id": "17 CFR 275.206(4)-7(c)",
+      "parent": "17 CFR 275.206(4)-7",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-7(c)",
+      "title": "Chief compliance officer",
+      "text": "Designate an individual (who is a supervised person) responsible for administering the policies and procedures that you adopt under paragraph (a) of this section.",
+      "order": 4
+    }
+  ]
+}

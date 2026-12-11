@@ -1,0 +1,699 @@
+{
+  "source": "us-42cfr482-15",
+  "version": "2019-11-29",
+  "upstream": {
+    "url": "https://www.ecfr.gov/api/versioner/v1/full/2019-11-29/title-42.xml?part=482&section=482.15",
+    "sha256": "678d8aa4c8c0dbd2fcb32e5327960aefb49cc43f2bb22aff11c3d26996dced8c",
+    "retrievedAt": "2026-12-11T01:02:14.8689413+00:00",
+    "publisherVersion": "eCFR up to date as of 2026-12-09"
+  },
+  "items": [
+    {
+      "id": "42 CFR 482.15",
+      "kind": "section",
+      "label": "42 CFR 482.15",
+      "title": "Condition of participation: Emergency preparedness",
+      "text": "The hospital must comply with all applicable Federal, State, and local emergency preparedness requirements. The hospital must develop and maintain a comprehensive emergency preparedness program that meets the requirements of this section, utilizing an all-hazards approach. The emergency preparedness program must include, but not be limited to, the following elements:",
+      "order": 1,
+      "props": {
+        "source-note": "81 FR 64028, Sept. 16, 2016; 81 FR 80594, Nov. 16, 2016; 84 FR 51817, Sept. 30, 2019"
+      }
+    },
+    {
+      "id": "42 CFR 482.15(a)",
+      "parent": "42 CFR 482.15",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(a)",
+      "title": "Emergency plan",
+      "text": "The hospital must develop and maintain an emergency preparedness plan that must be reviewed, and updated at least every 2 years. The plan must do the following:",
+      "order": 2
+    },
+    {
+      "id": "42 CFR 482.15(a)(1)",
+      "parent": "42 CFR 482.15(a)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(a)(1)",
+      "text": "Be based on and include a documented, facility-based and community-based risk assessment, utilizing an all-hazards approach.",
+      "order": 3
+    },
+    {
+      "id": "42 CFR 482.15(a)(2)",
+      "parent": "42 CFR 482.15(a)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(a)(2)",
+      "text": "Include strategies for addressing emergency events identified by the risk assessment.",
+      "order": 4
+    },
+    {
+      "id": "42 CFR 482.15(a)(3)",
+      "parent": "42 CFR 482.15(a)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(a)(3)",
+      "text": "Address patient population, including, but not limited to, persons at-risk; the type of services the hospital has the ability to provide in an emergency; and continuity of operations, including delegations of authority and succession plans.",
+      "order": 5
+    },
+    {
+      "id": "42 CFR 482.15(a)(4)",
+      "parent": "42 CFR 482.15(a)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(a)(4)",
+      "text": "Include a process for cooperation and collaboration with local, tribal, regional, State, and Federal emergency preparedness officials' efforts to maintain an integrated response during a disaster or emergency situation.",
+      "order": 6
+    },
+    {
+      "id": "42 CFR 482.15(b)",
+      "parent": "42 CFR 482.15",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(b)",
+      "title": "Policies and procedures",
+      "text": "The hospital must develop and implement emergency preparedness policies and procedures, based on the emergency plan set forth in paragraph (a) of this section, risk assessment at paragraph (a)(1) of this section, and the communication plan at paragraph (c) of this section. The policies and procedures must be reviewed and updated at least every 2 years. At a minimum, the policies and procedures must address the following:",
+      "order": 7
+    },
+    {
+      "id": "42 CFR 482.15(b)(1)",
+      "parent": "42 CFR 482.15(b)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(b)(1)",
+      "text": "The provision of subsistence needs for staff and patients, whether they evacuate or shelter in place, include, but are not limited to the following:",
+      "order": 8
+    },
+    {
+      "id": "42 CFR 482.15(b)(1)(i)",
+      "parent": "42 CFR 482.15(b)(1)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(b)(1)(i)",
+      "text": "Food, water, medical, and pharmaceutical supplies.",
+      "order": 9
+    },
+    {
+      "id": "42 CFR 482.15(b)(1)(ii)",
+      "parent": "42 CFR 482.15(b)(1)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(b)(1)(ii)",
+      "text": "Alternate sources of energy to maintain the following:",
+      "order": 10
+    },
+    {
+      "id": "42 CFR 482.15(b)(1)(ii)(A)",
+      "parent": "42 CFR 482.15(b)(1)(ii)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(b)(1)(ii)(A)",
+      "text": "Temperatures to protect patient health and safety and for the safe and sanitary storage of provisions.",
+      "order": 11
+    },
+    {
+      "id": "42 CFR 482.15(b)(1)(ii)(B)",
+      "parent": "42 CFR 482.15(b)(1)(ii)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(b)(1)(ii)(B)",
+      "text": "Emergency lighting.",
+      "order": 12
+    },
+    {
+      "id": "42 CFR 482.15(b)(1)(ii)(C)",
+      "parent": "42 CFR 482.15(b)(1)(ii)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(b)(1)(ii)(C)",
+      "text": "Fire detection, extinguishing, and alarm systems.",
+      "order": 13
+    },
+    {
+      "id": "42 CFR 482.15(b)(1)(ii)(D)",
+      "parent": "42 CFR 482.15(b)(1)(ii)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(b)(1)(ii)(D)",
+      "text": "Sewage and waste disposal.",
+      "order": 14
+    },
+    {
+      "id": "42 CFR 482.15(b)(2)",
+      "parent": "42 CFR 482.15(b)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(b)(2)",
+      "text": "A system to track the location of on-duty staff and sheltered patients in the hospital's care during an emergency. If on-duty staff and sheltered patients are relocated during the emergency, the hospital must document the specific name and location of the receiving facility or other location.",
+      "order": 15
+    },
+    {
+      "id": "42 CFR 482.15(b)(3)",
+      "parent": "42 CFR 482.15(b)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(b)(3)",
+      "text": "Safe evacuation from the hospital, which includes consideration of care and treatment needs of evacuees; staff responsibilities; transportation; identification of evacuation location(s); and primary and alternate means of communication with external sources of assistance.",
+      "order": 16
+    },
+    {
+      "id": "42 CFR 482.15(b)(4)",
+      "parent": "42 CFR 482.15(b)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(b)(4)",
+      "text": "A means to shelter in place for patients, staff, and volunteers who remain in the facility.",
+      "order": 17
+    },
+    {
+      "id": "42 CFR 482.15(b)(5)",
+      "parent": "42 CFR 482.15(b)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(b)(5)",
+      "text": "A system of medical documentation that preserves patient information, protects confidentiality of patient information, and secures and maintains the availability of records.",
+      "order": 18
+    },
+    {
+      "id": "42 CFR 482.15(b)(6)",
+      "parent": "42 CFR 482.15(b)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(b)(6)",
+      "text": "The use of volunteers in an emergency and other emergency staffing strategies, including the process and role for integration of State and Federally designated health care professionals to address surge needs during an emergency.",
+      "order": 19
+    },
+    {
+      "id": "42 CFR 482.15(b)(7)",
+      "parent": "42 CFR 482.15(b)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(b)(7)",
+      "text": "The development of arrangements with other hospitals and other providers to receive patients in the event of limitations or cessation of operations to maintain the continuity of services to hospital patients.",
+      "order": 20
+    },
+    {
+      "id": "42 CFR 482.15(b)(8)",
+      "parent": "42 CFR 482.15(b)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(b)(8)",
+      "text": "The role of the hospital under a waiver declared by the Secretary, in accordance with section 1135 of the Act, in the provision of care and treatment at an alternate care site identified by emergency management officials.",
+      "order": 21
+    },
+    {
+      "id": "42 CFR 482.15(c)",
+      "parent": "42 CFR 482.15",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(c)",
+      "title": "Communication plan",
+      "text": "The hospital must develop and maintain an emergency preparedness communication plan that complies with Federal, State, and local laws and must be reviewed and updated at least every 2 years. The communication plan must include all of the following:",
+      "order": 22
+    },
+    {
+      "id": "42 CFR 482.15(c)(1)",
+      "parent": "42 CFR 482.15(c)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(c)(1)",
+      "text": "Names and contact information for the following:",
+      "order": 23
+    },
+    {
+      "id": "42 CFR 482.15(c)(1)(i)",
+      "parent": "42 CFR 482.15(c)(1)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(c)(1)(i)",
+      "text": "Staff.",
+      "order": 24
+    },
+    {
+      "id": "42 CFR 482.15(c)(1)(ii)",
+      "parent": "42 CFR 482.15(c)(1)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(c)(1)(ii)",
+      "text": "Entities providing services under arrangement.",
+      "order": 25
+    },
+    {
+      "id": "42 CFR 482.15(c)(1)(iii)",
+      "parent": "42 CFR 482.15(c)(1)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(c)(1)(iii)",
+      "text": "Patients' physicians.",
+      "order": 26
+    },
+    {
+      "id": "42 CFR 482.15(c)(1)(iv)",
+      "parent": "42 CFR 482.15(c)(1)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(c)(1)(iv)",
+      "text": "Other hospitals and CAHs",
+      "order": 27
+    },
+    {
+      "id": "42 CFR 482.15(c)(1)(v)",
+      "parent": "42 CFR 482.15(c)(1)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(c)(1)(v)",
+      "text": "Volunteers.",
+      "order": 28
+    },
+    {
+      "id": "42 CFR 482.15(c)(2)",
+      "parent": "42 CFR 482.15(c)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(c)(2)",
+      "text": "Contact information for the following:",
+      "order": 29
+    },
+    {
+      "id": "42 CFR 482.15(c)(2)(i)",
+      "parent": "42 CFR 482.15(c)(2)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(c)(2)(i)",
+      "text": "Federal, State, tribal, regional, and local emergency preparedness staff.",
+      "order": 30
+    },
+    {
+      "id": "42 CFR 482.15(c)(2)(ii)",
+      "parent": "42 CFR 482.15(c)(2)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(c)(2)(ii)",
+      "text": "Other sources of assistance.",
+      "order": 31
+    },
+    {
+      "id": "42 CFR 482.15(c)(3)",
+      "parent": "42 CFR 482.15(c)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(c)(3)",
+      "text": "Primary and alternate means for communicating with the following:",
+      "order": 32
+    },
+    {
+      "id": "42 CFR 482.15(c)(3)(i)",
+      "parent": "42 CFR 482.15(c)(3)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(c)(3)(i)",
+      "text": "Hospital's staff.",
+      "order": 33
+    },
+    {
+      "id": "42 CFR 482.15(c)(3)(ii)",
+      "parent": "42 CFR 482.15(c)(3)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(c)(3)(ii)",
+      "text": "Federal, State, tribal, regional, and local emergency management agencies.",
+      "order": 34
+    },
+    {
+      "id": "42 CFR 482.15(c)(4)",
+      "parent": "42 CFR 482.15(c)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(c)(4)",
+      "text": "A method for sharing information and medical documentation for patients under the hospital's care, as necessary, with other health care providers to maintain the continuity of care.",
+      "order": 35
+    },
+    {
+      "id": "42 CFR 482.15(c)(5)",
+      "parent": "42 CFR 482.15(c)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(c)(5)",
+      "text": "A means, in the event of an evacuation, to release patient information as permitted under 45 CFR 164.510(b)(1)(ii).",
+      "order": 36
+    },
+    {
+      "id": "42 CFR 482.15(c)(6)",
+      "parent": "42 CFR 482.15(c)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(c)(6)",
+      "text": "A means of providing information about the general condition and location of patients under the facility's care as permitted under 45 CFR 164.510(b)(4).",
+      "order": 37
+    },
+    {
+      "id": "42 CFR 482.15(c)(7)",
+      "parent": "42 CFR 482.15(c)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(c)(7)",
+      "text": "A means of providing information about the hospital's occupancy, needs, and its ability to provide assistance, to the authority having jurisdiction, the Incident Command Center, or designee.",
+      "order": 38
+    },
+    {
+      "id": "42 CFR 482.15(d)",
+      "parent": "42 CFR 482.15",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(d)",
+      "title": "Training and testing",
+      "text": "The hospital must develop and maintain an emergency preparedness training and testing program that is based on the emergency plan set forth in paragraph (a) of this section, risk assessment at paragraph (a)(1) of this section, policies and procedures at paragraph (b) of this section, and the communication plan at paragraph (c) of this section. The training and testing program must be reviewed and updated at least every 2 years.",
+      "order": 39
+    },
+    {
+      "id": "42 CFR 482.15(d)(1)",
+      "parent": "42 CFR 482.15(d)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(d)(1)",
+      "title": "Training program",
+      "text": "The hospital must do all of the following:",
+      "order": 40
+    },
+    {
+      "id": "42 CFR 482.15(d)(1)(i)",
+      "parent": "42 CFR 482.15(d)(1)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(d)(1)(i)",
+      "text": "Initial training in emergency preparedness policies and procedures to all new and existing staff, individuals providing services under arrangement, and volunteers, consistent with their expected role.",
+      "order": 41
+    },
+    {
+      "id": "42 CFR 482.15(d)(1)(ii)",
+      "parent": "42 CFR 482.15(d)(1)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(d)(1)(ii)",
+      "text": "Provide emergency preparedness training at least every 2 years.",
+      "order": 42
+    },
+    {
+      "id": "42 CFR 482.15(d)(1)(iii)",
+      "parent": "42 CFR 482.15(d)(1)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(d)(1)(iii)",
+      "text": "Maintain documentation of the training.",
+      "order": 43
+    },
+    {
+      "id": "42 CFR 482.15(d)(1)(iv)",
+      "parent": "42 CFR 482.15(d)(1)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(d)(1)(iv)",
+      "text": "Demonstrate staff knowledge of emergency procedures.",
+      "order": 44
+    },
+    {
+      "id": "42 CFR 482.15(d)(1)(v)",
+      "parent": "42 CFR 482.15(d)(1)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(d)(1)(v)",
+      "text": "If the emergency preparedness policies and procedures are significantly updated, the hospital must conduct training on the updated policies and procedures.",
+      "order": 45
+    },
+    {
+      "id": "42 CFR 482.15(d)(2)",
+      "parent": "42 CFR 482.15(d)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(d)(2)",
+      "title": "Testing",
+      "text": "The hospital must conduct exercises to test the emergency plan at least twice per year. The hospital must do all of the following:",
+      "order": 46
+    },
+    {
+      "id": "42 CFR 482.15(d)(2)(i)",
+      "parent": "42 CFR 482.15(d)(2)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(d)(2)(i)",
+      "text": "Participate in an annual full-scale exercise that is community-based; or",
+      "order": 47
+    },
+    {
+      "id": "42 CFR 482.15(d)(2)(i)(A)",
+      "parent": "42 CFR 482.15(d)(2)(i)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(d)(2)(i)(A)",
+      "text": "When a community-based exercise is not accessible, conduct an annual individual, facility-based functional exercise; or.",
+      "order": 48
+    },
+    {
+      "id": "42 CFR 482.15(d)(2)(i)(B)",
+      "parent": "42 CFR 482.15(d)(2)(i)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(d)(2)(i)(B)",
+      "text": "If the hospital experiences an actual natural or man-made emergency that requires activation of the emergency plan, the hospital is exempt from engaging in its next required full-scale community-based exercise or individual, facility-based functional exercise following the onset of the emergency event.",
+      "order": 49
+    },
+    {
+      "id": "42 CFR 482.15(d)(2)(ii)",
+      "parent": "42 CFR 482.15(d)(2)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(d)(2)(ii)",
+      "text": "Conduct an additional annual exercise that may include, but is not limited to the following:",
+      "order": 50
+    },
+    {
+      "id": "42 CFR 482.15(d)(2)(ii)(A)",
+      "parent": "42 CFR 482.15(d)(2)(ii)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(d)(2)(ii)(A)",
+      "text": "A second full-scale exercise that is community-based or an individual, facility-based functional exercise; or",
+      "order": 51
+    },
+    {
+      "id": "42 CFR 482.15(d)(2)(ii)(B)",
+      "parent": "42 CFR 482.15(d)(2)(ii)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(d)(2)(ii)(B)",
+      "text": "A mock disaster drill; or",
+      "order": 52
+    },
+    {
+      "id": "42 CFR 482.15(d)(2)(ii)(C)",
+      "parent": "42 CFR 482.15(d)(2)(ii)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(d)(2)(ii)(C)",
+      "text": "A tabletop exercise or workshop that is led by a facilitator and includes a group discussion, using a narrated, clinically-relevant emergency scenario, and a set of problem statements, directed messages, or prepared questions designed to challenge an emergency plan.",
+      "order": 53
+    },
+    {
+      "id": "42 CFR 482.15(d)(2)(iii)",
+      "parent": "42 CFR 482.15(d)(2)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(d)(2)(iii)",
+      "text": "Analyze the hospital's response to and maintain documentation of all drills, tabletop exercises, and emergency events, and revise the hospital's emergency plan, as needed.",
+      "order": 54
+    },
+    {
+      "id": "42 CFR 482.15(e)",
+      "parent": "42 CFR 482.15",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(e)",
+      "title": "Emergency and standby power systems",
+      "text": "The hospital must implement emergency and standby power systems based on the emergency plan set forth in paragraph (a) of this section and in the policies and procedures plan set forth in paragraphs (b)(1)(i) and (ii) of this section.",
+      "order": 55
+    },
+    {
+      "id": "42 CFR 482.15(e)(1)",
+      "parent": "42 CFR 482.15(e)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(e)(1)",
+      "title": "Emergency generator location",
+      "text": "The generator must be located in accordance with the location requirements found in the Health Care Facilities Code (NFPA 99 and Tentative Interim Amendments TIA 12-2, TIA 12-3, TIA 12-4, TIA 12-5, and TIA 12-6), Life Safety Code (NFPA 101 and Tentative Interim Amendments TIA 12-1, TIA 12-2, TIA 12-3, and TIA 12-4), and NFPA 110, when a new structure is built or when an existing structure or building is renovated.",
+      "order": 56
+    },
+    {
+      "id": "42 CFR 482.15(e)(2)",
+      "parent": "42 CFR 482.15(e)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(e)(2)",
+      "title": "Emergency generator inspection and testing",
+      "text": "The hospital must implement the emergency power system inspection, testing, and maintenance requirements found in the Health Care Facilities Code, NFPA 110, and Life Safety Code.",
+      "order": 57
+    },
+    {
+      "id": "42 CFR 482.15(e)(3)",
+      "parent": "42 CFR 482.15(e)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(e)(3)",
+      "title": "Emergency generator fuel",
+      "text": "Hospitals that maintain an onsite fuel source to power emergency generators must have a plan for how it will keep emergency power systems operational during the emergency, unless it evacuates.",
+      "order": 58
+    },
+    {
+      "id": "42 CFR 482.15(f)",
+      "parent": "42 CFR 482.15",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(f)",
+      "title": "Integrated healthcare systems",
+      "text": "If a hospital is part of a healthcare system consisting of multiple separately certified healthcare facilities that elects to have a unified and integrated emergency preparedness program, the hospital may choose to participate in the healthcare system's coordinated emergency preparedness program. If elected, the unified and integrated emergency preparedness program must—",
+      "order": 59
+    },
+    {
+      "id": "42 CFR 482.15(f)(1)",
+      "parent": "42 CFR 482.15(f)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(f)(1)",
+      "text": "Demonstrate that each separately certified facility within the system actively participated in the development of the unified and integrated emergency preparedness program.",
+      "order": 60
+    },
+    {
+      "id": "42 CFR 482.15(f)(2)",
+      "parent": "42 CFR 482.15(f)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(f)(2)",
+      "text": "Be developed and maintained in a manner that takes into account each separately certified facility's unique circumstances, patient populations, and services offered.",
+      "order": 61
+    },
+    {
+      "id": "42 CFR 482.15(f)(3)",
+      "parent": "42 CFR 482.15(f)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(f)(3)",
+      "text": "Demonstrate that each separately certified facility is capable of actively using the unified and integrated emergency preparedness program and is in compliance with the program.",
+      "order": 62
+    },
+    {
+      "id": "42 CFR 482.15(f)(4)",
+      "parent": "42 CFR 482.15(f)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(f)(4)",
+      "text": "Include a unified and integrated emergency plan that meets the requirements of paragraphs (a)(2), (3), and (4) of this section. The unified and integrated emergency plan must also be based on and include the following:",
+      "order": 63
+    },
+    {
+      "id": "42 CFR 482.15(f)(4)(i)",
+      "parent": "42 CFR 482.15(f)(4)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(f)(4)(i)",
+      "text": "A documented community-based risk assessment, utilizing an all-hazards approach.",
+      "order": 64
+    },
+    {
+      "id": "42 CFR 482.15(f)(4)(ii)",
+      "parent": "42 CFR 482.15(f)(4)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(f)(4)(ii)",
+      "text": "A documented individual facility-based risk assessment for each separately certified facility within the health system, utilizing an all-hazards approach.",
+      "order": 65
+    },
+    {
+      "id": "42 CFR 482.15(f)(5)",
+      "parent": "42 CFR 482.15(f)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(f)(5)",
+      "text": "Include integrated policies and procedures that meet the requirements set forth in paragraph (b) of this section, a coordinated communication plan and training and testing programs that meet the requirements of paragraphs (c) and (d) of this section, respectively.",
+      "order": 66
+    },
+    {
+      "id": "42 CFR 482.15(g)",
+      "parent": "42 CFR 482.15",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(g)",
+      "title": "Transplant hospitals",
+      "text": "If a hospital has one or more transplant programs (as defined in § 482.70)—",
+      "order": 67
+    },
+    {
+      "id": "42 CFR 482.15(g)(1)",
+      "parent": "42 CFR 482.15(g)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(g)(1)",
+      "text": "A representative from each transplant program must be included in the development and maintenance of the hospital's emergency preparedness program; and",
+      "order": 68
+    },
+    {
+      "id": "42 CFR 482.15(g)(2)",
+      "parent": "42 CFR 482.15(g)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(g)(2)",
+      "text": "The hospital must develop and maintain mutually agreed upon protocols that address the duties and responsibilities of the hospital, each transplant program, and the OPO for the DSA where the hospital is situated, unless the hospital has been granted a waiver to work with another OPO, during an emergency.",
+      "order": 69
+    },
+    {
+      "id": "42 CFR 482.15(h)",
+      "parent": "42 CFR 482.15",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(h)",
+      "text": "The standards incorporated by reference in this section are approved for incorporation by reference by the Director of the Office of the Federal Register in accordance with 5 U.S.C. 552(a) and 1 CFR part 51. You may obtain the material from the sources listed below. You may inspect a copy at the CMS Information Resource Center, 7500 Security Boulevard, Baltimore, MD or at the National Archives and Records Administration (NARA). For information on the availability of this material at NARA, call 202-741-6030, or go to: http://www.archives.gov/federal_register/code_of_federal_regulations/ibr_locations.html. If any changes in this edition of the Code are incorporated by reference, CMS will publish a document in the Federal Register to announce the changes.",
+      "order": 70
+    },
+    {
+      "id": "42 CFR 482.15(h)(1)",
+      "parent": "42 CFR 482.15(h)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(h)(1)",
+      "text": "National Fire Protection Association, 1 Batterymarch Park, Quincy, MA 02169, www.nfpa.org, 1.617.770.3000.",
+      "order": 71
+    },
+    {
+      "id": "42 CFR 482.15(i)",
+      "parent": "42 CFR 482.15",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(i)",
+      "text": "NFPA 99, Health Care Facilities Code, 2012 edition, issued August 11, 2011.",
+      "order": 72
+    },
+    {
+      "id": "42 CFR 482.15(ii)",
+      "parent": "42 CFR 482.15",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(ii)",
+      "text": "Technical interim amendment (TIA) 12-2 to NFPA 99, issued August 11, 2011.",
+      "order": 73
+    },
+    {
+      "id": "42 CFR 482.15(iii)",
+      "parent": "42 CFR 482.15",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(iii)",
+      "text": "TIA 12-3 to NFPA 99, issued August 9, 2012.",
+      "order": 74
+    },
+    {
+      "id": "42 CFR 482.15(iii)(iv)",
+      "parent": "42 CFR 482.15(iii)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(iii)(iv)",
+      "text": "TIA 12-4 to NFPA 99, issued March 7, 2013.",
+      "order": 75
+    },
+    {
+      "id": "42 CFR 482.15(iii)(v)",
+      "parent": "42 CFR 482.15(iii)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(iii)(v)",
+      "text": "TIA 12-5 to NFPA 99, issued August 1, 2013.",
+      "order": 76
+    },
+    {
+      "id": "42 CFR 482.15(iii)(vi)",
+      "parent": "42 CFR 482.15(iii)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(iii)(vi)",
+      "text": "TIA 12-6 to NFPA 99, issued March 3, 2014.",
+      "order": 77
+    },
+    {
+      "id": "42 CFR 482.15(iii)(vii)",
+      "parent": "42 CFR 482.15(iii)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(iii)(vii)",
+      "text": "NFPA 101, Life Safety Code, 2012 edition, issued August 11, 2011.",
+      "order": 78
+    },
+    {
+      "id": "42 CFR 482.15(iii)(viii)",
+      "parent": "42 CFR 482.15(iii)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(iii)(viii)",
+      "text": "TIA 12-1 to NFPA 101, issued August 11, 2011.",
+      "order": 79
+    },
+    {
+      "id": "42 CFR 482.15(iii)(ix)",
+      "parent": "42 CFR 482.15(iii)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(iii)(ix)",
+      "text": "TIA 12-2 to NFPA 101, issued October 30, 2012.",
+      "order": 80
+    },
+    {
+      "id": "42 CFR 482.15(iii)(x)",
+      "parent": "42 CFR 482.15(iii)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(iii)(x)",
+      "text": "TIA 12-3 to NFPA 101, issued October 22, 2013.",
+      "order": 81
+    },
+    {
+      "id": "42 CFR 482.15(iii)(xi)",
+      "parent": "42 CFR 482.15(iii)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(iii)(xi)",
+      "text": "TIA 12-4 to NFPA 101, issued October 22, 2013.",
+      "order": 82
+    },
+    {
+      "id": "42 CFR 482.15(iii)(xii)",
+      "parent": "42 CFR 482.15(iii)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(iii)(xii)",
+      "text": "NFPA 110, Standard for Emergency and Standby Power Systems, 2010 edition, including TIAs to chapter 7, issued August 6, 2009.",
+      "order": 83
+    },
+    {
+      "id": "42 CFR 482.15(iii)(2)",
+      "parent": "42 CFR 482.15(iii)",
+      "kind": "paragraph",
+      "label": "42 CFR 482.15(iii)(2)",
+      "text": "[Reserved]",
+      "order": 84
+    }
+  ]
+}

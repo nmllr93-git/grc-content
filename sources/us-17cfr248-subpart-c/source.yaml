@@ -3,7 +3,7 @@ name: "SEC Regulation S-ID: Identity Theft Red Flags (17 CFR 248 Subpart C)"
 owner: Securities and Exchange Commission (SEC)
 jurisdiction: US federal regulation
 content-level: full
-status: planned
+status: active
 official-url: https://www.ecfr.gov/current/title-17/part-248/subpart-C
 license: US federal regulation, public domain
 notes: "Broker-dealers, investment companies and advisers with covered accounts."

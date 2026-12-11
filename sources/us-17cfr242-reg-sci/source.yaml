@@ -3,7 +3,7 @@ name: "SEC Regulation SCI: Systems Compliance and Integrity (17 CFR Part 242)"
 owner: Securities and Exchange Commission (SEC)
 jurisdiction: US federal regulation
 content-level: full
-status: planned
+status: active
 official-url: https://www.ecfr.gov/current/title-17/part-242/subpart-ECFRe106e84e67e2bc9
 license: US federal regulation, public domain
 notes: "Exchanges, clearing agencies and other SCI entities. eCFR names this subpart with a generated ID; if that ID ever changes, the sync fails loudly."

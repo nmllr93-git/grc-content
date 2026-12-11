@@ -3,7 +3,7 @@ name: "HIPAA Breach Notification Rule (45 CFR Part 164 Subpart D)"
 owner: HHS Office for Civil Rights (OCR)
 jurisdiction: US federal regulation
 content-level: full
-status: planned
+status: active
 official-url: https://www.ecfr.gov/current/title-45/part-164/subpart-D
 license: US federal regulation, public domain
 notes: "Notice to individuals, HHS and media after a breach of unsecured PHI."

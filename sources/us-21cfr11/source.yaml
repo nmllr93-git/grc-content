@@ -3,7 +3,7 @@ name: "FDA Electronic Records and Electronic Signatures (21 CFR Part 11)"
 owner: Food and Drug Administration (FDA)
 jurisdiction: US federal regulation
 content-level: full
-status: planned
+status: active
 official-url: https://www.ecfr.gov/current/title-21/part-11
 license: US federal regulation, public domain
 notes: "Life sciences and medical device makers using electronic records."

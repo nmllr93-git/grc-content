@@ -3,7 +3,7 @@ name: "FTC Health Breach Notification Rule (16 CFR Part 318)"
 owner: Federal Trade Commission (FTC)
 jurisdiction: US federal regulation
 content-level: full
-status: planned
+status: active
 official-url: https://www.ecfr.gov/current/title-16/part-318
 license: US federal regulation, public domain
 notes: "Covers health apps and other vendors of personal health records not covered by HIPAA."
