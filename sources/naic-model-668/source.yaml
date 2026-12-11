@@ -1,0 +1,10 @@
+id: naic-model-668
+name: "NAIC Insurance Data Security Model Law (#668)"
+owner: National Association of Insurance Commissioners (NAIC)
+jurisdiction: US states (insurance)
+content-level: summary
+status: planned
+official-url: https://content.naic.org/sites/default/files/model-law-668.pdf
+notes: "NAIC models are copyrighted. Ship our own summary; state enactments carry the actual text."
+loader:
+  type: manual

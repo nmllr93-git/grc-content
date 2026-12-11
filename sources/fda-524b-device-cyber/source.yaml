@@ -1,0 +1,10 @@
+id: fda-524b-device-cyber
+name: "FDA medical device cybersecurity requirements (FD&C Act section 524B)"
+owner: Food and Drug Administration (FDA)
+jurisdiction: US (medical device makers)
+content-level: full
+status: planned
+official-url: https://www.fda.gov/medical-devices/digital-health-center-excellence/cybersecurity
+notes: "Statute plus FDA premarket guidance, not in the CFR. Load by hand."
+loader:
+  type: manual

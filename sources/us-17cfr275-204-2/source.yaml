@@ -1,0 +1,14 @@
+id: us-17cfr275-204-2
+name: "SEC Investment Adviser Books and Records (17 CFR 275.204-2)"
+owner: Securities and Exchange Commission (SEC)
+jurisdiction: US federal regulation
+content-level: full
+status: planned
+official-url: https://www.ecfr.gov/current/title-17/section-275.204-2
+license: US federal regulation, public domain
+notes: "Recordkeeping rule for registered investment advisers."
+loader:
+  type: ecfr
+  title: 17
+  part: "275"
+  section: "275.204-2"

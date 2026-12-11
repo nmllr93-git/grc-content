@@ -1,0 +1,14 @@
+id: us-42cfr482-15
+name: "CMS Emergency Preparedness for Hospitals (42 CFR 482.15)"
+owner: Centers for Medicare & Medicaid Services (CMS)
+jurisdiction: US federal regulation
+content-level: full
+status: planned
+official-url: https://www.ecfr.gov/current/title-42/section-482.15
+license: US federal regulation, public domain
+notes: "Hospital condition of participation; other provider types have matching sections."
+loader:
+  type: ecfr
+  title: 42
+  part: "482"
+  section: "482.15"

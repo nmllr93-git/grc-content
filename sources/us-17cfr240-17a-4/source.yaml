@@ -1,0 +1,14 @@
+id: us-17cfr240-17a-4
+name: "SEC Broker-Dealer Records Retention (17 CFR 240.17a-4)"
+owner: Securities and Exchange Commission (SEC)
+jurisdiction: US federal regulation
+content-level: full
+status: planned
+official-url: https://www.ecfr.gov/current/title-17/section-240.17a-4
+license: US federal regulation, public domain
+notes: "Includes electronic recordkeeping requirements."
+loader:
+  type: ecfr
+  title: 17
+  part: "240"
+  section: "240.17a-4"

@@ -1,0 +1,10 @@
+id: us-state-insurance-data-security
+name: "State insurance data security laws (enactments of NAIC #668)"
+owner: State legislatures and insurance departments
+jurisdiction: US states (insurance)
+content-level: summary
+status: planned
+official-url: https://content.naic.org/
+notes: "One summary per adopting state, with differences from the model, links to the statute, and review dates."
+loader:
+  type: manual

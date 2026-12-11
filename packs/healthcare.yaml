@@ -1,0 +1,15 @@
+id: healthcare
+name: Healthcare
+description: Providers, health plans, business associates, health apps and life sciences. HIPAA, Part 2, information blocking, FTC health breach rule, FDA Part 11.
+sources:
+  - us-45cfr160
+  - us-45cfr164-subpart-c
+  - us-45cfr164-subpart-d
+  - us-45cfr164-subpart-e
+  - us-42cfr2
+  - us-45cfr171
+  - us-16cfr318
+  - us-21cfr11
+  - us-42cfr482-15
+  - hhs-405d-hicp
+  - fda-524b-device-cyber
