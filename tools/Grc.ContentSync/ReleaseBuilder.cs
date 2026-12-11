@@ -4,7 +4,7 @@ namespace Grc.ContentSync;
 
 /// <summary>
 /// Builds the file the product imports: grc-content-{release}.zip with the latest version of every
-/// active source, the packs, the crosswalks, a manifest.json and SHA256SUMS.
+/// active source, the packs, the bundled crosswalks' latest links, a manifest.json and SHA256SUMS.
 /// </summary>
 public static class ReleaseBuilder
 {
@@ -16,6 +16,7 @@ public static class ReleaseBuilder
         Directory.CreateDirectory(stage);
 
         var entries = new List<object>();
+        var shipped = new HashSet<string>(StringComparer.Ordinal);
         foreach (var s in repo.LoadSources().Where(s => s.Status != "planned"))
         {
             var version = repo.Versions(s.Id).LastOrDefault();
@@ -33,12 +34,40 @@ public static class ReleaseBuilder
                 File.WriteAllText(file, Json.Serialize(set));
                 sha = Hashing.Sha256(File.ReadAllBytes(file));
                 mappableCount = mappable.Count;
+                shipped.Add(s.Id);
             }
             entries.Add(new { id = s.Id, name = s.Name, contentLevel = s.ContentLevel, status = s.Status, version, mappable = mappableCount, sha256 = sha });
         }
 
         CopyDir(repo.PacksDir, Path.Combine(stage, "packs"));
-        CopyDir(repo.CrosswalksDir, Path.Combine(stage, "crosswalks"));
+
+        // Crosswalks: the latest links of each bundled one whose sources ship; customer-import ones
+        // are listed (so the product can say where to get them) but carry no links.
+        var crosswalks = new List<object>();
+        foreach (var x in repo.LoadCrosswalks().Where(x => x.Status != "planned" || x.Distribution == "customer-import"))
+        {
+            string? version = null, sha = null;
+            int? links = null;
+            if (x.Distribution == "bundled" && shipped.Contains(x.From) && shipped.Contains(x.To) && repo.LatestCrosswalk(x.Id) is { } set)
+            {
+                var dest = Path.Combine(stage, "crosswalks", x.Id);
+                Directory.CreateDirectory(dest);
+                var file = Path.Combine(dest, "links.json");
+                File.WriteAllText(file, Json.Serialize(set));
+                version = set.Version;
+                links = set.Links.Count;
+                sha = Hashing.Sha256(File.ReadAllBytes(file));
+            }
+            else if (x.Distribution == "bundled")
+            {
+                continue;
+            }
+            crosswalks.Add(new
+            {
+                id = x.Id, name = x.Name, from = x.From, to = x.To, publisher = x.Publisher, officialUrl = x.OfficialUrl,
+                license = x.License, distribution = x.Distribution, notes = x.Notes, version, links, sha256 = sha,
+            });
+        }
 
         File.WriteAllText(Path.Combine(stage, "manifest.json"), Json.Serialize(new
         {
@@ -46,6 +75,7 @@ public static class ReleaseBuilder
             createdAt = DateTimeOffset.UtcNow,
             sources = entries,
             packs = repo.LoadPacks().Select(p => new { p.Id, p.Name, p.Sources }),
+            crosswalks,
         }));
 
         var sums = Directory.GetFiles(stage, "*", SearchOption.AllDirectories)

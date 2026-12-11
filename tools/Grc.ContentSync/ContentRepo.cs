@@ -56,6 +56,61 @@ public sealed class ContentRepo(string root)
         File.WriteAllText(Path.Combine(dir, "changes.md"), changesMarkdown);
     }
 
+    // ---- Crosswalks: crosswalks/{id}/crosswalk.yaml and crosswalks/{id}/versions/{date}/links.json ----
+
+    public List<CrosswalkManifest> LoadCrosswalks()
+    {
+        var list = new List<CrosswalkManifest>();
+        if (!Directory.Exists(CrosswalksDir)) return list;
+        foreach (var dir in Directory.GetDirectories(CrosswalksDir).Order(StringComparer.Ordinal))
+        {
+            var file = Path.Combine(dir, "crosswalk.yaml");
+            if (!File.Exists(file)) continue;
+            var m = Yaml.Read<CrosswalkManifest>(file);
+            m.Folder = Path.GetFileName(dir);
+            list.Add(m);
+        }
+        return list;
+    }
+
+    public string CrosswalkVersionsDir(string id) => Path.Combine(CrosswalksDir, id, "versions");
+
+    public List<string> CrosswalkVersions(string id)
+    {
+        var dir = CrosswalkVersionsDir(id);
+        return Directory.Exists(dir)
+            ? Directory.GetDirectories(dir).Select(Path.GetFileName).OfType<string>().Order(StringComparer.Ordinal).ToList()
+            : [];
+    }
+
+    public string LinksPath(string id, string version) => Path.Combine(CrosswalkVersionsDir(id), version, "links.json");
+
+    public CrosswalkSet ReadCrosswalk(string id, string version) =>
+        Json.Deserialize<CrosswalkSet>(File.ReadAllText(LinksPath(id, version)));
+
+    public CrosswalkSet? LatestCrosswalk(string id)
+    {
+        var v = CrosswalkVersions(id).LastOrDefault();
+        return v is null ? null : ReadCrosswalk(id, v);
+    }
+
+    public void WriteCrosswalk(CrosswalkSet set, string changesMarkdown)
+    {
+        var dir = Path.Combine(CrosswalkVersionsDir(set.Crosswalk), set.Version);
+        Directory.CreateDirectory(dir);
+        File.WriteAllText(Path.Combine(dir, "links.json"), Json.Serialize(set));
+        File.WriteAllText(Path.Combine(dir, "changes.md"), changesMarkdown);
+    }
+
+    /// <summary>A bundled crosswalk goes live the first time sync loads it, like a source.</summary>
+    public void SetStatus(CrosswalkManifest crosswalk, string status)
+    {
+        var file = Path.Combine(CrosswalksDir, crosswalk.Folder, "crosswalk.yaml");
+        var lines = File.ReadAllLines(file).Select(l => l.StartsWith("status:", StringComparison.Ordinal) ? $"status: {status}" : l);
+        File.WriteAllLines(file, lines);
+        crosswalk.Status = status;
+    }
+
     /// <summary>Automated sources go live (status active) the first time they load; the pull request review gates it.</summary>
     public void SetStatus(SourceManifest source, string status)
     {

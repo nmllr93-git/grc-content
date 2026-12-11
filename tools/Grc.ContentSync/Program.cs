@@ -5,6 +5,8 @@ using Grc.ContentSync.Loaders;
 //   sync [--only <source-id>]       fetch upstream text, write new versions where it changed
 //   validate                        check manifests, packs and every citations.json
 //   release --version <yyyy.mm.n>   build dist/grc-content-<version>.zip for the product
+// sync also refreshes bundled crosswalks (crosswalks/*/crosswalk.yaml); --only takes a crosswalk id too,
+// and --only <crosswalk> --file <xlsx> loads the publisher's workbook from disk when their site is down.
 // Options: --root <repo folder> (default: nearest folder above that has sources/)
 
 var argList = args.ToList();
@@ -32,7 +34,12 @@ switch (argList.FirstOrDefault())
             "oscal" => new OscalLoader(http),
             "ecfr" => new EcfrLoader(http),
             _ => null,
-        }, Console.Out);
+        }, Console.Out, new OlirXlsxLoader(http, Opt("--file")));
+        if (Opt("--file") is not null && Opt("--only") is null)
+        {
+            Console.Error.WriteLine("--file needs --only <crosswalk id>.");
+            return 2;
+        }
         var (changed, failed, summary) = await syncer.RunAsync(Opt("--only"));
         File.WriteAllText(Path.Combine(repo.Root, "sync-summary.md"), summary.Length > 0 ? summary : "No upstream changes.\n");
         Console.WriteLine($"Done: {changed} source(s) changed, {failed} failed.");
