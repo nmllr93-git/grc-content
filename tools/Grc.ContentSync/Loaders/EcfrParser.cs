@@ -85,8 +85,12 @@ public static partial class EcfrParser
         var section = ctx.Add(id, parent, "section", id, title, null);
         AddNotes(div, section);
 
-        var stack = new MarkerStack(SectionLevels);
-        Citation current = section;
+        // Paragraph numbering normally runs through the whole section. Definitions break that:
+        // "Business associate: (1) ... (2) ..." restarts at (1) under each term, so each defined
+        // term opens its own numbering scope until a paragraph continues the outer numbering.
+        var outer = new Scope(id, section, new MarkerStack(SectionLevels));
+        var scope = outer;
+        Citation current = section, outerCurrent = section;
         var intro = new List<string>();
 
         foreach (var el in div.Elements())
@@ -94,10 +98,13 @@ public static partial class EcfrParser
             if (Skip.Contains(el.Name.LocalName) || IsDiv(el)) continue;
             var (text, italics) = TextOf(el);
             if (text.Length == 0) continue;
+            var isParagraph = el.Name.LocalName is "P" or "FP";
 
             var m = ParagraphMarkerRegex().Match(text);
-            if (m.Success && el.Name.LocalName is "P" or "FP")
+            if (m.Success && isParagraph)
             {
+                if (scope != outer && !scope.Stack.Accepts(m.Groups[1].Captures[0].Value)) scope = outer;
+
                 // One <P> can open several levels: "(1) <I>Reportable cyber incident.</I> (i) A reportable..."
                 // or "(2) <I>Filing procedures</I>—(i) <I>Timing.</I> A credit union must...".
                 var body = text;
@@ -106,20 +113,40 @@ public static partial class EcfrParser
                     var markers = m.Groups[1].Captures;
                     for (var k = 0; k < markers.Count; k++)
                     {
-                        var opened = stack.Push(markers[k].Value);
+                        var opened = scope.Stack.Push(markers[k].Value);
                         // "(c)(1) text": (c) has no text of its own but must exist as (1)'s parent.
-                        if (k < markers.Count - 1) EnsureParagraph(ctx, section, id, opened);
+                        if (k < markers.Count - 1) EnsureParagraph(ctx, scope, opened);
                     }
-                    var path = stack.Path;
+                    var path = scope.Stack.Path;
                     var (ptitle, rest) = SplitTitle(body[m.Length..].Trim(), italics);
-                    var pid = id + string.Concat(path.Select(p => $"({p})"));
-                    var pparent = path.Count == 1 ? section.Id : id + string.Concat(path.Take(path.Count - 1).Select(p => $"({p})"));
-                    if (!ctx.Has(pparent)) pparent = section.Id;
+                    var pid = scope.IdOf(path);
+                    var pparent = path.Count == 1 ? scope.Root.Id : scope.IdOf(path.Take(path.Count - 1));
+                    if (!ctx.Has(pparent)) pparent = scope.Root.Id;
 
                     m = ParagraphMarkerRegex().Match(rest);
                     var ownText = m.Success ? null : rest;
                     current = ctx.Add(pid, pparent, "paragraph", pid, ptitle, string.IsNullOrEmpty(ownText) ? null : ownText);
+                    if (scope == outer) outerCurrent = current;
                     body = rest;
+                }
+            }
+            else if (isParagraph && DefinedTerm(text, italics) is { } term)
+            {
+                // "<I>Compromise</I> means..." or "<I>Business associate:</I> (1) Except as..."
+                var rest = text[term.Length..].Trim();
+                var name = term.Trim().TrimEnd(':', '.', '—', ',').Trim();
+                var did = $"{outerCurrent.Id} \"{name}\"";
+                var inline = ParagraphMarkerRegex().Match(rest);
+                var defText = term.TrimEnd().EndsWith(':') || term.TrimEnd().EndsWith('.') ? rest : text; // keep "X means..." readable
+                current = ctx.Add(did, outerCurrent.Id, "definition", did, name, inline.Success || rest.Length == 0 ? null : defText);
+                scope = new Scope(current.Id, current, new MarkerStack(SectionLevels));
+                if (inline.Success)
+                {
+                    foreach (Capture marker in inline.Groups[1].Captures) scope.Stack.Push(marker.Value);
+                    var path = scope.Stack.Path;
+                    var pid = scope.IdOf(path);
+                    var after = rest[inline.Length..].Trim();
+                    current = ctx.Add(pid, current.Id, "paragraph", pid, null, after.Length > 0 ? after : null);
                 }
             }
             else if (current == section)
@@ -134,12 +161,30 @@ public static partial class EcfrParser
         if (intro.Count > 0) section.Text = string.Join("\n", intro);
     }
 
-    private static void EnsureParagraph(Context ctx, Citation section, string sectionId, IReadOnlyList<string> path)
+    private sealed record Scope(string Prefix, Citation Root, MarkerStack Stack)
     {
-        var pid = sectionId + string.Concat(path.Select(p => $"({p})"));
+        public string IdOf(IEnumerable<string> path) => Prefix + string.Concat(path.Select(p => $"({p})"));
+    }
+
+    private static readonly string[] DefinitionVerbs =
+        ["means", "mean ", "has the", "have the", "includes", "include ", "refers", "shall mean", "is defined", "—", ":", "(", ","];
+
+    /// <summary>The italic term that opens a definition paragraph, or null if this is not one.</summary>
+    private static string? DefinedTerm(string text, List<string> italics)
+    {
+        if (italics.Count == 0) return null;
+        var term = italics[0];
+        if (term.Length is < 2 or > 120 || !text.StartsWith(term, StringComparison.Ordinal)) return null;
+        var rest = text[term.Length..].TrimStart();
+        return term.EndsWith(':') || term.EndsWith('.') || DefinitionVerbs.Any(v => rest.StartsWith(v, StringComparison.Ordinal)) ? term : null;
+    }
+
+    private static void EnsureParagraph(Context ctx, Scope scope, IReadOnlyList<string> path)
+    {
+        var pid = scope.IdOf(path);
         if (ctx.Has(pid)) return;
-        var parent = path.Count == 1 ? section.Id : sectionId + string.Concat(path.Take(path.Count - 1).Select(p => $"({p})"));
-        ctx.Add(pid, ctx.Has(parent) ? parent : section.Id, "paragraph", pid, null, null);
+        var parent = path.Count == 1 ? scope.Root.Id : scope.IdOf(path.Take(path.Count - 1));
+        ctx.Add(pid, ctx.Has(parent) ? parent : scope.Root.Id, "paragraph", pid, null, null);
     }
 
     private static void Appendix(XElement div, string? parent, string? head, Context ctx)

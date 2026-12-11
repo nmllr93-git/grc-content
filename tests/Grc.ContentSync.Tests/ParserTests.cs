@@ -87,9 +87,25 @@ public class EcfrParserTests
     }
 
     [Fact]
-    public void Unmarked_paragraphs_join_the_paragraph_above()
+    public void Defined_terms_inside_a_paragraph_become_definitions_and_numbering_resumes()
     {
-        Assert.Equal("For purposes of this part:\nDisruption means an unplanned outage.", Get("12 CFR 999.1(b)(2)").Text);
+        Assert.Equal("For purposes of this part:", Get("12 CFR 999.1(b)(2)").Text);
+        var d = Get("12 CFR 999.1(b)(2) \"Disruption\"");
+        Assert.Equal("definition", d.Kind);
+        Assert.Equal("12 CFR 999.1(b)(2)", d.Parent);
+        Assert.Equal("Disruption means an unplanned outage.", d.Text);
+        Assert.Equal("12 CFR 999.1(b)", Get("12 CFR 999.1(b)(3)").Parent);
+    }
+
+    [Fact]
+    public void Each_defined_term_restarts_its_own_numbering()
+    {
+        Assert.Equal("As used in this part:", Get("12 CFR 999.2").Text);
+        Assert.Equal("Except as provided in paragraph (2), a person who acts for an institution.", Get("12 CFR 999.2 \"Associate\"(1)").Text);
+        Assert.Equal("12 CFR 999.2 \"Associate\"(1)", Get("12 CFR 999.2 \"Associate\"(1)(i)").Parent);
+        Assert.Equal("12 CFR 999.2 \"Associate\"", Get("12 CFR 999.2 \"Associate\"(2)").Parent);
+        Assert.Equal("Covered entity means an institution subject to this part.", Get("12 CFR 999.2 \"Covered entity\"").Text);
+        Assert.Equal("Excludes public information.", Get("12 CFR 999.2 \"Record\"(2)").Text);
     }
 
     [Fact]

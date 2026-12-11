@@ -20,6 +20,19 @@ public sealed class MarkerStack(params MarkerType[] levels)
         return copy;
     }
 
+    /// <summary>
+    /// True when the marker fits this outline without guessing: it continues an open level,
+    /// or starts the next level down (or the first level, when nothing is open) at its first value.
+    /// </summary>
+    public bool Accepts(string marker)
+    {
+        var candidates = Enumerable.Range(0, levels.Length).Where(l => Fits(levels[l], marker)).ToList();
+        if (candidates.Count == 0) return false;
+        if (_stack.Any(s => candidates.Contains(s.Level) && Next(levels[s.Level], s.Marker) == marker)) return true;
+        var deepest = _stack.Count == 0 ? -1 : _stack[^1].Level;
+        return candidates.Any(l => l > deepest && IsFirst(levels[l], marker));
+    }
+
     /// <summary>Places the marker and returns the full marker path to it.</summary>
     public IReadOnlyList<string> Push(string marker)
     {
