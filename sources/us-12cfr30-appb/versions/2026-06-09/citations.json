@@ -1,0 +1,660 @@
+{
+  "source": "us-12cfr30-appb",
+  "version": "2026-06-09",
+  "upstream": {
+    "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-06-09/title-12.xml?part=30&appendix=Appendix%20B%20to%20Part%2030",
+    "sha256": "e1c66ab4b85283d497a17e33ef1f5c129a0ef327b578f5a4303d387f11932f91",
+    "retrievedAt": "2026-12-11T00:29:35.6817762+00:00",
+    "publisherVersion": "eCFR up to date as of 2026-12-09"
+  },
+  "items": [
+    {
+      "id": "12 CFR Part 30, Appendix B",
+      "kind": "appendix",
+      "label": "12 CFR Part 30, Appendix B",
+      "title": "Interagency Guidelines Establishing Information Security Standards",
+      "order": 1,
+      "props": {
+        "footnotes": "This Guidance was jointly issued by the Board of Governors of the Federal Reserve System (Board), the Federal Deposit Insurance Corporation (FDIC), the Office of the Comptroller of the Currency (OCC), and the Office of Thrift Supervision (OTS). Pursuant to 12 U.S.C. 5412, the OTS is no longer a party to this Guidance.\n12 CFR part 30, app. B (OCC); 12 CFR part 208, app. D-2 and part 225, app. F (Board); and 12 CFR part 364, app. B and 12 CFR 391.5 (FDIC). The “Interagency Guidelines Establishing Information Security Standards” were formerly known as “The Interagency Guidelines Establishing Standards for Safeguarding Customer Information.”\nSee Security Guidelines, III.B.\nSee Security Guidelines, III.C.\nSee Security Guidelines, III.C.\nSee Security Guidelines, II.B. and III.D. Further, the Agencies note that, in addition to contractual obligations to a financial institution, a service provider may be required to implement its own comprehensive information security program in accordance with the Safeguards Rule promulgated by the Federal Trade Commission (“FTC”), 16 CFR part 314.\nThe FTC estimates that nearly 10 million Americans discovered they were victims of some form of identity theft in 2002. See The Federal Trade Commission, Identity Theft Survey Report, (September 2003), available at http://www.ftc.gov/os/2003/09/synovatereport.pdf.\nInstitutions should also conduct background checks of employees to ensure that the institution does not violate 12 U.S.C. 1829, which prohibits an institution from hiring an individual convicted of certain criminal offenses or who is subject to a prohibition order under 12 U.S.C. 1818(e)(6).\nUnder the Guidelines, an institution's customer information systems consist of all of the methods used to access, collect, store, use, transmit, protect, or dispose of customer information, including the systems maintained by its service providers. See Security Guidelines, I.C.2.d.\nSee FFIEC Information Technology Examination Handbook, Information Security Booklet, Dec. 2002 available at http://www.ffiec.gov/ffiecinfobase/html_pages/infosec_book_frame.htm. Federal Reserve SR 97-32, Sound Practice Guidance for Information Security for Networks, Dec. 4, 1997; OCC Bulletin 2000-14, “Infrastructure Threats—Intrusion Risks” (May 15, 2000), for additional guidance on preventing, detecting, and responding to intrusions into financial institution computer systems.\nSee Federal Reserve SR Ltr. 13-19, Guidance on Managing Outsourcing Risk, Dec. 5, 2013; OCC Bulletin 2013-29, “Third-Party Relationships—Risk Management Guidance,” Oct. 30, 2013; and FDIC FIL 68-99, Risk Assessment Tools and Practices for Information System Security, July 7, 1999.\nAn institution's obligation to file a SAR is set out in the Agencies' SAR regulations and Agency guidance. See 12 CFR 21.11 (national banks, Federal branches and agencies); 12 CFR 163.180 (Federal savings associations); 12 CFR 208.62 (State member banks); 12 CFR 211.5(k) (Edge and agreement corporations); 12 CFR 211.24(f) (uninsured State branches and agencies of foreign banks); 12 CFR 225.4(f) (bank holding companies and their nonbank subsidiaries); 12 CFR part 353 (State non-member banks); and 12 CFR 390.355 (state savings associations). National banks and Federal savings associations must file SARs in connection with computer intrusions and other computer crimes. See OCC Bulletin 2000-14, “Infrastructure Threats—Intrusion Risks” (May 15, 2000); see also Federal Reserve SR 01-11, Identity Theft and Pretext Calling, Apr. 26, 2001.\nSee FFIEC Information Technology Examination Handbook, Information Security Booklet, Dec. 2002, pp. 68-74.\nThe institution should, therefore, ensure that it has reasonable policies and procedures in place, including trained personnel, to respond appropriately to customer inquiries and requests for assistance.\nCurrently, the FTC Web site for the ID Theft brochure and the FTC Hotline phone number are http://www.consumer.gov/idtheft and 1-877-IDTHEFT. The institution may also refer customers to any materials developed pursuant to section 151(b) of the FACT Act (educational materials developed by the FTC to teach the public how to prevent identity theft).",
+        "source-note": "66 FR 8633, Feb. 1, 2001, as amended at 69 FR 77616, Dec. 28, 2004; 70 FR 15751, 15753, Mar. 29, 2005; 71 FR 5780, Feb. 3, 2006; 79 FR 54544, Sept. 11, 2014; 91 FR 18293, Apr. 10, 2026"
+      }
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, II",
+      "parent": "12 CFR Part 30, Appendix B",
+      "kind": "heading",
+      "label": "12 CFR Part 30, Appendix B, II",
+      "title": "Standards for Information Security",
+      "order": 2
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, II.A",
+      "parent": "12 CFR Part 30, Appendix B, II",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, II.A",
+      "title": "Information Security Program",
+      "text": "Each national bank or Federal savings association shall implement a comprehensive written information security program that includes administrative, technical, and physical safeguards appropriate to the size and complexity of the national bank or Federal savings association and the nature and scope of its activities. While all parts of the national bank or Federal savings association are not required to implement a uniform set of policies, all elements of the information security program must be coordinated.",
+      "order": 3
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, II.B",
+      "parent": "12 CFR Part 30, Appendix B, II",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, II.B",
+      "title": "Objectives",
+      "text": "A national bank's or Federal savings association's information security program shall be designed to:",
+      "order": 4
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, II.B.1",
+      "parent": "12 CFR Part 30, Appendix B, II.B",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, II.B.1",
+      "text": "Ensure the security and confidentiality of customer information;",
+      "order": 5
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, II.B.2",
+      "parent": "12 CFR Part 30, Appendix B, II.B",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, II.B.2",
+      "text": "Protect against any anticipated threats or hazards to the security or integrity of such information;",
+      "order": 6
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, II.B.3",
+      "parent": "12 CFR Part 30, Appendix B, II.B",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, II.B.3",
+      "text": "Protect against unauthorized access to or use of such information that could result in substantial harm or inconvenience to any customer; and",
+      "order": 7
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, II.B.4",
+      "parent": "12 CFR Part 30, Appendix B, II.B",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, II.B.4",
+      "text": "Ensure the proper disposal of customer information and consumer information.",
+      "order": 8
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III",
+      "parent": "12 CFR Part 30, Appendix B",
+      "kind": "heading",
+      "label": "12 CFR Part 30, Appendix B, III",
+      "title": "Development and Implementation of Information Security Program",
+      "order": 9
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.A",
+      "parent": "12 CFR Part 30, Appendix B, III",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.A",
+      "title": "Involve the Board of Directors",
+      "text": "The board of directors or an appropriate committee of the board of each national bank or Federal savings association shall:",
+      "order": 10
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.A.1",
+      "parent": "12 CFR Part 30, Appendix B, III.A",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.A.1",
+      "text": "Approve the national bank's or Federal savings association's written information security program; and",
+      "order": 11
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.A.2",
+      "parent": "12 CFR Part 30, Appendix B, III.A",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.A.2",
+      "text": "Oversee the development, implementation, and maintenance of the national bank's or Federal savings association's information security program, including assigning specific responsibility for its implementation and reviewing reports from management.",
+      "order": 12
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.B",
+      "parent": "12 CFR Part 30, Appendix B, III",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.B",
+      "title": "Assess Risk",
+      "text": "Each national bank or Federal savings association shall:",
+      "order": 13
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.B.1",
+      "parent": "12 CFR Part 30, Appendix B, III.B",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.B.1",
+      "text": "Identify reasonably foreseeable internal and external threats that could result in unauthorized disclosure, misuse, alteration, or destruction of customer information or customer information systems.",
+      "order": 14
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.B.2",
+      "parent": "12 CFR Part 30, Appendix B, III.B",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.B.2",
+      "text": "Assess the likelihood and potential damage of these threats, taking into consideration the sensitivity of customer information.",
+      "order": 15
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.B.3",
+      "parent": "12 CFR Part 30, Appendix B, III.B",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.B.3",
+      "text": "Assess the sufficiency of policies, procedures, customer information systems, and other arrangements in place to control risks.",
+      "order": 16
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.C",
+      "parent": "12 CFR Part 30, Appendix B, III",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.C",
+      "title": "Manage and Control Risk",
+      "text": "Each national bank or Federal savings association shall:",
+      "order": 17
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.C.1",
+      "parent": "12 CFR Part 30, Appendix B, III.C",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.C.1",
+      "text": "Design its information security program to control the identified risks, commensurate with the sensitivity of the information as well as the complexity and scope of the national bank's or Federal savings association's activities. Each national bank or Federal savings association must consider whether the following security measures are appropriate for the national bank or Federal savings association and, if so, adopt those measures the national bank or Federal savings association concludes are appropriate:",
+      "order": 18
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.C.1.a",
+      "parent": "12 CFR Part 30, Appendix B, III.C.1",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.C.1.a",
+      "text": "Access controls on customer information systems, including controls to authenticate and permit access only to authorized individuals and controls to prevent employees from providing customer information to unauthorized individuals who may seek to obtain this information through fraudulent means.",
+      "order": 19
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.C.1.b",
+      "parent": "12 CFR Part 30, Appendix B, III.C.1",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.C.1.b",
+      "text": "Access restrictions at physical locations containing customer information, such as buildings, computer facilities, and records storage facilities to permit access only to authorized individuals;",
+      "order": 20
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.C.1.c",
+      "parent": "12 CFR Part 30, Appendix B, III.C.1",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.C.1.c",
+      "text": "Encryption of electronic customer information, including while in transit or in storage on networks or systems to which unauthorized individuals may have access;",
+      "order": 21
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.C.1.d",
+      "parent": "12 CFR Part 30, Appendix B, III.C.1",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.C.1.d",
+      "text": "Procedures designed to ensure that customer information system modifications are consistent with the national bank's or Federal savings association's information security program;",
+      "order": 22
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.C.1.e",
+      "parent": "12 CFR Part 30, Appendix B, III.C.1",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.C.1.e",
+      "text": "Dual control procedures, segregation of duties, and employee background checks for employees with responsibilities for or access to customer information;",
+      "order": 23
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.C.1.f",
+      "parent": "12 CFR Part 30, Appendix B, III.C.1",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.C.1.f",
+      "text": "Monitoring systems and procedures to detect actual and attempted attacks on or intrusions into customer information systems;",
+      "order": 24
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.C.1.g",
+      "parent": "12 CFR Part 30, Appendix B, III.C.1",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.C.1.g",
+      "text": "Response programs that specify actions to be taken when the national bank or Federal savings association suspects or detects that unauthorized individuals have gained access to customer information systems, including appropriate reports to regulatory and law enforcement agencies; and",
+      "order": 25
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.C.1.h",
+      "parent": "12 CFR Part 30, Appendix B, III.C.1",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.C.1.h",
+      "text": "Measures to protect against destruction, loss, or damage of customer information due to potential environmental hazards, such as fire and water damage or technological failures.",
+      "order": 26
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.C.2",
+      "parent": "12 CFR Part 30, Appendix B, III.C",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.C.2",
+      "text": "Train staff to implement the national bank's or Federal savings association's information security program.",
+      "order": 27
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.C.3",
+      "parent": "12 CFR Part 30, Appendix B, III.C",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.C.3",
+      "text": "Regularly test the key controls, systems and procedures of the information security program. The frequency and nature of such tests should be determined by the national bank's or Federal savings association's risk assessment. Tests should be conducted or reviewed by independent third parties or staff independent of those that develop or maintain the security programs.",
+      "order": 28
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.C.4",
+      "parent": "12 CFR Part 30, Appendix B, III.C",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.C.4",
+      "text": "Develop, implement, and maintain, as part of its information security program, appropriate measures to properly dispose of customer information and consumer information in accordance with each of the requirements of this paragraph III.",
+      "order": 29
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.D",
+      "parent": "12 CFR Part 30, Appendix B, III",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.D",
+      "title": "Oversee Service Provider Arrangements",
+      "text": "Each national bank or Federal savings association shall:",
+      "order": 30
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.D.1",
+      "parent": "12 CFR Part 30, Appendix B, III.D",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.D.1",
+      "text": "Exercise appropriate due diligence in selecting its service providers;",
+      "order": 31
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.D.2",
+      "parent": "12 CFR Part 30, Appendix B, III.D",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.D.2",
+      "text": "Require its service providers by contract to implement appropriate measures designed to meet the objectives of these Guidelines; and",
+      "order": 32
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.D.3",
+      "parent": "12 CFR Part 30, Appendix B, III.D",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.D.3",
+      "text": "Where indicated by the national bank's or Federal savings association's risk assessment, monitor its service providers to confirm that they have satisfied their obligations as required by section D.2. As part of this monitoring, a national bank or Federal savings association should review audits, summaries of test results, or other equivalent evaluations of its service providers.",
+      "order": 33
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.E",
+      "parent": "12 CFR Part 30, Appendix B, III",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.E",
+      "title": "Adjust the Program",
+      "text": "Each national bank or Federal savings association shall monitor, evaluate, and adjust, as appropriate, the information security program in light of any relevant changes in technology, the sensitivity of its customer information, internal or external threats to information, and the national bank's or Federal savings association's own changing business arrangements, such as mergers and acquisitions, alliances and joint ventures, outsourcing arrangements, and changes to customer information systems.",
+      "order": 34
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.F",
+      "parent": "12 CFR Part 30, Appendix B, III",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.F",
+      "title": "Report to the Board",
+      "text": "Each national bank or Federal savings association shall report to its board or an appropriate committee of the board at least annually. This report should describe the overall status of the information security program and the national bank's or Federal savings association's compliance with these Guidelines. The reports should discuss material matters related to its program, addressing issues such as: risk assessment; risk management and control decisions; service provider arrangements; results of testing; security breaches or violations and management's responses; and recommendations for changes in the information security program.",
+      "order": 35
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.G",
+      "parent": "12 CFR Part 30, Appendix B, III",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.G",
+      "title": "Implement the Standards",
+      "order": 36
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.G.1",
+      "parent": "12 CFR Part 30, Appendix B, III.G",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.G.1",
+      "title": "Effective date",
+      "text": "Each national bank or Federal savings association must implement an information security program pursuant to these Guidelines by July 1, 2001.",
+      "order": 37
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.G.2",
+      "parent": "12 CFR Part 30, Appendix B, III.G",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.G.2",
+      "title": "Two-year grandfathering of agreements with service providers",
+      "text": "Until July 1, 2003, a contract that a national bank or Federal savings association has entered into with a service provider to perform services for it or functions on its behalf satisfies the provisions of section III.D., even if the contract does not include a requirement that the servicer maintain the security and confidentiality of customer information, as long as the national bank or Federal savings association entered into the contract on or before March 5, 2001.",
+      "order": 38
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.G.3",
+      "parent": "12 CFR Part 30, Appendix B, III.G",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.G.3",
+      "title": "Effective date for measures relating to the disposal of consumer information",
+      "text": "Each national bank or Federal savings association must satisfy these Guidelines with respect to the proper disposal of consumer information by July 1, 2005.",
+      "order": 39
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, III.G.4",
+      "parent": "12 CFR Part 30, Appendix B, III.G",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, III.G.4",
+      "title": "Exception for existing agreements with service providers relating to the disposal of consumer information",
+      "text": "Notwithstanding the requirement in paragraph III.G.3., a national bank's or Federal savings association's contracts with its service providers that have access to consumer information and that may dispose of consumer information, entered into before July 1, 2005, must comply with the provisions of the Guidelines relating to the proper disposal of consumer information by July 1, 2006.",
+      "order": 40
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A",
+      "parent": "12 CFR Part 30, Appendix B",
+      "kind": "supplement",
+      "label": "12 CFR Part 30, Appendix B, Supplement A",
+      "title": "Interagency Guidance on Response Programs for Unauthorized Access to Customer Information and Customer Notice",
+      "order": 41
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, I",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A",
+      "kind": "heading",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, I",
+      "title": "Background",
+      "text": "This Guidance\ninterprets section 501(b) of the Gramm-Leach-Bliley Act (“GLBA”) and the Interagency Guidelines Establishing Information Security Standards (the “Security Guidelines”)\nand describes response programs, including customer notification procedures, that a financial institution should develop and implement to address unauthorized access to or use of customer information that could result in substantial harm or inconvenience to a customer. The scope of, and definitions of terms used in, this Guidance are identical to those of the Security Guidelines. For example, the term “customer information” is the same term used in the Security Guidelines, and means any record containing nonpublic personal information about a customer, whether in paper, electronic, or other form, maintained by or on behalf of the institution.",
+      "order": 42
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, I.A",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, I",
+      "kind": "heading",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, I.A",
+      "title": "Interagency Security Guidelines",
+      "text": "Section 501(b) of the GLBA required the Agencies to establish appropriate standards for financial institutions subject to their jurisdiction that include administrative, technical, and physical safeguards, to protect the security and confidentiality of customer information. Accordingly, the Agencies issued Security Guidelines requiring every financial institution to have an information security program designed to:",
+      "order": 43
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, I.A.1",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, I.A",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, I.A.1",
+      "text": "Ensure the security and confidentiality of customer information;",
+      "order": 44
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, I.A.2",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, I.A",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, I.A.2",
+      "text": "Protect against any anticipated threats or hazards to the security or integrity of such information; and",
+      "order": 45
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, I.A.3",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, I.A",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, I.A.3",
+      "text": "Protect against unauthorized access to or use of such information that could result in substantial harm or inconvenience to any customer.",
+      "order": 46
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, I.B",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, I",
+      "kind": "heading",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, I.B",
+      "title": "Risk Assessment and Controls",
+      "order": 47
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, I.B.1",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, I.B",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, I.B.1",
+      "text": "The Security Guidelines direct every financial institution to assess the following risks, among others, when developing its information security program:",
+      "order": 48
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, I.B.1.a",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, I.B.1",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, I.B.1.a",
+      "text": "Reasonably foreseeable internal and external threats that could result in unauthorized disclosure, misuse, alteration, or destruction of customer information or customer information systems;",
+      "order": 49
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, I.B.1.b",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, I.B.1",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, I.B.1.b",
+      "text": "The likelihood and potential damage of threats, taking into consideration the sensitivity of customer information; and",
+      "order": 50
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, I.B.1.c",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, I.B.1",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, I.B.1.c",
+      "text": "The sufficiency of policies, procedures, customer information systems, and other arrangements in place to control risks.",
+      "order": 51
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, I.B.2",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, I.B",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, I.B.2",
+      "text": "Following the assessment of these risks, the Security Guidelines require a financial institution to design a program to address the identified risks. The particular security measures an institution should adopt will depend upon the risks presented by the complexity and scope of its business. At a minimum, the financial institution is required to consider the specific security measures enumerated in the Security Guidelines,\nand adopt those that are appropriate for the institution, including:",
+      "order": 52
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, I.B.2.a",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, I.B.2",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, I.B.2.a",
+      "text": "Access controls on customer information systems, including controls to authenticate and permit access only to authorized individuals and controls to prevent employees from providing customer information to unauthorized individuals who may seek to obtain this information through fraudulent means;",
+      "order": 53
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, I.B.2.b",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, I.B.2",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, I.B.2.b",
+      "text": "Background checks for employees with responsibilities for access to customer information; and",
+      "order": 54
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, I.B.2.c",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, I.B.2",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, I.B.2.c",
+      "text": "Response programs that specify actions to be taken when the financial institution suspects or detects that unauthorized individuals have gained access to customer information systems, including appropriate reports to regulatory and law enforcement agencies.",
+      "order": 55
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, I.C",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, I",
+      "kind": "heading",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, I.C",
+      "title": "Service Providers",
+      "text": "The Security Guidelines direct every financial institution to require its service providers by contract to implement appropriate measures designed to protect against unauthorized access to or use of customer information that could result in substantial harm or inconvenience to any customer.",
+      "order": 56
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, II",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A",
+      "kind": "heading",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, II",
+      "title": "Response Program",
+      "text": "Millions of Americans, throughout the country, have been victims of identity theft.\nIdentity thieves misuse personal information they obtain from a number of sources, including financial institutions, to perpetrate identity theft. Therefore, financial institutions should take preventative measures to safeguard customer information against attempts to gain unauthorized access to the information. For example, financial institutions should place access controls on customer information systems and conduct background checks for employees who are authorized to access customer information.\nHowever, every financial institution should also develop and implement a risk-based response program to address incidents of unauthorized access to customer information in customer information systems\nthat occur nonetheless. A response program should be a key part of an institution's information security program.\nThe program should be appropriate to the size and complexity of the institution and the nature and scope of its activities.\nIn addition, each institution should be able to address incidents of unauthorized access to customer information in customer information systems maintained by its domestic and foreign service providers. Therefore, consistent with the obligations in the Guidelines that relate to these arrangements, and with existing guidance on this topic issued by the Agencies,\nan institution's contract with its service provider should require the service provider to take appropriate actions to address incidents of unauthorized access to the financial institution's customer information, including notification to the institution as soon as possible of any such incident, to enable the institution to expeditiously implement its response program.",
+      "order": 57
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, II.A",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, II",
+      "kind": "heading",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, II.A",
+      "title": "Components of a Response Program",
+      "order": 58
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, II.A.1",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, II.A",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, II.A.1",
+      "text": "At a minimum, an institution's response program should contain procedures for the following:",
+      "order": 59
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, II.A.1.a",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, II.A.1",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, II.A.1.a",
+      "text": "Assessing the nature and scope of an incident, and identifying what customer information systems and types of customer information have been accessed or misused;",
+      "order": 60
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, II.A.1.b",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, II.A.1",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, II.A.1.b",
+      "text": "Notifying its primary Federal regulator as soon as possible when the institution becomes aware of an incident involving unauthorized access to or use of sensitive customer information, as defined below;",
+      "order": 61
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, II.A.1.c",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, II.A.1",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, II.A.1.c",
+      "text": "Consistent with the Agencies' Suspicious Activity Report (“SAR”) regulations,\nnotifying appropriate law enforcement authorities, in addition to filing a timely SAR in situations involving Federal criminal violations requiring immediate attention, such as when a reportable violation is ongoing;",
+      "order": 62
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, II.A.1.d",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, II.A.1",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, II.A.1.d",
+      "text": "Taking appropriate steps to contain and control the incident to prevent further unauthorized access to or use of customer information, for example, by monitoring, freezing, or closing affected accounts, while preserving records and other evidence;\nand",
+      "order": 63
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, II.A.1.e",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, II.A.1",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, II.A.1.e",
+      "text": "Notifying customers when warranted.",
+      "order": 64
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, II.A.2",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, II.A",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, II.A.2",
+      "text": "Where an incident of unauthorized access to customer information involves customer information systems maintained by an institution's service providers, it is the responsibility of the financial institution to notify the institution's customers and regulator. However, an institution may authorize or contract with its service provider to notify the institution's customers or regulator on its behalf.",
+      "order": 65
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, III",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A",
+      "kind": "heading",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, III",
+      "title": "Customer Notice",
+      "text": "Financial institutions have an affirmative duty to protect their customers' information against unauthorized access or use. Notifying customers of a security incident involving the unauthorized access or use of the customer's information in accordance with the standard set forth below is a key part of that duty. Timely and effective notice also may reduce an institution's legal risk, assist in maintaining good customer relations, and enable the institution's customers to take steps to protect themselves against the consequences of identity theft. When customer notification is warranted, an institution may not forgo notifying its customers of an incident because the institution believes that it may be potentially embarrassed or inconvenienced by doing so.",
+      "order": 66
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, III.A",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, III",
+      "kind": "heading",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, III.A",
+      "title": "Standard for Providing Notice",
+      "text": "When a financial institution becomes aware of an incident of unauthorized access to sensitive customer information, the institution should conduct a reasonable investigation to promptly determine the likelihood that the information has been or will be misused. If the institution determines that misuse of its information about a customer has occurred or is reasonably possible, it should notify the affected customer as soon as possible. Customer notice may be delayed if an appropriate law enforcement agency determines that notification will interfere with a criminal investigation and provides the institution with a written request for the delay. However, the institution should notify its customers as soon as notification will no longer interfere with the investigation.",
+      "order": 67
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, III.A.1",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, III.A",
+      "kind": "heading",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, III.A.1",
+      "title": "Sensitive Customer Information",
+      "text": "Under the Guidelines, an institution must protect against unauthorized access to or use of customer information that could result in substantial harm or inconvenience to any customer. Substantial harm or inconvenience is most likely to result from improper access to sensitive customer information because this type of information is most likely to be misused, as in the commission of identity theft. For purposes of this Guidance, sensitive customer information means a customer's name, address, or telephone number, in conjunction with the customer's social security number, driver's license number, account number, credit or debit card number, or a personal identification number or password that would permit access to the customer's account. Sensitive customer information also includes any combination of components of customer information that would allow someone to log onto or access the customer's account, such as user name and password or password and account number.",
+      "order": 68
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, III.A.2",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, III.A",
+      "kind": "heading",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, III.A.2",
+      "title": "Affected Customers",
+      "text": "If a financial institution, based upon its investigation, can determine from its logs or other data precisely which customers' information has been improperly accessed, it may limit notification to those customers with regard to whom the institution determines that misuse of their information has occurred or is reasonably possible. However, there may be situations where the institution determines that a group of files has been accessed improperly, but is unable to identify which specific customers' information has been accessed. If the circumstances of the unauthorized access lead the institution to determine that misuse of the information is reasonably possible, it should notify all customers in the group.",
+      "order": 69
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, III.B",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, III",
+      "kind": "heading",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, III.B",
+      "title": "Content of Customer Notice",
+      "order": 70
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, III.B.1",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, III.B",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, III.B.1",
+      "text": "Customer notice should be given in a clear and conspicuous manner. The notice should describe the incident in general terms and the type of customer information that was the subject of unauthorized access or use. It also should generally describe what the institution has done to protect the customers' information from further unauthorized access. In addition, it should include a telephone number that customers can call for further information and assistance.\nThe notice also should remind customers of the need to remain vigilant over the next twelve to twenty-four months, and to promptly report incidents of suspected identity theft to the institution. The notice should include the following additional items, when appropriate:",
+      "order": 71
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, III.B.1.a",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, III.B.1",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, III.B.1.a",
+      "text": "A recommendation that the customer review account statements and immediately report any suspicious activity to the institution;",
+      "order": 72
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, III.B.1.b",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, III.B.1",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, III.B.1.b",
+      "text": "A description of fraud alerts and an explanation of how the customer may place a fraud alert in the customer's consumer reports to put the customer's creditors on notice that the customer may be a victim of fraud;",
+      "order": 73
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, III.B.1.c",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, III.B.1",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, III.B.1.c",
+      "text": "A recommendation that the customer periodically obtain credit reports from each nationwide credit reporting agency and have information relating to fraudulent transactions deleted;",
+      "order": 74
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, III.B.1.d",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, III.B.1",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, III.B.1.d",
+      "text": "An explanation of how the customer may obtain a credit report free of charge; and",
+      "order": 75
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, III.B.1.e",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, III.B.1",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, III.B.1.e",
+      "text": "Information about the availability of the FTC's online guidance regarding steps a consumer can take to protect against identity theft. The notice should encourage the customer to report any incidents of identity theft to the FTC, and should provide the FTC's Web site address and toll-free telephone number that customers may use to obtain the identity theft guidance and report suspected incidents of identity theft.",
+      "order": 76
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, III.B.2",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, III.B",
+      "kind": "paragraph",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, III.B.2",
+      "text": "The Agencies encourage financial institutions to notify the nationwide consumer reporting agencies prior to sending notices to a large number of customers that include contact information for the reporting agencies.",
+      "order": 77
+    },
+    {
+      "id": "12 CFR Part 30, Appendix B, Supplement A, III.C",
+      "parent": "12 CFR Part 30, Appendix B, Supplement A, III",
+      "kind": "heading",
+      "label": "12 CFR Part 30, Appendix B, Supplement A, III.C",
+      "title": "Delivery of Customer Notice",
+      "text": "Customer notice should be delivered in any manner designed to ensure that a customer can reasonably be expected to receive it. For example, the institution may choose to contact all customers affected by telephone or by mail, or by electronic mail for those customers for whom it has a valid e-mail address and who have agreed to receive communications electronically.",
+      "order": 78
+    }
+  ]
+}

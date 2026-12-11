@@ -3,7 +3,7 @@ name: "Computer-Security Incident Notification (OCC, 12 CFR Part 53)"
 owner: Office of the Comptroller of the Currency (OCC)
 jurisdiction: US federal regulation
 content-level: full
-status: planned
+status: active
 official-url: https://www.ecfr.gov/current/title-12/part-53
 license: US federal regulation, public domain
 notes: "36-hour incident notification rule."
