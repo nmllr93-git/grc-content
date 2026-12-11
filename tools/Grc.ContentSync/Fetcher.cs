@@ -12,10 +12,11 @@ public sealed class HttpFetcher : IFetcher, IDisposable
 
     public HttpFetcher()
     {
-        _http = new HttpClient { Timeout = TimeSpan.FromMinutes(5) };
+        // eCFR's full-text endpoint refuses (406) requests that don't accept compressed responses.
+        var handler = new HttpClientHandler { AutomaticDecompression = System.Net.DecompressionMethods.All };
+        _http = new HttpClient(handler) { Timeout = TimeSpan.FromMinutes(5) };
         // Generic client name: no customer or user details go to upstream services.
         _http.DefaultRequestHeaders.UserAgent.ParseAdd("grc-content-sync/1.0");
-        // eCFR answers 406 Not Acceptable when a request has no Accept header.
         _http.DefaultRequestHeaders.Accept.ParseAdd("application/json, application/xml;q=0.9, text/xml;q=0.9, */*;q=0.8");
     }
 
