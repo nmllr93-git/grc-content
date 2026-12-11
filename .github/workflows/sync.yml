@@ -1,6 +1,9 @@
 # Nightly: pull every automated source (eCFR, NIST OSCAL). If any text changed, open a pull
 # request with the diff. Merging that pull request is the human approval step.
 #
+# Runs on the self-hosted runner (needs git and the gh CLI there). If that machine is off at
+# 07:30 UTC the run waits for it (up to a day).
+#
 # One-time repo setting needed: Settings > Actions > General > Workflow permissions >
 # "Allow GitHub Actions to create and approve pull requests".
 name: Nightly content sync
@@ -20,10 +23,12 @@ concurrency:
 
 jobs:
   sync:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux]
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-dotnet@v6
+        env:
+          DOTNET_INSTALL_DIR: ${{ runner.tool_cache }}/dotnet
         with:
           global-json-file: global.json
       - name: Sync upstream sources
