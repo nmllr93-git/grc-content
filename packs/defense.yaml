@@ -1,0 +1,5 @@
+id: defense
+name: Defense and federal contractors
+description: Controlled Unclassified Information and CMMC. Rev. 2 and the CMMC rules come next.
+sources:
+  - nist-sp800-171-r3

@@ -1,0 +1,10 @@
+id: cisa-cpg
+name: "CISA Cross-Sector Cybersecurity Performance Goals"
+owner: Cybersecurity and Infrastructure Security Agency (CISA)
+jurisdiction: US (voluntary)
+content-level: full
+status: planned
+official-url: https://www.cisa.gov/cross-sector-cybersecurity-performance-goals
+notes: "Small; load by hand from the published goals."
+loader:
+  type: manual

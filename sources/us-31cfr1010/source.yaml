@@ -1,0 +1,13 @@
+id: us-31cfr1010
+name: "Bank Secrecy Act: General Provisions (31 CFR Part 1010)"
+owner: Financial Crimes Enforcement Network (FinCEN)
+jurisdiction: US federal regulation
+content-level: full
+status: planned
+official-url: https://www.ecfr.gov/current/title-31/part-1010
+license: US federal regulation, public domain
+notes: "Large part (about 160 amendments); CIP, CDD and recordkeeping rules."
+loader:
+  type: ecfr
+  title: 31
+  part: "1010"

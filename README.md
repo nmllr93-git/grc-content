@@ -1,3 +1,60 @@
-# grc-content
+# GRC content library
 
-Authoritative sources library for the GRC platform. Content arrives in the first pull request.
+The authoritative sources library for the GRC platform: regulations, frameworks and guidance,
+stored as versioned citations that the product imports into its Authoritative Sources and
+Citations apps. Plan and research: see the "Authoritative sources library" design doc.
+
+## What is in here
+
+| Folder | What it holds |
+| --- | --- |
+| `sources/{id}/source.yaml` | One file per source: owner, content level, status, official link, and how it is loaded. |
+| `sources/{id}/versions/{date}/citations.json` | One loaded version, flattened to citations (part, section, paragraph, control...). Never edited by hand. |
+| `sources/{id}/versions/{date}/changes.md` | What changed compared with the version before. |
+| `packs/*.yaml` | Sets of sources a customer switches on together (core, financial, defense). |
+| `crosswalks/` | Mappings between sources, with NIST OLIR relationship types. Empty for now. |
+| `summaries/` | Our own plain-language summaries (state laws). Empty for now. |
+| `tools/Grc.ContentSync` | The `grc-content` command-line tool: loaders, differ, validator, release builder. |
+
+## Content levels (licensing)
+
+Every source has a `content-level`, and the validator enforces it:
+
+- **full**: complete official text. US federal works (NIST, CISA, FFIEC, eCFR) and state statutes.
+- **summary**: our own summary plus a link. The publisher's text is never stored.
+- **reference**: requirement IDs and our own short titles only (ISO, PCI DSS, SOC 2, Nacha).
+  Customers who own the standard import the text themselves in the product.
+- **licensed**: only what a signed license allows (CIS, CRI Profile, once signed).
+
+Status: `planned` (not shipped yet), `active` (shipped in releases), `archived` (kept for old assessments).
+
+## How updates work
+
+1. **Nightly** (`.github/workflows/sync.yml`): every automated loader pulls from upstream.
+   - eCFR versioner API for CFR parts (no API key needed). The version is the date of the last amendment.
+   - NIST OSCAL catalogs from `usnistgov/oscal-content`. The version is the catalog's last-modified date.
+2. If any text changed, a new version folder is written (old ones are never touched) and a pull
+   request opens with the list of changed citations. **Merging that pull request is the approval.**
+3. **Release** (`.github/workflows/release.yml`, run by hand): builds `grc-content-{version}.zip`
+   with `manifest.json` and `SHA256SUMS`, attached to a GitHub release. The product imports that file.
+
+## Commands
+
+Needs the .NET 10 SDK.
+
+```bash
+dotnet run --project tools/Grc.ContentSync -- sync                 # all automated sources
+dotnet run --project tools/Grc.ContentSync -- sync --only nist-csf-2
+dotnet run --project tools/Grc.ContentSync -- validate
+dotnet run --project tools/Grc.ContentSync -- release --version 2026.12.0
+dotnet test --solution Grc.Content.slnx
+```
+
+## Adding a source
+
+1. Create `sources/{id}/source.yaml` (copy a similar one). Use `status: planned`.
+2. Add the id to a pack in `packs/`.
+3. For an eCFR or OSCAL source, run `sync --only {id}`; the first successful load sets it to `active`.
+4. Run `validate`, then open a pull request.
+
+Not legal advice: summaries and mappings are aids, and every summary carries a review date.

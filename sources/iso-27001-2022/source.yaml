@@ -1,0 +1,10 @@
+id: iso-27001-2022
+name: "ISO/IEC 27001:2022 Annex A"
+owner: ISO / IEC
+jurisdiction: Global (certification)
+content-level: reference
+status: planned
+official-url: https://www.iso.org/standard/27001
+notes: "IDs and our own short titles only. Customers import text from their purchased copy."
+loader:
+  type: manual

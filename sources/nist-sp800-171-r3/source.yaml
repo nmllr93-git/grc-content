@@ -1,0 +1,13 @@
+id: nist-sp800-171-r3
+name: "NIST SP 800-171 Rev. 3 Protecting Controlled Unclassified Information"
+owner: National Institute of Standards and Technology (NIST)
+jurisdiction: US (federal contractors handling CUI)
+content-level: full
+status: active
+edition: Rev. 3
+official-url: https://csrc.nist.gov/pubs/sp/800/171/r3/final
+license: US government work, public domain in the US
+notes: "CMMC Level 2 still assesses against Rev. 2; add Rev. 2 with the defense pack."
+loader:
+  type: oscal
+  catalog-url: https://raw.githubusercontent.com/usnistgov/oscal-content/main/nist.gov/SP800-171/rev3/json/NIST_SP800-171_rev3_catalog.json

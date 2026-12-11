@@ -1,0 +1,10 @@
+id: us-state-privacy-laws
+name: "US state comprehensive consumer privacy laws"
+owner: State legislatures; California Privacy Protection Agency
+jurisdiction: US states
+content-level: summary
+status: planned
+official-url: https://iapp.org/resources/article/us-state-privacy-legislation-tracker/
+notes: "24 states as of Oct 2026. Our own summary per law; most exempt GLBA-covered institutions or data, which the summary must state."
+loader:
+  type: manual

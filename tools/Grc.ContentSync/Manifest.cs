@@ -1,0 +1,64 @@
+using YamlDotNet.Serialization;
+using YamlDotNet.Serialization.NamingConventions;
+
+namespace Grc.ContentSync;
+
+/// <summary>sources/{id}/source.yaml: what a source is, who owns it, and how we may ship it.</summary>
+public sealed class SourceManifest
+{
+    public string Id { get; set; } = "";
+    public string Name { get; set; } = "";
+    public string Owner { get; set; } = "";
+    public string Jurisdiction { get; set; } = "";
+    /// <summary>full | summary | reference | licensed. See README.</summary>
+    public string ContentLevel { get; set; } = "";
+    /// <summary>planned | active | archived.</summary>
+    public string Status { get; set; } = "";
+    public string? Edition { get; set; }
+    public string OfficialUrl { get; set; } = "";
+    public string? License { get; set; }
+    public string? Notes { get; set; }
+    public LoaderSpec? Loader { get; set; }
+
+    /// <summary>Set by the loader from the folder name; not read from YAML.</summary>
+    [YamlIgnore]
+    public string Folder { get; set; } = "";
+
+    public static readonly string[] ContentLevels = ["full", "summary", "reference", "licensed"];
+    public static readonly string[] Statuses = ["planned", "active", "archived"];
+}
+
+public sealed class LoaderSpec
+{
+    /// <summary>oscal | ecfr | manual.</summary>
+    public string Type { get; set; } = "";
+
+    // oscal
+    public string? CatalogUrl { get; set; }
+    public Dictionary<string, string>? Baselines { get; set; }
+
+    // ecfr
+    public int? Title { get; set; }
+    public string? Part { get; set; }
+    public string? Subpart { get; set; }
+    public string? Appendix { get; set; }
+}
+
+/// <summary>packs/{id}.yaml: a set of sources a customer switches on together.</summary>
+public sealed class PackManifest
+{
+    public string Id { get; set; } = "";
+    public string Name { get; set; } = "";
+    public string Description { get; set; } = "";
+    public List<string> Sources { get; set; } = [];
+}
+
+public static class Yaml
+{
+    private static readonly IDeserializer Reader = new DeserializerBuilder()
+        .WithNamingConvention(HyphenatedNamingConvention.Instance)
+        .Build();
+
+    public static T Read<T>(string path) =>
+        Reader.Deserialize<T>(File.ReadAllText(path)) ?? throw new InvalidDataException($"{path} is empty.");
+}

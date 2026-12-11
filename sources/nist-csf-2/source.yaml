@@ -1,0 +1,13 @@
+id: nist-csf-2
+name: "NIST Cybersecurity Framework 2.0"
+owner: National Institute of Standards and Technology (NIST)
+jurisdiction: US (voluntary)
+content-level: full
+status: active
+edition: "2.0"
+official-url: https://www.nist.gov/cyberframework
+license: US government work, public domain in the US
+notes: "Hub framework. Every other source maps to CSF 2.0 subcategories."
+loader:
+  type: oscal
+  catalog-url: https://raw.githubusercontent.com/usnistgov/oscal-content/main/nist.gov/CSF/v2.0/json/NIST_CSF_v2.0_catalog.json

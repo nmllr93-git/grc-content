@@ -1,0 +1,328 @@
+using System.Text;
+using System.Text.Json;
+using System.Text.RegularExpressions;
+using System.Xml.Linq;
+
+namespace Grc.ContentSync.Loaders;
+
+/// <summary>
+/// Turns eCFR XML (a part, subpart, section or appendix) into citations:
+/// part → subpart → section → paragraph (a)(1)(i)..., and appendix → heading → outline item.
+/// </summary>
+public static partial class EcfrParser
+{
+    private static readonly MarkerType[] SectionLevels =
+        [MarkerType.Lower, MarkerType.Digit, MarkerType.Roman, MarkerType.Upper, MarkerType.Digit, MarkerType.Roman];
+
+    private static readonly MarkerType[] AppendixLevels =
+        [MarkerType.Upper, MarkerType.Digit, MarkerType.Lower, MarkerType.Roman];
+
+    // Elements that are metadata about a division, not its text.
+    private static readonly HashSet<string> Skip = ["HEAD", "CITA", "AUTH", "SOURCE", "EDNOTE", "APPRO", "SECAUTH", "FTNT", "EFFDNOT", "CROSSREF"];
+
+    public static List<Citation> Parse(string xml)
+    {
+        var root = XDocument.Parse(xml, LoadOptions.None).Root ?? throw new InvalidDataException("Empty eCFR document.");
+        var ctx = new Context();
+        Division(root, null, ctx);
+        return ctx.Items;
+    }
+
+    private sealed class Context
+    {
+        public List<Citation> Items { get; } = [];
+        private readonly HashSet<string> _ids = new(StringComparer.Ordinal);
+
+        public bool Has(string id) => _ids.Contains(id);
+
+        public Citation Add(string id, string? parent, string kind, string label, string? title, string? text)
+        {
+            var unique = id;
+            for (var n = 2; !_ids.Add(unique); n++) unique = $"{id} #{n}";
+            var c = new Citation { Id = unique, Parent = parent, Kind = kind, Label = label, Title = title, Text = text, Order = Items.Count + 1 };
+            Items.Add(c);
+            return c;
+        }
+    }
+
+    private static void Division(XElement div, string? parent, Context ctx)
+    {
+        var type = (string?)div.Attribute("TYPE");
+        var citation = CitationOf(div);
+        var head = Clean(div.Element("HEAD")?.Value);
+
+        switch (div.Name.LocalName, type)
+        {
+            case ("DIV5", "PART"):
+            case ("DIV6", "SUBPART"):
+            {
+                var id = citation ?? head ?? "part";
+                var item = ctx.Add(id, parent, type!.ToLowerInvariant(), id, AfterDash(head), null);
+                AddNotes(div, item);
+                foreach (var child in div.Elements()) if (IsDiv(child)) Division(child, item.Id, ctx);
+                break;
+            }
+            case ("DIV8", "SECTION"):
+                Section(div, parent, citation ?? head ?? "section", head, ctx);
+                break;
+            case ("DIV9", "APPENDIX"):
+                Appendix(div, parent, head, ctx);
+                break;
+            default:
+                // Subject groups and other wrappers: keep their children, skip the wrapper.
+                foreach (var child in div.Elements()) if (IsDiv(child)) Division(child, parent, ctx);
+                break;
+        }
+    }
+
+    private static void Section(XElement div, string? parent, string id, string? head, Context ctx)
+    {
+        // "§ 748.1 Filing of reports." → title "Filing of reports"
+        var title = head is null ? null : SectionHeadRegex().Replace(head, "").TrimEnd('.');
+        var section = ctx.Add(id, parent, "section", id, title, null);
+        AddNotes(div, section);
+
+        var stack = new MarkerStack(SectionLevels);
+        Citation current = section;
+        var intro = new List<string>();
+
+        foreach (var el in div.Elements())
+        {
+            if (Skip.Contains(el.Name.LocalName) || IsDiv(el)) continue;
+            var (text, italics) = TextOf(el);
+            if (text.Length == 0) continue;
+
+            var m = ParagraphMarkerRegex().Match(text);
+            if (m.Success && el.Name.LocalName is "P" or "FP")
+            {
+                // One <P> can open several levels: "(1) <I>Reportable cyber incident.</I> (i) A reportable..."
+                // or "(2) <I>Filing procedures</I>—(i) <I>Timing.</I> A credit union must...".
+                var body = text;
+                while (m.Success)
+                {
+                    var markers = m.Groups[1].Captures;
+                    for (var k = 0; k < markers.Count; k++)
+                    {
+                        var opened = stack.Push(markers[k].Value);
+                        // "(c)(1) text": (c) has no text of its own but must exist as (1)'s parent.
+                        if (k < markers.Count - 1) EnsureParagraph(ctx, section, id, opened);
+                    }
+                    var path = stack.Path;
+                    var (ptitle, rest) = SplitTitle(body[m.Length..].Trim(), italics);
+                    var pid = id + string.Concat(path.Select(p => $"({p})"));
+                    var pparent = path.Count == 1 ? section.Id : id + string.Concat(path.Take(path.Count - 1).Select(p => $"({p})"));
+                    if (!ctx.Has(pparent)) pparent = section.Id;
+
+                    m = ParagraphMarkerRegex().Match(rest);
+                    var ownText = m.Success ? null : rest;
+                    current = ctx.Add(pid, pparent, "paragraph", pid, ptitle, string.IsNullOrEmpty(ownText) ? null : ownText);
+                    body = rest;
+                }
+            }
+            else if (current == section)
+            {
+                intro.Add(text);
+            }
+            else
+            {
+                current.Text = current.Text is null ? text : current.Text + "\n" + text;
+            }
+        }
+        if (intro.Count > 0) section.Text = string.Join("\n", intro);
+    }
+
+    private static void EnsureParagraph(Context ctx, Citation section, string sectionId, IReadOnlyList<string> path)
+    {
+        var pid = sectionId + string.Concat(path.Select(p => $"({p})"));
+        if (ctx.Has(pid)) return;
+        var parent = path.Count == 1 ? section.Id : sectionId + string.Concat(path.Take(path.Count - 1).Select(p => $"({p})"));
+        ctx.Add(pid, ctx.Has(parent) ? parent : section.Id, "paragraph", pid, null, null);
+    }
+
+    private static void Appendix(XElement div, string? parent, string? head, Context ctx)
+    {
+        // N="Appendix A to Part 748" → id "12 CFR Part 748, Appendix A"
+        var n = (string?)div.Attribute("N") ?? head ?? "Appendix";
+        var part = AppendixPartRegex().Match(n);
+        var title = TitleNumber(div);
+        var id = part.Success ? $"{title} CFR Part {part.Groups[2].Value}, {part.Groups[1].Value}" : n;
+        var appendix = ctx.Add(id, parent, "appendix", id, AfterDash(head), null);
+        AddNotes(div, appendix);
+
+        // Heading levels HD1..HD3 form the top of the outline; numbered paragraphs nest under the latest heading.
+        var headings = new List<Citation>();
+        var stack = new MarkerStack(AppendixLevels);
+        Citation current = appendix;
+        var inContents = false;
+
+        foreach (var el in div.Elements())
+        {
+            var name = el.Name.LocalName;
+            if (Skip.Contains(name) || IsDiv(el)) continue;
+            var (text, italics) = TextOf(el);
+            if (text.Length == 0) continue;
+
+            if (name is "HD1" or "HD2" or "HD3")
+            {
+                var depth = name[2] - '1';
+                if (text.Equals("Table of Contents", StringComparison.OrdinalIgnoreCase)) { inContents = true; continue; }
+                inContents = false;
+                while (headings.Count > depth) headings.RemoveAt(headings.Count - 1);
+                var hm = HeadingMarkerRegex().Match(text);
+                var key = hm.Success ? hm.Groups[1].Value : Slug(text);
+                var hparent = headings.Count > 0 ? headings[^1] : appendix;
+                var hid = hparent == appendix ? $"{id}, {key}" : $"{hparent.Id}.{key}";
+                current = ctx.Add(hid, hparent.Id, "heading", hid, hm.Success ? hm.Groups[2].Value.TrimEnd('.') : text, null);
+                headings.Add(current);
+                stack.Clear();
+                continue;
+            }
+            if (inContents) continue;
+
+            var anchor = headings.Count > 0 ? headings[^1] : appendix;
+            var m = OutlineMarkerRegex().Match(text);
+            if (m.Success && name is "P" or "FP")
+            {
+                stack.Push(m.Groups[1].Value);
+                var path = stack.Path;
+                string Join(IEnumerable<string> parts) => anchor == appendix ? $"{id}, {string.Join(".", parts)}" : $"{anchor.Id}.{string.Join(".", parts)}";
+                var oid = Join(path);
+                var oparent = path.Count == 1 ? anchor.Id : Join(path.Take(path.Count - 1));
+                if (!ctx.Has(oparent)) oparent = anchor.Id;
+                var (otitle, otext) = SplitTitle(text[m.Length..].Trim(), italics);
+                current = ctx.Add(oid, oparent, "paragraph", oid, otitle, otext.Length > 0 ? otext : null);
+            }
+            else
+            {
+                current.Text = current.Text is null ? text : current.Text + "\n" + text;
+            }
+        }
+    }
+
+    private static void AddNotes(XElement div, Citation item)
+    {
+        var props = new SortedDictionary<string, string>(StringComparer.Ordinal);
+        void Put(string key, string? value) { if (!string.IsNullOrWhiteSpace(value)) props[key] = value; }
+
+        Put("authority", Clean(div.Element("AUTH")?.Elements("PSPACE").FirstOrDefault()?.Value));
+        Put("source-note", Clean(div.Element("SOURCE")?.Elements("PSPACE").FirstOrDefault()?.Value)
+                           ?? Clean(div.Element("CITA")?.Value)?.Trim('[', ']'));
+        var footnotes = div.Elements("FTNT").Select(f => TextOf(f).Text).Where(t => t.Length > 0).ToList();
+        if (footnotes.Count > 0) Put("footnotes", string.Join("\n", footnotes));
+        if (props.Count > 0) item.Props = props;
+    }
+
+    /// <summary>Plain text of an element, with footnote markers dropped and tables flattened to rows.</summary>
+    private static (string Text, List<string> Italics) TextOf(XElement el)
+    {
+        var sb = new StringBuilder();
+        var italics = new List<string>();
+
+        void Walk(XNode node)
+        {
+            switch (node)
+            {
+                case XText t:
+                    sb.Append(t.Value);
+                    break;
+                case XElement e when e.Name.LocalName is "SU" or "FTREF":
+                    break; // footnote reference numbers
+                case XElement e when e.Name.LocalName == "ROW":
+                    sb.Append('\n').Append(string.Join(" | ", e.Elements().Select(c => Clean(c.Value) ?? "")));
+                    break;
+                case XElement e:
+                    if (e.Name.LocalName is "I" or "E" && Clean(e.Value) is { } it) italics.Add(it);
+                    var block = e.Name.LocalName is "P" or "FP" or "HD1" or "HD2" or "HD3" && e != el;
+                    if (block) sb.Append('\n');
+                    foreach (var n in e.Nodes()) Walk(n);
+                    break;
+            }
+        }
+
+        foreach (var n in el.Nodes()) Walk(n);
+        return (Clean(sb.ToString()) ?? "", italics);
+    }
+
+    /// <summary>
+    /// "<I>Catastrophic act report.</I> Each credit union..." → title + text. An italic run counts as a
+    /// paragraph heading when it opens the paragraph and ends with a period or an em dash follows it.
+    /// </summary>
+    private static (string? Title, string Text) SplitTitle(string body, List<string> italics)
+    {
+        foreach (var italic in italics)
+        {
+            if (italic.Length is < 2 or > 150 || !body.StartsWith(italic, StringComparison.Ordinal)) continue;
+            var rest = body[italic.Length..].Trim();
+            if (italic.EndsWith('.') || rest.StartsWith('—'))
+                return (italic.TrimEnd('.'), rest.TrimStart('—').Trim());
+        }
+        return (null, body);
+    }
+
+    private static string? CitationOf(XElement div)
+    {
+        var meta = (string?)div.Attribute("hierarchy_metadata");
+        if (meta is null) return null;
+        // Some responses double-encode the JSON (&amp;quot;), so decode once more if needed.
+        meta = meta.Replace("&quot;", "\"");
+        try
+        {
+            using var doc = JsonDocument.Parse(meta);
+            return doc.RootElement.TryGetProperty("citation", out var c) ? c.GetString() : null;
+        }
+        catch (JsonException)
+        {
+            return null;
+        }
+    }
+
+    private static string TitleNumber(XElement div)
+    {
+        var meta = (string?)div.Attribute("hierarchy_metadata") ?? "";
+        var m = TitleRegex().Match(meta);
+        return m.Success ? m.Groups[1].Value : "?";
+    }
+
+    private static bool IsDiv(XElement e) => e.Name.LocalName.StartsWith("DIV", StringComparison.Ordinal);
+
+    private static string? AfterDash(string? head)
+    {
+        if (head is null) return null;
+        var i = head.IndexOf('—');
+        return (i >= 0 ? head[(i + 1)..] : head).Trim().TrimEnd('.');
+    }
+
+    internal static string? Clean(string? s)
+    {
+        if (s is null) return null;
+        var lines = s.Split('\n').Select(l => WhitespaceRegex().Replace(l, " ").Trim()).Where(l => l.Length > 0);
+        var joined = string.Join("\n", lines);
+        return joined.Length == 0 ? null : joined;
+    }
+
+    private static string Slug(string s) => string.Concat(s.Where(char.IsLetterOrDigit).Take(24));
+
+    // Captures each "(x)" at the start of a paragraph, e.g. "(c)(1) text" → c, 1.
+    [GeneratedRegex(@"^(?:\(([a-z]{1,2}|[A-Z]{1,2}|\d{1,3}|[ivxlc]{1,7})\)\s*)+")]
+    private static partial Regex ParagraphMarkerRegex();
+
+    // "A. ", "1. ", "a. ", "iv. " at the start of an appendix paragraph.
+    [GeneratedRegex(@"^([A-Z]|\d{1,3}|[a-z]|[ivx]{1,5})\.\s+")]
+    private static partial Regex OutlineMarkerRegex();
+
+    // "III. Development and Implementation..." or "A. Scope"
+    [GeneratedRegex(@"^([IVXLC]+|[A-Z]|\d{1,3})\.\s+(.+)$")]
+    private static partial Regex HeadingMarkerRegex();
+
+    [GeneratedRegex(@"^§+\s*[\d.A-Za-z-]+\s*")]
+    private static partial Regex SectionHeadRegex();
+
+    [GeneratedRegex(@"^(Appendix [A-Z0-9-]+) to Part ([\dA-Za-z]+)")]
+    private static partial Regex AppendixPartRegex();
+
+    [GeneratedRegex(@"title-(\d+)")]
+    private static partial Regex TitleRegex();
+
+    [GeneratedRegex(@"[ \t\r\u00a0]+")]
+    private static partial Regex WhitespaceRegex();
+}

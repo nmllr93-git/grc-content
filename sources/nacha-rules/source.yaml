@@ -1,0 +1,10 @@
+id: nacha-rules
+name: "Nacha Operating Rules"
+owner: Nacha
+jurisdiction: US (ACH)
+content-level: reference
+status: planned
+official-url: https://www.nacha.org/rules
+notes: "Copyrighted; rule IDs and our own titles only."
+loader:
+  type: manual
