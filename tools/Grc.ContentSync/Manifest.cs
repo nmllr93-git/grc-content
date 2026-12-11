@@ -19,6 +19,8 @@ public sealed class SourceManifest
     public string? License { get; set; }
     public string? Notes { get; set; }
     public LoaderSpec? Loader { get; set; }
+    /// <summary>Which citations controls may map to. See Mappability.</summary>
+    public MappableSpec? Mappable { get; set; }
 
     /// <summary>Set by the loader from the folder name; not read from YAML.</summary>
     [YamlIgnore]
@@ -43,6 +45,16 @@ public sealed class LoaderSpec
     public string? Subpart { get; set; }
     public string? Appendix { get; set; }
     public string? Section { get; set; }
+}
+
+/// <summary>
+/// Which levels of a source are mapping targets. Either a list of kinds (CSF: subcategory;
+/// 800-53: control, enhancement) or the rule "requirement-text" used for regulations.
+/// </summary>
+public sealed class MappableSpec
+{
+    public List<string>? Kinds { get; set; }
+    public string? Rule { get; set; }
 }
 
 /// <summary>packs/{id}.yaml: a set of sources a customer switches on together.</summary>

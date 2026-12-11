@@ -28,6 +28,20 @@ Every source has a `content-level`, and the validator enforces it:
 
 Status: `planned` (not shipped yet), `active` (shipped in releases), `archived` (kept for old assessments).
 
+## Mappable levels
+
+Not every level of a source is something a control should map to. Each source says which levels are
+mapping targets, and release files carry a `mappable: true/false` flag on every citation:
+
+- Frameworks list their levels in `source.yaml`, e.g. CSF 2.0 `mappable: { kinds: [subcategory] }`,
+  SP 800-53 `kinds: [control, enhancement]`. Withdrawn items are never mappable.
+- Regulations (eCFR) use the `requirement-text` rule by default: any section or paragraph with its own
+  text is mappable, except definitions (and anything under them) and lead-ins ending in ":" that only
+  introduce their sub-paragraphs.
+- Parents (functions, families, parts, sections) are for roll-up reporting, not mapping.
+- The flag is an editorial decision, so it is added when a release is built and never stored in
+  `versions/`. Customers can override it per source in the product.
+
 ## How updates work
 
 1. **Nightly** (`.github/workflows/sync.yml`): every automated loader pulls from upstream.

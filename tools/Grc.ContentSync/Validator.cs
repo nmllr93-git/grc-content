@@ -32,6 +32,12 @@ public static class Validator
             if (s.Loader?.Type is "oscal" or "ecfr" && s.ContentLevel != "full")
                 errors.Add($"{at}: automated loaders copy official text, so content-level must be 'full'.");
 
+            var spec = Mappability.Effective(s);
+            if (s.Status == "active" && spec is null)
+                errors.Add($"{at}: active sources must say which levels are mappable (mappable.kinds or mappable.rule).");
+            if (spec is { Kinds: null or { Count: 0 }, Rule: not null and not Mappability.RequirementText })
+                errors.Add($"{at}: unknown mappable rule '{spec.Rule}'.");
+
             var versions = repo.Versions(s.Id);
             if (s.Status == "active" && versions.Count == 0) errors.Add($"{at}: status is active but no version has been loaded.");
             foreach (var v in versions) errors.AddRange(CheckVersion(repo, s, v));
@@ -66,6 +72,17 @@ public static class Validator
         if (set.Source != s.Id) errors.Add($"{at}: source is '{set.Source}', expected '{s.Id}'.");
         if (set.Version != version) errors.Add($"{at}: version is '{set.Version}', expected '{version}'.");
         if (set.Items.Count == 0) errors.Add($"{at}: has no citations.");
+        if (set.Items.Any(i => i.Mappable is not null)) errors.Add($"{at}: mappable flags belong in releases, not in versions.");
+        if (Mappability.Effective(s) is not null && set.Items.Count > 0)
+        {
+            try
+            {
+                var kinds = Mappability.Effective(s)!.Kinds;
+                if (Mappability.Mappable(s, set.Items).Count == 0)
+                    errors.Add($"{at}: no citation is mappable{(kinds is null ? "" : $" (kinds: {string.Join(", ", kinds)}; kinds here: {string.Join(", ", set.Items.Select(i => i.Kind).Distinct())})")}.");
+            }
+            catch (InvalidDataException ex) { errors.Add($"{at}: {ex.Message}"); }
+        }
 
         var seen = new HashSet<string>(StringComparer.Ordinal);
         foreach (var c in set.Items)

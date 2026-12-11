@@ -23,13 +23,18 @@ public static class ReleaseBuilder
             Directory.CreateDirectory(dest);
             File.Copy(Path.Combine(repo.SourcesDir, s.Folder, "source.yaml"), Path.Combine(dest, "source.yaml"));
             string? sha = null;
+            int? mappableCount = null;
             if (version is not null)
             {
                 var file = Path.Combine(dest, "citations.json");
-                File.Copy(repo.CitationsPath(s.Id, version), file);
+                var set = repo.Read(s.Id, version);
+                var mappable = Mappability.Mappable(s, set.Items);
+                foreach (var c in set.Items) c.Mappable = mappable.Contains(c.Id);
+                File.WriteAllText(file, Json.Serialize(set));
                 sha = Hashing.Sha256(File.ReadAllBytes(file));
+                mappableCount = mappable.Count;
             }
-            entries.Add(new { id = s.Id, name = s.Name, contentLevel = s.ContentLevel, status = s.Status, version, sha256 = sha });
+            entries.Add(new { id = s.Id, name = s.Name, contentLevel = s.ContentLevel, status = s.Status, version, mappable = mappableCount, sha256 = sha });
         }
 
         CopyDir(repo.PacksDir, Path.Combine(stage, "packs"));
