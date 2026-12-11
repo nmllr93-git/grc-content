@@ -31,7 +31,17 @@ public class MarkerStackTests
         Assert.Equal(["j"], s.Push("j"));
     }
 
+    [Fact]
+    public void Double_and_triple_letters_continue_after_z()
+    {
+        var s = new MarkerStack(MarkerType.Lower, MarkerType.Digit);
+        foreach (var c in "abcdefghijklmnopqrstuvwxyz") s.Push(c.ToString());
+        Assert.Equal(["aa"], s.Push("aa"));
+        Assert.Equal(["bb"], s.Push("bb"));
+    }
+
     [Theory]
+    [InlineData(MarkerType.Lower, "zz", "aaa")]
     [InlineData(MarkerType.Lower, "z", "aa")]
     [InlineData(MarkerType.Digit, "9", "10")]
     [InlineData(MarkerType.Roman, "iv", "v")]
@@ -108,6 +118,28 @@ public class EcfrParserTests
         Assert.Equal("Encryption.", Get("12 CFR Part 999, Appendix A, II.B.1.b").Text);
         Assert.Equal("Deliver notice by mail.", Get("12 CFR Part 999, Appendix A, II.C.1").Text);
         Assert.DoesNotContain(Items, i => i.Title == "Scope");
+    }
+
+    [Fact]
+    public void Appendix_paragraph_can_open_its_first_child_inline()
+    {
+        var a = Get("12 CFR Part 999, Appendix A, I.A");
+        Assert.Equal("Definitions", a.Title);
+        Assert.Null(a.Text);
+        Assert.Equal("Terms have their usual meaning.", Get("12 CFR Part 999, Appendix A, I.A.1").Text);
+        Assert.Equal("12 CFR Part 999, Appendix A, I.A", Get("12 CFR Part 999, Appendix A, I.A.2").Parent);
+    }
+
+    [Fact]
+    public void Supplements_get_their_own_outline()
+    {
+        var sup = Get("12 CFR Part 999, Appendix A, Supplement A");
+        Assert.Equal("Example Response Guidance", sup.Title);
+        Assert.Equal("12 CFR Part 999, Appendix A", sup.Parent);
+        var bg = Get("12 CFR Part 999, Appendix A, Supplement A, I");
+        Assert.Equal("Background", bg.Title);
+        Assert.Equal("Background for the supplement.", bg.Text);
+        Assert.DoesNotContain(Items, i => i.Id.Contains('#'));
     }
 
     [Fact]

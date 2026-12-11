@@ -152,7 +152,7 @@ public static partial class EcfrParser
         // Heading levels HD1..HD3 form the top of the outline; numbered paragraphs nest under the latest heading.
         var headings = new List<Citation>();
         var stack = new MarkerStack(AppendixLevels);
-        Citation current = appendix;
+        Citation current = appendix, root = appendix;
         var inContents = false;
 
         foreach (var el in div.Elements())
@@ -167,11 +167,22 @@ public static partial class EcfrParser
                 var depth = name[2] - '1';
                 if (text.Equals("Table of Contents", StringComparison.OrdinalIgnoreCase)) { inContents = true; continue; }
                 inContents = false;
+                // "Supplement A to Appendix B..." starts a second outline inside the appendix;
+                // its own I, II, III... nest under it instead of clashing with the appendix's.
+                var sm = SupplementRegex().Match(text);
+                if (sm.Success)
+                {
+                    var sid = $"{id}, {sm.Groups[1].Value}";
+                    current = root = ctx.Add(sid, appendix.Id, "supplement", sid, AfterDash(text), null);
+                    headings.Clear();
+                    stack.Clear();
+                    continue;
+                }
                 while (headings.Count > depth) headings.RemoveAt(headings.Count - 1);
                 var hm = HeadingMarkerRegex().Match(text);
                 var key = hm.Success ? hm.Groups[1].Value : Slug(text);
-                var hparent = headings.Count > 0 ? headings[^1] : appendix;
-                var hid = hparent == appendix ? $"{id}, {key}" : $"{hparent.Id}.{key}";
+                var hparent = headings.Count > 0 ? headings[^1] : root;
+                var hid = hparent == root ? $"{root.Id}, {key}" : $"{hparent.Id}.{key}";
                 current = ctx.Add(hid, hparent.Id, "heading", hid, hm.Success ? hm.Groups[2].Value.TrimEnd('.') : text, null);
                 headings.Add(current);
                 stack.Clear();
@@ -179,24 +190,44 @@ public static partial class EcfrParser
             }
             if (inContents) continue;
 
-            var anchor = headings.Count > 0 ? headings[^1] : appendix;
+            var anchor = headings.Count > 0 ? headings[^1] : root;
             var m = OutlineMarkerRegex().Match(text);
             if (m.Success && name is "P" or "FP")
             {
-                stack.Push(m.Groups[1].Value);
-                var path = stack.Path;
-                string Join(IEnumerable<string> parts) => anchor == appendix ? $"{id}, {string.Join(".", parts)}" : $"{anchor.Id}.{string.Join(".", parts)}";
-                var oid = Join(path);
-                var oparent = path.Count == 1 ? anchor.Id : Join(path.Take(path.Count - 1));
-                if (!ctx.Has(oparent)) oparent = anchor.Id;
-                var (otitle, otext) = SplitTitle(text[m.Length..].Trim(), italics);
-                current = ctx.Add(oid, oparent, "paragraph", oid, otitle, otext.Length > 0 ? otext : null);
+                string Join(IEnumerable<string> parts) => anchor == root ? $"{root.Id}, {string.Join(".", parts)}" : $"{anchor.Id}.{string.Join(".", parts)}";
+                // "C. <I>Definitions.</I> 1. Except as..." opens C and C.1 in one paragraph.
+                var body = text;
+                var first = true;
+                while (m.Success)
+                {
+                    var marker = m.Groups[1].Value;
+                    if (!first && !OpensChild(stack, marker)) break;
+                    stack.Push(marker);
+                    var path = stack.Path;
+                    var oid = Join(path);
+                    var oparent = path.Count == 1 ? anchor.Id : Join(path.Take(path.Count - 1));
+                    if (!ctx.Has(oparent)) oparent = anchor.Id;
+                    var (otitle, rest) = SplitTitle(body[m.Length..].Trim(), italics);
+                    var next = otitle is null ? Match.Empty : OutlineMarkerRegex().Match(rest);
+                    current = ctx.Add(oid, oparent, "paragraph", oid, otitle, next.Success && OpensChild(stack, next.Groups[1].Value) || rest.Length == 0 ? null : rest);
+                    body = rest;
+                    m = next;
+                    first = false;
+                }
             }
             else
             {
                 current.Text = current.Text is null ? text : current.Text + "\n" + text;
             }
         }
+    }
+
+    /// <summary>True when the marker is the first item one level below the current one ("1." under "C.").</summary>
+    private static bool OpensChild(MarkerStack stack, string marker)
+    {
+        var probe = stack.Clone();
+        var before = probe.Path.Count;
+        return probe.Push(marker).Count == before + 1 && marker is "1" or "a" or "A" or "i";
     }
 
     private static void AddNotes(XElement div, Citation item)
@@ -303,7 +334,7 @@ public static partial class EcfrParser
     private static string Slug(string s) => string.Concat(s.Where(char.IsLetterOrDigit).Take(24));
 
     // Captures each "(x)" at the start of a paragraph, e.g. "(c)(1) text" → c, 1.
-    [GeneratedRegex(@"^(?:\(([a-z]{1,2}|[A-Z]{1,2}|\d{1,3}|[ivxlc]{1,7})\)\s*)+")]
+    [GeneratedRegex(@"^(?:\(([a-z]{1,3}|[A-Z]{1,3}|\d{1,3}|[ivxlc]{1,7})\)\s*)+")]
     private static partial Regex ParagraphMarkerRegex();
 
     // "A. ", "1. ", "a. ", "iv. " at the start of an appendix paragraph.
@@ -319,6 +350,9 @@ public static partial class EcfrParser
 
     [GeneratedRegex(@"^(Appendix [A-Z0-9-]+) to Part ([\dA-Za-z]+)")]
     private static partial Regex AppendixPartRegex();
+
+    [GeneratedRegex(@"^(Supplement [A-Z0-9]+) to Appendix")]
+    private static partial Regex SupplementRegex();
 
     [GeneratedRegex(@"title-(\d+)")]
     private static partial Regex TitleRegex();
