@@ -39,7 +39,8 @@ public sealed class Syncer(ContentRepo repo, Func<string, ILoader?> loaderFor, T
                 if (source.Status == "planned") repo.SetStatus(source, "active");
                 changed++;
                 summary.AppendLine(md).AppendLine();
-                log.WriteLine($"{source.Id}: new version {current.Version} ({current.Items.Count} citations; +{diff.Added.Count} ~{diff.Changed.Count} -{diff.Removed.Count}).");
+                var repeated = current.Items.Count(i => i.Id.Contains(" #", StringComparison.Ordinal));
+                log.WriteLine($"{source.Id}: new version {current.Version} ({current.Items.Count} citations; +{diff.Added.Count} ~{diff.Changed.Count} -{diff.Removed.Count}; {repeated} repeated IDs).");
             }
             catch (Exception ex) when (ex is not OperationCanceledException)
             {

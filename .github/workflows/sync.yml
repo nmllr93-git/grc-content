@@ -46,10 +46,15 @@ jobs:
           git checkout -b "$branch"
           git add sources
           git commit -m "Content sync $(date -u +%Y-%m-%d)"
-          git push --force-with-lease -u origin "$branch"
-          gh pr create --base main --head "$branch" \
-            --title "Content sync $(date -u +%Y-%m-%d)" \
-            --body-file sync-summary.md || echo "::warning::Branch $branch pushed, but the pull request could not be opened. Check the repo setting in this workflow's header."
+          # The branch belongs to this workflow, so a second run on the same day replaces it.
+          git push --force -u origin "$branch"
+          if gh pr view "$branch" --json state --jq .state 2>/dev/null | grep -q OPEN; then
+            gh pr edit "$branch" --body-file sync-summary.md
+          else
+            gh pr create --base main --head "$branch" \
+              --title "Content sync $(date -u +%Y-%m-%d)" \
+              --body-file sync-summary.md || echo "::warning::Branch $branch pushed, but the pull request could not be opened. Check the repo setting in this workflow's header."
+          fi
       - name: Fail if a loader failed
         if: steps.sync.outcome == 'failure'
         run: |

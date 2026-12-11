@@ -13,6 +13,13 @@ public sealed class MarkerStack(params MarkerType[] levels)
 
     public void Clear() => _stack.Clear();
 
+    public MarkerStack Clone()
+    {
+        var copy = new MarkerStack(levels);
+        copy._stack.AddRange(_stack);
+        return copy;
+    }
+
     /// <summary>Places the marker and returns the full marker path to it.</summary>
     public IReadOnlyList<string> Push(string marker)
     {
@@ -41,8 +48,9 @@ public sealed class MarkerStack(params MarkerType[] levels)
 
     private static bool Fits(MarkerType type, string m) => type switch
     {
-        MarkerType.Lower => m.Length is >= 1 and <= 2 && m.All(char.IsAsciiLetterLower) && (m.Length == 1 || m[0] == m[1]),
-        MarkerType.Upper => m.Length is >= 1 and <= 2 && m.All(char.IsAsciiLetterUpper) && (m.Length == 1 || m[0] == m[1]),
+        // Letters run a..z, then aa..zz, then aaa..zzz.
+        MarkerType.Lower => m.Length is >= 1 and <= 3 && m.All(char.IsAsciiLetterLower) && m.All(c => c == m[0]),
+        MarkerType.Upper => m.Length is >= 1 and <= 3 && m.All(char.IsAsciiLetterUpper) && m.All(c => c == m[0]),
         MarkerType.Digit => m.Length <= 3 && m.All(char.IsAsciiDigit),
         MarkerType.Roman => Roman.TryParse(m, out _),
         _ => false,
