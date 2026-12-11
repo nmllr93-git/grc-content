@@ -1,0 +1,13 @@
+id: us-12cfr1026
+name: "Regulation Z: Truth in Lending (12 CFR Part 1026)"
+owner: Consumer Financial Protection Bureau (CFPB)
+jurisdiction: US federal regulation
+content-level: full
+status: planned
+official-url: https://www.ecfr.gov/current/title-12/part-1026
+license: US federal regulation, public domain
+notes: "TILA disclosures, credit cards, ability-to-repay, TRID. Large part with official interpretations."
+loader:
+  type: ecfr
+  title: 12
+  part: "1026"

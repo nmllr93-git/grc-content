@@ -159,6 +159,35 @@ public class EcfrParserTests
     }
 
     [Fact]
+    public void Appendix_outline_follows_the_order_the_source_uses()
+    {
+        // I. → a. → 1. (letters before numbers), and amendment links are not text.
+        Assert.Equal("12 CFR Part 999, Appendix B, I.a", Get("12 CFR Part 999, Appendix B, I.a.2").Parent);
+        Assert.Equal("Summing market loans.", Get("12 CFR Part 999, Appendix B, I.b.1").Text);
+        Assert.Null(Get("12 CFR Part 999, Appendix B").Text);
+        Assert.DoesNotContain(Items, i => i.Text?.Contains("Link to an amendment") == true);
+    }
+
+    [Fact]
+    public void Official_interpretations_use_comment_citations()
+    {
+        const string S = "12 CFR Part 999, Supplement I";
+        Assert.Equal("interpretation", Get(S).Kind);
+        Assert.Equal("This commentary interprets the example rule.", Get($"{S}, comment Introduction-1").Text);
+        Assert.Equal($"{S}, Section 999.2", Get($"{S}, comment 2-1").Parent);
+        Assert.Equal("Applicant", Get($"{S}, 2(a)").Title);
+        Assert.Equal($"{S}, 2(a)", Get($"{S}, 2(a)(1)").Parent);
+        Assert.Equal("A request can be an application.", Get($"{S}, comment 2(a)-1").Text);
+        Assert.Equal("Examples", Get($"{S}, comment 2(a)(1)-1").Title);
+        Assert.Equal($"{S}, comment 2(a)(1)-1.i", Get($"{S}, comment 2(a)(1)-1.i.A").Parent);
+        Assert.Equal("A letter.", Get($"{S}, comment 2(a)(1)-1.ii").Text);
+        Assert.Equal("Other requests.", Get($"{S}, comment 2(a)(1)-2").Text);
+        // Section 999.20 is not inside 999.2, and HD3 anchors work like italic ones.
+        Assert.Equal($"{S}, Section 999.20", Get($"{S}, 20(b)").Parent);
+        Assert.Equal("Notices go out promptly.", Get($"{S}, comment 20(b)-1").Text);
+    }
+
+    [Fact]
     public void Ids_are_unique_and_parents_come_first()
     {
         var seen = new HashSet<string>();

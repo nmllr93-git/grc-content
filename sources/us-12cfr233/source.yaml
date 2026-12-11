@@ -1,0 +1,13 @@
+id: us-12cfr233
+name: "Regulation GG: Prohibition on Funding of Unlawful Internet Gambling (12 CFR Part 233)"
+owner: Board of Governors of the Federal Reserve System
+jurisdiction: US federal regulation
+content-level: full
+status: planned
+official-url: https://www.ecfr.gov/current/title-12/part-233
+license: US federal regulation, public domain
+notes: "UIGEA policies and procedures for payment systems."
+loader:
+  type: ecfr
+  title: 12
+  part: "233"

@@ -40,6 +40,8 @@ public class MappabilityTests
             C("1.3", "Part 1", "section", "As used in this part:"),
             C("1.3 \"Record\"", "1.3", "definition", "Record means any information."),
             C("1.3 \"Record\"(1)", "1.3 \"Record\"", "paragraph", "Includes backups."),
+            C("Supp I", "Part 1", "interpretation"),
+            C("Supp I, comment 2(b)-1", "Supp I", "comment", "Seventy-two hours runs from discovery."),
         };
         var mappable = Mappability.Mappable(source, items);
         Assert.Equal(["1.1", "1.2(a)(1)", "1.2(b)", "1.2(b)(1)"], mappable.Order(StringComparer.Ordinal));
