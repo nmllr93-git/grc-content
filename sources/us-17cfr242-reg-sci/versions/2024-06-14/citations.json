@@ -1,0 +1,1093 @@
+{
+  "source": "us-17cfr242-reg-sci",
+  "version": "2024-06-14",
+  "upstream": {
+    "url": "https://www.ecfr.gov/api/versioner/v1/full/2024-06-14/title-17.xml?part=242&subpart=ECFRe106e84e67e2bc9",
+    "sha256": "7bf75ca6cd79f81df393766ee4a87289cc509eb68900bc52ea6afc8d6b193e3f",
+    "retrievedAt": "2026-12-11T01:01:58.066535+00:00",
+    "publisherVersion": "eCFR up to date as of 2026-12-09"
+  },
+  "items": [
+    {
+      "id": "17 CFR Part 242, Regulation SCI",
+      "kind": "subpart",
+      "label": "17 CFR Part 242, Regulation SCI",
+      "title": "Systems Compliance and Integrity",
+      "order": 1,
+      "props": {
+        "source-note": "79 FR 72436, Dec. 5, 2014, unless otherwise noted."
+      }
+    },
+    {
+      "id": "17 CFR 242.1000",
+      "parent": "17 CFR Part 242, Regulation SCI",
+      "kind": "section",
+      "label": "17 CFR 242.1000",
+      "title": "Definitions",
+      "text": "For purposes of Regulation SCI (§§ 242.1000 through 242.1007), the following definitions shall apply:",
+      "order": 2,
+      "props": {
+        "source-note": "79 FR 72436, Dec. 5, 2014, as amended at 80 FR 81454, Dec. 30, 2015; 83 FR 58429, Nov. 19, 2018; 86 FR 18814, Apr. 9, 2021; 89 FR 26617, Apr. 15, 2024"
+      }
+    },
+    {
+      "id": "17 CFR 242.1000 \"Critical SCI systems\"",
+      "parent": "17 CFR 242.1000",
+      "kind": "definition",
+      "label": "17 CFR 242.1000 \"Critical SCI systems\"",
+      "title": "Critical SCI systems",
+      "text": "Critical SCI systems means any SCI systems of, or operated by or on behalf of, an SCI entity that:",
+      "order": 3
+    },
+    {
+      "id": "17 CFR 242.1000 \"Critical SCI systems\"(1)",
+      "parent": "17 CFR 242.1000 \"Critical SCI systems\"",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1000 \"Critical SCI systems\"(1)",
+      "text": "Directly support functionality relating to:",
+      "order": 4
+    },
+    {
+      "id": "17 CFR 242.1000 \"Critical SCI systems\"(1)(i)",
+      "parent": "17 CFR 242.1000 \"Critical SCI systems\"(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1000 \"Critical SCI systems\"(1)(i)",
+      "text": "Clearance and settlement systems of clearing agencies;",
+      "order": 5
+    },
+    {
+      "id": "17 CFR 242.1000 \"Critical SCI systems\"(1)(ii)",
+      "parent": "17 CFR 242.1000 \"Critical SCI systems\"(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1000 \"Critical SCI systems\"(1)(ii)",
+      "text": "Openings, reopenings, and closings on the primary listing market;",
+      "order": 6
+    },
+    {
+      "id": "17 CFR 242.1000 \"Critical SCI systems\"(1)(iii)",
+      "parent": "17 CFR 242.1000 \"Critical SCI systems\"(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1000 \"Critical SCI systems\"(1)(iii)",
+      "text": "Trading halts;",
+      "order": 7
+    },
+    {
+      "id": "17 CFR 242.1000 \"Critical SCI systems\"(1)(iv)",
+      "parent": "17 CFR 242.1000 \"Critical SCI systems\"(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1000 \"Critical SCI systems\"(1)(iv)",
+      "text": "Initial public offerings;",
+      "order": 8
+    },
+    {
+      "id": "17 CFR 242.1000 \"Critical SCI systems\"(1)(v)",
+      "parent": "17 CFR 242.1000 \"Critical SCI systems\"(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1000 \"Critical SCI systems\"(1)(v)",
+      "text": "The provision of market data by a plan processor; or",
+      "order": 9
+    },
+    {
+      "id": "17 CFR 242.1000 \"Critical SCI systems\"(1)(vi)",
+      "parent": "17 CFR 242.1000 \"Critical SCI systems\"(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1000 \"Critical SCI systems\"(1)(vi)",
+      "text": "Exclusively-listed securities; or",
+      "order": 10
+    },
+    {
+      "id": "17 CFR 242.1000 \"Critical SCI systems\"(2)",
+      "parent": "17 CFR 242.1000 \"Critical SCI systems\"",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1000 \"Critical SCI systems\"(2)",
+      "text": "Provide functionality to the securities markets for which the availability of alternatives is significantly limited or nonexistent and without which there would be a material impact on fair and orderly markets.",
+      "order": 11
+    },
+    {
+      "id": "17 CFR 242.1000 \"Electronic signature\"",
+      "parent": "17 CFR 242.1000",
+      "kind": "definition",
+      "label": "17 CFR 242.1000 \"Electronic signature\"",
+      "title": "Electronic signature",
+      "text": "Electronic signature has the meaning set forth in § 240.19b-4(j) of this chapter.",
+      "order": 12
+    },
+    {
+      "id": "17 CFR 242.1000 \"Exempt clearing agency subject to ARP\"",
+      "parent": "17 CFR 242.1000",
+      "kind": "definition",
+      "label": "17 CFR 242.1000 \"Exempt clearing agency subject to ARP\"",
+      "title": "Exempt clearing agency subject to ARP",
+      "text": "Exempt clearing agency subject to ARP means an entity that has received from the Commission an exemption from registration as a clearing agency under Section 17A of the Act, and whose exemption contains conditions that relate to the Commission's Automation Review Policies (ARP), or any Commission regulation that supersedes or replaces such policies.",
+      "order": 13
+    },
+    {
+      "id": "17 CFR 242.1000 \"Indirect SCI systems\"",
+      "parent": "17 CFR 242.1000",
+      "kind": "definition",
+      "label": "17 CFR 242.1000 \"Indirect SCI systems\"",
+      "title": "Indirect SCI systems",
+      "text": "Indirect SCI systems means any systems of, or operated by or on behalf of, an SCI entity that, if breached, would be reasonably likely to pose a security threat to SCI systems.",
+      "order": 14
+    },
+    {
+      "id": "17 CFR 242.1000 \"Major SCI event\"",
+      "parent": "17 CFR 242.1000",
+      "kind": "definition",
+      "label": "17 CFR 242.1000 \"Major SCI event\"",
+      "title": "Major SCI event",
+      "text": "Major SCI event means an SCI event that has had, or the SCI entity reasonably estimates would have:",
+      "order": 15
+    },
+    {
+      "id": "17 CFR 242.1000 \"Major SCI event\"(1)",
+      "parent": "17 CFR 242.1000 \"Major SCI event\"",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1000 \"Major SCI event\"(1)",
+      "text": "Any impact on a critical SCI system; or",
+      "order": 16
+    },
+    {
+      "id": "17 CFR 242.1000 \"Major SCI event\"(2)",
+      "parent": "17 CFR 242.1000 \"Major SCI event\"",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1000 \"Major SCI event\"(2)",
+      "text": "A significant impact on the SCI entity's operations or on market participants.",
+      "order": 17
+    },
+    {
+      "id": "17 CFR 242.1000 \"Plan processor\"",
+      "parent": "17 CFR 242.1000",
+      "kind": "definition",
+      "label": "17 CFR 242.1000 \"Plan processor\"",
+      "title": "Plan processor",
+      "text": "Plan processor has the meaning set forth in § 242.600(b)(78).",
+      "order": 18
+    },
+    {
+      "id": "17 CFR 242.1000 \"Responsible SCI personnel\"",
+      "parent": "17 CFR 242.1000",
+      "kind": "definition",
+      "label": "17 CFR 242.1000 \"Responsible SCI personnel\"",
+      "title": "Responsible SCI personnel",
+      "text": "Responsible SCI personnel means, for a particular SCI system or indirect SCI system impacted by an SCI event, such senior manager(s) of the SCI entity having responsibility for such system, and their designee(s).\nSCI alternative trading system or SCI ATS means an alternative trading system, as defined in § 242.300(a), which during at least four of the preceding six calendar months:",
+      "order": 19
+    },
+    {
+      "id": "17 CFR 242.1000 \"Responsible SCI personnel\"(1)",
+      "parent": "17 CFR 242.1000 \"Responsible SCI personnel\"",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1000 \"Responsible SCI personnel\"(1)",
+      "text": "Had with respect to NMS stocks:",
+      "order": 20
+    },
+    {
+      "id": "17 CFR 242.1000 \"Responsible SCI personnel\"(1)(i)",
+      "parent": "17 CFR 242.1000 \"Responsible SCI personnel\"(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1000 \"Responsible SCI personnel\"(1)(i)",
+      "text": "Five percent (5%) or more in any single NMS stock, and one-quarter percent (0.25%) or more in all NMS stocks, of the average daily dollar volume reported by applicable transaction reporting plans; or",
+      "order": 21
+    },
+    {
+      "id": "17 CFR 242.1000 \"Responsible SCI personnel\"(1)(ii)",
+      "parent": "17 CFR 242.1000 \"Responsible SCI personnel\"(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1000 \"Responsible SCI personnel\"(1)(ii)",
+      "text": "One percent (1%) or more in all NMS stocks of the average daily dollar volume reported by applicable transaction reporting plans; or",
+      "order": 22
+    },
+    {
+      "id": "17 CFR 242.1000 \"Responsible SCI personnel\"(2)",
+      "parent": "17 CFR 242.1000 \"Responsible SCI personnel\"",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1000 \"Responsible SCI personnel\"(2)",
+      "text": "Had with respect to equity securities that are not NMS stocks and for which transactions are reported to a self-regulatory organization, five percent (5%) or more of the average daily dollar volume as calculated by the self-regulatory organization to which such transactions are reported;",
+      "order": 23
+    },
+    {
+      "id": "17 CFR 242.1000 \"Responsible SCI personnel\"(3)",
+      "parent": "17 CFR 242.1000 \"Responsible SCI personnel\"",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1000 \"Responsible SCI personnel\"(3)",
+      "text": "Provided, however, that such SCI ATS shall not be required to comply with the requirements of Regulation SCI until six months after satisfying any of paragraphs (1) or (2) of this definition, as applicable, for the first time.",
+      "order": 24
+    },
+    {
+      "id": "17 CFR 242.1000 \"SCI competing consolidator\"",
+      "parent": "17 CFR 242.1000",
+      "kind": "definition",
+      "label": "17 CFR 242.1000 \"SCI competing consolidator\"",
+      "title": "SCI competing consolidator",
+      "text": "SCI competing consolidator means:",
+      "order": 25
+    },
+    {
+      "id": "17 CFR 242.1000 \"SCI competing consolidator\"(1)",
+      "parent": "17 CFR 242.1000 \"SCI competing consolidator\"",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1000 \"SCI competing consolidator\"(1)",
+      "text": "Any competing consolidator, as defined in § 242.600, which, during at least four of the preceding six calendar months, accounted for five percent (5%) or more of consolidated market data gross revenue paid to the effective national market system plan or plans required under § 242.603(b), for NMS stocks:",
+      "order": 26
+    },
+    {
+      "id": "17 CFR 242.1000 \"SCI competing consolidator\"(1)(i)",
+      "parent": "17 CFR 242.1000 \"SCI competing consolidator\"(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1000 \"SCI competing consolidator\"(1)(i)",
+      "text": "Listed on the New York Stock Exchange LLC;",
+      "order": 27
+    },
+    {
+      "id": "17 CFR 242.1000 \"SCI competing consolidator\"(1)(ii)",
+      "parent": "17 CFR 242.1000 \"SCI competing consolidator\"(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1000 \"SCI competing consolidator\"(1)(ii)",
+      "text": "Listed on The Nasdaq Stock Market LLC; or",
+      "order": 28
+    },
+    {
+      "id": "17 CFR 242.1000 \"SCI competing consolidator\"(1)(iii)",
+      "parent": "17 CFR 242.1000 \"SCI competing consolidator\"(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1000 \"SCI competing consolidator\"(1)(iii)",
+      "text": "Listed on exchanges other than the New York Stock Exchange LLC or The Nasdaq Stock Market LLC, as reported by such plan or plans pursuant to the terms thereof.",
+      "order": 29
+    },
+    {
+      "id": "17 CFR 242.1000 \"SCI competing consolidator\"(2)",
+      "parent": "17 CFR 242.1000 \"SCI competing consolidator\"",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1000 \"SCI competing consolidator\"(2)",
+      "text": "Provided, however, that such SCI competing consolidator shall not be required to comply with the requirements of this section and §§ 242.1001 through 242.1007 (Regulation SCI) until six months after satisfying any of paragraph (1) of this definition, as applicable, for the first time; and",
+      "order": 30
+    },
+    {
+      "id": "17 CFR 242.1000 \"SCI competing consolidator\"(3)",
+      "parent": "17 CFR 242.1000 \"SCI competing consolidator\"",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1000 \"SCI competing consolidator\"(3)",
+      "text": "Provided, however, that such SCI competing consolidator shall not be required to comply with the requirements of Regulation SCI prior to one year after the compliance date for § 242.614(d)(3).",
+      "order": 31
+    },
+    {
+      "id": "17 CFR 242.1000 \"SCI entity\"",
+      "parent": "17 CFR 242.1000",
+      "kind": "definition",
+      "label": "17 CFR 242.1000 \"SCI entity\"",
+      "title": "SCI entity",
+      "text": "SCI entity means an SCI self-regulatory organization, SCI alternative trading system, plan processor, exempt clearing agency subject to ARP, or SCI competing consolidator.",
+      "order": 32
+    },
+    {
+      "id": "17 CFR 242.1000 \"SCI event\"",
+      "parent": "17 CFR 242.1000",
+      "kind": "definition",
+      "label": "17 CFR 242.1000 \"SCI event\"",
+      "title": "SCI event",
+      "text": "SCI event means an event at an SCI entity that constitutes:",
+      "order": 33
+    },
+    {
+      "id": "17 CFR 242.1000 \"SCI event\"(1)",
+      "parent": "17 CFR 242.1000 \"SCI event\"",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1000 \"SCI event\"(1)",
+      "text": "A systems disruption;",
+      "order": 34
+    },
+    {
+      "id": "17 CFR 242.1000 \"SCI event\"(2)",
+      "parent": "17 CFR 242.1000 \"SCI event\"",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1000 \"SCI event\"(2)",
+      "text": "A systems compliance issue; or",
+      "order": 35
+    },
+    {
+      "id": "17 CFR 242.1000 \"SCI event\"(3)",
+      "parent": "17 CFR 242.1000 \"SCI event\"",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1000 \"SCI event\"(3)",
+      "text": "A systems intrusion.",
+      "order": 36
+    },
+    {
+      "id": "17 CFR 242.1000 \"SCI review\"",
+      "parent": "17 CFR 242.1000",
+      "kind": "definition",
+      "label": "17 CFR 242.1000 \"SCI review\"",
+      "title": "SCI review",
+      "text": "SCI review means a review, following established procedures and standards, that is performed by objective personnel having appropriate experience to conduct reviews of SCI systems and indirect SCI systems, and which review contains:",
+      "order": 37
+    },
+    {
+      "id": "17 CFR 242.1000 \"SCI review\"(1)",
+      "parent": "17 CFR 242.1000 \"SCI review\"",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1000 \"SCI review\"(1)",
+      "text": "A risk assessment with respect to such systems of an SCI entity; and",
+      "order": 38
+    },
+    {
+      "id": "17 CFR 242.1000 \"SCI review\"(2)",
+      "parent": "17 CFR 242.1000 \"SCI review\"",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1000 \"SCI review\"(2)",
+      "text": "An assessment of internal control design and effectiveness of its SCI systems and indirect SCI systems to include logical and physical security controls, development processes, and information technology governance, consistent with industry standards.\nSCI self-regulatory organization or SCI SRO means any national securities exchange, registered securities association, or registered clearing agency, or the Municipal Securities Rulemaking Board; provided however, that for purposes of this section, the term SCI self-regulatory organization shall not include an exchange that is notice registered with the Commission pursuant to 15 U.S.C. 78f(g) or a limited purpose national securities association registered with the Commission pursuant to 15 U.S.C. 78o-3(k).",
+      "order": 39
+    },
+    {
+      "id": "17 CFR 242.1000 \"SCI systems\"",
+      "parent": "17 CFR 242.1000",
+      "kind": "definition",
+      "label": "17 CFR 242.1000 \"SCI systems\"",
+      "title": "SCI systems",
+      "text": "SCI systems means all computer, network, electronic, technical, automated, or similar systems of, or operated by or on behalf of, an SCI entity that, with respect to securities, directly support trading, clearance and settlement, order routing, market data, market regulation, or market surveillance.",
+      "order": 40
+    },
+    {
+      "id": "17 CFR 242.1000 \"Senior management\"",
+      "parent": "17 CFR 242.1000",
+      "kind": "definition",
+      "label": "17 CFR 242.1000 \"Senior management\"",
+      "title": "Senior management",
+      "text": "Senior management means, for purposes of Rule 1003(b), an SCI entity's Chief Executive Officer, Chief Technology Officer, Chief Information Officer, General Counsel, and Chief Compliance Officer, or the equivalent of such employees or officers of an SCI entity.",
+      "order": 41
+    },
+    {
+      "id": "17 CFR 242.1000 \"Systems compliance issue\"",
+      "parent": "17 CFR 242.1000",
+      "kind": "definition",
+      "label": "17 CFR 242.1000 \"Systems compliance issue\"",
+      "title": "Systems compliance issue",
+      "text": "Systems compliance issue means an event at an SCI entity that has caused any SCI system of such entity to operate in a manner that does not comply with the Act and the rules and regulations thereunder or the entity's rules or governing documents, as applicable.",
+      "order": 42
+    },
+    {
+      "id": "17 CFR 242.1000 \"Systems disruption\"",
+      "parent": "17 CFR 242.1000",
+      "kind": "definition",
+      "label": "17 CFR 242.1000 \"Systems disruption\"",
+      "title": "Systems disruption",
+      "text": "Systems disruption means an event in an SCI entity's SCI systems that disrupts, or significantly degrades, the normal operation of an SCI system.",
+      "order": 43
+    },
+    {
+      "id": "17 CFR 242.1000 \"Systems intrusion\"",
+      "parent": "17 CFR 242.1000",
+      "kind": "definition",
+      "label": "17 CFR 242.1000 \"Systems intrusion\"",
+      "title": "Systems intrusion",
+      "text": "Systems intrusion means any unauthorized entry into the SCI systems or indirect SCI systems of an SCI entity.",
+      "order": 44
+    },
+    {
+      "id": "17 CFR 242.1001",
+      "parent": "17 CFR Part 242, Regulation SCI",
+      "kind": "section",
+      "label": "17 CFR 242.1001",
+      "title": "Obligations related to policies and procedures of SCI entities",
+      "order": 45
+    },
+    {
+      "id": "17 CFR 242.1001(a)",
+      "parent": "17 CFR 242.1001",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1001(a)",
+      "title": "Capacity, integrity, resiliency, availability, and security",
+      "order": 46
+    },
+    {
+      "id": "17 CFR 242.1001(a)(1)",
+      "parent": "17 CFR 242.1001(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1001(a)(1)",
+      "text": "Each SCI entity shall establish, maintain, and enforce written policies and procedures reasonably designed to ensure that its SCI systems and, for purposes of security standards, indirect SCI systems, have levels of capacity, integrity, resiliency, availability, and security, adequate to maintain the SCI entity's operational capability and promote the maintenance of fair and orderly markets.",
+      "order": 47
+    },
+    {
+      "id": "17 CFR 242.1001(a)(2)",
+      "parent": "17 CFR 242.1001(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1001(a)(2)",
+      "text": "Policies and procedures required by paragraph (a)(1) of this section shall include, at a minimum:",
+      "order": 48
+    },
+    {
+      "id": "17 CFR 242.1001(a)(2)(i)",
+      "parent": "17 CFR 242.1001(a)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1001(a)(2)(i)",
+      "text": "The establishment of reasonable current and future technological infrastructure capacity planning estimates;",
+      "order": 49
+    },
+    {
+      "id": "17 CFR 242.1001(a)(2)(ii)",
+      "parent": "17 CFR 242.1001(a)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1001(a)(2)(ii)",
+      "text": "Periodic capacity stress tests of such systems to determine their ability to process transactions in an accurate, timely, and efficient manner;",
+      "order": 50
+    },
+    {
+      "id": "17 CFR 242.1001(a)(2)(iii)",
+      "parent": "17 CFR 242.1001(a)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1001(a)(2)(iii)",
+      "text": "A program to review and keep current systems development and testing methodology for such systems;",
+      "order": 51
+    },
+    {
+      "id": "17 CFR 242.1001(a)(2)(iv)",
+      "parent": "17 CFR 242.1001(a)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1001(a)(2)(iv)",
+      "text": "Regular reviews and testing, as applicable, of such systems, including backup systems, to identify vulnerabilities pertaining to internal and external threats, physical hazards, and natural or manmade disasters;",
+      "order": 52
+    },
+    {
+      "id": "17 CFR 242.1001(a)(2)(v)",
+      "parent": "17 CFR 242.1001(a)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1001(a)(2)(v)",
+      "text": "Business continuity and disaster recovery plans that include maintaining backup and recovery capabilities sufficiently resilient and geographically diverse and that are reasonably designed to achieve next business day resumption of trading and two-hour resumption of critical SCI systems following a wide-scale disruption;",
+      "order": 53
+    },
+    {
+      "id": "17 CFR 242.1001(a)(2)(vi)",
+      "parent": "17 CFR 242.1001(a)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1001(a)(2)(vi)",
+      "text": "Standards that result in such systems being designed, developed, tested, maintained, operated, and surveilled in a manner that facilitates the successful collection, processing, and dissemination of market data; and",
+      "order": 54
+    },
+    {
+      "id": "17 CFR 242.1001(a)(2)(vii)",
+      "parent": "17 CFR 242.1001(a)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1001(a)(2)(vii)",
+      "text": "Monitoring of such systems to identify potential SCI events.",
+      "order": 55
+    },
+    {
+      "id": "17 CFR 242.1001(a)(3)",
+      "parent": "17 CFR 242.1001(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1001(a)(3)",
+      "text": "Each SCI entity shall periodically review the effectiveness of the policies and procedures required by this paragraph (a), and take prompt action to remedy deficiencies in such policies and procedures.",
+      "order": 56
+    },
+    {
+      "id": "17 CFR 242.1001(a)(4)",
+      "parent": "17 CFR 242.1001(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1001(a)(4)",
+      "text": "For purposes of this paragraph (a), such policies and procedures shall be deemed to be reasonably designed if they are consistent with current SCI industry standards, which shall be comprised of information technology practices that are widely available to information technology professionals in the financial sector and issued by an authoritative body that is a U.S. governmental entity or agency, association of U.S. governmental entities or agencies, or widely recognized organization. Compliance with such current SCI industry standards, however, shall not be the exclusive means to comply with the requirements of this paragraph (a).",
+      "order": 57
+    },
+    {
+      "id": "17 CFR 242.1001(b)",
+      "parent": "17 CFR 242.1001",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1001(b)",
+      "title": "Systems compliance",
+      "order": 58
+    },
+    {
+      "id": "17 CFR 242.1001(b)(1)",
+      "parent": "17 CFR 242.1001(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1001(b)(1)",
+      "text": "Each SCI entity shall establish, maintain, and enforce written policies and procedures reasonably designed to ensure that its SCI systems operate in a manner that complies with the Act and the rules and regulations thereunder and the entity's rules and governing documents, as applicable.",
+      "order": 59
+    },
+    {
+      "id": "17 CFR 242.1001(b)(2)",
+      "parent": "17 CFR 242.1001(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1001(b)(2)",
+      "text": "Policies and procedures required by paragraph (b)(1) of this section shall include, at a minimum:",
+      "order": 60
+    },
+    {
+      "id": "17 CFR 242.1001(b)(2)(i)",
+      "parent": "17 CFR 242.1001(b)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1001(b)(2)(i)",
+      "text": "Testing of all SCI systems and any changes to SCI systems prior to implementation;",
+      "order": 61
+    },
+    {
+      "id": "17 CFR 242.1001(b)(2)(ii)",
+      "parent": "17 CFR 242.1001(b)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1001(b)(2)(ii)",
+      "text": "A system of internal controls over changes to SCI systems;",
+      "order": 62
+    },
+    {
+      "id": "17 CFR 242.1001(b)(2)(iii)",
+      "parent": "17 CFR 242.1001(b)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1001(b)(2)(iii)",
+      "text": "A plan for assessments of the functionality of SCI systems designed to detect systems compliance issues, including by responsible SCI personnel and by personnel familiar with applicable provisions of the Act and the rules and regulations thereunder and the SCI entity's rules and governing documents; and",
+      "order": 63
+    },
+    {
+      "id": "17 CFR 242.1001(b)(2)(iv)",
+      "parent": "17 CFR 242.1001(b)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1001(b)(2)(iv)",
+      "text": "A plan of coordination and communication between regulatory and other personnel of the SCI entity, including by responsible SCI personnel, regarding SCI systems design, changes, testing, and controls designed to detect and prevent systems compliance issues.",
+      "order": 64
+    },
+    {
+      "id": "17 CFR 242.1001(b)(3)",
+      "parent": "17 CFR 242.1001(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1001(b)(3)",
+      "text": "Each SCI entity shall periodically review the effectiveness of the policies and procedures required by this paragraph (b), and take prompt action to remedy deficiencies in such policies and procedures.",
+      "order": 65
+    },
+    {
+      "id": "17 CFR 242.1001(b)(4)",
+      "parent": "17 CFR 242.1001(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1001(b)(4)",
+      "text": "Safe harbor from liability for individuals. Personnel of an SCI entity shall be deemed not to have aided, abetted, counseled, commanded, caused, induced, or procured the violation by an SCI entity of this paragraph (b) if the person:",
+      "order": 66
+    },
+    {
+      "id": "17 CFR 242.1001(b)(4)(i)",
+      "parent": "17 CFR 242.1001(b)(4)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1001(b)(4)(i)",
+      "text": "Has reasonably discharged the duties and obligations incumbent upon such person by the SCI entity's policies and procedures; and",
+      "order": 67
+    },
+    {
+      "id": "17 CFR 242.1001(b)(4)(ii)",
+      "parent": "17 CFR 242.1001(b)(4)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1001(b)(4)(ii)",
+      "text": "Was without reasonable cause to believe that the policies and procedures relating to an SCI system for which such person was responsible, or had supervisory responsibility, were not established, maintained, or enforced in accordance with this paragraph (b) in any material respect.",
+      "order": 68
+    },
+    {
+      "id": "17 CFR 242.1001(c)",
+      "parent": "17 CFR 242.1001",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1001(c)",
+      "title": "Responsible SCI personnel",
+      "order": 69
+    },
+    {
+      "id": "17 CFR 242.1001(c)(1)",
+      "parent": "17 CFR 242.1001(c)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1001(c)(1)",
+      "text": "Each SCI entity shall establish, maintain, and enforce reasonably designed written policies and procedures that include the criteria for identifying responsible SCI personnel, the designation and documentation of responsible SCI personnel, and escalation procedures to quickly inform responsible SCI personnel of potential SCI events.",
+      "order": 70
+    },
+    {
+      "id": "17 CFR 242.1001(c)(2)",
+      "parent": "17 CFR 242.1001(c)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1001(c)(2)",
+      "text": "Each SCI entity shall periodically review the effectiveness of the policies and procedures required by paragraph (c)(1) of this section, and take prompt action to remedy deficiencies in such policies and procedures.",
+      "order": 71
+    },
+    {
+      "id": "17 CFR 242.1002",
+      "parent": "17 CFR Part 242, Regulation SCI",
+      "kind": "section",
+      "label": "17 CFR 242.1002",
+      "title": "Obligations related to SCI events",
+      "order": 72
+    },
+    {
+      "id": "17 CFR 242.1002(a)",
+      "parent": "17 CFR 242.1002",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(a)",
+      "title": "Corrective action",
+      "text": "Upon any responsible SCI personnel having a reasonable basis to conclude that an SCI event has occurred, each SCI entity shall begin to take appropriate corrective action which shall include, at a minimum, mitigating potential harm to investors and market integrity resulting from the SCI event and devoting adequate resources to remedy the SCI event as soon as reasonably practicable.",
+      "order": 73
+    },
+    {
+      "id": "17 CFR 242.1002(b)",
+      "parent": "17 CFR 242.1002",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(b)",
+      "title": "Commission notification and recordkeeping of SCI events",
+      "text": "Each SCI entity shall:",
+      "order": 74
+    },
+    {
+      "id": "17 CFR 242.1002(b)(1)",
+      "parent": "17 CFR 242.1002(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(b)(1)",
+      "text": "Upon any responsible SCI personnel having a reasonable basis to conclude that an SCI event has occurred, notify the Commission of such SCI event immediately;",
+      "order": 75
+    },
+    {
+      "id": "17 CFR 242.1002(b)(2)",
+      "parent": "17 CFR 242.1002(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(b)(2)",
+      "text": "Within 24 hours of any responsible SCI personnel having a reasonable basis to conclude that the SCI event has occurred, submit a written notification pertaining to such SCI event to the Commission, which shall be made on a good faith, best efforts basis and include:",
+      "order": 76
+    },
+    {
+      "id": "17 CFR 242.1002(b)(2)(i)",
+      "parent": "17 CFR 242.1002(b)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(b)(2)(i)",
+      "text": "A description of the SCI event, including the system(s) affected; and",
+      "order": 77
+    },
+    {
+      "id": "17 CFR 242.1002(b)(2)(ii)",
+      "parent": "17 CFR 242.1002(b)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(b)(2)(ii)",
+      "text": "To the extent available as of the time of the notification: The SCI entity's current assessment of the types and number of market participants potentially affected by the SCI event; the potential impact of the SCI event on the market; a description of the steps the SCI entity has taken, is taking, or plans to take, with respect to the SCI event; the time the SCI event was resolved or timeframe within which the SCI event is expected to be resolved; and any other pertinent information known by the SCI entity about the SCI event;",
+      "order": 78
+    },
+    {
+      "id": "17 CFR 242.1002(b)(3)",
+      "parent": "17 CFR 242.1002(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(b)(3)",
+      "text": "Until such time as the SCI event is resolved and the SCI entity's investigation of the SCI event is closed, provide updates pertaining to such SCI event to the Commission on a regular basis, or at such frequency as reasonably requested by a representative of the Commission, to correct any materially incorrect information previously provided, or when new material information is discovered, including but not limited to, any of the information listed in paragraph (b)(2)(ii) of this section;",
+      "order": 79
+    },
+    {
+      "id": "17 CFR 242.1002(b)(4)",
+      "parent": "17 CFR 242.1002(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(b)(4)",
+      "order": 80
+    },
+    {
+      "id": "17 CFR 242.1002(b)(4)(i)",
+      "parent": "17 CFR 242.1002(b)(4)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(b)(4)(i)",
+      "order": 81
+    },
+    {
+      "id": "17 CFR 242.1002(b)(4)(i)(A)",
+      "parent": "17 CFR 242.1002(b)(4)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(b)(4)(i)(A)",
+      "text": "If an SCI event is resolved and the SCI entity's investigation of the SCI event is closed within 30 calendar days of the occurrence of the SCI event, then within five business days after the resolution of the SCI event and closure of the investigation regarding the SCI event, submit a final written notification pertaining to such SCI event to the Commission containing the information required in paragraph (b)(4)(ii) of this section.",
+      "order": 82
+    },
+    {
+      "id": "17 CFR 242.1002(b)(4)(i)(B)",
+      "parent": "17 CFR 242.1002(b)(4)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(b)(4)(i)(B)",
+      "order": 83
+    },
+    {
+      "id": "17 CFR 242.1002(b)(4)(i)(B)(1)",
+      "parent": "17 CFR 242.1002(b)(4)(i)(B)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(b)(4)(i)(B)(1)",
+      "text": "If an SCI event is not resolved or the SCI entity's investigation of the SCI event is not closed within 30 calendar days of the occurrence of the SCI event, then submit an interim written notification pertaining to such SCI event to the Commission within 30 calendar days after the occurrence of the SCI event containing the information required in paragraph (b)(4)(ii) of this section, to the extent known at the time.",
+      "order": 84
+    },
+    {
+      "id": "17 CFR 242.1002(b)(4)(i)(B)(2)",
+      "parent": "17 CFR 242.1002(b)(4)(i)(B)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(b)(4)(i)(B)(2)",
+      "text": "Within five business days after the resolution of such SCI event and closure of the investigation regarding such SCI event, submit a final written notification pertaining to such SCI event to the Commission containing the information required in paragraph (b)(4)(ii) of this section.",
+      "order": 85
+    },
+    {
+      "id": "17 CFR 242.1002(b)(4)(ii)",
+      "parent": "17 CFR 242.1002(b)(4)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(b)(4)(ii)",
+      "text": "Written notifications required by paragraph (b)(4)(i) of this section shall include:",
+      "order": 86
+    },
+    {
+      "id": "17 CFR 242.1002(b)(4)(ii)(A)",
+      "parent": "17 CFR 242.1002(b)(4)(ii)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(b)(4)(ii)(A)",
+      "text": "A detailed description of: The SCI entity's assessment of the types and number of market participants affected by the SCI event; the SCI entity's assessment of the impact of the SCI event on the market; the steps the SCI entity has taken, is taking, or plans to take, with respect to the SCI event; the time the SCI event was resolved; the SCI entity's rule(s) and/or governing document(s), as applicable, that relate to the SCI event; and any other pertinent information known by the SCI entity about the SCI event;",
+      "order": 87
+    },
+    {
+      "id": "17 CFR 242.1002(b)(4)(ii)(B)",
+      "parent": "17 CFR 242.1002(b)(4)(ii)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(b)(4)(ii)(B)",
+      "text": "A copy of any information disseminated pursuant to paragraph (c) of this section by the SCI entity to date regarding the SCI event to any of its members or participants; and",
+      "order": 88
+    },
+    {
+      "id": "17 CFR 242.1002(b)(4)(ii)(C)",
+      "parent": "17 CFR 242.1002(b)(4)(ii)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(b)(4)(ii)(C)",
+      "text": "An analysis of parties that may have experienced a loss, whether monetary or otherwise, due to the SCI event, the number of such parties, and an estimate of the aggregate amount of such loss.",
+      "order": 89
+    },
+    {
+      "id": "17 CFR 242.1002(b)(5)",
+      "parent": "17 CFR 242.1002(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(b)(5)",
+      "text": "The requirements of paragraphs (b)(1) through (4) of this section shall not apply to any SCI event that has had, or the SCI entity reasonably estimates would have, no or a de minimis impact on the SCI entity's operations or on market participants. For such events, each SCI entity shall:",
+      "order": 90
+    },
+    {
+      "id": "17 CFR 242.1002(b)(5)(i)",
+      "parent": "17 CFR 242.1002(b)(5)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(b)(5)(i)",
+      "text": "Make, keep, and preserve records relating to all such SCI events; and",
+      "order": 91
+    },
+    {
+      "id": "17 CFR 242.1002(b)(5)(ii)",
+      "parent": "17 CFR 242.1002(b)(5)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(b)(5)(ii)",
+      "text": "Submit to the Commission a report, within 30 calendar days after the end of each calendar quarter, containing a summary description of such systems disruptions and systems intrusions, including the SCI systems and, for systems intrusions, indirect SCI systems, affected by such systems disruptions and systems intrusions during the applicable calendar quarter.",
+      "order": 92
+    },
+    {
+      "id": "17 CFR 242.1002(c)",
+      "parent": "17 CFR 242.1002",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(c)",
+      "title": "Dissemination of SCI events",
+      "order": 93
+    },
+    {
+      "id": "17 CFR 242.1002(c)(1)",
+      "parent": "17 CFR 242.1002(c)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(c)(1)",
+      "text": "Each SCI entity shall:",
+      "order": 94
+    },
+    {
+      "id": "17 CFR 242.1002(c)(1)(i)",
+      "parent": "17 CFR 242.1002(c)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(c)(1)(i)",
+      "text": "Promptly after any responsible SCI personnel has a reasonable basis to conclude that an SCI event that is a systems disruption or systems compliance issue has occurred, disseminate the following information about such SCI event:",
+      "order": 95
+    },
+    {
+      "id": "17 CFR 242.1002(c)(1)(i)(A)",
+      "parent": "17 CFR 242.1002(c)(1)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(c)(1)(i)(A)",
+      "text": "The system(s) affected by the SCI event; and",
+      "order": 96
+    },
+    {
+      "id": "17 CFR 242.1002(c)(1)(i)(B)",
+      "parent": "17 CFR 242.1002(c)(1)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(c)(1)(i)(B)",
+      "text": "A summary description of the SCI event; and",
+      "order": 97
+    },
+    {
+      "id": "17 CFR 242.1002(c)(1)(ii)",
+      "parent": "17 CFR 242.1002(c)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(c)(1)(ii)",
+      "text": "When known, promptly further disseminate the following information about such SCI event:",
+      "order": 98
+    },
+    {
+      "id": "17 CFR 242.1002(c)(1)(ii)(A)",
+      "parent": "17 CFR 242.1002(c)(1)(ii)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(c)(1)(ii)(A)",
+      "text": "A detailed description of the SCI event;",
+      "order": 99
+    },
+    {
+      "id": "17 CFR 242.1002(c)(1)(ii)(B)",
+      "parent": "17 CFR 242.1002(c)(1)(ii)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(c)(1)(ii)(B)",
+      "text": "The SCI entity's current assessment of the types and number of market participants potentially affected by the SCI event; and",
+      "order": 100
+    },
+    {
+      "id": "17 CFR 242.1002(c)(1)(ii)(C)",
+      "parent": "17 CFR 242.1002(c)(1)(ii)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(c)(1)(ii)(C)",
+      "text": "A description of the progress of its corrective action for the SCI event and when the SCI event has been or is expected to be resolved; and",
+      "order": 101
+    },
+    {
+      "id": "17 CFR 242.1002(c)(1)(iii)",
+      "parent": "17 CFR 242.1002(c)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(c)(1)(iii)",
+      "text": "Until resolved, provide regular updates of any information required to be disseminated under paragraphs (c)(1)(i) and (ii) of this section.",
+      "order": 102
+    },
+    {
+      "id": "17 CFR 242.1002(c)(2)",
+      "parent": "17 CFR 242.1002(c)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(c)(2)",
+      "text": "Each SCI entity shall, promptly after any responsible SCI personnel has a reasonable basis to conclude that a SCI event that is a systems intrusion has occurred, disseminate a summary description of the systems intrusion, including a description of the corrective action taken by the SCI entity and when the systems intrusion has been or is expected to be resolved, unless the SCI entity determines that dissemination of such information would likely compromise the security of the SCI entity's SCI systems or indirect SCI systems, or an investigation of the systems intrusion, and documents the reasons for such determination.",
+      "order": 103
+    },
+    {
+      "id": "17 CFR 242.1002(c)(3)",
+      "parent": "17 CFR 242.1002(c)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(c)(3)",
+      "text": "The information required to be disseminated under paragraphs (c)(1) and (2) of this section promptly after any responsible SCI personnel has a reasonable basis to conclude that an SCI event has occurred, shall be promptly disseminated by the SCI entity to those members or participants of the SCI entity that any responsible SCI personnel has reasonably estimated may have been affected by the SCI event, and promptly disseminated to any additional members or participants that any responsible SCI personnel subsequently reasonably estimates may have been affected by the SCI event; provided, however, that for major SCI events, the information required to be disseminated under paragraphs (c)(1) and (2) of this section shall be promptly disseminated by the SCI entity to all of its members or participants.",
+      "order": 104
+    },
+    {
+      "id": "17 CFR 242.1002(c)(4)",
+      "parent": "17 CFR 242.1002(c)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(c)(4)",
+      "text": "The requirements of paragraphs (c)(1) through (3) of this section shall not apply to:",
+      "order": 105
+    },
+    {
+      "id": "17 CFR 242.1002(c)(4)(i)",
+      "parent": "17 CFR 242.1002(c)(4)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(c)(4)(i)",
+      "text": "SCI events to the extent they relate to market regulation or market surveillance systems; or",
+      "order": 106
+    },
+    {
+      "id": "17 CFR 242.1002(c)(4)(ii)",
+      "parent": "17 CFR 242.1002(c)(4)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1002(c)(4)(ii)",
+      "text": "Any SCI event that has had, or the SCI entity reasonably estimates would have, no or a de minimis impact on the SCI entity's operations or on market participants.",
+      "order": 107
+    },
+    {
+      "id": "17 CFR 242.1003",
+      "parent": "17 CFR Part 242, Regulation SCI",
+      "kind": "section",
+      "label": "17 CFR 242.1003",
+      "title": "Obligations related to systems changes; SCI review",
+      "order": 108
+    },
+    {
+      "id": "17 CFR 242.1003(a)",
+      "parent": "17 CFR 242.1003",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1003(a)",
+      "title": "Systems changes",
+      "text": "Each SCI entity shall:",
+      "order": 109
+    },
+    {
+      "id": "17 CFR 242.1003(a)(1)",
+      "parent": "17 CFR 242.1003(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1003(a)(1)",
+      "text": "Within 30 calendar days after the end of each calendar quarter, submit to the Commission a report describing completed, ongoing, and planned material changes to its SCI systems and the security of indirect SCI systems, during the prior, current, and subsequent calendar quarters, including the dates or expected dates of commencement and completion. An SCI entity shall establish reasonable written criteria for identifying a change to its SCI systems and the security of indirect SCI systems as material and report such changes in accordance with such criteria.",
+      "order": 110
+    },
+    {
+      "id": "17 CFR 242.1003(a)(2)",
+      "parent": "17 CFR 242.1003(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1003(a)(2)",
+      "text": "Promptly submit a supplemental report notifying the Commission of a material error in or material omission from a report previously submitted under this paragraph (a).",
+      "order": 111
+    },
+    {
+      "id": "17 CFR 242.1003(b)",
+      "parent": "17 CFR 242.1003",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1003(b)",
+      "title": "SCI review",
+      "text": "Each SCI entity shall:",
+      "order": 112
+    },
+    {
+      "id": "17 CFR 242.1003(b)(1)",
+      "parent": "17 CFR 242.1003(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1003(b)(1)",
+      "text": "Conduct an SCI review of the SCI entity's compliance with Regulation SCI not less than once each calendar year; provided, however, that:",
+      "order": 113
+    },
+    {
+      "id": "17 CFR 242.1003(b)(1)(i)",
+      "parent": "17 CFR 242.1003(b)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1003(b)(1)(i)",
+      "text": "Penetration test reviews of the network, firewalls, and production systems shall be conducted at a frequency of not less than once every three years; and",
+      "order": 114
+    },
+    {
+      "id": "17 CFR 242.1003(b)(1)(ii)",
+      "parent": "17 CFR 242.1003(b)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1003(b)(1)(ii)",
+      "text": "Assessments of SCI systems directly supporting market regulation or market surveillance shall be conducted at a frequency based upon the risk assessment conducted as part of the SCI review, but in no case less than once every three years; and",
+      "order": 115
+    },
+    {
+      "id": "17 CFR 242.1003(b)(2)",
+      "parent": "17 CFR 242.1003(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1003(b)(2)",
+      "text": "Submit a report of the SCI review required by paragraph (b)(1) of this section to senior management of the SCI entity for review no more than 30 calendar days after completion of such SCI review; and",
+      "order": 116
+    },
+    {
+      "id": "17 CFR 242.1003(b)(3)",
+      "parent": "17 CFR 242.1003(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1003(b)(3)",
+      "text": "Submit to the Commission, and to the board of directors of the SCI entity or the equivalent of such board, a report of the SCI review required by paragraph (b)(1) of this section, together with any response by senior management, within 60 calendar days after its submission to senior management of the SCI entity.",
+      "order": 117
+    },
+    {
+      "id": "17 CFR 242.1004",
+      "parent": "17 CFR Part 242, Regulation SCI",
+      "kind": "section",
+      "label": "17 CFR 242.1004",
+      "title": "SCI entity business continuity and disaster recovery plans testing requirements for members or participants",
+      "text": "With respect to an SCI entity's business continuity and disaster recovery plans, including its backup systems, each SCI entity shall:",
+      "order": 118
+    },
+    {
+      "id": "17 CFR 242.1004(a)",
+      "parent": "17 CFR 242.1004",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1004(a)",
+      "text": "Establish standards for the designation of those members or participants that the SCI entity reasonably determines are, taken as a whole, the minimum necessary for the maintenance of fair and orderly markets in the event of the activation of such plans;",
+      "order": 119
+    },
+    {
+      "id": "17 CFR 242.1004(b)",
+      "parent": "17 CFR 242.1004",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1004(b)",
+      "text": "Designate members or participants pursuant to the standards established in paragraph (a) of this section and require participation by such designated members or participants in scheduled functional and performance testing of the operation of such plans, in the manner and frequency specified by the SCI entity, provided that such frequency shall not be less than once every 12 months; and",
+      "order": 120
+    },
+    {
+      "id": "17 CFR 242.1004(c)",
+      "parent": "17 CFR 242.1004",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1004(c)",
+      "text": "Coordinate the testing of such plans on an industry- or sector-wide basis with other SCI entities.",
+      "order": 121
+    },
+    {
+      "id": "17 CFR 242.1005",
+      "parent": "17 CFR Part 242, Regulation SCI",
+      "kind": "section",
+      "label": "17 CFR 242.1005",
+      "title": "Recordkeeping requirements related to compliance with Regulation SCI",
+      "order": 122
+    },
+    {
+      "id": "17 CFR 242.1005(a)",
+      "parent": "17 CFR 242.1005",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1005(a)",
+      "text": "An SCI SRO shall make, keep, and preserve all documents relating to its compliance with Regulation SCI as prescribed in § 240.17a-1 of this chapter.",
+      "order": 123
+    },
+    {
+      "id": "17 CFR 242.1005(b)",
+      "parent": "17 CFR 242.1005",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1005(b)",
+      "text": "An SCI entity that is not an SCI SRO shall:",
+      "order": 124
+    },
+    {
+      "id": "17 CFR 242.1005(b)(1)",
+      "parent": "17 CFR 242.1005(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1005(b)(1)",
+      "text": "Make, keep, and preserve at least one copy of all documents, including correspondence, memoranda, papers, books, notices, accounts, and other such records, relating to its compliance with Regulation SCI, including, but not limited to, records relating to any changes to its SCI systems and indirect SCI systems;",
+      "order": 125
+    },
+    {
+      "id": "17 CFR 242.1005(b)(2)",
+      "parent": "17 CFR 242.1005(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1005(b)(2)",
+      "text": "Keep all such documents for a period of not less than five years, the first two years in a place that is readily accessible to the Commission or its representatives for inspection and examination; and",
+      "order": 126
+    },
+    {
+      "id": "17 CFR 242.1005(b)(3)",
+      "parent": "17 CFR 242.1005(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1005(b)(3)",
+      "text": "Upon request of any representative of the Commission, promptly furnish to the possession of such representative copies of any documents required to be kept and preserved by it pursuant to paragraphs (b)(1) and (2) of this section.",
+      "order": 127
+    },
+    {
+      "id": "17 CFR 242.1005(c)",
+      "parent": "17 CFR 242.1005",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1005(c)",
+      "text": "Upon or immediately prior to ceasing to do business or ceasing to be registered under the Securities Exchange Act of 1934, an SCI entity shall take all necessary action to ensure that the records required to be made, kept, and preserved by this section shall be accessible to the Commission and its representatives in the manner required by this section and for the remainder of the period required by this section.",
+      "order": 128
+    },
+    {
+      "id": "17 CFR 242.1006",
+      "parent": "17 CFR Part 242, Regulation SCI",
+      "kind": "section",
+      "label": "17 CFR 242.1006",
+      "title": "Electronic filing and submission",
+      "order": 129
+    },
+    {
+      "id": "17 CFR 242.1006(a)",
+      "parent": "17 CFR 242.1006",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1006(a)",
+      "text": "Except with respect to notifications to the Commission made pursuant to § 242.1002(b)(1) or updates to the Commission made pursuant to paragraph § 242.1002(b)(3), any notification, review, description, analysis, or report to the Commission required to be submitted under Regulation SCI shall be filed electronically on Form SCI (§ 249.1900 of this chapter), include all information as prescribed in Form SCI and the instructions thereto, and contain an electronic signature; and",
+      "order": 130
+    },
+    {
+      "id": "17 CFR 242.1006(b)",
+      "parent": "17 CFR 242.1006",
+      "kind": "paragraph",
+      "label": "17 CFR 242.1006(b)",
+      "text": "The signatory to an electronically filed Form SCI shall manually sign a signature page or document, in the manner prescribed by Form SCI, authenticating, acknowledging, or otherwise adopting his or her signature that appears in typed form within the electronic filing. Such document shall be executed before or at the time Form SCI is electronically filed and shall be retained by the SCI entity in accordance with § 242.1005.",
+      "order": 131
+    },
+    {
+      "id": "17 CFR 242.1007",
+      "parent": "17 CFR Part 242, Regulation SCI",
+      "kind": "section",
+      "label": "17 CFR 242.1007",
+      "title": "Requirements for service bureaus",
+      "text": "If records required to be filed or kept by an SCI entity under Regulation SCI are prepared or maintained by a service bureau or other recordkeeping service on behalf of the SCI entity, the SCI entity shall ensure that the records are available for review by the Commission and its representatives by submitting a written undertaking, in a form acceptable to the Commission, by such service bureau or other recordkeeping service, signed by a duly authorized person at such service bureau or other recordkeeping service. Such a written undertaking shall include an agreement by the service bureau to permit the Commission and its representatives to examine such records at any time or from time to time during business hours, and to promptly furnish to the Commission and its representatives true, correct, and current electronic files in a form acceptable to the Commission or its representatives or hard copies of any or all or any part of such records, upon request, periodically, or continuously and, in any case, within the same time periods as would apply to the SCI entity for such records. The preparation or maintenance of records by a service bureau or other recordkeeping service shall not relieve an SCI entity from its obligation to prepare, maintain, and provide the Commission and its representatives access to such records.",
+      "order": 132
+    }
+  ]
+}

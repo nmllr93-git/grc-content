@@ -1,0 +1,2689 @@
+{
+  "source": "us-45cfr171",
+  "version": "2025-01-15",
+  "upstream": {
+    "url": "https://www.ecfr.gov/api/versioner/v1/full/2025-01-15/title-45.xml?part=171",
+    "sha256": "f65b42a3732f1641e3e2b165790bd76ae2166724093675e078a307f18f2a8876",
+    "retrievedAt": "2026-12-11T01:03:22.1584599+00:00",
+    "publisherVersion": "eCFR up to date as of 2026-12-09"
+  },
+  "items": [
+    {
+      "id": "45 CFR Part 171",
+      "kind": "part",
+      "label": "45 CFR Part 171",
+      "title": "INFORMATION BLOCKING",
+      "order": 1,
+      "props": {
+        "authority": "42 U.S.C. 300jj-52; 5 U.S.C. 552.",
+        "source-note": "85 FR 25955, May 1, 2020, unless otherwise noted."
+      }
+    },
+    {
+      "id": "45 CFR Part 171 Subpart A",
+      "parent": "45 CFR Part 171",
+      "kind": "subpart",
+      "label": "45 CFR Part 171 Subpart A",
+      "title": "General Provisions",
+      "order": 2
+    },
+    {
+      "id": "45 CFR 171.100",
+      "parent": "45 CFR Part 171 Subpart A",
+      "kind": "section",
+      "label": "45 CFR 171.100",
+      "title": "Statutory basis and purpose",
+      "order": 3
+    },
+    {
+      "id": "45 CFR 171.100(a)",
+      "parent": "45 CFR 171.100",
+      "kind": "paragraph",
+      "label": "45 CFR 171.100(a)",
+      "title": "Basis",
+      "text": "This part implements section 3022 of the Public Health Service Act, 42 U.S.C. 300jj-52.",
+      "order": 4
+    },
+    {
+      "id": "45 CFR 171.100(b)",
+      "parent": "45 CFR 171.100",
+      "kind": "paragraph",
+      "label": "45 CFR 171.100(b)",
+      "title": "Purpose",
+      "text": "The purpose of this part is to establish exceptions for reasonable and necessary activities that do not constitute information blocking as defined by section 3022(a)(1) of the Public Health Service Act, 42 U.S.C. 300jj-52.",
+      "order": 5
+    },
+    {
+      "id": "45 CFR 171.101",
+      "parent": "45 CFR Part 171 Subpart A",
+      "kind": "section",
+      "label": "45 CFR 171.101",
+      "title": "Applicability",
+      "order": 6,
+      "props": {
+        "source-note": "85 FR 25955, May 1, 2020, as amended at 85 FR 70085, Nov. 4, 2020; 89 FR 101810, Dec. 16, 2024"
+      }
+    },
+    {
+      "id": "45 CFR 171.101(a)",
+      "parent": "45 CFR 171.101",
+      "kind": "paragraph",
+      "label": "45 CFR 171.101(a)",
+      "text": "This part applies to health care providers, health IT developers of certified health IT, health information exchanges, and health information networks, as those terms are defined in § 171.102.",
+      "order": 7
+    },
+    {
+      "id": "45 CFR 171.101(b)",
+      "parent": "45 CFR 171.101",
+      "kind": "paragraph",
+      "label": "45 CFR 171.101(b)",
+      "text": "Health care providers, health IT developers of certified health IT, health information exchanges, and health information networks are subject to this part on and after April 5, 2021.",
+      "order": 8
+    },
+    {
+      "id": "45 CFR 171.101(c)",
+      "parent": "45 CFR 171.101",
+      "kind": "paragraph",
+      "label": "45 CFR 171.101(c)",
+      "text": "If any provision of this part is held to be invalid or unenforceable facially, or as applied to any person, plaintiff, or circumstance, it shall be construed to give maximum effect to the provision permitted by law, unless such holding shall be one of utter invalidity or unenforceability, in which case the provision shall be severable from this part and shall not affect the remainder thereof or the application of the provision to other persons not similarly situated or to other dissimilar circumstances.",
+      "order": 9
+    },
+    {
+      "id": "45 CFR 171.102",
+      "parent": "45 CFR Part 171 Subpart A",
+      "kind": "section",
+      "label": "45 CFR 171.102",
+      "title": "Definitions",
+      "text": "For purposes of this part:",
+      "order": 10,
+      "props": {
+        "source-note": "85 FR 25955, May 1, 2020, as amended at 89 FR 1435, Jan. 9, 2024; 89 FR 54717, July 1, 2024; 89 FR 102564, Dec. 17, 2024"
+      }
+    },
+    {
+      "id": "45 CFR 171.102 \"Access\"",
+      "parent": "45 CFR 171.102",
+      "kind": "definition",
+      "label": "45 CFR 171.102 \"Access\"",
+      "title": "Access",
+      "text": "Access means the ability or means necessary to make electronic health information available for exchange or use.",
+      "order": 11
+    },
+    {
+      "id": "45 CFR 171.102 \"Actor\"",
+      "parent": "45 CFR 171.102",
+      "kind": "definition",
+      "label": "45 CFR 171.102 \"Actor\"",
+      "title": "Actor",
+      "text": "Actor means a health care provider, health IT developer of certified health IT, health information network or health information exchange.",
+      "order": 12
+    },
+    {
+      "id": "45 CFR 171.102 \"API Information Source\"",
+      "parent": "45 CFR 171.102",
+      "kind": "definition",
+      "label": "45 CFR 171.102 \"API Information Source\"",
+      "title": "API Information Source",
+      "text": "API Information Source is defined as it is in § 170.404(c).",
+      "order": 13
+    },
+    {
+      "id": "45 CFR 171.102 \"API User\"",
+      "parent": "45 CFR 171.102",
+      "kind": "definition",
+      "label": "45 CFR 171.102 \"API User\"",
+      "title": "API User",
+      "text": "API User is defined as it is in § 170.404(c).",
+      "order": 14
+    },
+    {
+      "id": "45 CFR 171.102 \"Appropriate agency\"",
+      "parent": "45 CFR 171.102",
+      "kind": "definition",
+      "label": "45 CFR 171.102 \"Appropriate agency\"",
+      "title": "Appropriate agency",
+      "text": "Appropriate agency means a government agency that has established disincentives for health care providers that the Office of Inspector General (OIG) determines have committed information blocking.",
+      "order": 15
+    },
+    {
+      "id": "45 CFR 171.102 \"Business associate\"",
+      "parent": "45 CFR 171.102",
+      "kind": "definition",
+      "label": "45 CFR 171.102 \"Business associate\"",
+      "title": "Business associate",
+      "text": "Business associate is defined as it is in 45 CFR 160.103.",
+      "order": 16
+    },
+    {
+      "id": "45 CFR 171.102 \"Certified API Developer\"",
+      "parent": "45 CFR 171.102",
+      "kind": "definition",
+      "label": "45 CFR 171.102 \"Certified API Developer\"",
+      "title": "Certified API Developer",
+      "text": "Certified API Developer is defined as it is in § 170.404(c).",
+      "order": 17
+    },
+    {
+      "id": "45 CFR 171.102 \"Certified API technology\"",
+      "parent": "45 CFR 171.102",
+      "kind": "definition",
+      "label": "45 CFR 171.102 \"Certified API technology\"",
+      "title": "Certified API technology",
+      "text": "Certified API technology is defined as it is in § 170.404(c).",
+      "order": 18
+    },
+    {
+      "id": "45 CFR 171.102 \"Disincentive\"",
+      "parent": "45 CFR 171.102",
+      "kind": "definition",
+      "label": "45 CFR 171.102 \"Disincentive\"",
+      "title": "Disincentive",
+      "text": "Disincentive means a condition specified in § 171.1001(a) that is imposed by an appropriate agency on a health care provider that OIG determines has committed information blocking for the purpose of deterring information blocking practices.",
+      "order": 19
+    },
+    {
+      "id": "45 CFR 171.102 \"Electronic health information (EHI)\"",
+      "parent": "45 CFR 171.102",
+      "kind": "definition",
+      "label": "45 CFR 171.102 \"Electronic health information (EHI)\"",
+      "title": "Electronic health information (EHI)",
+      "text": "Electronic health information (EHI) means electronic protected health information as defined in 45 CFR 160.103 to the extent that it would be included in a designated record set as defined in 45 CFR 164.501, regardless of whether the group of records are used or maintained by or for a covered entity as defined in 45 CFR 160.103, but EHI shall not include:",
+      "order": 20
+    },
+    {
+      "id": "45 CFR 171.102 \"Electronic health information (EHI)\"(1)",
+      "parent": "45 CFR 171.102 \"Electronic health information (EHI)\"",
+      "kind": "paragraph",
+      "label": "45 CFR 171.102 \"Electronic health information (EHI)\"(1)",
+      "text": "Psychotherapy notes as defined in 45 CFR 164.501; or",
+      "order": 21
+    },
+    {
+      "id": "45 CFR 171.102 \"Electronic health information (EHI)\"(2)",
+      "parent": "45 CFR 171.102 \"Electronic health information (EHI)\"",
+      "kind": "paragraph",
+      "label": "45 CFR 171.102 \"Electronic health information (EHI)\"(2)",
+      "text": "Information compiled in reasonable anticipation of, or for use in, a civil, criminal, or administrative action or proceeding.",
+      "order": 22
+    },
+    {
+      "id": "45 CFR 171.102 \"Exchange\"",
+      "parent": "45 CFR 171.102",
+      "kind": "definition",
+      "label": "45 CFR 171.102 \"Exchange\"",
+      "title": "Exchange",
+      "text": "Exchange means the ability for electronic health information to be transmitted between and among different technologies, systems, platforms, or networks.",
+      "order": 23
+    },
+    {
+      "id": "45 CFR 171.102 \"Fee\"",
+      "parent": "45 CFR 171.102",
+      "kind": "definition",
+      "label": "45 CFR 171.102 \"Fee\"",
+      "title": "Fee",
+      "text": "Fee means any present or future obligation to pay money or provide any other thing of value.",
+      "order": 24
+    },
+    {
+      "id": "45 CFR 171.102 \"Health care provider\"",
+      "parent": "45 CFR 171.102",
+      "kind": "definition",
+      "label": "45 CFR 171.102 \"Health care provider\"",
+      "title": "Health care provider",
+      "text": "Health care provider has the same meaning as “health care provider” in 42 U.S.C. 300jj.\nHealth information network or health information exchange means an individual or entity that determines, controls, or has the discretion to administer any requirement, policy, or agreement that permits, enables, or requires the use of any technology or services for access, exchange, or use of electronic health information:",
+      "order": 25
+    },
+    {
+      "id": "45 CFR 171.102 \"Health care provider\"(1)",
+      "parent": "45 CFR 171.102 \"Health care provider\"",
+      "kind": "paragraph",
+      "label": "45 CFR 171.102 \"Health care provider\"(1)",
+      "text": "Among more than two unaffiliated individuals or entities (other than the individual or entity to which this definition might apply) that are enabled to exchange with each other; and",
+      "order": 26
+    },
+    {
+      "id": "45 CFR 171.102 \"Health care provider\"(2)",
+      "parent": "45 CFR 171.102 \"Health care provider\"",
+      "kind": "paragraph",
+      "label": "45 CFR 171.102 \"Health care provider\"(2)",
+      "text": "That is for a treatment, payment, or health care operations purpose, as such terms are defined in 45 CFR 164.501 regardless of whether such individuals or entities are subject to the requirements of 45 CFR parts 160 and 164.",
+      "order": 27
+    },
+    {
+      "id": "45 CFR 171.102 \"Health IT developer of certified health IT\"",
+      "parent": "45 CFR 171.102",
+      "kind": "definition",
+      "label": "45 CFR 171.102 \"Health IT developer of certified health IT\"",
+      "title": "Health IT developer of certified health IT",
+      "text": "Health IT developer of certified health IT means an individual or entity, other than a health care provider that self-develops health IT that is not offered to others, that develops or offers health information technology (as that term is defined in 42 U.S.C. 300jj(5)), and which has, at the time it engages in a practice that is the subject of an information blocking claim, one or more Health IT Modules certified under a program for the voluntary certification of health information technology that is kept or recognized by the National Coordinator pursuant to 42 U.S.C. 300jj-11(c)(5) (ONC Health IT Certification Program).",
+      "order": 28
+    },
+    {
+      "id": "45 CFR 171.102 \"Information blocking\"",
+      "parent": "45 CFR 171.102",
+      "kind": "definition",
+      "label": "45 CFR 171.102 \"Information blocking\"",
+      "title": "Information blocking",
+      "text": "Information blocking is defined as it is in § 171.103.\nInterfere with or interference means to prevent, materially discourage, or otherwise inhibit.",
+      "order": 29
+    },
+    {
+      "id": "45 CFR 171.102 \"Interoperability element\"",
+      "parent": "45 CFR 171.102",
+      "kind": "definition",
+      "label": "45 CFR 171.102 \"Interoperability element\"",
+      "title": "Interoperability element",
+      "text": "Interoperability element means hardware, software, integrated technologies or related licenses, technical information, privileges, rights, intellectual property, upgrades, or services that:",
+      "order": 30
+    },
+    {
+      "id": "45 CFR 171.102 \"Interoperability element\"(1)",
+      "parent": "45 CFR 171.102 \"Interoperability element\"",
+      "kind": "paragraph",
+      "label": "45 CFR 171.102 \"Interoperability element\"(1)",
+      "text": "May be necessary to access, exchange, or use electronic health information; and",
+      "order": 31
+    },
+    {
+      "id": "45 CFR 171.102 \"Interoperability element\"(2)",
+      "parent": "45 CFR 171.102 \"Interoperability element\"",
+      "kind": "paragraph",
+      "label": "45 CFR 171.102 \"Interoperability element\"(2)",
+      "text": "Is/Are controlled by the actor, which includes the ability to confer all rights and authorizations necessary to use the element to enable the access, exchange, or use of electronic health information.\nOffer health information technology or offer health IT means to hold out for sale, resale, license, or relicense or to sell, resell, license, relicense, or otherwise provide or supply health information technology (as that term is defined in 42 U.S.C. 300jj(5) and where such health information technology includes one or more Health IT Modules certified under the ONC Health IT Certification Program) for deployment by or for other individual(s) or entity(ies) under any arrangement except an arrangement consistent with subparagraph (3)(iii), below. Activities and arrangements described in subparagraphs (1) through (3) are considered to be excluded from what it means to offer health IT.",
+      "order": 32
+    },
+    {
+      "id": "45 CFR 171.102 \"Interoperability element\"(2)(1)",
+      "parent": "45 CFR 171.102 \"Interoperability element\"(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.102 \"Interoperability element\"(2)(1)",
+      "text": "Donation and subsidized supply arrangements are not considered offerings when an individual or entity donates, gives, or otherwise makes available funding to subsidize or fully cover the costs of a health care provider's acquisition, augmentation, or upkeep of health IT, provided such individual or entity offers and makes such subsidy without condition(s) limiting the interoperability or use of the technology to access, exchange or use electronic health information for any lawful purpose.",
+      "order": 33
+    },
+    {
+      "id": "45 CFR 171.102 \"Interoperability element\"(2)(2)",
+      "parent": "45 CFR 171.102 \"Interoperability element\"(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.102 \"Interoperability element\"(2)(2)",
+      "text": "Implementation and use activities conducted by an individual or entity as follows:",
+      "order": 34
+    },
+    {
+      "id": "45 CFR 171.102 \"Interoperability element\"(2)(2)(i)",
+      "parent": "45 CFR 171.102 \"Interoperability element\"(2)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.102 \"Interoperability element\"(2)(2)(i)",
+      "text": "Issuing user accounts or login credentials to the individual's or entity's employees in the course of their employment or contractors within the scope of their contract in order for such employees or contractors to: use, operate, implement, configure, test, maintain, update or upgrade, or to give or receive training on, the individual's or entity's health IT system(s) or specific application(s) within such system(s).",
+      "order": 35
+    },
+    {
+      "id": "45 CFR 171.102 \"Interoperability element\"(2)(2)(ii)",
+      "parent": "45 CFR 171.102 \"Interoperability element\"(2)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.102 \"Interoperability element\"(2)(2)(ii)",
+      "text": "Implementing, operating, or otherwise making available production instances of application programming interface (API) technology that supports access, exchange, and use of electronic health information that the individual or entity has in its possession, custody, control, or ability to query or transmit from or across a health information network or health information exchange.",
+      "order": 36
+    },
+    {
+      "id": "45 CFR 171.102 \"Interoperability element\"(2)(2)(iii)",
+      "parent": "45 CFR 171.102 \"Interoperability element\"(2)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.102 \"Interoperability element\"(2)(2)(iii)",
+      "text": "Implementing, operating, and making available production instances of online portals for patients, clinicians or other health care providers, or public health entities to access, exchange, and use electronic health information that the individual or entity has in its possession, custody, control, or ability to query or transmit from or across a health information network or health information exchange.",
+      "order": 37
+    },
+    {
+      "id": "45 CFR 171.102 \"Interoperability element\"(2)(2)(iv)",
+      "parent": "45 CFR 171.102 \"Interoperability element\"(2)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.102 \"Interoperability element\"(2)(2)(iv)",
+      "text": "Issuing login credentials or user accounts for the individual's or entity's production, development, or testing environments to public health authorities, or such authorities' employees or contractors, as a means of accomplishing or facilitating access, exchange, and use of electronic health information for public health purposes including but not limited to syndromic surveillance.",
+      "order": 38
+    },
+    {
+      "id": "45 CFR 171.102 \"Interoperability element\"(2)(2)(v)",
+      "parent": "45 CFR 171.102 \"Interoperability element\"(2)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.102 \"Interoperability element\"(2)(2)(v)",
+      "text": "Issuing login credentials or user accounts for independent healthcare professionals who furnish services in a healthcare facility to use the facility's electronic health record or other health IT system(s) in: furnishing, documenting, and accurately billing for care furnished in the facility; participating in clinical education or improvement activities conducted by or in the healthcare facility; or receiving training in use of the healthcare facility's health IT system(s).",
+      "order": 39
+    },
+    {
+      "id": "45 CFR 171.102 \"Interoperability element\"(2)(3)",
+      "parent": "45 CFR 171.102 \"Interoperability element\"(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.102 \"Interoperability element\"(2)(3)",
+      "text": "Consulting and legal services arrangements as follows:",
+      "order": 40
+    },
+    {
+      "id": "45 CFR 171.102 \"Interoperability element\"(2)(3)(i)",
+      "parent": "45 CFR 171.102 \"Interoperability element\"(2)(3)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.102 \"Interoperability element\"(2)(3)(i)",
+      "text": "Legal services furnished by outside counsel—when furnishing legal services to a client in any matter or matters pertaining to the client's seeking, assessing, selecting, or resolving disputes over contracts or other arrangements by which the client obtains use of certified health IT. Outside counsel also does not offer health IT when facilitating limited access or use of a client's health IT by independent expert witnesses engaged by the outside counsel, opposing parties' counsel and experts, and special masters and court personnel, as appropriate to legal discovery.",
+      "order": 41
+    },
+    {
+      "id": "45 CFR 171.102 \"Interoperability element\"(2)(3)(ii)",
+      "parent": "45 CFR 171.102 \"Interoperability element\"(2)(3)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.102 \"Interoperability element\"(2)(3)(ii)",
+      "text": "Health IT consultant assistance with selection, implementation, and use of health IT —furnished to a health IT customer or user to help the customer do (or to do on behalf of a customer) any or all of the following with respect to any health IT product that the consultant does not sell or resell, license or relicense, or otherwise supply to the customer under any arrangement on a commercial basis or otherwise:",
+      "order": 42
+    },
+    {
+      "id": "45 CFR 171.102(A)",
+      "parent": "45 CFR 171.102",
+      "kind": "paragraph",
+      "label": "45 CFR 171.102(A)",
+      "text": "Define the business needs of the customer or user or evaluate health IT product(s) against such business needs, or both;",
+      "order": 43
+    },
+    {
+      "id": "45 CFR 171.102(B)",
+      "parent": "45 CFR 171.102",
+      "kind": "paragraph",
+      "label": "45 CFR 171.102(B)",
+      "text": "Negotiate for the purchase, lease, license, or other arrangement under which the health IT product(s) will be used; or",
+      "order": 44
+    },
+    {
+      "id": "45 CFR 171.102(C)",
+      "parent": "45 CFR 171.102",
+      "kind": "paragraph",
+      "label": "45 CFR 171.102(C)",
+      "text": "Oversee or carry out configuration, implementation, or operation of health IT product(s).",
+      "order": 45
+    },
+    {
+      "id": "45 CFR 171.102(iii)",
+      "parent": "45 CFR 171.102",
+      "kind": "paragraph",
+      "label": "45 CFR 171.102(iii)",
+      "text": "Comprehensive and predominantly non-health IT administrative or operations management services—when an individual or entity furnishes a health care provider with administrative or operational management consultant services and the consultant acts as the agent of the provider or otherwise acts on behalf of the provider in dealings with one or more health IT developer(s) or vendor(s), or managing the day-to-day operations and administrative duties for the health IT, or both. To be consistent with this subparagraph, such services must be furnished as part of a comprehensive array of predominantly non-health IT administrative and operational functions that would otherwise be executed by the health care provider.",
+      "order": 46
+    },
+    {
+      "id": "45 CFR 171.102(iii) \"Permissible purpose\"",
+      "parent": "45 CFR 171.102(iii)",
+      "kind": "definition",
+      "label": "45 CFR 171.102(iii) \"Permissible purpose\"",
+      "title": "Permissible purpose",
+      "text": "Permissible purpose means a purpose for which a person is authorized, permitted, or required to access, exchange, or use electronic health information under applicable law.",
+      "order": 47
+    },
+    {
+      "id": "45 CFR 171.102(iii) \"Person\"",
+      "parent": "45 CFR 171.102(iii)",
+      "kind": "definition",
+      "label": "45 CFR 171.102(iii) \"Person\"",
+      "title": "Person",
+      "text": "Person is defined as it is in 45 CFR 160.103.",
+      "order": 48
+    },
+    {
+      "id": "45 CFR 171.102(iii) \"Practice\"",
+      "parent": "45 CFR 171.102(iii)",
+      "kind": "definition",
+      "label": "45 CFR 171.102(iii) \"Practice\"",
+      "title": "Practice",
+      "text": "Practice means an act or omission by an actor.",
+      "order": 49
+    },
+    {
+      "id": "45 CFR 171.102(iii) \"Reproductive health care\"",
+      "parent": "45 CFR 171.102(iii)",
+      "kind": "definition",
+      "label": "45 CFR 171.102(iii) \"Reproductive health care\"",
+      "title": "Reproductive health care",
+      "text": "Reproductive health care means health care, as defined in 45 CFR 160.103, that affects the health of an individual in all matters relating to the reproductive system and to its functions and processes. This definition shall not be construed to set forth a standard of care for or regulate what constitutes clinically appropriate reproductive health care.",
+      "order": 50
+    },
+    {
+      "id": "45 CFR 171.102(iii) \"Use\"",
+      "parent": "45 CFR 171.102(iii)",
+      "kind": "definition",
+      "label": "45 CFR 171.102(iii) \"Use\"",
+      "title": "Use",
+      "text": "Use means the ability for electronic health information, once accessed or exchanged, to be understood and acted upon.",
+      "order": 51
+    },
+    {
+      "id": "45 CFR 171.103",
+      "parent": "45 CFR Part 171 Subpart A",
+      "kind": "section",
+      "label": "45 CFR 171.103",
+      "title": "Information blocking",
+      "order": 52,
+      "props": {
+        "source-note": "89 FR 1436, Jan. 9, 2024"
+      }
+    },
+    {
+      "id": "45 CFR 171.103(a)",
+      "parent": "45 CFR 171.103",
+      "kind": "paragraph",
+      "label": "45 CFR 171.103(a)",
+      "text": "Information blocking means a practice that except as required by law or covered by an exception set forth in subparts B, C, or D of this part, is likely to interfere with access, exchange, or use of electronic health information; and",
+      "order": 53
+    },
+    {
+      "id": "45 CFR 171.103(b)",
+      "parent": "45 CFR 171.103",
+      "kind": "paragraph",
+      "label": "45 CFR 171.103(b)",
+      "text": "If conducted by:",
+      "order": 54
+    },
+    {
+      "id": "45 CFR 171.103(b)(1)",
+      "parent": "45 CFR 171.103(b)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.103(b)(1)",
+      "text": "A health IT developer of certified health IT, health information network or health information exchange, such developer, network or exchange knows, or should know, that such practice is likely to interfere with access, exchange, or use of electronic health information; or",
+      "order": 55
+    },
+    {
+      "id": "45 CFR 171.103(b)(2)",
+      "parent": "45 CFR 171.103(b)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.103(b)(2)",
+      "text": "A health care provider, such provider knows that such practice is unreasonable and is likely to interfere with access, exchange, or use of electronic health information.",
+      "order": 56
+    },
+    {
+      "id": "45 CFR Part 171 Subpart B",
+      "parent": "45 CFR Part 171",
+      "kind": "subpart",
+      "label": "45 CFR Part 171 Subpart B",
+      "title": "Exceptions That Involve Not Fulfilling Requests to Access, Exchange, or Use Electronic Health Information",
+      "order": 57
+    },
+    {
+      "id": "45 CFR 171.200",
+      "parent": "45 CFR Part 171 Subpart B",
+      "kind": "section",
+      "label": "45 CFR 171.200",
+      "title": "Availability and effect of exceptions",
+      "text": "A practice shall not be treated as information blocking if the actor satisfies an exception to the information blocking provision as set forth in this subpart B by meeting all applicable requirements and conditions of the exception at all relevant times.",
+      "order": 58
+    },
+    {
+      "id": "45 CFR 171.201",
+      "parent": "45 CFR Part 171 Subpart B",
+      "kind": "section",
+      "label": "45 CFR 171.201",
+      "title": "Preventing harm exception—when will an actor's practice that is likely to interfere with the access, exchange, or use of electronic health information in order to prevent harm not be considered information blocking?",
+      "text": "An actor's practice that is likely to interfere with the access, exchange, or use of electronic health information in order to prevent harm will not be considered information blocking when the practice meets the conditions in paragraphs (a) and (b) of this section, satisfies at least one condition from each of paragraphs (c), (d), and (f) of this section, and also meets the condition in paragraph (e) of this section when applicable.",
+      "order": 59
+    },
+    {
+      "id": "45 CFR 171.201(a)",
+      "parent": "45 CFR 171.201",
+      "kind": "paragraph",
+      "label": "45 CFR 171.201(a)",
+      "title": "Reasonable belief",
+      "text": "The actor engaging in the practice must hold a reasonable belief that the practice will substantially reduce a risk of harm to a patient or another natural person that would otherwise arise from the access, exchange, or use of electronic health information affected by the practice. For purposes of this section, “patient” means a natural person who is the subject of the electronic health information affected by the practice.",
+      "order": 60
+    },
+    {
+      "id": "45 CFR 171.201(b)",
+      "parent": "45 CFR 171.201",
+      "kind": "paragraph",
+      "label": "45 CFR 171.201(b)",
+      "title": "Practice breadth",
+      "text": "The practice must be no broader than necessary to substantially reduce the risk of harm that the practice is implemented to reduce.",
+      "order": 61
+    },
+    {
+      "id": "45 CFR 171.201(c)",
+      "parent": "45 CFR 171.201",
+      "kind": "paragraph",
+      "label": "45 CFR 171.201(c)",
+      "title": "Type of risk",
+      "text": "The risk of harm must:",
+      "order": 62
+    },
+    {
+      "id": "45 CFR 171.201(c)(1)",
+      "parent": "45 CFR 171.201(c)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.201(c)(1)",
+      "text": "Be determined on an individualized basis in the exercise of professional judgment by a licensed health care professional who has a current or prior clinician-patient relationship with the patient whose electronic health information is affected by the determination; or",
+      "order": 63
+    },
+    {
+      "id": "45 CFR 171.201(c)(2)",
+      "parent": "45 CFR 171.201(c)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.201(c)(2)",
+      "text": "Arise from data that is known or reasonably suspected to be misidentified or mismatched, corrupt due to technical failure, or erroneous for another reason.",
+      "order": 64
+    },
+    {
+      "id": "45 CFR 171.201(d)",
+      "parent": "45 CFR 171.201",
+      "kind": "paragraph",
+      "label": "45 CFR 171.201(d)",
+      "title": "Type of harm",
+      "text": "The type of harm must be one that could serve as grounds for a covered entity (as defined in § 160.103 of this title) to deny access (as the term “access” is used in part 164 of this title) to an individual's protected health information under:",
+      "order": 65
+    },
+    {
+      "id": "45 CFR 171.201(d)(1)",
+      "parent": "45 CFR 171.201(d)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.201(d)(1)",
+      "text": "Section 164.524(a)(3)(iii) of this title where the practice is likely to, or in fact does, interfere with access, exchange, or use (as these terms are defined in § 171.102) of the patient's electronic health information by their legal representative (including but not limited to personal representatives recognized pursuant to 45 CFR 164.502) and the practice is implemented pursuant to an individualized determination of risk of harm consistent with paragraph (c)(1) of this section;",
+      "order": 66
+    },
+    {
+      "id": "45 CFR 171.201(d)(2)",
+      "parent": "45 CFR 171.201(d)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.201(d)(2)",
+      "text": "Section 164.524(a)(3)(ii) of this title where the practice is likely to, or in fact does, interfere with the patient's or their legal representative's access to, use or exchange (as these terms are defined in § 171.102) of information that references another natural person and the practice is implemented pursuant to an individualized determination of risk of harm consistent with paragraph (c)(1) of this section;",
+      "order": 67
+    },
+    {
+      "id": "45 CFR 171.201(d)(3)",
+      "parent": "45 CFR 171.201(d)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.201(d)(3)",
+      "text": "Section 164.524(a)(3)(i) of this title where the practice is likely to, or in fact does, interfere with the patient's access, exchange, or use (as these terms are defined in § 171.102) of their own electronic health information, regardless of whether the risk of harm that the practice is implemented to substantially reduce is consistent with paragraph (c)(1) or (2) of this section; or",
+      "order": 68
+    },
+    {
+      "id": "45 CFR 171.201(d)(4)",
+      "parent": "45 CFR 171.201(d)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.201(d)(4)",
+      "text": "Section 164.524(a)(3)(i) of this title where the practice is likely to, or in fact does, interfere with a legally permissible access, exchange, or use (as these terms are defined in § 171.102) of electronic health information not described in paragraph (d)(1), (2), or (3) of this section, and regardless of whether the risk of harm the practice is implemented to substantially reduce is consistent with paragraph (c)(1) or (2) of this section.",
+      "order": 69
+    },
+    {
+      "id": "45 CFR 171.201(e)",
+      "parent": "45 CFR 171.201",
+      "kind": "paragraph",
+      "label": "45 CFR 171.201(e)",
+      "title": "Patient right to request review of individualized determination of risk of harm",
+      "text": "Where the risk of harm is consistent with paragraph (c)(1) of this section, the actor must implement the practice in a manner consistent with any rights the individual patient whose electronic health information is affected may have under § 164.524(a)(4) of this title, or any Federal, State, or tribal law, to have the determination reviewed and potentially reversed.",
+      "order": 70
+    },
+    {
+      "id": "45 CFR 171.201(f)",
+      "parent": "45 CFR 171.201",
+      "kind": "paragraph",
+      "label": "45 CFR 171.201(f)",
+      "title": "Practice implemented based on an organizational policy or a determination specific to the facts and circumstances",
+      "text": "The practice must be consistent with an organizational policy that meets paragraph (f)(1) of this section or, in the absence of an organizational policy applicable to the practice or to its use in particular circumstances, the practice must be based on a determination that meets paragraph (f)(2) of this section.",
+      "order": 71
+    },
+    {
+      "id": "45 CFR 171.201(f)(1)",
+      "parent": "45 CFR 171.201(f)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.201(f)(1)",
+      "text": "An organizational policy must:",
+      "order": 72
+    },
+    {
+      "id": "45 CFR 171.201(f)(1)(i)",
+      "parent": "45 CFR 171.201(f)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.201(f)(1)(i)",
+      "text": "Be in writing;",
+      "order": 73
+    },
+    {
+      "id": "45 CFR 171.201(f)(1)(ii)",
+      "parent": "45 CFR 171.201(f)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.201(f)(1)(ii)",
+      "text": "Be based on relevant clinical, technical, and other appropriate expertise;",
+      "order": 74
+    },
+    {
+      "id": "45 CFR 171.201(f)(1)(iii)",
+      "parent": "45 CFR 171.201(f)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.201(f)(1)(iii)",
+      "text": "Be implemented in a consistent and non-discriminatory manner; and",
+      "order": 75
+    },
+    {
+      "id": "45 CFR 171.201(f)(1)(iv)",
+      "parent": "45 CFR 171.201(f)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.201(f)(1)(iv)",
+      "text": "Conform each practice to the conditions in paragraphs (a) and (b) of this section, as well as the conditions in paragraphs (c) through (e) of this section that are applicable to the practice and its use.",
+      "order": 76
+    },
+    {
+      "id": "45 CFR 171.201(f)(2)",
+      "parent": "45 CFR 171.201(f)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.201(f)(2)",
+      "text": "A determination must:",
+      "order": 77
+    },
+    {
+      "id": "45 CFR 171.201(f)(2)(i)",
+      "parent": "45 CFR 171.201(f)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.201(f)(2)(i)",
+      "text": "Be based on facts and circumstances known or reasonably believed by the actor at the time the determination was made and while the practice remains in use; and",
+      "order": 78
+    },
+    {
+      "id": "45 CFR 171.201(f)(2)(ii)",
+      "parent": "45 CFR 171.201(f)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.201(f)(2)(ii)",
+      "text": "Be based on expertise relevant to implementing the practice consistent with the conditions in paragraphs (a) and (b) of this section, as well as the conditions in paragraphs (c) through (e) of this section that are applicable to the practice and its use in particular circumstances.",
+      "order": 79
+    },
+    {
+      "id": "45 CFR 171.202",
+      "parent": "45 CFR Part 171 Subpart B",
+      "kind": "section",
+      "label": "45 CFR 171.202",
+      "title": "Privacy exception—When will an actor's practice of not fulfilling a request to access, exchange, or use electronic health information in order to protect an individual's privacy not be considered information blocking?",
+      "text": "An actor's practice of not fulfilling a request to access, exchange, or use electronic health information in order to protect an individual's privacy will not be considered information blocking when the practice meets all of the requirements of at least one of the sub-exceptions in paragraphs (b) through (e) of this section.",
+      "order": 80,
+      "props": {
+        "source-note": "85 FR 25955, May 1, 2020, as amended at 89 FR 102564, Dec. 17, 2024"
+      }
+    },
+    {
+      "id": "45 CFR 171.202(a)",
+      "parent": "45 CFR 171.202",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(a)",
+      "title": "Definitions in this section",
+      "order": 81
+    },
+    {
+      "id": "45 CFR 171.202(a)(1)",
+      "parent": "45 CFR 171.202(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(a)(1)",
+      "text": "The term HIPAA Privacy Rule as used in this section means 45 CFR parts 160 and 164.",
+      "order": 82
+    },
+    {
+      "id": "45 CFR 171.202(a)(2)",
+      "parent": "45 CFR 171.202(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(a)(2)",
+      "text": "The term individual as used in this section means one or more of the following—",
+      "order": 83
+    },
+    {
+      "id": "45 CFR 171.202(a)(2)(i)",
+      "parent": "45 CFR 171.202(a)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(a)(2)(i)",
+      "text": "An individual as defined by 45 CFR 160.103.",
+      "order": 84
+    },
+    {
+      "id": "45 CFR 171.202(a)(2)(ii)",
+      "parent": "45 CFR 171.202(a)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(a)(2)(ii)",
+      "text": "Any other natural person who is the subject of the electronic health information being accessed, exchanged, or used.",
+      "order": 85
+    },
+    {
+      "id": "45 CFR 171.202(a)(2)(iii)",
+      "parent": "45 CFR 171.202(a)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(a)(2)(iii)",
+      "text": "A person who legally acts on behalf of a person described in paragraph (a)(2)(i) of this section in making decisions related to health care as a personal representative, in accordance with 45 CFR 164.502(g).",
+      "order": 86
+    },
+    {
+      "id": "45 CFR 171.202(a)(2)(iv)",
+      "parent": "45 CFR 171.202(a)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(a)(2)(iv)",
+      "text": "A person who is a legal representative of and can make health care decisions on behalf of any person described in paragraph (a)(2)(i) or (ii) of this section.",
+      "order": 87
+    },
+    {
+      "id": "45 CFR 171.202(a)(2)(v)",
+      "parent": "45 CFR 171.202(a)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(a)(2)(v)",
+      "text": "An executor, administrator, or other person having authority to act on behalf of a deceased person described in paragraph (a)(2)(i) or (ii) of this section or the individual's estate under State or other law.",
+      "order": 88
+    },
+    {
+      "id": "45 CFR 171.202(b)",
+      "parent": "45 CFR 171.202",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(b)",
+      "title": "Sub-exception—precondition not satisfied",
+      "text": "To qualify for the exception on the basis that State or Federal law requires one or more preconditions for providing access, exchange, or use of electronic health information that have not been satisfied, the following requirements must be met—",
+      "order": 89
+    },
+    {
+      "id": "45 CFR 171.202(b)(1)",
+      "parent": "45 CFR 171.202(b)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(b)(1)",
+      "text": "The actor's practice is tailored to the applicable precondition not satisfied, is implemented in a consistent and non-discriminatory manner, and either:",
+      "order": 90
+    },
+    {
+      "id": "45 CFR 171.202(b)(1)(i)",
+      "parent": "45 CFR 171.202(b)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(b)(1)(i)",
+      "text": "Conforms to the actor's organizational policies and procedures that:",
+      "order": 91
+    },
+    {
+      "id": "45 CFR 171.202(b)(1)(i)(A)",
+      "parent": "45 CFR 171.202(b)(1)(i)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(b)(1)(i)(A)",
+      "text": "Are in writing;",
+      "order": 92
+    },
+    {
+      "id": "45 CFR 171.202(b)(1)(i)(B)",
+      "parent": "45 CFR 171.202(b)(1)(i)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(b)(1)(i)(B)",
+      "text": "Specify the criteria to be used by the actor to determine when the precondition would be satisfied and, as applicable, the steps that the actor will take to satisfy the precondition; and",
+      "order": 93
+    },
+    {
+      "id": "45 CFR 171.202(b)(1)(i)(C)",
+      "parent": "45 CFR 171.202(b)(1)(i)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(b)(1)(i)(C)",
+      "text": "Are implemented by the actor, including by providing training on the policies and procedures; or",
+      "order": 94
+    },
+    {
+      "id": "45 CFR 171.202(b)(1)(ii)",
+      "parent": "45 CFR 171.202(b)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(b)(1)(ii)",
+      "text": "Are documented by the actor, on a case-by-case basis, identifying the criteria used by the actor to determine when the precondition would be satisfied, any criteria that were not met, and the reason why the criteria were not met.",
+      "order": 95
+    },
+    {
+      "id": "45 CFR 171.202(b)(2)",
+      "parent": "45 CFR 171.202(b)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(b)(2)",
+      "text": "If the precondition relies on the provision of a consent or authorization from an individual and the actor has received a version of such a consent or authorization that does not satisfy all elements of the precondition required under applicable law, the actor must:",
+      "order": 96
+    },
+    {
+      "id": "45 CFR 171.202(b)(2)(i)",
+      "parent": "45 CFR 171.202(b)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(b)(2)(i)",
+      "text": "Use reasonable efforts within its control to provide the individual with a consent or authorization form that satisfies all required elements of the precondition or provide other reasonable assistance to the individual to satisfy all required elements of the precondition; and",
+      "order": 97
+    },
+    {
+      "id": "45 CFR 171.202(b)(2)(ii)",
+      "parent": "45 CFR 171.202(b)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(b)(2)(ii)",
+      "text": "Not improperly encourage or induce the individual to withhold the consent or authorization.",
+      "order": 98
+    },
+    {
+      "id": "45 CFR 171.202(b)(3)",
+      "parent": "45 CFR 171.202(b)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(b)(3)",
+      "text": "For purposes of determining whether the actor's privacy policies and procedures and actions satisfy the requirements of paragraphs (b)(1)(i) and (b)(2) above when the actor's operations are subject to multiple laws which have inconsistent preconditions, they shall be deemed to satisfy the requirements of the paragraphs if the actor has adopted uniform privacy policies and procedures to address the more restrictive preconditions.",
+      "order": 99
+    },
+    {
+      "id": "45 CFR 171.202(c)",
+      "parent": "45 CFR 171.202",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(c)",
+      "title": "Sub-exception—health IT developer of certified health IT not covered by HIPAA",
+      "text": "If the actor is a health IT developer of certified health IT that is not required to comply with the HIPAA Privacy Rule, when engaging in a practice that promotes the privacy interests of an individual, the actor's organizational privacy policies must have been disclosed to the individuals and entities that use the actor's product or service before they agreed to use them, and must implement the practice according to a process described in the organizational privacy policies. The actor's organizational privacy policies must:",
+      "order": 100
+    },
+    {
+      "id": "45 CFR 171.202(c)(1)",
+      "parent": "45 CFR 171.202(c)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(c)(1)",
+      "text": "Comply with State and Federal laws, as applicable;",
+      "order": 101
+    },
+    {
+      "id": "45 CFR 171.202(c)(2)",
+      "parent": "45 CFR 171.202(c)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(c)(2)",
+      "text": "Be tailored to the specific privacy risk or interest being addressed; and",
+      "order": 102
+    },
+    {
+      "id": "45 CFR 171.202(c)(3)",
+      "parent": "45 CFR 171.202(c)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(c)(3)",
+      "text": "Be implemented in a consistent and non-discriminatory manner.",
+      "order": 103
+    },
+    {
+      "id": "45 CFR 171.202(d)",
+      "parent": "45 CFR 171.202",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(d)",
+      "title": "Sub-exception",
+      "text": "denial of an individual's request for their electronic health information consistent with 45 CFR 164.524(a)(1) and (2). If an individual requests electronic health information under the right of access provision under 45 CFR 164.524(a)(1) from an actor that must comply with 45 CFR 164.524(a)(1), the actor's practice must be consistent with 45 CFR 164.524(a)(2).",
+      "order": 104
+    },
+    {
+      "id": "45 CFR 171.202(e)",
+      "parent": "45 CFR 171.202",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(e)",
+      "title": "Sub-exception—individual's request not to share EHI",
+      "text": "An actor may elect not to provide access, exchange, or use of an individual's electronic health information if the following requirements are met—",
+      "order": 105
+    },
+    {
+      "id": "45 CFR 171.202(e)(1)",
+      "parent": "45 CFR 171.202(e)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(e)(1)",
+      "text": "The individual requests that the actor not provide such access, exchange, or use of electronic health information without any improper encouragement or inducement of the request by the actor;",
+      "order": 106
+    },
+    {
+      "id": "45 CFR 171.202(e)(2)",
+      "parent": "45 CFR 171.202(e)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(e)(2)",
+      "text": "The actor documents the request within a reasonable time period;",
+      "order": 107
+    },
+    {
+      "id": "45 CFR 171.202(e)(3)",
+      "parent": "45 CFR 171.202(e)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(e)(3)",
+      "text": "The actor's practice is implemented in a consistent and non-discriminatory manner; and",
+      "order": 108
+    },
+    {
+      "id": "45 CFR 171.202(e)(4)",
+      "parent": "45 CFR 171.202(e)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(e)(4)",
+      "text": "An actor may terminate an individual's request for a restriction to not provide such access, exchange, or use of the individual's electronic health information only if:",
+      "order": 109
+    },
+    {
+      "id": "45 CFR 171.202(e)(4)(i)",
+      "parent": "45 CFR 171.202(e)(4)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(e)(4)(i)",
+      "text": "The individual agrees to the termination in writing or requests the termination in writing;",
+      "order": 110
+    },
+    {
+      "id": "45 CFR 171.202(e)(4)(ii)",
+      "parent": "45 CFR 171.202(e)(4)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(e)(4)(ii)",
+      "text": "The individual orally agrees to the termination and the oral agreement is documented by the actor; or",
+      "order": 111
+    },
+    {
+      "id": "45 CFR 171.202(e)(4)(iii)",
+      "parent": "45 CFR 171.202(e)(4)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(e)(4)(iii)",
+      "text": "The actor informs the individual that it is terminating its agreement to not provide such access, exchange, or use of the individual's electronic health information except that such termination is:",
+      "order": 112
+    },
+    {
+      "id": "45 CFR 171.202(e)(4)(iii)(A)",
+      "parent": "45 CFR 171.202(e)(4)(iii)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(e)(4)(iii)(A)",
+      "text": "Not effective to the extent prohibited by applicable Federal or State law; and",
+      "order": 113
+    },
+    {
+      "id": "45 CFR 171.202(e)(4)(iii)(B)",
+      "parent": "45 CFR 171.202(e)(4)(iii)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.202(e)(4)(iii)(B)",
+      "text": "Only applicable to electronic health information created or received after the actor has so informed the individual of the termination.",
+      "order": 114
+    },
+    {
+      "id": "45 CFR 171.203",
+      "parent": "45 CFR Part 171 Subpart B",
+      "kind": "section",
+      "label": "45 CFR 171.203",
+      "title": "Security exception—When will an actor's practice that is likely to interfere with the access, exchange, or use of electronic health information in order to protect the security of electronic health information not be considered information blocking?",
+      "text": "An actor's practice that is likely to interfere with the access, exchange, or use of electronic health information in order to protect the security of electronic health information will not be considered information blocking when the practice meets the conditions in paragraphs (a), (b), and (c) of this section, and in addition meets either the condition in paragraph (d) of this section or the condition in paragraph (e) of this section.",
+      "order": 115,
+      "props": {
+        "source-note": "85 FR 25955, May 1, 2020, as amended at 85 FR 70085, Nov. 4, 2020"
+      }
+    },
+    {
+      "id": "45 CFR 171.203(a)",
+      "parent": "45 CFR 171.203",
+      "kind": "paragraph",
+      "label": "45 CFR 171.203(a)",
+      "text": "The practice must be directly related to safeguarding the confidentiality, integrity, and availability of electronic health information.",
+      "order": 116
+    },
+    {
+      "id": "45 CFR 171.203(b)",
+      "parent": "45 CFR 171.203",
+      "kind": "paragraph",
+      "label": "45 CFR 171.203(b)",
+      "text": "The practice must be tailored to the specific security risk being addressed.",
+      "order": 117
+    },
+    {
+      "id": "45 CFR 171.203(c)",
+      "parent": "45 CFR 171.203",
+      "kind": "paragraph",
+      "label": "45 CFR 171.203(c)",
+      "text": "The practice must be implemented in a consistent and non-discriminatory manner.",
+      "order": 118
+    },
+    {
+      "id": "45 CFR 171.203(d)",
+      "parent": "45 CFR 171.203",
+      "kind": "paragraph",
+      "label": "45 CFR 171.203(d)",
+      "text": "If the practice implements an organizational security policy, the policy must—",
+      "order": 119
+    },
+    {
+      "id": "45 CFR 171.203(d)(1)",
+      "parent": "45 CFR 171.203(d)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.203(d)(1)",
+      "text": "Be in writing;",
+      "order": 120
+    },
+    {
+      "id": "45 CFR 171.203(d)(2)",
+      "parent": "45 CFR 171.203(d)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.203(d)(2)",
+      "text": "Have been prepared on the basis of, and be directly responsive to, security risks identified and assessed by or on behalf of the actor;",
+      "order": 121
+    },
+    {
+      "id": "45 CFR 171.203(d)(3)",
+      "parent": "45 CFR 171.203(d)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.203(d)(3)",
+      "text": "Align with one or more applicable consensus-based standards or best practice guidance; and",
+      "order": 122
+    },
+    {
+      "id": "45 CFR 171.203(d)(4)",
+      "parent": "45 CFR 171.203(d)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.203(d)(4)",
+      "text": "Provide objective timeframes and other parameters for identifying, responding to, and addressing security incidents.",
+      "order": 123
+    },
+    {
+      "id": "45 CFR 171.203(e)",
+      "parent": "45 CFR 171.203",
+      "kind": "paragraph",
+      "label": "45 CFR 171.203(e)",
+      "text": "If the practice does not implement an organizational security policy, the actor must have made a determination in each case, based on the particularized facts and circumstances, that:",
+      "order": 124
+    },
+    {
+      "id": "45 CFR 171.203(e)(1)",
+      "parent": "45 CFR 171.203(e)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.203(e)(1)",
+      "text": "The practice is necessary to mitigate the security risk to electronic health information; and",
+      "order": 125
+    },
+    {
+      "id": "45 CFR 171.203(e)(2)",
+      "parent": "45 CFR 171.203(e)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.203(e)(2)",
+      "text": "There are no reasonable and appropriate alternatives to the practice that address the security risk that are less likely to interfere with access, exchange or use of electronic health information.",
+      "order": 126
+    },
+    {
+      "id": "45 CFR 171.204",
+      "parent": "45 CFR Part 171 Subpart B",
+      "kind": "section",
+      "label": "45 CFR 171.204",
+      "title": "Infeasibility exception—When will an actor's practice of not fulfilling a request to access, exchange, or use electronic health information due to the infeasibility of the request not be considered information blocking?",
+      "text": "An actor's practice of not fulfilling a request to access, exchange, or use electronic health information due to the infeasibility of the request will not be considered information blocking when the practice meets one of the conditions in paragraph (a) of this section and meets the requirements in paragraph (b) of this section.",
+      "order": 127,
+      "props": {
+        "source-note": "85 FR 25955, May 1, 2020, as amended at 89 FR 1436, Jan. 9, 2024; 89 FR 102564, Dec. 17, 2024"
+      }
+    },
+    {
+      "id": "45 CFR 171.204(a)",
+      "parent": "45 CFR 171.204",
+      "kind": "paragraph",
+      "label": "45 CFR 171.204(a)",
+      "title": "Conditions",
+      "order": 128
+    },
+    {
+      "id": "45 CFR 171.204(a)(1)",
+      "parent": "45 CFR 171.204(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.204(a)(1)",
+      "title": "Uncontrollable events",
+      "text": "The actor cannot fulfill the request for access, exchange, or use of electronic health information because of a natural or human-made disaster, public health emergency, public safety incident, war, terrorist attack, civil insurrection, strike or other labor unrest, telecommunication or internet service interruption, or act of military, civil or regulatory authority that in fact negatively impacts the actor's ability to fulfill the request.",
+      "order": 129
+    },
+    {
+      "id": "45 CFR 171.204(a)(2)",
+      "parent": "45 CFR 171.204(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.204(a)(2)",
+      "title": "Segmentation",
+      "text": "The actor cannot fulfill the request for access, exchange, or use of electronic health information because the actor cannot unambiguously segment the requested electronic health information from electronic health information that:",
+      "order": 130
+    },
+    {
+      "id": "45 CFR 171.204(a)(2)(i)",
+      "parent": "45 CFR 171.204(a)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.204(a)(2)(i)",
+      "text": "Is not permitted by applicable law to be made available; or",
+      "order": 131
+    },
+    {
+      "id": "45 CFR 171.204(a)(2)(ii)",
+      "parent": "45 CFR 171.204(a)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.204(a)(2)(ii)",
+      "text": "May be withheld in accordance with 45 CFR 171.201, 171.202, or 171.206 of this part.",
+      "order": 132
+    },
+    {
+      "id": "45 CFR 171.204(a)(3)",
+      "parent": "45 CFR 171.204(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.204(a)(3)",
+      "title": "Third party seeking modification use",
+      "text": "The request is to enable use of EHI in order to modify EHI provided that the request for such use is not from a health care provider requesting such use from an actor that is its business associate.",
+      "order": 133
+    },
+    {
+      "id": "45 CFR 171.204(a)(4)",
+      "parent": "45 CFR 171.204(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.204(a)(4)",
+      "title": "Manner exception exhausted",
+      "text": "The actor is unable to fulfill a request for access, exchange, or use of electronic health information because paragraphs (a)(4)(i), (ii), and (iii) of this section are all true; and the actor complied with paragraph (a)(4)(iv) of this section.",
+      "order": 134
+    },
+    {
+      "id": "45 CFR 171.204(a)(4)(i)",
+      "parent": "45 CFR 171.204(a)(4)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.204(a)(4)(i)",
+      "text": "The actor could not reach agreement with a requestor in accordance with § 171.301(a) or was technically unable to fulfill a request for electronic health information in the manner requested.",
+      "order": 135
+    },
+    {
+      "id": "45 CFR 171.204(a)(4)(ii)",
+      "parent": "45 CFR 171.204(a)(4)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.204(a)(4)(ii)",
+      "text": "The actor offered at least two alternative manners in accordance with § 171.301(b), one of which must use either technology certified to standard(s) adopted in part 170 (§ 171.301(b)(1)(i)) or published content and transport standards consistent with § 171.301(b)(1)(ii).",
+      "order": 136
+    },
+    {
+      "id": "45 CFR 171.204(a)(4)(iii)",
+      "parent": "45 CFR 171.204(a)(4)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.204(a)(4)(iii)",
+      "text": "The actor does not provide the same access, exchange, or use of the requested electronic health information to a substantial number of individuals or entities that are similarly situated to the requester.",
+      "order": 137
+    },
+    {
+      "id": "45 CFR 171.204(a)(4)(iv)",
+      "parent": "45 CFR 171.204(a)(4)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.204(a)(4)(iv)",
+      "text": "In determining whether a requestor is similarly situated under paragraph (a)(4)(iii), an actor shall not discriminate based on:",
+      "order": 138
+    },
+    {
+      "id": "45 CFR 171.204(a)(4)(iv)(A)",
+      "parent": "45 CFR 171.204(a)(4)(iv)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.204(a)(4)(iv)(A)",
+      "text": "Whether the requestor is an individual as defined in § 171.202(a)(2)",
+      "order": 139
+    },
+    {
+      "id": "45 CFR 171.204(a)(4)(iv)(B)",
+      "parent": "45 CFR 171.204(a)(4)(iv)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.204(a)(4)(iv)(B)",
+      "text": "The health care provider type and size; and",
+      "order": 140
+    },
+    {
+      "id": "45 CFR 171.204(a)(4)(iv)(C)",
+      "parent": "45 CFR 171.204(a)(4)(iv)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.204(a)(4)(iv)(C)",
+      "text": "Whether the requestor is a competitor of the actor or whether providing such access, exchange, or use, would facilitate competition with the actor.",
+      "order": 141
+    },
+    {
+      "id": "45 CFR 171.204(a)(5)",
+      "parent": "45 CFR 171.204(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.204(a)(5)",
+      "title": "Infeasible under the circumstances",
+      "order": 142
+    },
+    {
+      "id": "45 CFR 171.204(a)(5)(i)",
+      "parent": "45 CFR 171.204(a)(5)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.204(a)(5)(i)",
+      "text": "The actor demonstrates, prior to responding to the request pursuant to paragraph (b) of this section, through a contemporaneous written record or other documentation, its consistent and non-discriminatory consideration of the following factors that led to its determination that complying with the request would be infeasible under the circumstances:",
+      "order": 143
+    },
+    {
+      "id": "45 CFR 171.204(a)(5)(i)(A)",
+      "parent": "45 CFR 171.204(a)(5)(i)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.204(a)(5)(i)(A)",
+      "text": "The type of electronic health information and the purposes for which it may be needed;",
+      "order": 144
+    },
+    {
+      "id": "45 CFR 171.204(a)(5)(i)(B)",
+      "parent": "45 CFR 171.204(a)(5)(i)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.204(a)(5)(i)(B)",
+      "text": "The cost to the actor of complying with the request in the manner requested;",
+      "order": 145
+    },
+    {
+      "id": "45 CFR 171.204(a)(5)(i)(C)",
+      "parent": "45 CFR 171.204(a)(5)(i)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.204(a)(5)(i)(C)",
+      "text": "The financial and technical resources available to the actor;",
+      "order": 146
+    },
+    {
+      "id": "45 CFR 171.204(a)(5)(i)(D)",
+      "parent": "45 CFR 171.204(a)(5)(i)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.204(a)(5)(i)(D)",
+      "text": "Whether the actor's practice is non-discriminatory and the actor provides the same access, exchange, or use of electronic health information to its companies or to its customers, suppliers, partners, and other persons with whom it has a business relationship;",
+      "order": 147
+    },
+    {
+      "id": "45 CFR 171.204(a)(5)(i)(E)",
+      "parent": "45 CFR 171.204(a)(5)(i)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.204(a)(5)(i)(E)",
+      "text": "Whether the actor owns or has control over a predominant technology, platform, health information exchange, or health information network through which electronic health information is accessed or exchanged; and",
+      "order": 148
+    },
+    {
+      "id": "45 CFR 171.204(a)(5)(i)(F)",
+      "parent": "45 CFR 171.204(a)(5)(i)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.204(a)(5)(i)(F)",
+      "text": "Why the actor was unable to provide access, exchange, or use of electronic health information consistent with the exception in § 171.301.",
+      "order": 149
+    },
+    {
+      "id": "45 CFR 171.204(a)(5)(ii)",
+      "parent": "45 CFR 171.204(a)(5)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.204(a)(5)(ii)",
+      "text": "In determining whether the circumstances were infeasible under paragraph (a)(3)(i) of this section, it shall not be considered whether the manner requested would have:",
+      "order": 150
+    },
+    {
+      "id": "45 CFR 171.204(a)(5)(ii)(A)",
+      "parent": "45 CFR 171.204(a)(5)(ii)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.204(a)(5)(ii)(A)",
+      "text": "Facilitated competition with the actor; or",
+      "order": 151
+    },
+    {
+      "id": "45 CFR 171.204(a)(5)(ii)(B)",
+      "parent": "45 CFR 171.204(a)(5)(ii)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.204(a)(5)(ii)(B)",
+      "text": "Prevented the actor from charging a fee or resulted in a reduced fee.",
+      "order": 152
+    },
+    {
+      "id": "45 CFR 171.204(b)",
+      "parent": "45 CFR 171.204",
+      "kind": "paragraph",
+      "label": "45 CFR 171.204(b)",
+      "title": "Responding to requests",
+      "text": "If an actor does not fulfill a request for access, exchange, or use of electronic health information for any of the reasons provided in paragraph (a) of this section, the actor must, within ten business days of receipt of the request, provide to the requestor in writing the reason(s) why the request is infeasible.",
+      "order": 153
+    },
+    {
+      "id": "45 CFR 171.205",
+      "parent": "45 CFR Part 171 Subpart B",
+      "kind": "section",
+      "label": "45 CFR 171.205",
+      "title": "Health IT performance exception—When will an actor's practice that is implemented to maintain or improve health IT performance and that is likely to interfere with the access, exchange, or use of electronic health information not be considered information blocking?",
+      "text": "An actor's practice that is implemented to maintain or improve health IT performance and that is likely to interfere with the access, exchange, or use of electronic health information will not be considered information blocking when the practice meets a condition in paragraph (a), (b), (c), or (d) of this section, as applicable to the particular practice and the reason for its implementation.",
+      "order": 154
+    },
+    {
+      "id": "45 CFR 171.205(a)",
+      "parent": "45 CFR 171.205",
+      "kind": "paragraph",
+      "label": "45 CFR 171.205(a)",
+      "title": "Maintenance and improvements to health IT",
+      "text": "When an actor implements a practice that makes health IT under that actor's control temporarily unavailable, or temporarily degrades the performance of health IT, in order to perform maintenance or improvements to the health IT, the actor's practice must be—",
+      "order": 155
+    },
+    {
+      "id": "45 CFR 171.205(a)(1)",
+      "parent": "45 CFR 171.205(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.205(a)(1)",
+      "text": "Implemented for a period of time no longer than necessary to complete the maintenance or improvements for which the health IT was made unavailable or the health IT's performance degraded;",
+      "order": 156
+    },
+    {
+      "id": "45 CFR 171.205(a)(2)",
+      "parent": "45 CFR 171.205(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.205(a)(2)",
+      "text": "Implemented in a consistent and non-discriminatory manner; and",
+      "order": 157
+    },
+    {
+      "id": "45 CFR 171.205(a)(3)",
+      "parent": "45 CFR 171.205(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.205(a)(3)",
+      "text": "If the unavailability or degradation is initiated by a health IT developer of certified health IT, health information exchange, or health information network:",
+      "order": 158
+    },
+    {
+      "id": "45 CFR 171.205(a)(3)(i)",
+      "parent": "45 CFR 171.205(a)(3)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.205(a)(3)(i)",
+      "title": "Planned",
+      "text": "Consistent with existing service level agreements between the individual or entity to whom the health IT developer of certified health IT, health information exchange, or health information network supplied the health IT; or",
+      "order": 159
+    },
+    {
+      "id": "45 CFR 171.205(a)(3)(ii)",
+      "parent": "45 CFR 171.205(a)(3)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.205(a)(3)(ii)",
+      "title": "Unplanned",
+      "text": "Consistent with existing service level agreements between the individual or entity; or agreed to by the individual or entity to whom the health IT developer of certified health IT, health information exchange, or health information network supplied the health IT.",
+      "order": 160
+    },
+    {
+      "id": "45 CFR 171.205(b)",
+      "parent": "45 CFR 171.205",
+      "kind": "paragraph",
+      "label": "45 CFR 171.205(b)",
+      "title": "Assured level of performance",
+      "text": "An actor may take action against a third-party application that is negatively impacting the health IT's performance, provided that the practice is—",
+      "order": 161
+    },
+    {
+      "id": "45 CFR 171.205(b)(1)",
+      "parent": "45 CFR 171.205(b)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.205(b)(1)",
+      "text": "For a period of time no longer than necessary to resolve any negative impacts;",
+      "order": 162
+    },
+    {
+      "id": "45 CFR 171.205(b)(2)",
+      "parent": "45 CFR 171.205(b)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.205(b)(2)",
+      "text": "Implemented in a consistent and non-discriminatory manner; and",
+      "order": 163
+    },
+    {
+      "id": "45 CFR 171.205(b)(3)",
+      "parent": "45 CFR 171.205(b)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.205(b)(3)",
+      "text": "Consistent with existing service level agreements, where applicable.",
+      "order": 164
+    },
+    {
+      "id": "45 CFR 171.205(c)",
+      "parent": "45 CFR 171.205",
+      "kind": "paragraph",
+      "label": "45 CFR 171.205(c)",
+      "title": "Practices that prevent harm",
+      "text": "If the unavailability of health IT for maintenance or improvements is initiated by an actor in response to a risk of harm to a patient or another person, the actor does not need to satisfy the requirements of this section, but must comply with all requirements of § 171.201 at all relevant times to qualify for an exception.",
+      "order": 165
+    },
+    {
+      "id": "45 CFR 171.205(d)",
+      "parent": "45 CFR 171.205",
+      "kind": "paragraph",
+      "label": "45 CFR 171.205(d)",
+      "title": "Security-related practices",
+      "text": "If the unavailability of health IT for maintenance or improvements is initiated by an actor in response to a security risk to electronic health information, the actor does not need to satisfy the requirements of this section, but must comply with all requirements of § 171.203 at all relevant times to qualify for an exception.",
+      "order": 166
+    },
+    {
+      "id": "45 CFR 171.206",
+      "parent": "45 CFR Part 171 Subpart B",
+      "kind": "section",
+      "label": "45 CFR 171.206",
+      "title": "Protecting Care Access—When will an actor's practice that is likely to interfere with the access, exchange, or use of electronic health information in order to reduce potential exposure to legal action not be considered information blocking?",
+      "text": "An actor's practice that is implemented to reduce potential exposure to legal action will not be considered information blocking when the practice satisfies the condition in paragraph (a) of this section and also satisfies the requirements of at least one of the conditions in paragraphs (b) or (c) of this section.",
+      "order": 167,
+      "props": {
+        "source-note": "89 FR 102564, Dec. 17, 2024"
+      }
+    },
+    {
+      "id": "45 CFR 171.206(a)",
+      "parent": "45 CFR 171.206",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(a)",
+      "title": "Threshold condition",
+      "text": "To satisfy this condition, a practice must meet each of the following requirements:",
+      "order": 168
+    },
+    {
+      "id": "45 CFR 171.206(a)(1)",
+      "parent": "45 CFR 171.206(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(a)(1)",
+      "title": "Belief",
+      "text": "The practice is undertaken based on the actor's good faith belief that:",
+      "order": 169
+    },
+    {
+      "id": "45 CFR 171.206(a)(1)(i)",
+      "parent": "45 CFR 171.206(a)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(a)(1)(i)",
+      "text": "Persons seeking, obtaining, providing, or facilitating reproductive health care are at risk of being potentially exposed to legal action that could arise as a consequence of particular access, exchange, or use of specific electronic health information; and",
+      "order": 170
+    },
+    {
+      "id": "45 CFR 171.206(a)(1)(ii)",
+      "parent": "45 CFR 171.206(a)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(a)(1)(ii)",
+      "text": "Specific practices likely to interfere with such access, exchange, or use of such electronic health information could reduce that risk.",
+      "order": 171
+    },
+    {
+      "id": "45 CFR 171.206(a)(2)",
+      "parent": "45 CFR 171.206(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(a)(2)",
+      "title": "Tailoring",
+      "text": "The practice is no broader than necessary to reduce the risk of potential exposure to legal action that the actor in good faith believes could arise from the particular access, exchange, or use of the specific electronic health information.",
+      "order": 172
+    },
+    {
+      "id": "45 CFR 171.206(a)(3)",
+      "parent": "45 CFR 171.206(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(a)(3)",
+      "title": "Implementation",
+      "text": "The practice is implemented either consistent with an organizational policy that meets paragraph (a)(3)(i) of this section or pursuant to a case-by-case determination that meets paragraph (a)(3)(ii) of this section.",
+      "order": 173
+    },
+    {
+      "id": "45 CFR 171.206(a)(3)(i)",
+      "parent": "45 CFR 171.206(a)(3)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(a)(3)(i)",
+      "text": "An organizational policy must:",
+      "order": 174
+    },
+    {
+      "id": "45 CFR 171.206(a)(3)(i)(A)",
+      "parent": "45 CFR 171.206(a)(3)(i)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(a)(3)(i)(A)",
+      "text": "Be in writing;",
+      "order": 175
+    },
+    {
+      "id": "45 CFR 171.206(a)(3)(i)(B)",
+      "parent": "45 CFR 171.206(a)(3)(i)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(a)(3)(i)(B)",
+      "text": "Be based on relevant clinical, technical, and other appropriate expertise;",
+      "order": 176
+    },
+    {
+      "id": "45 CFR 171.206(a)(3)(i)(C)",
+      "parent": "45 CFR 171.206(a)(3)(i)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(a)(3)(i)(C)",
+      "text": "Identify the connection or relationship between the interference with particular access, exchange, or use of specific electronic health information and the risk of potential exposure to legal action that the actor believes the interference could reduce;",
+      "order": 177
+    },
+    {
+      "id": "45 CFR 171.206(a)(3)(i)(D)",
+      "parent": "45 CFR 171.206(a)(3)(i)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(a)(3)(i)(D)",
+      "text": "Be implemented in a consistent and non-discriminatory manner; and",
+      "order": 178
+    },
+    {
+      "id": "45 CFR 171.206(a)(3)(i)(E)",
+      "parent": "45 CFR 171.206(a)(3)(i)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(a)(3)(i)(E)",
+      "text": "Conform to the requirements in paragraphs (a)(1) and (2) of this section and to the requirements of at least one of the conditions in paragraphs (b) or (c) of this section that are applicable to the prohibition of the access, exchange, or use of the electronic health information.",
+      "order": 179
+    },
+    {
+      "id": "45 CFR 171.206(a)(3)(ii)",
+      "parent": "45 CFR 171.206(a)(3)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(a)(3)(ii)",
+      "text": "A case-by-case determination:",
+      "order": 180
+    },
+    {
+      "id": "45 CFR 171.206(a)(3)(ii)(A)",
+      "parent": "45 CFR 171.206(a)(3)(ii)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(a)(3)(ii)(A)",
+      "text": "Is made by the actor in the absence of an organizational policy applicable to the particular situation;",
+      "order": 181
+    },
+    {
+      "id": "45 CFR 171.206(a)(3)(ii)(B)",
+      "parent": "45 CFR 171.206(a)(3)(ii)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(a)(3)(ii)(B)",
+      "text": "Is based on facts and circumstances known to, or believed in good faith by, the actor at the time of the determination;",
+      "order": 182
+    },
+    {
+      "id": "45 CFR 171.206(a)(3)(ii)(C)",
+      "parent": "45 CFR 171.206(a)(3)(ii)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(a)(3)(ii)(C)",
+      "text": "Conforms to the conditions in paragraphs (a)(1) and (2) of this section; and",
+      "order": 183
+    },
+    {
+      "id": "45 CFR 171.206(a)(3)(ii)(D)",
+      "parent": "45 CFR 171.206(a)(3)(ii)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(a)(3)(ii)(D)",
+      "text": "Is documented either before or contemporaneous with engaging in any practice based on the determination. Documentation of the determination must identify the connection or relationship between the interference with particular access, exchange, or use of specific electronic health information and the risk of potential exposure to legal action.",
+      "order": 184
+    },
+    {
+      "id": "45 CFR 171.206(a)(4)",
+      "parent": "45 CFR 171.206(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(a)(4)",
+      "title": "Another actor's reliance on good faith belief",
+      "text": "For purposes of this section, an actor who is a business associate of, or otherwise maintains EHI on behalf of, another actor may rely on the good faith belief consistent with paragraph (a)(1) of the section and organizational policy or case-by-case determinations consistent with paragraph (a)(3) of this section of the actor on whose behalf relevant EHI is maintained.",
+      "order": 185
+    },
+    {
+      "id": "45 CFR 171.206(b)",
+      "parent": "45 CFR 171.206",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(b)",
+      "title": "Patient protection condition",
+      "text": "When implemented for the purpose of reducing the patient's risk of potential exposure to legal action, the practice must:",
+      "order": 186
+    },
+    {
+      "id": "45 CFR 171.206(b)(1)",
+      "parent": "45 CFR 171.206(b)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(b)(1)",
+      "text": "Affect only the access, exchange, or use of specific electronic health information the actor in good faith believes could expose the patient to legal action because the electronic health information shows, or would carry a substantial risk of supporting a reasonable inference, that the patient:",
+      "order": 187
+    },
+    {
+      "id": "45 CFR 171.206(b)(1)(i)",
+      "parent": "45 CFR 171.206(b)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(b)(1)(i)",
+      "text": "Obtained reproductive health care;",
+      "order": 188
+    },
+    {
+      "id": "45 CFR 171.206(b)(1)(ii)",
+      "parent": "45 CFR 171.206(b)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(b)(1)(ii)",
+      "text": "Inquired about or expressed an interest in seeking reproductive health care; or",
+      "order": 189
+    },
+    {
+      "id": "45 CFR 171.206(b)(1)(iii)",
+      "parent": "45 CFR 171.206(b)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(b)(1)(iii)",
+      "text": "Has any health condition(s) or history for which reproductive health care is often sought, obtained, or medically indicated.",
+      "order": 190
+    },
+    {
+      "id": "45 CFR 171.206(b)(2)",
+      "parent": "45 CFR 171.206(b)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(b)(2)",
+      "text": "Be subject to nullification by an explicit request or directive from the patient that the access, exchange, or use of the specific electronic health information occur despite the risk(s) to the patient that the actor has identified.",
+      "order": 191
+    },
+    {
+      "id": "45 CFR 171.206(b)(3)",
+      "parent": "45 CFR 171.206(b)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(b)(3)",
+      "text": "For purposes of paragraph (b)(1) and (2) of this section, “patient” means the natural person who is the subject of the electronic health information or another natural person referenced in, or identifiable from, the EHI as a person who has sought or obtained reproductive health care.",
+      "order": 192
+    },
+    {
+      "id": "45 CFR 171.206(c)",
+      "parent": "45 CFR 171.206",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(c)",
+      "title": "Care access condition",
+      "text": "When implemented for the purpose of reducing the risk of potential exposure to legal action for one or more licensed health care professionals, other health care providers, or other persons involved in providing or facilitating reproductive health care that is lawful under the circumstances in which such health care is provided, the practice must affect only access, exchange, or use of specific electronic health information that the actor believes could expose a care provider(s) and facilitator(s) to legal action because the information shows, or would carry a substantial risk of supporting a reasonable inference, that they provide or facilitate, or have provided or have facilitated, reproductive health care.",
+      "order": 193
+    },
+    {
+      "id": "45 CFR 171.206(d)",
+      "parent": "45 CFR 171.206",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(d)",
+      "title": "Presumption",
+      "text": "For purposes of determining whether an actor's practice meets paragraph (b)(1)(i) or (c) of this section, care provided by someone other than the actor is presumed to have been lawful unless the actor has actual knowledge that the care was not lawful under the circumstances in which such care is provided.",
+      "order": 194
+    },
+    {
+      "id": "45 CFR 171.206(e)",
+      "parent": "45 CFR 171.206",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(e)",
+      "title": "Definition of legal action",
+      "text": "As used in this section, legal action means any one or more of the following—",
+      "order": 195
+    },
+    {
+      "id": "45 CFR 171.206(e)(1)",
+      "parent": "45 CFR 171.206(e)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(e)(1)",
+      "text": "A criminal, civil, or administrative investigation into any person for the mere act of seeking, obtaining, providing, or facilitating reproductive health care;",
+      "order": 196
+    },
+    {
+      "id": "45 CFR 171.206(e)(2)",
+      "parent": "45 CFR 171.206(e)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(e)(2)",
+      "text": "A civil or criminal action brought in a court to impose liability on any person for the mere act of seeking, obtaining, providing, or facilitating reproductive health care; or",
+      "order": 197
+    },
+    {
+      "id": "45 CFR 171.206(e)(3)",
+      "parent": "45 CFR 171.206(e)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.206(e)(3)",
+      "text": "An administrative action or proceeding against any person for the mere act of seeking, obtaining, providing, or facilitating reproductive health care.",
+      "order": 198
+    },
+    {
+      "id": "45 CFR Part 171 Subpart C",
+      "parent": "45 CFR Part 171",
+      "kind": "subpart",
+      "label": "45 CFR Part 171 Subpart C",
+      "title": "Exceptions That Involve Procedures for Fulfilling Requests to Access, Exchange, or Use Electronic Health Information",
+      "order": 199
+    },
+    {
+      "id": "45 CFR 171.300",
+      "parent": "45 CFR Part 171 Subpart C",
+      "kind": "section",
+      "label": "45 CFR 171.300",
+      "title": "Availability and effect of exceptions",
+      "text": "A practice shall not be treated as information blocking if the actor satisfies an exception to the information blocking provision as set forth in this subpart C by meeting all applicable requirements and conditions of the exception at all relevant times.",
+      "order": 200
+    },
+    {
+      "id": "45 CFR 171.301",
+      "parent": "45 CFR Part 171 Subpart C",
+      "kind": "section",
+      "label": "45 CFR 171.301",
+      "title": "Manner exception—When will an actor's practice of limiting the manner in which it fulfills a request to access, exchange, or use electronic health information not be considered information blocking?",
+      "text": "An actor's practice of limiting the manner in which it fulfills a request to access, exchange, or use electronic health information will not be considered information blocking when the practice follows the conditions of this section.",
+      "order": 201,
+      "props": {
+        "source-note": "89 FR 1437, Jan. 9, 2024"
+      }
+    },
+    {
+      "id": "45 CFR 171.301(a)",
+      "parent": "45 CFR 171.301",
+      "kind": "paragraph",
+      "label": "45 CFR 171.301(a)",
+      "title": "Manner requested",
+      "order": 202
+    },
+    {
+      "id": "45 CFR 171.301(a)(1)",
+      "parent": "45 CFR 171.301(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.301(a)(1)",
+      "text": "An actor must fulfill a request for electronic health information in any manner requested, unless the actor is technically unable to fulfill the request or cannot reach agreeable terms with the requestor to fulfill the request in the manner requested.",
+      "order": 203
+    },
+    {
+      "id": "45 CFR 171.301(a)(2)",
+      "parent": "45 CFR 171.301(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.301(a)(2)",
+      "text": "If an actor fulfills a request for electronic health information in any manner requested:",
+      "order": 204
+    },
+    {
+      "id": "45 CFR 171.301(a)(2)(i)",
+      "parent": "45 CFR 171.301(a)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.301(a)(2)(i)",
+      "text": "Any fees charged by the actor in relation to fulfilling the request are not required to satisfy the exception in § 171.302; and",
+      "order": 205
+    },
+    {
+      "id": "45 CFR 171.301(a)(2)(ii)",
+      "parent": "45 CFR 171.301(a)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.301(a)(2)(ii)",
+      "text": "Any license of interoperability elements granted by the actor in relation to fulfilling the request is not required to satisfy the exception in § 171.303.",
+      "order": 206
+    },
+    {
+      "id": "45 CFR 171.301(b)",
+      "parent": "45 CFR 171.301",
+      "kind": "paragraph",
+      "label": "45 CFR 171.301(b)",
+      "title": "Alternative manner",
+      "text": "If an actor does not fulfill a request for electronic health information in any manner requested because it is technically unable to fulfill the request or cannot reach agreeable terms with the requestor to fulfill the request in the manner requested, the actor must fulfill the request in an alternative manner, as follows:",
+      "order": 207
+    },
+    {
+      "id": "45 CFR 171.301(b)(1)",
+      "parent": "45 CFR 171.301(b)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.301(b)(1)",
+      "text": "The actor must fulfill the request without unnecessary delay in the following order of priority, starting with paragraph (b)(1)(i) of this section and only proceeding to the next consecutive paragraph if the actor is technically unable to fulfill the request in the manner identified in a paragraph.",
+      "order": 208
+    },
+    {
+      "id": "45 CFR 171.301(b)(1)(i)",
+      "parent": "45 CFR 171.301(b)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.301(b)(1)(i)",
+      "text": "Using technology certified to standard(s) adopted in part 170 that is specified by the requestor.",
+      "order": 209
+    },
+    {
+      "id": "45 CFR 171.301(b)(1)(ii)",
+      "parent": "45 CFR 171.301(b)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.301(b)(1)(ii)",
+      "text": "Using content and transport standards specified by the requestor and published by:",
+      "order": 210
+    },
+    {
+      "id": "45 CFR 171.301(b)(1)(ii)(A)",
+      "parent": "45 CFR 171.301(b)(1)(ii)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.301(b)(1)(ii)(A)",
+      "text": "The Federal Government; or",
+      "order": 211
+    },
+    {
+      "id": "45 CFR 171.301(b)(1)(ii)(B)",
+      "parent": "45 CFR 171.301(b)(1)(ii)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.301(b)(1)(ii)(B)",
+      "text": "A standards developing organization accredited by the American National Standards Institute.",
+      "order": 212
+    },
+    {
+      "id": "45 CFR 171.301(b)(1)(iii)",
+      "parent": "45 CFR 171.301(b)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.301(b)(1)(iii)",
+      "text": "Using an alternative machine-readable format, including the means to interpret the electronic health information, agreed upon with the requestor.",
+      "order": 213
+    },
+    {
+      "id": "45 CFR 171.301(b)(2)",
+      "parent": "45 CFR 171.301(b)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.301(b)(2)",
+      "text": "Any fees charged by the actor in relation to fulfilling the request are required to satisfy the exception in § 171.302.",
+      "order": 214
+    },
+    {
+      "id": "45 CFR 171.301(b)(3)",
+      "parent": "45 CFR 171.301(b)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.301(b)(3)",
+      "text": "Any license of interoperability elements granted by the actor in relation to fulfilling the request is required to satisfy the exception in § 171.303.",
+      "order": 215
+    },
+    {
+      "id": "45 CFR 171.302",
+      "parent": "45 CFR Part 171 Subpart C",
+      "kind": "section",
+      "label": "45 CFR 171.302",
+      "title": "Fees exception—When will an actor's practice of charging fees for accessing, exchanging, or using electronic health information not be considered information blocking?",
+      "text": "An actor's practice of charging fees, including fees that result in a reasonable profit margin, for accessing, exchanging, or using electronic health information will not be considered information blocking when the practice meets the conditions in paragraph (a) of this section, does not include any of the excluded fees in paragraph (b) of this section, and, as applicable, meets the condition in paragraph (c) of this section.",
+      "order": 216
+    },
+    {
+      "id": "45 CFR 171.302(a)",
+      "parent": "45 CFR 171.302",
+      "kind": "paragraph",
+      "label": "45 CFR 171.302(a)",
+      "title": "Basis for fees condition",
+      "order": 217
+    },
+    {
+      "id": "45 CFR 171.302(a)(1)",
+      "parent": "45 CFR 171.302(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.302(a)(1)",
+      "text": "The fees an actor charges must be—",
+      "order": 218
+    },
+    {
+      "id": "45 CFR 171.302(a)(1)(i)",
+      "parent": "45 CFR 171.302(a)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.302(a)(1)(i)",
+      "text": "Based on objective and verifiable criteria that are uniformly applied for all similarly situated classes of persons or entities and requests;",
+      "order": 219
+    },
+    {
+      "id": "45 CFR 171.302(a)(1)(ii)",
+      "parent": "45 CFR 171.302(a)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.302(a)(1)(ii)",
+      "text": "Reasonably related to the actor's costs of providing the type of access, exchange, or use of electronic health information to, or at the request of, the person or entity to whom the fee is charged;",
+      "order": 220
+    },
+    {
+      "id": "45 CFR 171.302(a)(1)(iii)",
+      "parent": "45 CFR 171.302(a)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.302(a)(1)(iii)",
+      "text": "Reasonably allocated among all similarly situated persons or entities to whom the technology or service is supplied, or for whom the technology is supported; and",
+      "order": 221
+    },
+    {
+      "id": "45 CFR 171.302(a)(1)(iv)",
+      "parent": "45 CFR 171.302(a)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.302(a)(1)(iv)",
+      "text": "Based on costs not otherwise recovered for the same instance of service to a provider and third party.",
+      "order": 222
+    },
+    {
+      "id": "45 CFR 171.302(a)(2)",
+      "parent": "45 CFR 171.302(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.302(a)(2)",
+      "text": "The fees an actor charges must not be based on—",
+      "order": 223
+    },
+    {
+      "id": "45 CFR 171.302(a)(2)(i)",
+      "parent": "45 CFR 171.302(a)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.302(a)(2)(i)",
+      "text": "Whether the requestor or other person is a competitor, potential competitor, or will be using the electronic health information in a way that facilitates competition with the actor;",
+      "order": 224
+    },
+    {
+      "id": "45 CFR 171.302(a)(2)(ii)",
+      "parent": "45 CFR 171.302(a)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.302(a)(2)(ii)",
+      "text": "Sales, profit, revenue, or other value that the requestor or other persons derive or may derive from the access, exchange, or use of the electronic health information;",
+      "order": 225
+    },
+    {
+      "id": "45 CFR 171.302(a)(2)(iii)",
+      "parent": "45 CFR 171.302(a)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.302(a)(2)(iii)",
+      "text": "Costs the actor incurred due to the health IT being designed or implemented in a non-standard way, unless the requestor agreed to the fee associated with the non-standard design or implementation to access, exchange, or use the electronic health information;",
+      "order": 226
+    },
+    {
+      "id": "45 CFR 171.302(a)(2)(iv)",
+      "parent": "45 CFR 171.302(a)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.302(a)(2)(iv)",
+      "text": "Costs associated with intangible assets other than the actual development or acquisition costs of such assets;",
+      "order": 227
+    },
+    {
+      "id": "45 CFR 171.302(a)(2)(v)",
+      "parent": "45 CFR 171.302(a)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.302(a)(2)(v)",
+      "text": "Opportunity costs unrelated to the access, exchange, or use of electronic health information; or",
+      "order": 228
+    },
+    {
+      "id": "45 CFR 171.302(a)(2)(vi)",
+      "parent": "45 CFR 171.302(a)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.302(a)(2)(vi)",
+      "text": "Any costs that led to the creation of intellectual property, if the actor charged a royalty for that intellectual property pursuant to § 171.303 and that royalty included the development costs for the creation of the intellectual property.",
+      "order": 229
+    },
+    {
+      "id": "45 CFR 171.302(b)",
+      "parent": "45 CFR 171.302",
+      "kind": "paragraph",
+      "label": "45 CFR 171.302(b)",
+      "title": "Excluded fees condition",
+      "text": "This exception does not apply to—",
+      "order": 230
+    },
+    {
+      "id": "45 CFR 171.302(b)(1)",
+      "parent": "45 CFR 171.302(b)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.302(b)(1)",
+      "text": "A fee prohibited by 45 CFR 164.524(c)(4);",
+      "order": 231
+    },
+    {
+      "id": "45 CFR 171.302(b)(2)",
+      "parent": "45 CFR 171.302(b)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.302(b)(2)",
+      "text": "A fee based in any part on the electronic access of an individual's EHI by the individual, their personal representative, or another person or entity designated by the individual;",
+      "order": 232
+    },
+    {
+      "id": "45 CFR 171.302(b)(3)",
+      "parent": "45 CFR 171.302(b)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.302(b)(3)",
+      "text": "A fee to perform an export of electronic health information via the capability of health IT certified to § 170.315(b)(10) of this subchapter for the purposes of switching health IT or to provide patients their electronic health information; and",
+      "order": 233
+    },
+    {
+      "id": "45 CFR 171.302(b)(4)",
+      "parent": "45 CFR 171.302(b)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.302(b)(4)",
+      "text": "A fee to export or convert data from an EHR technology that was not agreed to in writing at the time the technology was acquired.",
+      "order": 234
+    },
+    {
+      "id": "45 CFR 171.302(c)",
+      "parent": "45 CFR 171.302",
+      "kind": "paragraph",
+      "label": "45 CFR 171.302(c)",
+      "title": "Compliance with the Conditions of Certification condition",
+      "text": "Notwithstanding any other provision of this exception, if the actor is a health IT developer subject to the Conditions of Certification in § 170.402(a)(4), § 170.404, or both of this subchapter, the actor must comply with all requirements of such conditions for all practices and at all relevant times.",
+      "order": 235
+    },
+    {
+      "id": "45 CFR 171.302(d)",
+      "parent": "45 CFR 171.302",
+      "kind": "paragraph",
+      "label": "45 CFR 171.302(d)",
+      "title": "Definition of Electronic access",
+      "text": "The following definition applies to this section:",
+      "order": 236
+    },
+    {
+      "id": "45 CFR 171.302(d) \"Electronic access\"",
+      "parent": "45 CFR 171.302(d)",
+      "kind": "definition",
+      "label": "45 CFR 171.302(d) \"Electronic access\"",
+      "title": "Electronic access",
+      "text": "Electronic access means an internet-based method that makes electronic health information available at the time the electronic health information is requested and where no manual effort is required to fulfill the request.",
+      "order": 237
+    },
+    {
+      "id": "45 CFR 171.303",
+      "parent": "45 CFR Part 171 Subpart C",
+      "kind": "section",
+      "label": "45 CFR 171.303",
+      "title": "Licensing exception—When will an actor's practice to license interoperability elements in order for electronic health information to be accessed, exchanged, or used not be considered information blocking?",
+      "text": "An actor's practice to license interoperability elements for electronic health information to be accessed, exchanged, or used will not be considered information blocking when the practice meets all of the following conditions.",
+      "order": 238,
+      "props": {
+        "source-note": "85 FR 25955, May 1, 2020, as amended at 85 FR 70085, Nov. 4, 2020"
+      }
+    },
+    {
+      "id": "45 CFR 171.303(a)",
+      "parent": "45 CFR 171.303",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(a)",
+      "title": "Negotiating a license conditions",
+      "text": "Upon receiving a request to license an interoperability element for the access, exchange, or use of electronic health information, the actor must—",
+      "order": 239
+    },
+    {
+      "id": "45 CFR 171.303(a)(1)",
+      "parent": "45 CFR 171.303(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(a)(1)",
+      "text": "Begin license negotiations with the requestor within 10 business days from receipt of the request; and",
+      "order": 240
+    },
+    {
+      "id": "45 CFR 171.303(a)(2)",
+      "parent": "45 CFR 171.303(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(a)(2)",
+      "text": "Negotiate a license with the requestor, subject to the licensing conditions in paragraph (b) of this section, within 30 business days from receipt of the request.",
+      "order": 241
+    },
+    {
+      "id": "45 CFR 171.303(b)",
+      "parent": "45 CFR 171.303",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(b)",
+      "title": "Licensing conditions",
+      "text": "The license provided for the interoperability element(s) needed to access, exchange, or use electronic health information must meet the following conditions:",
+      "order": 242
+    },
+    {
+      "id": "45 CFR 171.303(b)(1)",
+      "parent": "45 CFR 171.303(b)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(b)(1)",
+      "title": "Scope of rights",
+      "text": "The license must provide all rights necessary to:",
+      "order": 243
+    },
+    {
+      "id": "45 CFR 171.303(b)(1)(i)",
+      "parent": "45 CFR 171.303(b)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(b)(1)(i)",
+      "text": "Enable the access, exchange, or use of electronic health information; and",
+      "order": 244
+    },
+    {
+      "id": "45 CFR 171.303(b)(1)(ii)",
+      "parent": "45 CFR 171.303(b)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(b)(1)(ii)",
+      "text": "Achieve the intended access, exchange, or use of electronic health information via the interoperability element(s).",
+      "order": 245
+    },
+    {
+      "id": "45 CFR 171.303(b)(2)",
+      "parent": "45 CFR 171.303(b)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(b)(2)",
+      "title": "Reasonable royalty",
+      "text": "If the actor charges a royalty for the use of the interoperability elements described in paragraph (a) of this section, the royalty must be reasonable and comply with the following requirements:",
+      "order": 246
+    },
+    {
+      "id": "45 CFR 171.303(b)(2)(i)",
+      "parent": "45 CFR 171.303(b)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(b)(2)(i)",
+      "text": "The royalty must be nondiscriminatory, consistent with paragraph (b)(3) of this section.",
+      "order": 247
+    },
+    {
+      "id": "45 CFR 171.303(b)(2)(ii)",
+      "parent": "45 CFR 171.303(b)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(b)(2)(ii)",
+      "text": "The royalty must be based solely on the independent value of the actor's technology to the licensee's products, not on any strategic value stemming from the actor's control over essential means of accessing, exchanging, or using electronic health information.",
+      "order": 248
+    },
+    {
+      "id": "45 CFR 171.303(b)(2)(iii)",
+      "parent": "45 CFR 171.303(b)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(b)(2)(iii)",
+      "text": "If the actor has licensed the interoperability element through a standards developing organization in accordance with such organization's policies regarding the licensing of standards-essential technologies on terms consistent with those in this exception, the actor may charge a royalty that is consistent with such policies.",
+      "order": 249
+    },
+    {
+      "id": "45 CFR 171.303(b)(2)(iv)",
+      "parent": "45 CFR 171.303(b)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(b)(2)(iv)",
+      "text": "An actor may not charge a royalty for intellectual property if the actor recovered any development costs pursuant to § 171.302 that led to the creation of the intellectual property.",
+      "order": 250
+    },
+    {
+      "id": "45 CFR 171.303(b)(3)",
+      "parent": "45 CFR 171.303(b)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(b)(3)",
+      "title": "Non-discriminatory terms",
+      "text": "The terms (including royalty terms) on which the actor licenses and otherwise provides the interoperability elements must be non-discriminatory and comply with the following requirements:",
+      "order": 251
+    },
+    {
+      "id": "45 CFR 171.303(b)(3)(i)",
+      "parent": "45 CFR 171.303(b)(3)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(b)(3)(i)",
+      "text": "The terms must be based on objective and verifiable criteria that are uniformly applied for all similarly situated classes of persons and requests.",
+      "order": 252
+    },
+    {
+      "id": "45 CFR 171.303(b)(3)(ii)",
+      "parent": "45 CFR 171.303(b)(3)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(b)(3)(ii)",
+      "text": "The terms must not be based in any part on—",
+      "order": 253
+    },
+    {
+      "id": "45 CFR 171.303(b)(3)(ii)(A)",
+      "parent": "45 CFR 171.303(b)(3)(ii)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(b)(3)(ii)(A)",
+      "text": "Whether the requestor or other person is a competitor, potential competitor, or will be using electronic health information obtained via the interoperability elements in a way that facilitates competition with the actor; or",
+      "order": 254
+    },
+    {
+      "id": "45 CFR 171.303(b)(3)(ii)(B)",
+      "parent": "45 CFR 171.303(b)(3)(ii)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(b)(3)(ii)(B)",
+      "text": "The revenue or other value the requestor may derive from access, exchange, or use of electronic health information obtained via the interoperability elements.",
+      "order": 255
+    },
+    {
+      "id": "45 CFR 171.303(b)(4)",
+      "parent": "45 CFR 171.303(b)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(b)(4)",
+      "title": "Collateral terms",
+      "text": "The actor must not require the licensee or its agents or contractors to do, or to agree to do, any of the following—",
+      "order": 256
+    },
+    {
+      "id": "45 CFR 171.303(b)(4)(i)",
+      "parent": "45 CFR 171.303(b)(4)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(b)(4)(i)",
+      "text": "Not compete with the actor in any product, service, or market.",
+      "order": 257
+    },
+    {
+      "id": "45 CFR 171.303(b)(4)(ii)",
+      "parent": "45 CFR 171.303(b)(4)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(b)(4)(ii)",
+      "text": "Deal exclusively with the actor in any product, service, or market.",
+      "order": 258
+    },
+    {
+      "id": "45 CFR 171.303(b)(4)(iii)",
+      "parent": "45 CFR 171.303(b)(4)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(b)(4)(iii)",
+      "text": "Obtain additional licenses, products, or services that are not related to or can be unbundled from the requested interoperability elements.",
+      "order": 259
+    },
+    {
+      "id": "45 CFR 171.303(b)(4)(iv)",
+      "parent": "45 CFR 171.303(b)(4)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(b)(4)(iv)",
+      "text": "License, grant, assign, or transfer to the actor any intellectual property of the licensee.",
+      "order": 260
+    },
+    {
+      "id": "45 CFR 171.303(b)(4)(v)",
+      "parent": "45 CFR 171.303(b)(4)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(b)(4)(v)",
+      "text": "Pay a fee of any kind whatsoever, except as described in paragraph (b)(2) of this section, unless the practice meets the requirements of the exception in § 171.302.",
+      "order": 261
+    },
+    {
+      "id": "45 CFR 171.303(b)(5)",
+      "parent": "45 CFR 171.303(b)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(b)(5)",
+      "title": "Non-disclosure agreement",
+      "text": "The actor may require a reasonable non-disclosure agreement that is no broader than necessary to prevent unauthorized disclosure of the actor's trade secrets, provided—",
+      "order": 262
+    },
+    {
+      "id": "45 CFR 171.303(b)(5)(i)",
+      "parent": "45 CFR 171.303(b)(5)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(b)(5)(i)",
+      "text": "The agreement states with particularity all information the actor claims as trade secrets; and",
+      "order": 263
+    },
+    {
+      "id": "45 CFR 171.303(b)(5)(ii)",
+      "parent": "45 CFR 171.303(b)(5)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(b)(5)(ii)",
+      "text": "Such information meets the definition of a trade secret under applicable law.",
+      "order": 264
+    },
+    {
+      "id": "45 CFR 171.303(c)",
+      "parent": "45 CFR 171.303",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(c)",
+      "title": "Additional conditions relating to the provision of interoperability elements",
+      "text": "The actor must not engage in any practice that has any of the following purposes or effects.",
+      "order": 265
+    },
+    {
+      "id": "45 CFR 171.303(c)(1)",
+      "parent": "45 CFR 171.303(c)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(c)(1)",
+      "text": "Impeding the efficient use of the interoperability elements to access, exchange, or use electronic health information for any permissible purpose.",
+      "order": 266
+    },
+    {
+      "id": "45 CFR 171.303(c)(2)",
+      "parent": "45 CFR 171.303(c)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(c)(2)",
+      "text": "Impeding the efficient development, distribution, deployment, or use of an interoperable product or service for which there is actual or potential demand.",
+      "order": 267
+    },
+    {
+      "id": "45 CFR 171.303(c)(3)",
+      "parent": "45 CFR 171.303(c)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.303(c)(3)",
+      "text": "Degrading the performance or interoperability of the licensee's products or services, unless necessary to improve the actor's technology and after affording the licensee a reasonable opportunity to update its technology to maintain interoperability.",
+      "order": 268
+    },
+    {
+      "id": "45 CFR Part 171 Subpart D",
+      "parent": "45 CFR Part 171",
+      "kind": "subpart",
+      "label": "45 CFR Part 171 Subpart D",
+      "title": "Exceptions That Involve Practices Related to Actors' Participation in The Trusted Exchange Framework and Common Agreement (TEFCASM)",
+      "order": 269,
+      "props": {
+        "source-note": "89 FR 1437, Jan. 9, 2024, unless otherwise noted."
+      }
+    },
+    {
+      "id": "45 CFR 171.400",
+      "parent": "45 CFR Part 171 Subpart D",
+      "kind": "section",
+      "label": "45 CFR 171.400",
+      "title": "Availability and effect of exceptions",
+      "text": "A practice shall not be treated as information blocking if the actor satisfies an exception to the information blocking provision as set forth in this subpart D by meeting all applicable requirements and conditions of the exception at all relevant times.",
+      "order": 270
+    },
+    {
+      "id": "45 CFR 171.401",
+      "parent": "45 CFR Part 171 Subpart D",
+      "kind": "section",
+      "label": "45 CFR 171.401",
+      "title": "Definitions",
+      "order": 271,
+      "props": {
+        "source-note": "89 FR 101810, Dec. 16, 2024"
+      }
+    },
+    {
+      "id": "45 CFR 171.401 \"Common Agreement\"",
+      "parent": "45 CFR 171.401",
+      "kind": "definition",
+      "label": "45 CFR 171.401 \"Common Agreement\"",
+      "title": "Common Agreement",
+      "text": "Common Agreement has the meaning given to it in 45 CFR 172.102.",
+      "order": 272
+    },
+    {
+      "id": "45 CFR 171.401 \"Framework Agreement\"",
+      "parent": "45 CFR 171.401",
+      "kind": "definition",
+      "label": "45 CFR 171.401 \"Framework Agreement\"",
+      "title": "Framework Agreement",
+      "text": "Framework Agreement has the meaning given to it in 45 CFR 172.102.",
+      "order": 273
+    },
+    {
+      "id": "45 CFR 171.401 \"Participant\"",
+      "parent": "45 CFR 171.401",
+      "kind": "definition",
+      "label": "45 CFR 171.401 \"Participant\"",
+      "title": "Participant",
+      "text": "Participant has the meaning given to it in 45 CFR 172.102.\nQualified Health Information Network or QHIN has the meaning given to it in 45 CFR 172.102.",
+      "order": 274
+    },
+    {
+      "id": "45 CFR 171.401 \"Subparticipant\"",
+      "parent": "45 CFR 171.401",
+      "kind": "definition",
+      "label": "45 CFR 171.401 \"Subparticipant\"",
+      "title": "Subparticipant",
+      "text": "Subparticipant has the meaning given to it in 45 CFR 172.102.",
+      "order": 275
+    },
+    {
+      "id": "45 CFR 171.402",
+      "parent": "45 CFR Part 171 Subpart D",
+      "kind": "section",
+      "label": "45 CFR 171.402",
+      "title": "[Reserved]",
+      "order": 276
+    },
+    {
+      "id": "45 CFR 171.403",
+      "parent": "45 CFR Part 171 Subpart D",
+      "kind": "section",
+      "label": "45 CFR 171.403",
+      "title": "TEFCA manner exception—When will an actor's practice of limiting the manner in which it fulfills a request to access, exchange, or use electronic health information to only via TEFCA not be considered information blocking?",
+      "text": "An actor's practice of limiting the manner in which it fulfills a request for access, exchange, or use of electronic health information to only via TEFCA will not be considered information blocking when the practice follows the conditions specified in paragraphs (a) through (d) of this section.",
+      "order": 277
+    },
+    {
+      "id": "45 CFR 171.403(a)",
+      "parent": "45 CFR 171.403",
+      "kind": "paragraph",
+      "label": "45 CFR 171.403(a)",
+      "title": "Mutually part of TEFCA",
+      "text": "The actor and requestor are both part of TEFCA.",
+      "order": 278
+    },
+    {
+      "id": "45 CFR 171.403(b)",
+      "parent": "45 CFR 171.403",
+      "kind": "paragraph",
+      "label": "45 CFR 171.403(b)",
+      "title": "Requestor capability",
+      "text": "The requestor is capable of such access, exchange, or use of the requested electronic health information from the actor via TEFCA.",
+      "order": 279
+    },
+    {
+      "id": "45 CFR 171.403(c)",
+      "parent": "45 CFR 171.403",
+      "kind": "paragraph",
+      "label": "45 CFR 171.403(c)",
+      "title": "Limitation",
+      "text": "The request for access, exchange, or use of EHI is not via the standards adopted in 45 CFR 170.215, including version(s) of those standards approved pursuant to 45 CFR 170.405(b)(8).",
+      "order": 280
+    },
+    {
+      "id": "45 CFR 171.403(d)",
+      "parent": "45 CFR 171.403",
+      "kind": "paragraph",
+      "label": "45 CFR 171.403(d)",
+      "title": "Fees and licensing",
+      "order": 281
+    },
+    {
+      "id": "45 CFR 171.403(d)(1)",
+      "parent": "45 CFR 171.403(d)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.403(d)(1)",
+      "text": "Any fees charged by the actor in relation to fulfilling the request are required to satisfy the exception in § 171.302; and",
+      "order": 282
+    },
+    {
+      "id": "45 CFR 171.403(d)(2)",
+      "parent": "45 CFR 171.403(d)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.403(d)(2)",
+      "text": "Any license of interoperability elements granted by the actor in relation to fulfilling the request is required to satisfy the exception in § 171.303.",
+      "order": 283
+    },
+    {
+      "id": "45 CFR Part 171 Subpart E-I",
+      "parent": "45 CFR Part 171",
+      "kind": "subpart",
+      "label": "45 CFR Part 171 Subpart E-I",
+      "title": "Subparts E-I [RESERVED]",
+      "order": 284
+    },
+    {
+      "id": "45 CFR Part 171 Subpart J",
+      "parent": "45 CFR Part 171",
+      "kind": "subpart",
+      "label": "45 CFR Part 171 Subpart J",
+      "title": "Disincentives for Information Blocking by Health Care Providers",
+      "order": 285,
+      "props": {
+        "source-note": "89 FR 54717, July 1, 2024, unless otherwise noted."
+      }
+    },
+    {
+      "id": "45 CFR 171.1000",
+      "parent": "45 CFR Part 171 Subpart J",
+      "kind": "section",
+      "label": "45 CFR 171.1000",
+      "title": "Scope",
+      "text": "This subpart sets forth disincentives that an appropriate agency may impose on a health care provider that OIG determines has committed information blocking, and certain procedures related to those disincentives.",
+      "order": 286
+    },
+    {
+      "id": "45 CFR 171.1001",
+      "parent": "45 CFR Part 171 Subpart J",
+      "kind": "section",
+      "label": "45 CFR 171.1001",
+      "title": "Disincentives",
+      "order": 287
+    },
+    {
+      "id": "45 CFR 171.1001(a)",
+      "parent": "45 CFR 171.1001",
+      "kind": "paragraph",
+      "label": "45 CFR 171.1001(a)",
+      "text": "Centers for Medicare & Medicaid Services may apply the following disincentives:",
+      "order": 288
+    },
+    {
+      "id": "45 CFR 171.1001(a)(1)",
+      "parent": "45 CFR 171.1001(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.1001(a)(1)",
+      "text": "An eligible hospital or critical access hospital (CAH) as defined in 42 CFR 495.4 is not a meaningful electronic health record (EHR) user as also defined in 42 CFR 495.4.",
+      "order": 289
+    },
+    {
+      "id": "45 CFR 171.1001(a)(2)",
+      "parent": "45 CFR 171.1001(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.1001(a)(2)",
+      "text": "A Merit-based Incentive Payment System (MIPS) eligible clinician as defined in 42 CFR 414.1305, who is also a health care provider as defined in § 171.102, is not a meaningful EHR user for MIPS as defined in 42 CFR 414.1305.",
+      "order": 290
+    },
+    {
+      "id": "45 CFR 171.1001(a)(3)",
+      "parent": "45 CFR 171.1001(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.1001(a)(3)",
+      "text": "Accountable care organizations (ACOs) who are health care providers as defined in § 171.102, ACO participants, and ACO providers/suppliers will be removed from, or denied approval to participate, in the Medicare Shared Savings Program as defined in 42 CFR part 425 for at least 1 year.",
+      "order": 291
+    },
+    {
+      "id": "45 CFR 171.1001(b)",
+      "parent": "45 CFR 171.1001",
+      "kind": "paragraph",
+      "label": "45 CFR 171.1001(b)",
+      "text": "[Reserved]",
+      "order": 292
+    },
+    {
+      "id": "45 CFR 171.1002",
+      "parent": "45 CFR Part 171 Subpart J",
+      "kind": "section",
+      "label": "45 CFR 171.1002",
+      "title": "Notice of disincentive",
+      "text": "Following referral of a determination of information blocking by OIG, an appropriate agency that imposes a disincentive or disincentives specified in § 171.1001 shall send a notice to the health care provider subject to the disincentive or disincentives, via usual methods of communication for the program or payment system under which the disincentive is applied, that includes:",
+      "order": 293
+    },
+    {
+      "id": "45 CFR 171.1002(a)",
+      "parent": "45 CFR 171.1002",
+      "kind": "paragraph",
+      "label": "45 CFR 171.1002(a)",
+      "text": "A description of the practice or practices that formed the basis for the determination of information blocking referred by OIG;",
+      "order": 294
+    },
+    {
+      "id": "45 CFR 171.1002(b)",
+      "parent": "45 CFR 171.1002",
+      "kind": "paragraph",
+      "label": "45 CFR 171.1002(b)",
+      "text": "The basis for the application of the disincentive or disincentives being imposed;",
+      "order": 295
+    },
+    {
+      "id": "45 CFR 171.1002(c)",
+      "parent": "45 CFR 171.1002",
+      "kind": "paragraph",
+      "label": "45 CFR 171.1002(c)",
+      "text": "The effect of each disincentive; and",
+      "order": 296
+    },
+    {
+      "id": "45 CFR 171.1002(d)",
+      "parent": "45 CFR 171.1002",
+      "kind": "paragraph",
+      "label": "45 CFR 171.1002(d)",
+      "text": "Any other information necessary for a health care provider to understand how each disincentive will be implemented.",
+      "order": 297
+    },
+    {
+      "id": "45 CFR Part 171 Subpart K",
+      "parent": "45 CFR Part 171",
+      "kind": "subpart",
+      "label": "45 CFR Part 171 Subpart K",
+      "title": "Transparency for Information Blocking Determinations, Disincentives, and Penalties",
+      "order": 298,
+      "props": {
+        "authority": "42 U.S.C. 300jj-11(c)(4).",
+        "source-note": "89 FR 54718, July 1, 2024, unless otherwise noted."
+      }
+    },
+    {
+      "id": "45 CFR 171.1100",
+      "parent": "45 CFR Part 171 Subpart K",
+      "kind": "section",
+      "label": "45 CFR 171.1100",
+      "title": "Scope",
+      "text": "This subpart sets forth the information that will be posted on the Office of the National Coordinator for Health Information Technology's (ONC) public website about actors that have been determined by the HHS Office of Inspector General to have committed information blocking.",
+      "order": 299
+    },
+    {
+      "id": "45 CFR 171.1101",
+      "parent": "45 CFR Part 171 Subpart K",
+      "kind": "section",
+      "label": "45 CFR 171.1101",
+      "title": "Posting of information for actors found to have committed information blocking",
+      "order": 300
+    },
+    {
+      "id": "45 CFR 171.1101(a)",
+      "parent": "45 CFR 171.1101",
+      "kind": "paragraph",
+      "label": "45 CFR 171.1101(a)",
+      "title": "Health care providers",
+      "order": 301
+    },
+    {
+      "id": "45 CFR 171.1101(a)(1)",
+      "parent": "45 CFR 171.1101(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.1101(a)(1)",
+      "text": "ONC will post on its public website the following information about health care providers that have been subject to a disincentive in § 171.1001(a) for information blocking:",
+      "order": 302
+    },
+    {
+      "id": "45 CFR 171.1101(a)(1)(i)",
+      "parent": "45 CFR 171.1101(a)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.1101(a)(1)(i)",
+      "text": "Health care provider name;",
+      "order": 303
+    },
+    {
+      "id": "45 CFR 171.1101(a)(1)(ii)",
+      "parent": "45 CFR 171.1101(a)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.1101(a)(1)(ii)",
+      "text": "Business address;",
+      "order": 304
+    },
+    {
+      "id": "45 CFR 171.1101(a)(1)(iii)",
+      "parent": "45 CFR 171.1101(a)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.1101(a)(1)(iii)",
+      "text": "The practice, as the term is defined in § 171.102 and referenced in § 171.103, found to have been information blocking, including when the practice occurred;",
+      "order": 305
+    },
+    {
+      "id": "45 CFR 171.1101(a)(1)(iv)",
+      "parent": "45 CFR 171.1101(a)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.1101(a)(1)(iv)",
+      "text": "Disincentive(s) applied; and",
+      "order": 306
+    },
+    {
+      "id": "45 CFR 171.1101(a)(1)(v)",
+      "parent": "45 CFR 171.1101(a)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.1101(a)(1)(v)",
+      "text": "Where to find any additional information about the determination of information blocking that is publicly available via HHS or, where applicable, another part of the U.S. Government.",
+      "order": 307
+    },
+    {
+      "id": "45 CFR 171.1101(a)(2)",
+      "parent": "45 CFR 171.1101(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.1101(a)(2)",
+      "text": "The information specified in paragraph (a)(1) of this section will not be posted prior to a disincentive being imposed or the completion of any administrative appeals process pursued by the health care provider, and will not include information about a disincentive that has not been applied.",
+      "order": 308
+    },
+    {
+      "id": "45 CFR 171.1101(a)(3)",
+      "parent": "45 CFR 171.1101(a)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.1101(a)(3)",
+      "text": "Posting of the information specified in paragraph (a)(1) of this section will be conducted in accordance with existing rights to review information that may be associated with a disincentive specified in § 171.1001.",
+      "order": 309
+    },
+    {
+      "id": "45 CFR 171.1101(b)",
+      "parent": "45 CFR 171.1101",
+      "kind": "paragraph",
+      "label": "45 CFR 171.1101(b)",
+      "title": "Health IT developers of certified health IT and health information networks or health information exchanges",
+      "order": 310
+    },
+    {
+      "id": "45 CFR 171.1101(b)(1)",
+      "parent": "45 CFR 171.1101(b)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.1101(b)(1)",
+      "text": "ONC will post on its public website the following information, to the extent applicable, about health information networks/health information exchanges and health IT developers of certified health IT (actors) that have been determined by the HHS Office of Inspector General to have committed information blocking:",
+      "order": 311
+    },
+    {
+      "id": "45 CFR 171.1101(b)(1)(i)",
+      "parent": "45 CFR 171.1101(b)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.1101(b)(1)(i)",
+      "text": "Type of actor;",
+      "order": 312
+    },
+    {
+      "id": "45 CFR 171.1101(b)(1)(ii)",
+      "parent": "45 CFR 171.1101(b)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.1101(b)(1)(ii)",
+      "text": "Actor's legal name, including any alternative or additional trade name(s) under which the actor operates;",
+      "order": 313
+    },
+    {
+      "id": "45 CFR 171.1101(b)(1)(iii)",
+      "parent": "45 CFR 171.1101(b)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.1101(b)(1)(iii)",
+      "text": "The practice, as the term is defined in § 171.102 and referenced in § 171.103, found to have been information blocking or alleged to be information blocking in the situation specified in paragraph (b)(2)(i) of this section, and including when the practice occurred; and",
+      "order": 314
+    },
+    {
+      "id": "45 CFR 171.1101(b)(1)(iv)",
+      "parent": "45 CFR 171.1101(b)(1)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.1101(b)(1)(iv)",
+      "text": "Where to find any additional information about the determination (or resolution of information blocking as specified in paragraph (b)(2)(i) of this section) of information blocking that is publicly available via HHS or, where applicable, another part of the U.S. Government.",
+      "order": 315
+    },
+    {
+      "id": "45 CFR 171.1101(b)(2)",
+      "parent": "45 CFR 171.1101(b)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.1101(b)(2)",
+      "text": "The information specified in paragraph (b)(1) of this section will not be posted until one of the following occurs:",
+      "order": 316
+    },
+    {
+      "id": "45 CFR 171.1101(b)(2)(i)",
+      "parent": "45 CFR 171.1101(b)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.1101(b)(2)(i)",
+      "text": "OIG enters into a resolution of civil money penalty (CMP) liability; or",
+      "order": 317
+    },
+    {
+      "id": "45 CFR 171.1101(b)(2)(ii)",
+      "parent": "45 CFR 171.1101(b)(2)",
+      "kind": "paragraph",
+      "label": "45 CFR 171.1101(b)(2)(ii)",
+      "text": "A CMP imposed under subpart N of 42 CFR part 1003 has become final consistent with the procedures in subpart O of 42 CFR part 1003.",
+      "order": 318
+    }
+  ]
+}

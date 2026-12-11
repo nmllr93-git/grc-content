@@ -1,0 +1,2588 @@
+{
+  "source": "us-17cfr162",
+  "version": "2024-09-04",
+  "upstream": {
+    "url": "https://www.ecfr.gov/api/versioner/v1/full/2024-09-04/title-17.xml?part=162",
+    "sha256": "fcbc85fdd05d74a97bb1538392eb6c05ebc81b68e0b132df03d7d29af3192e67",
+    "retrievedAt": "2026-12-11T01:01:53.1701674+00:00",
+    "publisherVersion": "eCFR up to date as of 2026-12-09"
+  },
+  "items": [
+    {
+      "id": "17 CFR Part 162",
+      "kind": "part",
+      "label": "17 CFR Part 162",
+      "title": "PROTECTION OF CONSUMER INFORMATION UNDER THE FAIR CREDIT REPORTING ACT",
+      "order": 1,
+      "props": {
+        "authority": "Sec. 1088, Pub. L. 111-203; 124 Stat. 1376 (2010).",
+        "source-note": "76 FR 43884, July 22, 2011, unless otherwise noted."
+      }
+    },
+    {
+      "id": "17 CFR 162.1",
+      "parent": "17 CFR Part 162",
+      "kind": "section",
+      "label": "17 CFR 162.1",
+      "title": "Purpose and scope",
+      "order": 2
+    },
+    {
+      "id": "17 CFR 162.1(a)",
+      "parent": "17 CFR 162.1",
+      "kind": "paragraph",
+      "label": "17 CFR 162.1(a)",
+      "title": "Purpose",
+      "text": "The purpose of this part is to implement various provisions in the Fair Credit Reporting Act, 15 U.S.C. 1681, et seq. (“FCRA”), which provide certain protections to consumer information.",
+      "order": 3
+    },
+    {
+      "id": "17 CFR 162.1(b)",
+      "parent": "17 CFR 162.1",
+      "kind": "paragraph",
+      "label": "17 CFR 162.1(b)",
+      "title": "Scope",
+      "text": "This part applies to certain consumer information held by the entities listed below. This part shall apply to futures commission merchants, retail foreign exchange dealers, commodity trading advisors, commodity pool operators, introducing brokers, major swap participants and swap dealers, regardless of whether they are required to register with the Commission. This part does not apply to foreign futures commission merchants, foreign retail foreign exchange dealers, commodity trading advisors, commodity pool operators, introducing brokers, major swap participants and swap dealers unless such entity registers with the Commission. Nothing in this part modifies limits or supersedes the requirements set forth in part 160 of this title.",
+      "order": 4
+    },
+    {
+      "id": "17 CFR 162.1(c)",
+      "parent": "17 CFR 162.1",
+      "kind": "paragraph",
+      "label": "17 CFR 162.1(c)",
+      "title": "Examples",
+      "text": "The examples in this part are not exclusive. Compliance with an example, to the extent applicable, constitutes compliance with this part. Examples in a section illustrate only the issue described in the section and do not illustrate any other issue that may arise in this part.",
+      "order": 5
+    },
+    {
+      "id": "17 CFR 162.2",
+      "parent": "17 CFR Part 162",
+      "kind": "section",
+      "label": "17 CFR 162.2",
+      "title": "Definitions",
+      "order": 6
+    },
+    {
+      "id": "17 CFR 162.2(a)",
+      "parent": "17 CFR 162.2",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(a)",
+      "title": "Affiliate",
+      "text": "The term “affiliate” for the purposes of this part means any person that is related by common ownership or common corporate control with a covered affiliate.",
+      "order": 7
+    },
+    {
+      "id": "17 CFR 162.2(b)",
+      "parent": "17 CFR 162.2",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(b)",
+      "title": "Clear and conspicuous",
+      "text": "The term “clear and conspicuous” means reasonably understandable and designed to call attention to the nature and significance of the information presented in the notice.",
+      "order": 8
+    },
+    {
+      "id": "17 CFR 162.2(c)",
+      "parent": "17 CFR 162.2",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(c)",
+      "title": "Common ownership or common corporate control",
+      "text": "The term “common ownership or common corporate control” for the purposes of this part means the power to exercise a controlling influence over the management or policies of a company whether through ownership of securities, by contract, or otherwise. Any person who owns beneficially, either directly or through one or more controlled companies, more than 25 percent of the voting securities of any company is presumed to control the company. Any person who does not own more than 25 percent of the voting securities of a company will be presumed not to control the company.",
+      "order": 9
+    },
+    {
+      "id": "17 CFR 162.2(d)",
+      "parent": "17 CFR 162.2",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(d)",
+      "title": "Company",
+      "text": "The term “company” means any corporation, limited liability company, business trust, general or limited partnership, association, or similar organization.",
+      "order": 10
+    },
+    {
+      "id": "17 CFR 162.2(e)",
+      "parent": "17 CFR 162.2",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(e)",
+      "title": "Concise",
+      "order": 11
+    },
+    {
+      "id": "17 CFR 162.2(e)(1)",
+      "parent": "17 CFR 162.2(e)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(e)(1)",
+      "title": "In general",
+      "text": "The term “concise” means a reasonably brief expression or statement.",
+      "order": 12
+    },
+    {
+      "id": "17 CFR 162.2(e)(2)",
+      "parent": "17 CFR 162.2(e)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(e)(2)",
+      "title": "Combination with other required disclosures",
+      "text": "A notice required by this part may be concise even if it is combined with other disclosures required or authorized by Federal or state law.",
+      "order": 13
+    },
+    {
+      "id": "17 CFR 162.2(f)",
+      "parent": "17 CFR 162.2",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(f)",
+      "title": "Consumer",
+      "text": "Except as otherwise provided, the term “consumer” means an individual person. The term consumer does not include market makers, floor brokers, locals, or individual persons whose information is not collected to determine eligibility for personal, family, or household purposes.",
+      "order": 14
+    },
+    {
+      "id": "17 CFR 162.2(g)",
+      "parent": "17 CFR 162.2",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(g)",
+      "title": "Consumer information",
+      "text": "The term “consumer information” means any record about an individual, whether in paper, electronic, or other form, that is a consumer report or is derived from a consumer report (as defined in section 603(d)(2) of the FCRA). Consumer information also means a compilation of such records. Consumer information does not include information that does not identify individuals, such as aggregate information or blind data.",
+      "order": 15
+    },
+    {
+      "id": "17 CFR 162.2(h)",
+      "parent": "17 CFR 162.2",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(h)",
+      "title": "Covered affiliate",
+      "text": "The term “covered affiliate” means a futures commission merchant, retail foreign exchange dealer, commodity trading advisor, commodity pool operator, introducing broker, major swap participant or swap dealer, which is subject to the jurisdiction of the Commission.",
+      "order": 16
+    },
+    {
+      "id": "17 CFR 162.2(i)",
+      "parent": "17 CFR 162.2",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(i)",
+      "title": "Dispose or Disposal",
+      "order": 17
+    },
+    {
+      "id": "17 CFR 162.2(i)(1)",
+      "parent": "17 CFR 162.2(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(i)(1)",
+      "title": "In general",
+      "text": "The terms “dispose” or “disposal” means:",
+      "order": 18
+    },
+    {
+      "id": "17 CFR 162.2(i)(1)(i)",
+      "parent": "17 CFR 162.2(i)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(i)(1)(i)",
+      "text": "The discarding or abandonment of consumer information; or",
+      "order": 19
+    },
+    {
+      "id": "17 CFR 162.2(i)(1)(ii)",
+      "parent": "17 CFR 162.2(i)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(i)(1)(ii)",
+      "text": "The sale, donation, or transfer of any medium, including computer equipment, upon which consumer information is stored.",
+      "order": 20
+    },
+    {
+      "id": "17 CFR 162.2(i)(2)",
+      "parent": "17 CFR 162.2(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(i)(2)",
+      "title": "Sale, donation, or transfer of consumer information",
+      "text": "The sale, donation, or transfer of consumer information is not considered disposal for the purposes of subpart B.",
+      "order": 21
+    },
+    {
+      "id": "17 CFR 162.2(j)",
+      "parent": "17 CFR 162.2",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(j)",
+      "title": "Dodd-Frank Act",
+      "text": "The term “Dodd-Frank Act” means the Dodd-Frank Wall Street Reform and Consumer Protection Act (Pub. L. 111-203, 124 Stat. 1376 (2010)).",
+      "order": 22
+    },
+    {
+      "id": "17 CFR 162.2(k)",
+      "parent": "17 CFR 162.2",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(k)",
+      "title": "Eligibility information",
+      "text": "The term “eligibility information” means any information that would be a consumer report if the exclusions from the definition of “consumer report” in section 603(d)(2)(A) of the FCRA did not apply. Examples of the type of information that would fall within the definition of eligibility information include an affiliate's own transaction or experience information, such as information about a consumer's account history with that affiliate, and other information, such as information from credit bureau reports or applications. Eligibility information does not include aggregate or blind data that does not contain personal identifiers such as account numbers, names, or addresses.",
+      "order": 23
+    },
+    {
+      "id": "17 CFR 162.2(l)",
+      "parent": "17 CFR 162.2",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(l)",
+      "title": "FCRA",
+      "text": "The term “FCRA” means the Fair Credit Reporting Act (15 U.S.C. 1681 et seq.).",
+      "order": 24
+    },
+    {
+      "id": "17 CFR 162.2(m)",
+      "parent": "17 CFR 162.2",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(m)",
+      "title": "Financial product or service",
+      "text": "The term “financial product or service” means any product or service that a futures commission merchant, retail foreign exchange dealer, commodity trading advisor, commodity pool operator, introducing broker, major swap participant or swap dealer could offer that is subject to the Commission's jurisdiction.",
+      "order": 25
+    },
+    {
+      "id": "17 CFR 162.2(n)",
+      "parent": "17 CFR 162.2",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(n)",
+      "title": "GLB Act",
+      "text": "The term “GLB Act” means the Gramm-Leach-Bliley Act (Pub. L. 106-102, 113 Stat. 1338 (1999)).",
+      "order": 26
+    },
+    {
+      "id": "17 CFR 162.2(o)",
+      "parent": "17 CFR 162.2",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(o)",
+      "title": "Major swap participant",
+      "text": "The term “major swap participant” has the same meaning as in section 1a(33) of the Commodity Exchange Act, 7 U.S.C. 1 et seq., as may be further defined by this title, and includes any person registered as such thereunder.",
+      "order": 27
+    },
+    {
+      "id": "17 CFR 162.2(p)",
+      "parent": "17 CFR 162.2",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(p)",
+      "title": "Person",
+      "text": "The term “person” means any individual, partnership, corporation, trust, estate, cooperative, association, or other entity.",
+      "order": 28
+    },
+    {
+      "id": "17 CFR 162.2(q)",
+      "parent": "17 CFR 162.2",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(q)",
+      "title": "Pre-existing business relationship",
+      "text": "The term “pre-existing business relationship” means a relationship between a person, or a person's licensed agent, and a consumer based on—",
+      "order": 29
+    },
+    {
+      "id": "17 CFR 162.2(q)(1)",
+      "parent": "17 CFR 162.2(q)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(q)(1)",
+      "text": "A financial contract between the person and the consumer which is in force on the date on which the consumer is sent a solicitation by this part;",
+      "order": 30
+    },
+    {
+      "id": "17 CFR 162.2(q)(2)",
+      "parent": "17 CFR 162.2(q)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(q)(2)",
+      "text": "The purchase, rental, or lease by the consumer of a persons' services or a financial transaction (including holding an active account or policy in force or having another continuing relationship) between the consumer and the person, during the 18-month period immediately preceding the date on which the consumer is sent a solicitation covered by this part; or",
+      "order": 31
+    },
+    {
+      "id": "17 CFR 162.2(q)(3)",
+      "parent": "17 CFR 162.2(q)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(q)(3)",
+      "text": "An inquiry or application by the consumer regarding a financial product or service offered by that person during the three-month period immediately preceding the date on which the consumer is sent a solicitation covered by this part.",
+      "order": 32
+    },
+    {
+      "id": "17 CFR 162.2(r)",
+      "parent": "17 CFR 162.2",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(r)",
+      "title": "Solicitation",
+      "order": 33
+    },
+    {
+      "id": "17 CFR 162.2(r)(1)",
+      "parent": "17 CFR 162.2(r)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(r)(1)",
+      "title": "In general",
+      "text": "The term “solicitation” means the marketing of a financial product or service initiated by an affiliate to a particular consumer that is—",
+      "order": 34
+    },
+    {
+      "id": "17 CFR 162.2(r)(1)(i)",
+      "parent": "17 CFR 162.2(r)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(r)(1)(i)",
+      "text": "Based on eligibility information communicated to that covered affiliate by an affiliate that has or previously had the pre-existing business relationship with a consumer as described in this part; and",
+      "order": 35
+    },
+    {
+      "id": "17 CFR 162.2(r)(1)(ii)",
+      "parent": "17 CFR 162.2(r)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(r)(1)(ii)",
+      "text": "Intended to encourage the consumer to purchase or obtain such financial product or service. A solicitation does not include marketing communications that are directed at the general public.",
+      "order": 36
+    },
+    {
+      "id": "17 CFR 162.2(r)(2)",
+      "parent": "17 CFR 162.2(r)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(r)(2)",
+      "title": "Examples",
+      "text": "Examples of what communications constitute solicitations include communications such as a telemarketing solicitation, direct mail, or e-mail, when those communications are directed to a specific consumer based on eligibility information. A solicitation does not include communications that are directed at the general public without regard to eligibility information, even if those communications are intended to encourage consumers to purchase financial products and services from the affiliate initiating the communications.",
+      "order": 37
+    },
+    {
+      "id": "17 CFR 162.2(s)",
+      "parent": "17 CFR 162.2",
+      "kind": "paragraph",
+      "label": "17 CFR 162.2(s)",
+      "title": "Swap dealer",
+      "text": "The term “swap dealer” has the same meaning as in section 1a(49) of the Commodity Exchange Act, 7 U.S.C. 1 et seq., as may be further defined by this title, and includes any person registered as such thereunder.",
+      "order": 38
+    },
+    {
+      "id": "17 CFR Part 162 Subpart A",
+      "parent": "17 CFR Part 162",
+      "kind": "subpart",
+      "label": "17 CFR Part 162 Subpart A",
+      "title": "Business Affiliate Marketing Rules",
+      "order": 39
+    },
+    {
+      "id": "17 CFR 162.3",
+      "parent": "17 CFR Part 162 Subpart A",
+      "kind": "section",
+      "label": "17 CFR 162.3",
+      "title": "Affiliate marketing opt out and exceptions",
+      "order": 40
+    },
+    {
+      "id": "17 CFR 162.3(a)",
+      "parent": "17 CFR 162.3",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(a)",
+      "title": "Initial notice and opt out",
+      "text": "A covered affiliate may not use eligibility information about a consumer that the covered affiliate receives from an affiliate with the consumer to make a solicitation for marketing purposes to such consumer unless—",
+      "order": 41
+    },
+    {
+      "id": "17 CFR 162.3(a)(1)",
+      "parent": "17 CFR 162.3(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(a)(1)",
+      "text": "It is clearly and conspicuously disclosed to the consumer in writing or if the consumer agrees, electronically, in a concise notice that the person may use shared eligibility information about that consumer received from an affiliate to make solicitations for marketing purposes to such consumer;",
+      "order": 42
+    },
+    {
+      "id": "17 CFR 162.3(a)(2)",
+      "parent": "17 CFR 162.3(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(a)(2)",
+      "text": "The consumer is provided a reasonable opportunity and a reasonable and simple method to opt out, or prohibit the covered affiliate from using eligibility information to make solicitations for marketing purposes to the consumer; and",
+      "order": 43
+    },
+    {
+      "id": "17 CFR 162.3(a)(3)",
+      "parent": "17 CFR 162.3(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(a)(3)",
+      "text": "The consumer has not opted out.",
+      "order": 44
+    },
+    {
+      "id": "17 CFR 162.3(b)",
+      "parent": "17 CFR 162.3",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(b)",
+      "title": "Persons responsible for satisfying the notice requirement",
+      "text": "The notice required by this section must be provided:",
+      "order": 45
+    },
+    {
+      "id": "17 CFR 162.3(b)(1)",
+      "parent": "17 CFR 162.3(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(b)(1)",
+      "text": "By an affiliate that has or previously had a pre-existing business relationship with a consumer; or",
+      "order": 46
+    },
+    {
+      "id": "17 CFR 162.3(b)(2)",
+      "parent": "17 CFR 162.3(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(b)(2)",
+      "text": "As part of a joint notice from two or more members of an affiliated group of companies, provided that at least one of the affiliates on the joint notice has or previously had a pre-existing business relationship with the consumer.",
+      "order": 47
+    },
+    {
+      "id": "17 CFR 162.3(c)",
+      "parent": "17 CFR 162.3",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(c)",
+      "title": "Exceptions",
+      "text": "These proposed regulations would not apply to the following covered affiliate:",
+      "order": 48
+    },
+    {
+      "id": "17 CFR 162.3(c)(1)",
+      "parent": "17 CFR 162.3(c)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(c)(1)",
+      "text": "A covered affiliate that has a pre-existing business relationship with a consumer;",
+      "order": 49
+    },
+    {
+      "id": "17 CFR 162.3(c)(2)",
+      "parent": "17 CFR 162.3(c)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(c)(2)",
+      "text": "Communications between an employer and employee-consumer (or his or her beneficiary) in connection with an employee benefit plan;",
+      "order": 50
+    },
+    {
+      "id": "17 CFR 162.3(c)(3)",
+      "parent": "17 CFR 162.3(c)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(c)(3)",
+      "text": "A covered affiliate that is currently providing services to the consumer;",
+      "order": 51
+    },
+    {
+      "id": "17 CFR 162.3(c)(4)",
+      "parent": "17 CFR 162.3(c)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(c)(4)",
+      "text": "If the consumer initiated the communication with the covered affiliate by oral, electronic, or written means;",
+      "order": 52
+    },
+    {
+      "id": "17 CFR 162.3(c)(5)",
+      "parent": "17 CFR 162.3(c)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(c)(5)",
+      "text": "If the consumer authorized or requested the covered affiliate's solicitation; or",
+      "order": 53
+    },
+    {
+      "id": "17 CFR 162.3(c)(6)",
+      "parent": "17 CFR 162.3(c)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(c)(6)",
+      "text": "If compliance by a person with these regulations would prevent that person's compliance with state insurance laws pertaining to unfair discrimination.",
+      "order": 54
+    },
+    {
+      "id": "17 CFR 162.3(d)",
+      "parent": "17 CFR 162.3",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(d)",
+      "title": "Making solicitations",
+      "order": 55
+    },
+    {
+      "id": "17 CFR 162.3(d)(1)",
+      "parent": "17 CFR 162.3(d)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(d)(1)",
+      "title": "When a solicitation occurs",
+      "text": "A covered affiliate makes a solicitation for marketing purposes if the person—",
+      "order": 56
+    },
+    {
+      "id": "17 CFR 162.3(d)(1)(i)",
+      "parent": "17 CFR 162.3(d)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(d)(1)(i)",
+      "text": "Receives eligibility information from an affiliate;",
+      "order": 57
+    },
+    {
+      "id": "17 CFR 162.3(d)(1)(ii)",
+      "parent": "17 CFR 162.3(d)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(d)(1)(ii)",
+      "text": "Uses that eligibility information to do one or more of the following:",
+      "order": 58
+    },
+    {
+      "id": "17 CFR 162.3(d)(1)(ii)(A)",
+      "parent": "17 CFR 162.3(d)(1)(ii)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(d)(1)(ii)(A)",
+      "text": "Identify the consumer or type of consumer to receive a solicitation;",
+      "order": 59
+    },
+    {
+      "id": "17 CFR 162.3(d)(1)(ii)(B)",
+      "parent": "17 CFR 162.3(d)(1)(ii)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(d)(1)(ii)(B)",
+      "text": "Establish criteria used to select the consumer to receive a solicitation about the covered affiliate's financial products or services; or",
+      "order": 60
+    },
+    {
+      "id": "17 CFR 162.3(d)(1)(ii)(C)",
+      "parent": "17 CFR 162.3(d)(1)(ii)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(d)(1)(ii)(C)",
+      "text": "Decide which of the services or contracts to market to the consumer or tailor the solicitation to that consumer; and",
+      "order": 61
+    },
+    {
+      "id": "17 CFR 162.3(d)(1)(iii)",
+      "parent": "17 CFR 162.3(d)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(d)(1)(iii)",
+      "text": "As a result of the covered affiliate's use of the eligibility information, the consumer is provided a solicitation.",
+      "order": 62
+    },
+    {
+      "id": "17 CFR 162.3(d)(2)",
+      "parent": "17 CFR 162.3(d)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(d)(2)",
+      "title": "Receipt of eligibility information",
+      "text": "A covered affiliate may receive eligibility information from an affiliate in various ways, including when the affiliate places that information into a common database that the covered affiliate may access.",
+      "order": 63
+    },
+    {
+      "id": "17 CFR 162.3(d)(3)",
+      "parent": "17 CFR 162.3(d)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(d)(3)",
+      "title": "Service providers",
+      "text": "Except as provided in paragraph (d)(5) of this section, a covered affiliate receives or uses an affiliate's eligibility information if a service provider acting on the covered affiliate's behalf (regardless of whether such service provider is a third party or an affiliate of the covered affiliate) receives or uses that information in the manner described in paragraph (d)(1)(i) or (d)(1)(ii) of this section. All relevant facts and circumstances will determine whether a service provider is acting on behalf of a covered affiliate when it receives or uses an affiliate's eligibility information in connection with marketing the covered affiliate's financial products or services.",
+      "order": 64
+    },
+    {
+      "id": "17 CFR 162.3(d)(4)",
+      "parent": "17 CFR 162.3(d)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(d)(4)",
+      "title": "Use by an affiliate of its own eligibility information",
+      "text": "Unless a covered affiliate uses eligibility information that the covered affiliate receives from an affiliate in the manner described in paragraph (d)(2) of this section, the covered affiliate does not make a solicitation subject to this subpart:",
+      "order": 65
+    },
+    {
+      "id": "17 CFR 162.3(d)(4)(i)",
+      "parent": "17 CFR 162.3(d)(4)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(d)(4)(i)",
+      "text": "Uses its own eligibility information that it obtained in connection with a pre-existing business relationship it has or previously had with the consumer to market the covered affiliate's financial products or services to the consumer; or",
+      "order": 66
+    },
+    {
+      "id": "17 CFR 162.3(d)(4)(ii)",
+      "parent": "17 CFR 162.3(d)(4)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(d)(4)(ii)",
+      "text": "Directs its service provider to use the affiliate's own eligibility information that it obtained in connection with a pre-existing business relationship it has or previously had with the consumer to market the covered affiliate's financial products or services to the consumer, and the covered affiliate does not communicate directly with the service provider regarding that use.",
+      "order": 67
+    },
+    {
+      "id": "17 CFR 162.3(d)(5)",
+      "parent": "17 CFR 162.3(d)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(d)(5)",
+      "title": "Use of eligibility information by a service provider",
+      "order": 68
+    },
+    {
+      "id": "17 CFR 162.3(d)(5)(i)",
+      "parent": "17 CFR 162.3(d)(5)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(d)(5)(i)",
+      "title": "In general",
+      "text": "A covered affiliate does not make a solicitation subject to this subpart if a service provider (including an affiliated or third-party service provider that maintains or accesses a common database that the covered affiliate may access) receives eligibility information from an affiliate that has or previously had a pre-existing business relationship with the consumer and uses that eligibility information to market the covered affiliate's financial products or services to the consumer, so long as—",
+      "order": 69
+    },
+    {
+      "id": "17 CFR 162.3(d)(5)(i)(A)",
+      "parent": "17 CFR 162.3(d)(5)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(d)(5)(i)(A)",
+      "text": "The affiliate controls access to and use of its eligibility information by the service provider (including the right to establish the specific terms and conditions under which the service provider may use such information to market the covered affiliate's financial products or services);",
+      "order": 70
+    },
+    {
+      "id": "17 CFR 162.3(d)(5)(i)(B)",
+      "parent": "17 CFR 162.3(d)(5)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(d)(5)(i)(B)",
+      "text": "The affiliate establishes specific terms and conditions under which the service provider may access and use such affiliate's eligibility information to market the covered affiliate's financial products and services (or those of affiliates generally) to the consumer, such as the identity of the affiliated companies whose financial products or services may be marketed to the consumer by the service provider, the types of financial products or services of affiliated companies that may be marketed, and the number of times the consumer may receive marketing materials, and periodically evaluates the service provider's compliance with those terms and conditions;",
+      "order": 71
+    },
+    {
+      "id": "17 CFR 162.3(d)(5)(i)(C)",
+      "parent": "17 CFR 162.3(d)(5)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(d)(5)(i)(C)",
+      "text": "The affiliate requires the service provider to implement reasonable policies and procedures designed to ensure that the service provider uses such affiliate's eligibility information in accordance with the terms and conditions established by such affiliate relating to the marketing of the covered affiliate's financial products or services;",
+      "order": 72
+    },
+    {
+      "id": "17 CFR 162.3(d)(5)(i)(D)",
+      "parent": "17 CFR 162.3(d)(5)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(d)(5)(i)(D)",
+      "text": "The affiliate is identified on or with the marketing materials provided to the consumer; and",
+      "order": 73
+    },
+    {
+      "id": "17 CFR 162.3(d)(5)(i)(E)",
+      "parent": "17 CFR 162.3(d)(5)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(d)(5)(i)(E)",
+      "text": "The covered affiliate does not directly use its affiliate's eligibility information in the manner described in paragraph (b)(1)(ii) of this section.",
+      "order": 74
+    },
+    {
+      "id": "17 CFR 162.3(d)(5)(ii)",
+      "parent": "17 CFR 162.3(d)(5)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(d)(5)(ii)",
+      "title": "Writing requirements",
+      "order": 75
+    },
+    {
+      "id": "17 CFR 162.3(d)(5)(ii)(A)",
+      "parent": "17 CFR 162.3(d)(5)(ii)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(d)(5)(ii)(A)",
+      "text": "The requirements of paragraphs (b)(5)(i)(A) and (C) of this section must be set forth in a written agreement between the affiliate that has or previously had a pre-existing business relationship with the consumer and the service provider; and",
+      "order": 76
+    },
+    {
+      "id": "17 CFR 162.3(d)(5)(ii)(B)",
+      "parent": "17 CFR 162.3(d)(5)(ii)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(d)(5)(ii)(B)",
+      "text": "The specific terms and conditions established by the affiliate as provided in paragraph (b)(5)(i)(B) of this section must be set forth in writing.",
+      "order": 77
+    },
+    {
+      "id": "17 CFR 162.3(e)",
+      "parent": "17 CFR 162.3",
+      "kind": "paragraph",
+      "label": "17 CFR 162.3(e)",
+      "title": "Relation to affiliate-sharing notice and opt out",
+      "text": "Nothing in this rulemaking will limit the responsibility of a covered affiliate to comply with the notice and opt-out provisions under other privacy rules under the FCRA, the GLB Act or the CEA.",
+      "order": 78
+    },
+    {
+      "id": "17 CFR 162.4",
+      "parent": "17 CFR Part 162 Subpart A",
+      "kind": "section",
+      "label": "17 CFR 162.4",
+      "title": "Scope and duration of opt out",
+      "order": 79
+    },
+    {
+      "id": "17 CFR 162.4(a)",
+      "parent": "17 CFR 162.4",
+      "kind": "paragraph",
+      "label": "17 CFR 162.4(a)",
+      "title": "Scope of opt-out election",
+      "order": 80
+    },
+    {
+      "id": "17 CFR 162.4(a)(1)",
+      "parent": "17 CFR 162.4(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.4(a)(1)",
+      "title": "In general",
+      "text": "The consumer's election to opt out prohibits any covered affiliate subject to the scope of the opt-out notice from using eligibility information received from another affiliate to make solicitations to the consumer.",
+      "order": 81
+    },
+    {
+      "id": "17 CFR 162.4(a)(2)",
+      "parent": "17 CFR 162.4(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.4(a)(2)",
+      "title": "Continuing relationship",
+      "order": 82
+    },
+    {
+      "id": "17 CFR 162.4(a)(2)(i)",
+      "parent": "17 CFR 162.4(a)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.4(a)(2)(i)",
+      "title": "In general",
+      "text": "If the consumer establishes a continuing relationship with a covered affiliate or its affiliate, an opt-out notice may apply to eligibility information obtained in connection with—",
+      "order": 83
+    },
+    {
+      "id": "17 CFR 162.4(a)(2)(i)(A)",
+      "parent": "17 CFR 162.4(a)(2)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.4(a)(2)(i)(A)",
+      "text": "A single continuing relationship or multiple continuing relationships that the consumer establishes with a covered affiliate or its affiliates, including continuing relationships established subsequent to delivery of the opt-out notice, so long as the notice adequately describes the continuing relationships covered by the opt out; or",
+      "order": 84
+    },
+    {
+      "id": "17 CFR 162.4(a)(2)(i)(B)",
+      "parent": "17 CFR 162.4(a)(2)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.4(a)(2)(i)(B)",
+      "text": "Any other transaction between the consumer and the covered affiliate or its affiliates as described in the notice.",
+      "order": 85
+    },
+    {
+      "id": "17 CFR 162.4(a)(2)(ii)",
+      "parent": "17 CFR 162.4(a)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.4(a)(2)(ii)",
+      "title": "Examples of a continuing relationship",
+      "text": "A consumer has a continuing relationship with a covered affiliate or its affiliate if:",
+      "order": 86
+    },
+    {
+      "id": "17 CFR 162.4(a)(2)(ii)(A)",
+      "parent": "17 CFR 162.4(a)(2)(ii)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.4(a)(2)(ii)(A)",
+      "text": "The covered affiliate is a futures commission merchant through whom a consumer has opened an account, or that carries the consumer's account on a fully-disclosed basis, or that effects or engages in commodity interest transactions with or for a consumer, even if the covered affiliate does not hold any assets of the consumer;",
+      "order": 87
+    },
+    {
+      "id": "17 CFR 162.4(a)(2)(ii)(B)",
+      "parent": "17 CFR 162.4(a)(2)(ii)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.4(a)(2)(ii)(B)",
+      "text": "The covered affiliate is an introducing broker that solicits or accepts specific orders for trades;",
+      "order": 88
+    },
+    {
+      "id": "17 CFR 162.4(a)(2)(ii)(C)",
+      "parent": "17 CFR 162.4(a)(2)(ii)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.4(a)(2)(ii)(C)",
+      "text": "The covered affiliate is a commodity trading advisor with whom a consumer has a contract or subscription, either written or oral, regardless of whether the advice is standardized, or is based on, or tailored to, the commodity interest or cash market positions or other circumstances or characteristics of the particular consumer;",
+      "order": 89
+    },
+    {
+      "id": "17 CFR 162.4(a)(2)(ii)(D)",
+      "parent": "17 CFR 162.4(a)(2)(ii)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.4(a)(2)(ii)(D)",
+      "text": "The covered affiliate is a commodity pool operator, and accepts or receives from the consumer, funds, securities, or property for the purpose of purchasing an interest in a commodity pool;",
+      "order": 90
+    },
+    {
+      "id": "17 CFR 162.4(a)(2)(ii)(E)",
+      "parent": "17 CFR 162.4(a)(2)(ii)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.4(a)(2)(ii)(E)",
+      "text": "The covered affiliate is a major swap participant that holds securities or other assets as collateral for a loan made to the consumer, even if the covered affiliate did not make the loan or do not affect any transactions on behalf of the consumer; or",
+      "order": 91
+    },
+    {
+      "id": "17 CFR 162.4(a)(2)(ii)(F)",
+      "parent": "17 CFR 162.4(a)(2)(ii)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.4(a)(2)(ii)(F)",
+      "text": "The covered affiliate is a swap dealer that regularly effects or engages in swap transactions with or for a consumer even if the covered affiliate does not hold any assets of the consumer.",
+      "order": 92
+    },
+    {
+      "id": "17 CFR 162.4(a)(3)",
+      "parent": "17 CFR 162.4(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.4(a)(3)",
+      "title": "No continuing relationship",
+      "order": 93
+    },
+    {
+      "id": "17 CFR 162.4(a)(3)(i)",
+      "parent": "17 CFR 162.4(a)(3)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.4(a)(3)(i)",
+      "title": "In general",
+      "text": "If there is no continuing relationship between a consumer and the covered affiliate or its affiliate, and the covered affiliate or its affiliate obtain eligibility information about a consumer in connection with a transaction with the consumer, such as an isolated transaction or a credit application that is denied, an opt-out notice provided to the consumer only applies to eligibility information obtained in connection with that transaction.",
+      "order": 94
+    },
+    {
+      "id": "17 CFR 162.4(a)(3)(ii)",
+      "parent": "17 CFR 162.4(a)(3)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.4(a)(3)(ii)",
+      "title": "Examples of no continuing relationship",
+      "text": "A consumer does not have a continuing relationship with a covered affiliate or its affiliate if:",
+      "order": 95
+    },
+    {
+      "id": "17 CFR 162.4(a)(3)(ii)(A)",
+      "parent": "17 CFR 162.4(a)(3)(ii)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.4(a)(3)(ii)(A)",
+      "text": "The covered affiliate has acted solely as a “finder” for a futures commission merchant, and the covered affiliate does not solicit or accept specific orders for trades; or",
+      "order": 96
+    },
+    {
+      "id": "17 CFR 162.4(a)(3)(ii)(B)",
+      "parent": "17 CFR 162.4(a)(3)(ii)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.4(a)(3)(ii)(B)",
+      "text": "The covered affiliate has solicited the consumer to participate in a pool or to direct his or her account and he or she has not provided the covered affiliate with funds to participate in a pool or entered into any agreement with the covered affiliate to direct his or her account.",
+      "order": 97
+    },
+    {
+      "id": "17 CFR 162.4(a)(4)",
+      "parent": "17 CFR 162.4(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.4(a)(4)",
+      "title": "Menu of alternatives",
+      "text": "A consumer may be given the opportunity to choose from a menu of alternatives when electing to prohibit solicitations, such as by electing to prohibit solicitations from certain types of affiliates covered by the opt-out notice but not other types of affiliates covered by the notice, electing to prohibit solicitations based on certain types of eligibility information but not other types of eligibility information, or electing to prohibit solicitations by certain methods of delivery but not other methods of delivery. However, one of the alternatives must allow the consumer to prohibit all solicitations from all of the affiliates that are covered by the notice.",
+      "order": 98
+    },
+    {
+      "id": "17 CFR 162.4(a)(5)",
+      "parent": "17 CFR 162.4(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.4(a)(5)",
+      "title": "Special rule for a notice following termination of all continuing relationships",
+      "text": "A consumer must be given a new opt-out notice if, after all continuing relationships with the covered affiliate or its affiliate(s) are terminated, the consumer subsequently establishes another continuing relationship with the covered affiliate or its affiliate(s) and the consumer's eligibility information is to be used to make a solicitation. The new opt-out notice must apply, at a minimum, to eligibility information obtained in connection with the new continuing relationship. Consistent with paragraph b of this section, the consumer's decision not to opt out after receiving the new opt-out notice would not override a prior opt-out election by the consumer that applies to eligibility information obtained in connection with a terminated relationship, regardless of whether the new opt-out notice applies to eligibility information obtained in connection with the terminated relationship.",
+      "order": 99
+    },
+    {
+      "id": "17 CFR 162.4(b)",
+      "parent": "17 CFR 162.4",
+      "kind": "paragraph",
+      "label": "17 CFR 162.4(b)",
+      "title": "Duration of opt-out election",
+      "text": "An opt-out election must be effective for a period of at least five years beginning when the consumer's opt-out election is received and implemented, unless the consumer subsequently revokes the opt-out election in writing or, if the consumer agrees, electronically. An opt-out election may be established for a period of more than five years or for an indefinite period unless revoked.",
+      "order": 100
+    },
+    {
+      "id": "17 CFR 162.4(c)",
+      "parent": "17 CFR 162.4",
+      "kind": "paragraph",
+      "label": "17 CFR 162.4(c)",
+      "title": "Time period in which a consumer can opt out",
+      "text": "A consumer may opt out at any time.",
+      "order": 101
+    },
+    {
+      "id": "17 CFR 162.4(d)",
+      "parent": "17 CFR 162.4",
+      "kind": "paragraph",
+      "label": "17 CFR 162.4(d)",
+      "title": "No effect on opt-out period",
+      "text": "An opt-out period may not be shortened by sending a renewal notice to the consumer before expiration of the opt-out period, even if the consumer does not renew the opt out.",
+      "order": 102
+    },
+    {
+      "id": "17 CFR 162.5",
+      "parent": "17 CFR Part 162 Subpart A",
+      "kind": "section",
+      "label": "17 CFR 162.5",
+      "title": "Contents of opt-out notice; consolidated and equivalent notices",
+      "order": 103
+    },
+    {
+      "id": "17 CFR 162.5(a)",
+      "parent": "17 CFR 162.5",
+      "kind": "paragraph",
+      "label": "17 CFR 162.5(a)",
+      "title": "Contents of the opt-out notice",
+      "order": 104
+    },
+    {
+      "id": "17 CFR 162.5(a)(1)",
+      "parent": "17 CFR 162.5(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.5(a)(1)",
+      "title": "In general",
+      "text": "An opt-out notice must be in writing, be clear and conspicuous, as well as concise, and must accurately disclose the following:",
+      "order": 105
+    },
+    {
+      "id": "17 CFR 162.5(a)(1)(i)",
+      "parent": "17 CFR 162.5(a)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.5(a)(1)(i)",
+      "order": 106
+    },
+    {
+      "id": "17 CFR 162.5(a)(1)(i)(A)",
+      "parent": "17 CFR 162.5(a)(1)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.5(a)(1)(i)(A)",
+      "text": "The name of the affiliate that has or previously had a pre-existing business relationship with a consumer, which is providing the notice; or",
+      "order": 107
+    },
+    {
+      "id": "17 CFR 162.5(a)(1)(i)(B)",
+      "parent": "17 CFR 162.5(a)(1)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.5(a)(1)(i)(B)",
+      "text": "If jointly provided jointly by multiple affiliates and each affiliate shares a common name, then the notice may indicate that it is being provided by multiple companies with the same name or multiple companies in the same group or family of companies. If the affiliates providing the notice do not share a common name, then the notice must either separately identify each affiliate by name or identify each of the common names used by those affiliates;",
+      "order": 108
+    },
+    {
+      "id": "17 CFR 162.5(a)(1)(ii)",
+      "parent": "17 CFR 162.5(a)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.5(a)(1)(ii)",
+      "text": "The list of affiliates or types of affiliates whose use of eligibility information is covered by the notice, which may include companies that become affiliates after the notice is provided to the consumer;",
+      "order": 109
+    },
+    {
+      "id": "17 CFR 162.5(a)(1)(iii)",
+      "parent": "17 CFR 162.5(a)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.5(a)(1)(iii)",
+      "text": "A general description of the types of eligibility information that may be used to make solicitations to the consumer;",
+      "order": 110
+    },
+    {
+      "id": "17 CFR 162.5(a)(1)(iv)",
+      "parent": "17 CFR 162.5(a)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.5(a)(1)(iv)",
+      "text": "A statement that the consumer may elect to limit the use of eligibility information to make solicitations to the consumer;",
+      "order": 111
+    },
+    {
+      "id": "17 CFR 162.5(a)(1)(v)",
+      "parent": "17 CFR 162.5(a)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.5(a)(1)(v)",
+      "text": "A statement that the consumer's election will apply for the specified period of time and, if applicable, that the consumer will be allowed to renew the election once that period expires;",
+      "order": 112
+    },
+    {
+      "id": "17 CFR 162.5(a)(1)(vi)",
+      "parent": "17 CFR 162.5(a)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.5(a)(1)(vi)",
+      "text": "If the notice is provided to consumers who have previously elected to opt out, that such consumer does not need to act again until the consumer receives a renewal notice; and",
+      "order": 113
+    },
+    {
+      "id": "17 CFR 162.5(a)(1)(vii)",
+      "parent": "17 CFR 162.5(a)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.5(a)(1)(vii)",
+      "text": "A reasonable and simple method for the consumer to opt out.",
+      "order": 114
+    },
+    {
+      "id": "17 CFR 162.5(a)(2)",
+      "parent": "17 CFR 162.5(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.5(a)(2)",
+      "title": "Specifying length of time period",
+      "text": "If consumer is granted an opt-out period longer than a five-year duration, the opt-out notice must specify the length of the opt-out period.",
+      "order": 115
+    },
+    {
+      "id": "17 CFR 162.5(a)(3)",
+      "parent": "17 CFR 162.5(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.5(a)(3)",
+      "title": "No revised notice for extension of opt-out period",
+      "text": "The duration of an opt-out period may be increased for a period longer than the period specified in the opt-out notice without having to provide a revised notice of the increase to the consumer.",
+      "order": 116
+    },
+    {
+      "id": "17 CFR 162.5(b)",
+      "parent": "17 CFR 162.5",
+      "kind": "paragraph",
+      "label": "17 CFR 162.5(b)",
+      "title": "Joint relationships",
+      "order": 117
+    },
+    {
+      "id": "17 CFR 162.5(b)(1)",
+      "parent": "17 CFR 162.5(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.5(b)(1)",
+      "text": "If two or more consumers jointly obtain a financial product or service, a single opt-out notice may be provided to joint consumers.",
+      "order": 118
+    },
+    {
+      "id": "17 CFR 162.5(b)(2)",
+      "parent": "17 CFR 162.5(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.5(b)(2)",
+      "text": "Any of the joint consumers may exercise the right to opt out on behalf of each joint consumer.",
+      "order": 119
+    },
+    {
+      "id": "17 CFR 162.5(b)(3)",
+      "parent": "17 CFR 162.5(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.5(b)(3)",
+      "text": "The opt-out election notice must explain how an opt-out election by a joint consumer will be treated. That is, the notice should specify whether an opt-out election by a joint consumer will be treated as applying to all of the associated joint consumers, or as applying to each joint consumer separately.",
+      "order": 120
+    },
+    {
+      "id": "17 CFR 162.5(b)(4)",
+      "parent": "17 CFR 162.5(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.5(b)(4)",
+      "text": "If the opt-out election notice provides that each joint consumer is permitted to opt out separately, one of the joint consumers must be permitted to opt out on behalf of all of the joint consumers and the joint consumer must be permitted to exercise his or her separate rights to opt out in a single response.",
+      "order": 121
+    },
+    {
+      "id": "17 CFR 162.5(b)(5)",
+      "parent": "17 CFR 162.5(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.5(b)(5)",
+      "text": "A covered affiliate cannot require all joint consumers to opt out before implementing any opt-out election.",
+      "order": 122
+    },
+    {
+      "id": "17 CFR 162.5(c)",
+      "parent": "17 CFR 162.5",
+      "kind": "paragraph",
+      "label": "17 CFR 162.5(c)",
+      "title": "Alternative contents",
+      "text": "If the consumer is afforded a broader right to opt out of receiving marketing than is required by this subpart, the requirements of this section may be satisfied by providing the consumer with a clear, conspicuous, and concise notice that accurately discloses the consumer's opt-out rights.",
+      "order": 123
+    },
+    {
+      "id": "17 CFR 162.5(d)",
+      "parent": "17 CFR 162.5",
+      "kind": "paragraph",
+      "label": "17 CFR 162.5(d)",
+      "title": "Coordinated and consolidated consumer notices",
+      "text": "A notice required by this subpart may be coordinated and consolidated with any other notice or disclosure required to be issued under any other provision of law by the covered affiliate providing the notice, including but not limited to notices in the FCRA or the GLB Act privacy notices.",
+      "order": 124
+    },
+    {
+      "id": "17 CFR 162.5(e)",
+      "parent": "17 CFR 162.5",
+      "kind": "paragraph",
+      "label": "17 CFR 162.5(e)",
+      "title": "Equivalent notices",
+      "text": "A notice or disclosure that is equivalent to the notice required by this part in terms of content, and that is provided to a consumer together with a notice required by any other provision of law, satisfies the requirements of this section.",
+      "order": 125
+    },
+    {
+      "id": "17 CFR 162.5(f)",
+      "parent": "17 CFR 162.5",
+      "kind": "paragraph",
+      "label": "17 CFR 162.5(f)",
+      "title": "Model notices",
+      "text": "Model notices are provided in appendix A of this part. These notices were meant to facilitate compliance with this subpart; provided, however, that nothing herein shall be interpreted to require persons subject to this part to use the model notices.",
+      "order": 126
+    },
+    {
+      "id": "17 CFR 162.6",
+      "parent": "17 CFR Part 162 Subpart A",
+      "kind": "section",
+      "label": "17 CFR 162.6",
+      "title": "Reasonable opportunity to opt out",
+      "order": 127
+    },
+    {
+      "id": "17 CFR 162.6(a)",
+      "parent": "17 CFR 162.6",
+      "kind": "paragraph",
+      "label": "17 CFR 162.6(a)",
+      "title": "In general",
+      "text": "A covered affiliate must not use eligibility information about a consumer that the covered affiliate receives from an affiliate to make a solicitation to such consumer about the covered affiliate's financial products or services, unless the consumer is provided a reasonable opportunity to opt out, as required by this subpart.",
+      "order": 128
+    },
+    {
+      "id": "17 CFR 162.6(b)",
+      "parent": "17 CFR 162.6",
+      "kind": "paragraph",
+      "label": "17 CFR 162.6(b)",
+      "title": "Examples",
+      "text": "A reasonable opportunity to opt out under this subpart is:",
+      "order": 129
+    },
+    {
+      "id": "17 CFR 162.6(b)(1)",
+      "parent": "17 CFR 162.6(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.6(b)(1)",
+      "text": "If the opt-out notice is mailed to the consumer, the consumer has 30 days from the date the notice is mailed to opt out.",
+      "order": 130
+    },
+    {
+      "id": "17 CFR 162.6(b)(2)",
+      "parent": "17 CFR 162.6(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.6(b)(2)",
+      "text": "If the opt-out notice is sent via electronic means to the consumer, the consumer has 30 days from the date the consumer acknowledges receipt to elect to opt out by any reasonable method.",
+      "order": 131
+    },
+    {
+      "id": "17 CFR 162.6(b)(3)",
+      "parent": "17 CFR 162.6(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.6(b)(3)",
+      "text": "If the opt-out notice is sent via e-mail (where the consumer has agreed to receive disclosures by e-mail), the consumer is given 30 days after the e-mail is sent to elect to opt out by any reasonable method.",
+      "order": 132
+    },
+    {
+      "id": "17 CFR 162.6(b)(4)",
+      "parent": "17 CFR 162.6(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.6(b)(4)",
+      "text": "If the opt-out notice provided to the consumer at the time of an electronic transaction, the consumer is required to decide, as a necessary part of proceeding with the transaction, whether to opt out before completing the transaction.",
+      "order": 133
+    },
+    {
+      "id": "17 CFR 162.6(b)(5)",
+      "parent": "17 CFR 162.6(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.6(b)(5)",
+      "text": "If the opt-out notice is provided during an in-person transaction, the consumer is required to decide, as a necessary part of completing the transaction, whether to opt out through a simple process.",
+      "order": 134
+    },
+    {
+      "id": "17 CFR 162.6(b)(6)",
+      "parent": "17 CFR 162.6(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.6(b)(6)",
+      "text": "If the opt-out notice is provided in conjunction with other privacy notices required by law, the consumer is allowed to exercise the opt-out election within a reasonable period of time and in the same manner as the opt out under that privacy notice.",
+      "order": 135
+    },
+    {
+      "id": "17 CFR 162.7",
+      "parent": "17 CFR Part 162 Subpart A",
+      "kind": "section",
+      "label": "17 CFR 162.7",
+      "title": "Reasonable and simple methods of opting out",
+      "order": 136
+    },
+    {
+      "id": "17 CFR 162.7(a)",
+      "parent": "17 CFR 162.7",
+      "kind": "paragraph",
+      "label": "17 CFR 162.7(a)",
+      "title": "In general",
+      "text": "A covered affiliate shall be prohibited from using eligibility information about a consumer received from an affiliate to make a solicitation to the consumer about the covered affiliate's financial products or services, unless the consumer is provided a reasonable and simple method to opt out, as required by this subpart.",
+      "order": 137
+    },
+    {
+      "id": "17 CFR 162.7(b)",
+      "parent": "17 CFR 162.7",
+      "kind": "paragraph",
+      "label": "17 CFR 162.7(b)",
+      "title": "Examples",
+      "text": "Reasonable and simple methods of opting out include:",
+      "order": 138
+    },
+    {
+      "id": "17 CFR 162.7(b)(1)",
+      "parent": "17 CFR 162.7(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.7(b)(1)",
+      "text": "Designating a check-off box in a prominent position on an opt-out election form;",
+      "order": 139
+    },
+    {
+      "id": "17 CFR 162.7(b)(2)",
+      "parent": "17 CFR 162.7(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.7(b)(2)",
+      "text": "Including a reply form and a self-addressed envelope (in a mailing);",
+      "order": 140
+    },
+    {
+      "id": "17 CFR 162.7(b)(3)",
+      "parent": "17 CFR 162.7(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.7(b)(3)",
+      "text": "Providing an electronic means, if the consumer agrees, that can be electronically mailed or processed through an Internet Web site;",
+      "order": 141
+    },
+    {
+      "id": "17 CFR 162.7(b)(4)",
+      "parent": "17 CFR 162.7(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.7(b)(4)",
+      "text": "Providing a toll-free telephone number; or",
+      "order": 142
+    },
+    {
+      "id": "17 CFR 162.7(b)(5)",
+      "parent": "17 CFR 162.7(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.7(b)(5)",
+      "text": "Exercising an opt-out election through whatever means are acceptable under a consolidated privacy notice required under other laws.",
+      "order": 143
+    },
+    {
+      "id": "17 CFR 162.7(c)",
+      "parent": "17 CFR 162.7",
+      "kind": "paragraph",
+      "label": "17 CFR 162.7(c)",
+      "title": "Specific opt-out method",
+      "text": "Each consumer may be required to opt out through a specific method, as long as that method is acceptable under this subpart.",
+      "order": 144
+    },
+    {
+      "id": "17 CFR 162.8",
+      "parent": "17 CFR Part 162 Subpart A",
+      "kind": "section",
+      "label": "17 CFR 162.8",
+      "title": "Acceptable delivery methods of opt-out notices",
+      "order": 145
+    },
+    {
+      "id": "17 CFR 162.8(a)",
+      "parent": "17 CFR 162.8",
+      "kind": "paragraph",
+      "label": "17 CFR 162.8(a)",
+      "title": "In general",
+      "text": "The opt-out notice must be provided so that each consumer can reasonably be expected to receive actual notice.",
+      "order": 146
+    },
+    {
+      "id": "17 CFR 162.8(b)",
+      "parent": "17 CFR 162.8",
+      "kind": "paragraph",
+      "label": "17 CFR 162.8(b)",
+      "title": "Electronic notices",
+      "text": "For opt-out notices provided electronically, the notice may be provided in compliance with either the electronic disclosure provisions in § 1.4 of this title or the provisions in section 101 of the Electronic Signatures in Global and National Commerce Act, 15 U.S.C. 7001 et seq.",
+      "order": 147
+    },
+    {
+      "id": "17 CFR 162.9",
+      "parent": "17 CFR Part 162 Subpart A",
+      "kind": "section",
+      "label": "17 CFR 162.9",
+      "title": "Renewal of opt out",
+      "order": 148
+    },
+    {
+      "id": "17 CFR 162.9(a)",
+      "parent": "17 CFR 162.9",
+      "kind": "paragraph",
+      "label": "17 CFR 162.9(a)",
+      "title": "Renewal notice and opt-out requirement",
+      "order": 149
+    },
+    {
+      "id": "17 CFR 162.9(a)(1)",
+      "parent": "17 CFR 162.9(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.9(a)(1)",
+      "title": "In general",
+      "text": "Since the FCRA provides that opt-out elections can expire in a period of no less than five years, an affiliate that has or previously had a pre-existing business relationship with a consumer must provide a renewal notice to the consumer after such time in order to allow its affiliates to make solicitations. After the opt-out election period expires, its affiliates may make solicitations unless:",
+      "order": 150
+    },
+    {
+      "id": "17 CFR 162.9(a)(1)(i)",
+      "parent": "17 CFR 162.9(a)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.9(a)(1)(i)",
+      "text": "The consumer has been given a renewal notice that complies with the requirements of this section and §§ 162.6 through 162.8 of this subpart, and a reasonable opportunity and a reasonable and simple method to renew the opt-out election, and the consumer does not renew the opt out; or",
+      "order": 151
+    },
+    {
+      "id": "17 CFR 162.9(a)(1)(ii)",
+      "parent": "17 CFR 162.9(a)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.9(a)(1)(ii)",
+      "text": "An exception in Sec. 162.3(c) of this subpart applies.",
+      "order": 152
+    },
+    {
+      "id": "17 CFR 162.9(a)(2)",
+      "parent": "17 CFR 162.9(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.9(a)(2)",
+      "title": "Renewal period",
+      "text": "Each opt-out renewal must be effective for a period of at least five years as provided in § 162.4(b) of this subpart.",
+      "order": 153
+    },
+    {
+      "id": "17 CFR 162.9(a)(3)",
+      "parent": "17 CFR 162.9(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.9(a)(3)",
+      "title": "Affiliates who may provide the renewal notice",
+      "text": "The notice required by this paragraph must be provided:",
+      "order": 154
+    },
+    {
+      "id": "17 CFR 162.9(a)(3)(i)",
+      "parent": "17 CFR 162.9(a)(3)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.9(a)(3)(i)",
+      "text": "By the affiliate that provided the previous opt-out notice, or its successor; or",
+      "order": 155
+    },
+    {
+      "id": "17 CFR 162.9(a)(3)(ii)",
+      "parent": "17 CFR 162.9(a)(3)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.9(a)(3)(ii)",
+      "text": "As part of a joint renewal notice from two or more members of an affiliated group of companies, or their successors, that jointly provided the previous opt-out notice.",
+      "order": 156
+    },
+    {
+      "id": "17 CFR 162.9(b)",
+      "parent": "17 CFR 162.9",
+      "kind": "paragraph",
+      "label": "17 CFR 162.9(b)",
+      "title": "Contents of renewal or extension notice",
+      "text": "The contents of the renewal notice must include all of the same contents of the initial notices, but also must include:",
+      "order": 157
+    },
+    {
+      "id": "17 CFR 162.9(b)(1)",
+      "parent": "17 CFR 162.9(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.9(b)(1)",
+      "text": "A statement that the consumer previously elected to limit the use of certain information to make solicitations to the consumer;",
+      "order": 158
+    },
+    {
+      "id": "17 CFR 162.9(b)(2)",
+      "parent": "17 CFR 162.9(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.9(b)(2)",
+      "text": "A statement that the consumer may elect to renew the consumer's previous election; and",
+      "order": 159
+    },
+    {
+      "id": "17 CFR 162.9(b)(3)",
+      "parent": "17 CFR 162.9(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.9(b)(3)",
+      "text": "If applicable, a statement that the consumer's election to renew will apply for a specified period of time stated in the notice and that the consumer will be allowed to renew the election once that period expires.",
+      "order": 160
+    },
+    {
+      "id": "17 CFR 162.9(c)",
+      "parent": "17 CFR 162.9",
+      "kind": "paragraph",
+      "label": "17 CFR 162.9(c)",
+      "title": "Timing of renewal notice",
+      "text": "Renewal notices must be provided in a reasonable period of time before the expiration of the opt-out election period or any time after the expiration of the opt-out period, but before solicitations that would have been prohibited by the expired opt-out election are made to the consumer.",
+      "order": 161
+    },
+    {
+      "id": "17 CFR 162.9(d)",
+      "parent": "17 CFR 162.9",
+      "kind": "paragraph",
+      "label": "17 CFR 162.9(d)",
+      "title": "No effect on opt-out period",
+      "text": "An opt-out period may not be shortened by sending a renewal notice to the consumer before the expiration of the opt-out period, even if the consumer does not renew the opt-out election.",
+      "order": 162
+    },
+    {
+      "id": "17 CFR 162.10-162.20",
+      "parent": "17 CFR Part 162 Subpart A",
+      "kind": "section",
+      "label": "17 CFR 162.10-162.20",
+      "title": "[Reserved]",
+      "order": 163
+    },
+    {
+      "id": "17 CFR Part 162 Subpart B",
+      "parent": "17 CFR Part 162",
+      "kind": "subpart",
+      "label": "17 CFR Part 162 Subpart B",
+      "title": "Disposal Rules",
+      "order": 164
+    },
+    {
+      "id": "17 CFR 162.21",
+      "parent": "17 CFR Part 162 Subpart B",
+      "kind": "section",
+      "label": "17 CFR 162.21",
+      "title": "Proper disposal of consumer information",
+      "order": 165,
+      "props": {
+        "source-note": "66 FR 21252, Apr. 27, 2001, as amended at 89 FR 71820, Sept. 4, 2024"
+      }
+    },
+    {
+      "id": "17 CFR 162.21(a)",
+      "parent": "17 CFR 162.21",
+      "kind": "paragraph",
+      "label": "17 CFR 162.21(a)",
+      "title": "In general",
+      "text": "Any covered affiliate must adopt must adopt reasonable, written policies and procedures that address administrative, technical, and physical safeguards for the protection of consumer information. These written policies and procedures must be reasonably designed to:",
+      "order": 166
+    },
+    {
+      "id": "17 CFR 162.21(a)(1)",
+      "parent": "17 CFR 162.21(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.21(a)(1)",
+      "text": "Ensure the security and confidentiality of consumer information;",
+      "order": 167
+    },
+    {
+      "id": "17 CFR 162.21(a)(2)",
+      "parent": "17 CFR 162.21(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.21(a)(2)",
+      "text": "Protect against any anticipated threats or hazards to the security or integrity of consumer information; and",
+      "order": 168
+    },
+    {
+      "id": "17 CFR 162.21(a)(3)",
+      "parent": "17 CFR 162.21(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.21(a)(3)",
+      "text": "Protect against unauthorized access to or use of consumer information that could result in substantial harm or inconvenience to any consumer.",
+      "order": 169
+    },
+    {
+      "id": "17 CFR 162.21(b)",
+      "parent": "17 CFR 162.21",
+      "kind": "paragraph",
+      "label": "17 CFR 162.21(b)",
+      "title": "Standard",
+      "text": "Any covered affiliate under this part who maintains or otherwise possesses consumer information for a business purpose must properly dispose of such information by taking reasonable measures to protect against unauthorized access to or use of the information in connection with its disposal.",
+      "order": 170
+    },
+    {
+      "id": "17 CFR 162.21(c)",
+      "parent": "17 CFR 162.21",
+      "kind": "paragraph",
+      "label": "17 CFR 162.21(c)",
+      "title": "Examples",
+      "text": "The following examples are “reasonable” disposal measures for the purposes of this subpart—",
+      "order": 171
+    },
+    {
+      "id": "17 CFR 162.21(c)(1)",
+      "parent": "17 CFR 162.21(c)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.21(c)(1)",
+      "text": "Implementing and monitoring compliance with policies and procedures that require the burning, pulverizing, or shredding of papers containing consumer information so that the information cannot practicably be read or reconstructed;",
+      "order": 172
+    },
+    {
+      "id": "17 CFR 162.21(c)(2)",
+      "parent": "17 CFR 162.21(c)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.21(c)(2)",
+      "text": "Implementing and monitoring compliance with policies and procedures that require the destruction or erasure of electronic media containing consumer information so that the information cannot practically be read or reconstructed; and",
+      "order": 173
+    },
+    {
+      "id": "17 CFR 162.21(c)(3)",
+      "parent": "17 CFR 162.21(c)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.21(c)(3)",
+      "text": "After due diligence, entering into and monitoring compliance with a written contract with another party engaged in the business of record destruction to dispose of consumer information in a manner that is consistent with this rule.",
+      "order": 174
+    },
+    {
+      "id": "17 CFR 162.21(d)",
+      "parent": "17 CFR 162.21",
+      "kind": "paragraph",
+      "label": "17 CFR 162.21(d)",
+      "title": "Relation to other laws",
+      "text": "Nothing in this section shall be construed:",
+      "order": 175
+    },
+    {
+      "id": "17 CFR 162.21(d)(1)",
+      "parent": "17 CFR 162.21(d)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.21(d)(1)",
+      "text": "To require a person to maintain or destroy any record pertaining to a consumer that is imposed under Sec. 1.31 or any other provision of law; or",
+      "order": 176
+    },
+    {
+      "id": "17 CFR 162.21(d)(2)",
+      "parent": "17 CFR 162.21(d)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.21(d)(2)",
+      "text": "To alter or affect any requirement imposed under any other provision of law to maintain or destroy such a record.",
+      "order": 177
+    },
+    {
+      "id": "17 CFR Part 162 Subpart C",
+      "parent": "17 CFR Part 162",
+      "kind": "subpart",
+      "label": "17 CFR Part 162 Subpart C",
+      "title": "Identity Theft Red Flags",
+      "order": 178,
+      "props": {
+        "source-note": "78 FR 23661, Apr. 19, 2013, unless otherwise noted."
+      }
+    },
+    {
+      "id": "17 CFR 162.30",
+      "parent": "17 CFR Part 162 Subpart C",
+      "kind": "section",
+      "label": "17 CFR 162.30",
+      "title": "Duties regarding the detection, prevention, and mitigation of identity theft",
+      "order": 179
+    },
+    {
+      "id": "17 CFR 162.30(a)",
+      "parent": "17 CFR 162.30",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(a)",
+      "title": "Scope of this subpart",
+      "text": "This section applies to financial institutions or creditors that are subject to administrative enforcement of the FCRA by the Commission pursuant to Sec. 621(b)(1) of the FCRA, 15 U.S.C. 1681s(b)(1).",
+      "order": 180
+    },
+    {
+      "id": "17 CFR 162.30(b)",
+      "parent": "17 CFR 162.30",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(b)",
+      "title": "Special definitions for this subpart",
+      "text": "For purposes of this section, and appendix B to this part, the following definitions apply:",
+      "order": 181
+    },
+    {
+      "id": "17 CFR 162.30(b)(1)",
+      "parent": "17 CFR 162.30(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(b)(1)",
+      "text": "Account means a continuing relationship established by a person with a financial institution or creditor to obtain a product or service for personal, family, household or business purposes. Account includes an extension of credit, such as the purchase of property or services involving a deferred payment.",
+      "order": 182
+    },
+    {
+      "id": "17 CFR 162.30(b)(2)",
+      "parent": "17 CFR 162.30(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(b)(2)",
+      "text": "The term board of directors includes:",
+      "order": 183
+    },
+    {
+      "id": "17 CFR 162.30(b)(2)(i)",
+      "parent": "17 CFR 162.30(b)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(b)(2)(i)",
+      "text": "In the case of a branch or agency of a foreign bank, the managing official in charge of the branch or agency; and",
+      "order": 184
+    },
+    {
+      "id": "17 CFR 162.30(b)(2)(ii)",
+      "parent": "17 CFR 162.30(b)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(b)(2)(ii)",
+      "text": "In the case of any other creditor that does not have a board of directors, a designated senior management employee.",
+      "order": 185
+    },
+    {
+      "id": "17 CFR 162.30(b)(3)",
+      "parent": "17 CFR 162.30(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(b)(3)",
+      "text": "Covered account means:",
+      "order": 186
+    },
+    {
+      "id": "17 CFR 162.30(b)(3)(i)",
+      "parent": "17 CFR 162.30(b)(3)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(b)(3)(i)",
+      "text": "An account that a financial institution or creditor offers or maintains, primarily for personal, family, or household purposes, that involves or is designed to permit multiple payments or transactions, such as a margin account; and",
+      "order": 187
+    },
+    {
+      "id": "17 CFR 162.30(b)(3)(ii)",
+      "parent": "17 CFR 162.30(b)(3)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(b)(3)(ii)",
+      "text": "Any other account that the financial institution or creditor offers or maintains for which there is a reasonably foreseeable risk to customers or to the safety and soundness of the financial institution or creditor from identity theft, including financial, operational, compliance, reputation, or litigation risks.",
+      "order": 188
+    },
+    {
+      "id": "17 CFR 162.30(b)(4)",
+      "parent": "17 CFR 162.30(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(b)(4)",
+      "text": "Credit has the same meaning in Sec. 603(r)(5) of the FCRA, 15 U.S.C. 1681a(r)(5).",
+      "order": 189
+    },
+    {
+      "id": "17 CFR 162.30(b)(5)",
+      "parent": "17 CFR 162.30(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(b)(5)",
+      "text": "Creditor has the same meaning as in 15 U.S.C. 1681m(e)(4), and includes any futures commission merchant, retail foreign exchange dealer, commodity trading advisor, commodity pool operator, introducing broker, swap dealer, or major swap participant that regularly extends, renews, or continues credit; regularly arranges for the extension, renewal, or continuation of credit; or in acting as an assignee of an original creditor, participates in the decision to extend, renew, or continue credit.",
+      "order": 190
+    },
+    {
+      "id": "17 CFR 162.30(b)(6)",
+      "parent": "17 CFR 162.30(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(b)(6)",
+      "text": "Customer means a person that has a covered account with a financial institution or creditor.",
+      "order": 191
+    },
+    {
+      "id": "17 CFR 162.30(b)(7)",
+      "parent": "17 CFR 162.30(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(b)(7)",
+      "text": "Financial institution has the same meaning as in 15 U.S.C. 1681a(t) and includes any futures commission merchant, retail foreign exchange dealer, commodity trading advisor, commodity pool operator, introducing broker, swap dealer, or major swap participant that directly or indirectly holds a transaction account belonging to a consumer.",
+      "order": 192
+    },
+    {
+      "id": "17 CFR 162.30(b)(8)",
+      "parent": "17 CFR 162.30(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(b)(8)",
+      "text": "Identifying information means any name or number that may be used, alone or in conjunction with any other information, to identify a specific person, including any—",
+      "order": 193
+    },
+    {
+      "id": "17 CFR 162.30(b)(8)(i)",
+      "parent": "17 CFR 162.30(b)(8)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(b)(8)(i)",
+      "text": "Name, Social Security number, date of birth, official State or government issued driver's license or identification number, alien registration number, government passport number, employer or taxpayer identification number;",
+      "order": 194
+    },
+    {
+      "id": "17 CFR 162.30(b)(8)(ii)",
+      "parent": "17 CFR 162.30(b)(8)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(b)(8)(ii)",
+      "text": "Unique biometric data, such as fingerprint, voice print, retina or iris image, or other unique physical representation;",
+      "order": 195
+    },
+    {
+      "id": "17 CFR 162.30(b)(8)(iii)",
+      "parent": "17 CFR 162.30(b)(8)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(b)(8)(iii)",
+      "text": "Unique electronic identification number, address, or routing code; or",
+      "order": 196
+    },
+    {
+      "id": "17 CFR 162.30(b)(8)(iv)",
+      "parent": "17 CFR 162.30(b)(8)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(b)(8)(iv)",
+      "text": "Telecommunication identifying information or access device (as defined in 18 U.S.C. 1029(e)).",
+      "order": 197
+    },
+    {
+      "id": "17 CFR 162.30(b)(9)",
+      "parent": "17 CFR 162.30(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(b)(9)",
+      "text": "Identity theft means a fraud committed or attempted using the identifying information of another person without authority.",
+      "order": 198
+    },
+    {
+      "id": "17 CFR 162.30(b)(10)",
+      "parent": "17 CFR 162.30(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(b)(10)",
+      "text": "Red Flag means a pattern, practice, or specific activity that indicates the possible existence of identity theft.",
+      "order": 199
+    },
+    {
+      "id": "17 CFR 162.30(b)(11)",
+      "parent": "17 CFR 162.30(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(b)(11)",
+      "text": "Service provider means a person that provides a service directly to the financial institution or creditor.",
+      "order": 200
+    },
+    {
+      "id": "17 CFR 162.30(c)",
+      "parent": "17 CFR 162.30",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(c)",
+      "title": "Periodic identification of covered accounts",
+      "text": "Each financial institution or creditor must periodically determine whether it offers or maintains covered accounts. As a part of this determination, a financial institution or creditor shall conduct a risk assessment to determine whether it offers or maintains covered accounts described in paragraph (b)(3)(ii) of this section, taking into consideration:",
+      "order": 201
+    },
+    {
+      "id": "17 CFR 162.30(c)(1)",
+      "parent": "17 CFR 162.30(c)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(c)(1)",
+      "text": "The methods it provides to open its accounts;",
+      "order": 202
+    },
+    {
+      "id": "17 CFR 162.30(c)(2)",
+      "parent": "17 CFR 162.30(c)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(c)(2)",
+      "text": "The methods it provides to access its accounts; and",
+      "order": 203
+    },
+    {
+      "id": "17 CFR 162.30(c)(3)",
+      "parent": "17 CFR 162.30(c)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(c)(3)",
+      "text": "Its previous experiences with identity theft.",
+      "order": 204
+    },
+    {
+      "id": "17 CFR 162.30(d)",
+      "parent": "17 CFR 162.30",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(d)",
+      "title": "Establishment of an Identity Theft Prevention Program",
+      "order": 205
+    },
+    {
+      "id": "17 CFR 162.30(d)(1)",
+      "parent": "17 CFR 162.30(d)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(d)(1)",
+      "title": "Program requirement",
+      "text": "Each financial institution or creditor that offers or maintains one or more covered accounts must develop and implement a written Identity Theft Prevention Program that is designed to detect, prevent, and mitigate identity theft in connection with the opening of a covered account or any existing covered account. The Identity Theft Prevention Program must be appropriate to the size and complexity of the financial institution or creditor and the nature and scope of its activities.",
+      "order": 206
+    },
+    {
+      "id": "17 CFR 162.30(d)(2)",
+      "parent": "17 CFR 162.30(d)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(d)(2)",
+      "title": "Elements of the Identity Theft Prevention Program",
+      "text": "The Identity Theft Prevention Program must include reasonable policies and procedures to:",
+      "order": 207
+    },
+    {
+      "id": "17 CFR 162.30(d)(2)(i)",
+      "parent": "17 CFR 162.30(d)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(d)(2)(i)",
+      "text": "Identify relevant Red Flags for the covered accounts that the financial institution or creditor offers or maintains, and incorporate those Red Flags into its Identity Theft Prevention Program;",
+      "order": 208
+    },
+    {
+      "id": "17 CFR 162.30(d)(2)(ii)",
+      "parent": "17 CFR 162.30(d)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(d)(2)(ii)",
+      "text": "Detect Red Flags that have been incorporated into the Identity Theft Prevention Program of the financial institution or creditor;",
+      "order": 209
+    },
+    {
+      "id": "17 CFR 162.30(d)(2)(iii)",
+      "parent": "17 CFR 162.30(d)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(d)(2)(iii)",
+      "text": "Respond appropriately to any Red Flags that are detected pursuant to paragraph (d)(2)(ii) of this section to prevent and mitigate identity theft; and",
+      "order": 210
+    },
+    {
+      "id": "17 CFR 162.30(d)(2)(iv)",
+      "parent": "17 CFR 162.30(d)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(d)(2)(iv)",
+      "text": "Ensure the Identity Theft Prevention Program (including the Red Flags determined to be relevant) is updated periodically, to reflect changes in risks to customers and to the safety and soundness of the financial institution or creditor from identity theft.",
+      "order": 211
+    },
+    {
+      "id": "17 CFR 162.30(e)",
+      "parent": "17 CFR 162.30",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(e)",
+      "title": "Administration of the Identity Theft Prevention Program",
+      "text": "Each financial institution or creditor that is required to implement an Identity Theft Prevention Program must provide for the continued administration of the Identity Theft Prevention Program and must:",
+      "order": 212
+    },
+    {
+      "id": "17 CFR 162.30(e)(1)",
+      "parent": "17 CFR 162.30(e)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(e)(1)",
+      "text": "Obtain approval of the initial written Identity Theft Prevention Program from either its board of directors or an appropriate committee of the board of directors;",
+      "order": 213
+    },
+    {
+      "id": "17 CFR 162.30(e)(2)",
+      "parent": "17 CFR 162.30(e)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(e)(2)",
+      "text": "Involve the board of directors, an appropriate committee thereof, or a designated employee at the level of senior management in the oversight, development, implementation and administration of the Identity Theft Prevention Program;",
+      "order": 214
+    },
+    {
+      "id": "17 CFR 162.30(e)(3)",
+      "parent": "17 CFR 162.30(e)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(e)(3)",
+      "text": "Train staff, as necessary, to effectively implement the Identity Theft Prevention Program; and",
+      "order": 215
+    },
+    {
+      "id": "17 CFR 162.30(e)(4)",
+      "parent": "17 CFR 162.30(e)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(e)(4)",
+      "text": "Exercise appropriate and effective oversight of service provider arrangements.",
+      "order": 216
+    },
+    {
+      "id": "17 CFR 162.30(f)",
+      "parent": "17 CFR 162.30",
+      "kind": "paragraph",
+      "label": "17 CFR 162.30(f)",
+      "title": "Guidelines",
+      "text": "Each financial institution or creditor that is required to implement an Identity Theft Prevention Program must consider the guidelines in appendix B of this part and include in its Identity Theft Prevention Program those guidelines that are appropriate.",
+      "order": 217
+    },
+    {
+      "id": "17 CFR 162.31",
+      "parent": "17 CFR Part 162 Subpart C",
+      "kind": "section",
+      "label": "17 CFR 162.31",
+      "title": "[Reserved]",
+      "order": 218
+    },
+    {
+      "id": "17 CFR 162.32",
+      "parent": "17 CFR Part 162 Subpart C",
+      "kind": "section",
+      "label": "17 CFR 162.32",
+      "title": "Duties of card issuers regarding changes of address",
+      "order": 219
+    },
+    {
+      "id": "17 CFR 162.32(a)",
+      "parent": "17 CFR 162.32",
+      "kind": "paragraph",
+      "label": "17 CFR 162.32(a)",
+      "title": "Scope",
+      "text": "This section applies to a person described in § 162.30(a) that issues a debit or credit card (card issuer).",
+      "order": 220
+    },
+    {
+      "id": "17 CFR 162.32(b)",
+      "parent": "17 CFR 162.32",
+      "kind": "paragraph",
+      "label": "17 CFR 162.32(b)",
+      "title": "Definition of cardholder",
+      "text": "For purposes of this section, a cardholder means a consumer who has been issued a credit or debit card.",
+      "order": 221
+    },
+    {
+      "id": "17 CFR 162.32(c)",
+      "parent": "17 CFR 162.32",
+      "kind": "paragraph",
+      "label": "17 CFR 162.32(c)",
+      "title": "Address validation requirements",
+      "text": "A card issuer must establish and implement reasonable policies and procedures to assess the validity of a change of address if it receives notification of a change of address for a consumer's debit or credit card account and, within a short period of time afterwards (during at least the first 30 days after it receives such notification), the card issuer receives a request for an additional or replacement card for the same account. Under these circumstances, the card issuer may not issue an additional or replacement card, until, in accordance with its reasonable policies and procedures and for the purpose of assessing the validity of the change of address, the card issuer:",
+      "order": 222
+    },
+    {
+      "id": "17 CFR 162.32(c)(1)",
+      "parent": "17 CFR 162.32(c)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.32(c)(1)",
+      "order": 223
+    },
+    {
+      "id": "17 CFR 162.32(c)(1)(i)",
+      "parent": "17 CFR 162.32(c)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.32(c)(1)(i)",
+      "text": "Notifies the cardholder of the request:",
+      "order": 224
+    },
+    {
+      "id": "17 CFR 162.32(c)(1)(i)(A)",
+      "parent": "17 CFR 162.32(c)(1)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.32(c)(1)(i)(A)",
+      "text": "At the cardholder's former address; or",
+      "order": 225
+    },
+    {
+      "id": "17 CFR 162.32(c)(1)(i)(B)",
+      "parent": "17 CFR 162.32(c)(1)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.32(c)(1)(i)(B)",
+      "text": "By any other means of communication that the card issuer and the cardholder have previously agreed to use; and",
+      "order": 226
+    },
+    {
+      "id": "17 CFR 162.32(c)(1)(ii)",
+      "parent": "17 CFR 162.32(c)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.32(c)(1)(ii)",
+      "text": "Provides to the cardholder a reasonable means of promptly reporting incorrect address changes; or",
+      "order": 227
+    },
+    {
+      "id": "17 CFR 162.32(c)(2)",
+      "parent": "17 CFR 162.32(c)",
+      "kind": "paragraph",
+      "label": "17 CFR 162.32(c)(2)",
+      "text": "Otherwise assesses the validity of the change of address in accordance with the policies and procedures the card issuer has established pursuant to § 162.30.",
+      "order": 228
+    },
+    {
+      "id": "17 CFR 162.32(d)",
+      "parent": "17 CFR 162.32",
+      "kind": "paragraph",
+      "label": "17 CFR 162.32(d)",
+      "title": "Alternative timing of address validation",
+      "text": "A card issuer may satisfy the requirements of paragraph (c) of this section if it validates an address pursuant to the methods in paragraph (c)(1) or (c)(2) of this section when it receives an address change notification, before it receives a request for an additional or replacement card.",
+      "order": 229
+    },
+    {
+      "id": "17 CFR 162.32(e)",
+      "parent": "17 CFR 162.32",
+      "kind": "paragraph",
+      "label": "17 CFR 162.32(e)",
+      "title": "Form of notice",
+      "text": "Any written or electronic notice that the card issuer provides under this paragraph must be clear and conspicuous and provided separately from its regular correspondence with the cardholder.",
+      "order": 230
+    },
+    {
+      "id": "17 CFR Part 162, Appendix A",
+      "parent": "17 CFR Part 162",
+      "kind": "appendix",
+      "label": "17 CFR Part 162, Appendix A",
+      "title": "Sample Clauses",
+      "order": 231
+    },
+    {
+      "id": "17 CFR Part 162, Appendix A, A",
+      "parent": "17 CFR Part 162, Appendix A",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix A, A",
+      "text": "Although use of the model forms is not required, use of the model forms in this appendix (as applicable) complies with the requirement in section 624 of the FCRA for clear, conspicuous, and concise notices.",
+      "order": 232
+    },
+    {
+      "id": "17 CFR Part 162, Appendix A, B",
+      "parent": "17 CFR Part 162, Appendix A",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix A, B",
+      "text": "Certain changes may be made to the language or format of the model forms without losing the protection from liability afforded by use of the model forms. These changes may not be so extensive as to affect the substance, clarity, or meaningful sequence of the language in the model forms. Persons making such extensive revisions will lose the safe harbor that this appendix provides. Acceptable changes include, for example:",
+      "order": 233
+    },
+    {
+      "id": "17 CFR Part 162, Appendix A, B.1",
+      "parent": "17 CFR Part 162, Appendix A, B",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix A, B.1",
+      "text": "Rearranging the order of the references to “your income”, “your account history”, and “your credit score”.",
+      "order": 234
+    },
+    {
+      "id": "17 CFR Part 162, Appendix A, B.2",
+      "parent": "17 CFR Part 162, Appendix A, B",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix A, B.2",
+      "text": "Substituting other types of information for “income”, “account history”, or “credit score” for accuracy, such as “payment history”, “credit history”, or “claims history”.",
+      "order": 235
+    },
+    {
+      "id": "17 CFR Part 162, Appendix A, B.3",
+      "parent": "17 CFR Part 162, Appendix A, B",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix A, B.3",
+      "text": "Substituting a clearer and more accurate description of the affiliates providing or covered by the notice for phrases such as “the [ABC] group of companies,” including without limitation a statement that the entity providing the notice recently purchased the consumer's account.",
+      "order": 236
+    },
+    {
+      "id": "17 CFR Part 162, Appendix A, B.4",
+      "parent": "17 CFR Part 162, Appendix A, B",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix A, B.4",
+      "text": "Substituting other types of affiliates covered by the notice for “commodity advisor”, “futures clearing merchant”, or “swap dealer” affiliates.",
+      "order": 237
+    },
+    {
+      "id": "17 CFR Part 162, Appendix A, B.5",
+      "parent": "17 CFR Part 162, Appendix A, B",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix A, B.5",
+      "text": "Omitting items that are not accurate or applicable. For example, if a person does not limit the duration of the opt-out period, the notice may omit information about the renewal notice.",
+      "order": 238
+    },
+    {
+      "id": "17 CFR Part 162, Appendix A, B.6",
+      "parent": "17 CFR Part 162, Appendix A, B",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix A, B.6",
+      "text": "Adding a statement informing consumers how much time they have to opt out before shared eligibility information may be used to make solicitations to them.",
+      "order": 239
+    },
+    {
+      "id": "17 CFR Part 162, Appendix A, B.7",
+      "parent": "17 CFR Part 162, Appendix A, B",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix A, B.7",
+      "text": "Adding a statement that the consumer may exercise the right to opt out at any time.",
+      "order": 240
+    },
+    {
+      "id": "17 CFR Part 162, Appendix A, B.8",
+      "parent": "17 CFR Part 162, Appendix A, B",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix A, B.8",
+      "text": "Adding the following statement, if accurate: “If you previously opted out, you do not need to do so again.”",
+      "order": 241
+    },
+    {
+      "id": "17 CFR Part 162, Appendix A, B.9",
+      "parent": "17 CFR Part 162, Appendix A, B",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix A, B.9",
+      "text": "Providing a place on the form for the consumer to fill in identifying information, such as his or her name and address.\n• A-1 Model Form for Initial Opt-out notice (Single-Affiliate Notice)\n• A-2 Model Form for Initial Opt-out notice (Joint Notice)\n• A-3 Model Form for Renewal Notice (Single-Affiliate Notice)\n• A-4 Model Form for Renewal Notice (Joint Notice)\n• A-5 Model Form for Voluntary “No Marketing” Notice",
+      "order": 242
+    },
+    {
+      "id": "17 CFR Part 162, Appendix A, A1ModelFormforInitialOpt",
+      "parent": "17 CFR Part 162, Appendix A",
+      "kind": "heading",
+      "label": "17 CFR Part 162, Appendix A, A1ModelFormforInitialOpt",
+      "title": "A-1 Model Form for Initial Opt-Out Notice (Single-Affiliate Notice)",
+      "order": 243
+    },
+    {
+      "id": "17 CFR Part 162, Appendix A, YourChoiceToLimitMarketi",
+      "parent": "17 CFR Part 162, Appendix A",
+      "kind": "heading",
+      "label": "17 CFR Part 162, Appendix A, YourChoiceToLimitMarketi",
+      "title": "[Your Choice To Limit Marketing]/[Marketing Opt Out]",
+      "text": "—[Name of Affiliate] is providing this notice.\n—[Optional: Federal law gives you the right to limit some but not all marketing from our affiliates. Federal law also requires us to give you this notice to tell you about your choice to limit marketing from our affiliates.]\n—You may limit our affiliates in the [ABC] group of companies, such as our [commodity advisor, futures clearing merchant, and swap dealer] affiliates, from marketing their financial products or services to you based on your personal information that we collect and share with them. This information includes your [income], your [account history with us], and your [credit score].\n—Your choice to limit marketing offers from our affiliates will apply [until you tell us to change your choice]/[for x years from when you tell us your choice]/[for at least 5 years from when you tell us your choice]. [Include if the opt-out period expires.] Once that period expires, you will receive a renewal notice that will allow you to continue to limit marketing offers from our affiliates for [another x years]/[at least another 5 years].\n—[Include, if applicable, in a subsequent notice, including an annual notice, for consumers who may have previously opted out.] If you have already made a choice to limit marketing offers from our affiliates, you do not need to act again until you receive the renewal notice.\nTo limit marketing offers, contact us [include all that apply]:\n—By telephone: 1-877-###-####\n—On the Web: www.—.com\n—By mail: check the box and complete the form below, and send the form to:\n—[Company name]\n—[Company address]\n__Do not allow your affiliates to use my personal information to market to me.",
+      "order": 244
+    },
+    {
+      "id": "17 CFR Part 162, Appendix A, A2ModelFormforInitialOpt",
+      "parent": "17 CFR Part 162, Appendix A",
+      "kind": "heading",
+      "label": "17 CFR Part 162, Appendix A, A2ModelFormforInitialOpt",
+      "title": "A-2 Model Form for Initial Opt-Out Notice (Joint Notice)",
+      "order": 245
+    },
+    {
+      "id": "17 CFR Part 162, Appendix A, YourChoicetoLimitMarketi",
+      "parent": "17 CFR Part 162, Appendix A",
+      "kind": "heading",
+      "label": "17 CFR Part 162, Appendix A, YourChoicetoLimitMarketi",
+      "title": "[Your Choice to Limit Marketing]/[Marketing Opt Out]",
+      "text": "—The [ABC group of companies] is providing this notice.\n—[Optional: Federal law gives you the right to limit some but not all marketing from the [ABC] companies. Federal law also requires us to give you this notice to tell you about your choice to limit marketing from the [ABC] companies.]\n—You may limit the [ABC companies], such as the [ABC commodity advisor, futures clearing merchant, and swap dealer] affiliates, from marketing their financial products or services to you based on your personal information that they receive from other [ABC] companies. This information includes your [income], your [account history], and your [credit score].\n—Your choice to limit marketing offers from the [ABC] companies will apply [until you tell us to change your choice]/[for x years from when you tell us your choice]/[for at least 5 years from when you tell us your choice]. [Include if the opt-out period expires.] Once that period expires, you will receive a renewal notice that will allow you to continue to limit marketing offers from the [ABC] companies for [another x years]/[at least another 5 years].\n−[Include, if applicable, in a subsequent notice, including an annual notice, for consumers who may have previously opted out.] If you have already made a choice to limit marketing offers from the [ABC] companies, you do not need to act again until you receive the renewal notice.\nTo limit marketing offers, contact us\n[include all that apply]:\nBy telephone: 1-877-###-####\nOn the Web: www.—.com\nBy mail: check the box and complete the form below, and send the form to:\n[Company name]\n[Company address]\n__ Do not allow any company [in the ABC group of companies] to use my personal information to market to me.",
+      "order": 246
+    },
+    {
+      "id": "17 CFR Part 162, Appendix A, A3ModelFormforRenewalNot",
+      "parent": "17 CFR Part 162, Appendix A",
+      "kind": "heading",
+      "label": "17 CFR Part 162, Appendix A, A3ModelFormforRenewalNot",
+      "title": "A-3 Model Form for Renewal Notice (Single-Affiliate Notice)",
+      "order": 247
+    },
+    {
+      "id": "17 CFR Part 162, Appendix A, RenewingYourChoiceToLimi",
+      "parent": "17 CFR Part 162, Appendix A",
+      "kind": "heading",
+      "label": "17 CFR Part 162, Appendix A, RenewingYourChoiceToLimi",
+      "title": "[Renewing Your Choice To Limit Marketing]/[Renewing Your Marketing Opt Out]",
+      "text": "−[Name of Affiliate] is providing this notice.\n−[Optional: Federal law gives you the right to limit some but not all marketing from our affiliates. Federal law also requires us to give you this notice to tell you about your choice to limit marketing from our affiliates.]\n−You previously chose to limit our affiliates in the [ABC] group of companies, such as our [commodity advisor, futures clearing merchant, and swap dealer] affiliates, from marketing their financial products or services to you based on your personal information that we share with them. This information includes your [income], your [account history with us], and your [credit score].\n−Your choice has expired or is about to expire.\nTo renew your choice to limit marketing for [x] more years, contact us [include all that apply]:\nBy telephone: 1-877-###-####\nOn the Web: www.—.com\nBy mail: check the box and complete the form below, and send the form to:\n[Company name]\n[Company address]\n__Renew my choice to limit marketing for [x] more years.",
+      "order": 248
+    },
+    {
+      "id": "17 CFR Part 162, Appendix A, A4ModelFormforRenewalNot",
+      "parent": "17 CFR Part 162, Appendix A",
+      "kind": "heading",
+      "label": "17 CFR Part 162, Appendix A, A4ModelFormforRenewalNot",
+      "title": "A-4 Model Form for Renewal Notice (Joint Notice)",
+      "order": 249
+    },
+    {
+      "id": "17 CFR Part 162, Appendix A, RenewingYourChoiceToLimi #2",
+      "parent": "17 CFR Part 162, Appendix A",
+      "kind": "heading",
+      "label": "17 CFR Part 162, Appendix A, RenewingYourChoiceToLimi",
+      "title": "[Renewing Your Choice To Limit Marketing]/[Renewing Your Marketing Opt Out]",
+      "text": "−The [ABC group of companies] is providing this notice.\n−[Optional: Federal law gives you the right to limit some but not all marketing from the [ABC] companies. Federal law also requires us to give you this notice to tell you about your choice to limit marketing from the [ABC] companies.]\n−You previously chose to limit the [ABC companies], such as the [ABC commodity advisor, futures clearing merchant, and swap dealer] affiliates, from marketing their financial products or services to you based on your personal information that they receive from other [ABC] companies. This information includes your [income], your [account history], and your [credit score].\n−Your choice has expired or is about to expire.\nTo renew your choice to limit marketing for [x] more years, contact us [include all that apply]:\nBy telephone: 1-877-###-####\nOn the Web: www.—.com\nBy mail: check the box and complete the form below, and send the form to:\n[Company name]\n[Company address]\n__ Renew my choice to limit marketing for [x] more years.",
+      "order": 250
+    },
+    {
+      "id": "17 CFR Part 162, Appendix A, A5ModelFormforVoluntaryN",
+      "parent": "17 CFR Part 162, Appendix A",
+      "kind": "heading",
+      "label": "17 CFR Part 162, Appendix A, A5ModelFormforVoluntaryN",
+      "title": "A-5 Model Form for Voluntary “No Marketing” Notice",
+      "order": 251
+    },
+    {
+      "id": "17 CFR Part 162, Appendix A, YourChoiceToStopMarketin",
+      "parent": "17 CFR Part 162, Appendix A",
+      "kind": "heading",
+      "label": "17 CFR Part 162, Appendix A, YourChoiceToStopMarketin",
+      "title": "[Your Choice To Stop Marketing]",
+      "text": "−[Name of Affiliate] is providing this notice.\nYou may choose to stop all marketing from us and our affiliates.\nTo stop all marketing offers, contact us [include all that apply]:\nBy telephone: 1-877-###-####\nOn the Web: www.—.com\nBy mail: check the box and complete the form below, and send the form to:\n[Company name]\n[Company address]\n__ Do not market to me.",
+      "order": 252
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B",
+      "parent": "17 CFR Part 162",
+      "kind": "appendix",
+      "label": "17 CFR Part 162, Appendix B",
+      "title": "Interagency Guidelines on Identity Theft Detection, Prevention, and Mitigation",
+      "text": "Section 162.30 requires each financial institution or creditor that offers or maintains one or more covered accounts, as defined in § 162.30(b)(3), to develop and provide for the continued administration of a written Identity Theft Prevention Program to detect, prevent, and mitigate identity theft in connection with the opening of a covered account or any existing covered account. These guidelines are intended to assist financial institutions and creditors in the formulation and maintenance of an Identity Theft Prevention Program that satisfies the requirements of § 162.30.",
+      "order": 253,
+      "props": {
+        "source-note": "78 FR 23660, Apr. 19, 2013"
+      }
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, I",
+      "parent": "17 CFR Part 162, Appendix B",
+      "kind": "heading",
+      "label": "17 CFR Part 162, Appendix B, I",
+      "title": "The Identity Theft Prevention Program",
+      "text": "In designing its Identity Theft Prevention Program, a financial institution or creditor may incorporate, as appropriate, its existing policies, procedures, and other arrangements that control reasonably foreseeable risks to customers or to the safety and soundness of the financial institution or creditor from identity theft.",
+      "order": 254
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, II",
+      "parent": "17 CFR Part 162, Appendix B",
+      "kind": "heading",
+      "label": "17 CFR Part 162, Appendix B, II",
+      "title": "Identifying Relevant Red Flags",
+      "text": "(a) Risk factors. A financial institution or creditor should consider the following factors in identifying relevant Red Flags for covered accounts, as appropriate:\n(1) The types of covered accounts it offers or maintains;\n(2) The methods it provides to open its covered accounts;\n(3) The methods it provides to access its covered accounts; and\n(4) Its previous experiences with identity theft.\n(b) Sources of Red Flags. Financial institutions and creditors should incorporate relevant Red Flags from sources such as:\n(1) Incidents of identity theft that the financial institution or creditor has experienced;\n(2) Methods of identity theft that the financial institution or creditor has identified that reflect changes in identity theft risks; and\n(3) Applicable supervisory guidance.\n(c) Categories of Red Flags. The Identity Theft Prevention Program should include relevant Red Flags from the following categories, as appropriate. Examples of Red Flags from each of these categories are appended as Supplement A to this Appendix B.\n(1) Alerts, notifications, or other warnings received from consumer reporting agencies or service providers, such as fraud detection services;\n(2) The presentation of suspicious documents;\n(3) The presentation of suspicious personal identifying information, such as a suspicious address change;\n(4) The unusual use of, or other suspicious activity related to, a covered account; and\n(5) Notice from customers, victims of identity theft, law enforcement authorities, or other persons regarding possible identity theft in connection with covered accounts held by the financial institution or creditor.",
+      "order": 255
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, III",
+      "parent": "17 CFR Part 162, Appendix B",
+      "kind": "heading",
+      "label": "17 CFR Part 162, Appendix B, III",
+      "title": "Detecting Red Flags",
+      "text": "The Identity Theft Prevention Program's policies and procedures should address the detection of Red Flags in connection with the opening of covered accounts and existing covered accounts, such as by:\n(a) Obtaining identifying information about, and verifying the identity of, a person opening a covered account; and\n(b) Authenticating customers, monitoring transactions, and verifying the validity of change of address requests, in the case of existing covered accounts.",
+      "order": 256
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, IV",
+      "parent": "17 CFR Part 162, Appendix B",
+      "kind": "heading",
+      "label": "17 CFR Part 162, Appendix B, IV",
+      "title": "Preventing and Mitigating Identity Theft",
+      "text": "The Identity Theft Prevention Program's policies and procedures should provide for appropriate responses to the Red Flags the financial institution or creditor has detected that are commensurate with the degree of risk posed. In determining an appropriate response, a financial institution or creditor should consider aggravating factors that may heighten the risk of identity theft, such as a data security incident that results in unauthorized access to a customer's account records held by the financial institution or creditor, or third party, or notice that a customer has provided information related to a covered account held by the financial institution or creditor to someone fraudulently claiming to represent the financial institution or creditor or to a fraudulent Internet Web site. Appropriate responses may include the following:\n(a) Monitoring a covered account for evidence of identity theft;\n(b) Contacting the customer;\n(c) Changing any passwords, security codes, or other security devices that permit access to a covered account;\n(d) Reopening a covered account with a new account number;\n(e) Not opening a new covered account;\n(f) Closing an existing covered account;\n(g) Not attempting to collect on a covered account or not selling a covered account to a debt collector;\n(h) Notifying law enforcement; or\n(i) Determining that no response is warranted under the particular circumstances.",
+      "order": 257
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, V",
+      "parent": "17 CFR Part 162, Appendix B",
+      "kind": "heading",
+      "label": "17 CFR Part 162, Appendix B, V",
+      "title": "Updating the Identity Theft Prevention Program",
+      "text": "Financial institutions and creditors should update the Identity Theft Prevention Program (including the Red Flags determined to be relevant) periodically, to reflect changes in risks to customers or to the safety and soundness of the financial institution or creditor from identity theft, based on factors such as:\n(a) The experiences of the financial institution or creditor with identity theft;\n(b) Changes in methods of identity theft;\n(c) Changes in methods to detect, prevent, and mitigate identity theft;\n(d) Changes in the types of accounts that the financial institution or creditor offers or maintains; and\n(e) Changes in the business arrangements of the financial institution or creditor, including mergers, acquisitions, alliances, joint ventures, and service provider arrangements.",
+      "order": 258
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, VI",
+      "parent": "17 CFR Part 162, Appendix B",
+      "kind": "heading",
+      "label": "17 CFR Part 162, Appendix B, VI",
+      "title": "Methods for Administering the Identity Theft Prevention Program",
+      "text": "(a) Oversight of Identity Theft Prevention Program. Oversight by the board of directors, an appropriate committee of the board, or a designated senior management employee should include:\n(1) Assigning specific responsibility for the Identity Theft Prevention Program's implementation;\n(2) Reviewing reports prepared by staff regarding compliance by the financial institution or creditor with § 162.30; and\n(3) Approving material changes to the Identity Theft Prevention Program as necessary to address changing identity theft risks.\n(b) Reports. (1) In general. Staff of the financial institution or creditor responsible for development, implementation, and administration of its Identity Theft Prevention Program should report to the board of directors, an appropriate committee of the board, or a designated senior management employee, at least annually, on compliance by the financial institution or creditor with § 162.30.\n(2) Contents of report. The report should address material matters related to the Identity Theft Prevention Program and evaluate issues such as: The effectiveness of the policies and procedures of the financial institution or creditor in addressing the risk of identity theft in connection with the opening of covered accounts and with respect to existing covered accounts; service provider arrangements; significant incidents involving identity theft and management's response; and recommendations for material changes to the Identity Theft Prevention Program.\n(c) Oversight of service provider arrangements. Whenever a financial institution or creditor engages a service provider to perform an activity in connection with one or more covered accounts the financial institution or creditor should take steps to ensure that the activity of the service provider is conducted in accordance with reasonable policies and procedures designed to detect, prevent, and mitigate the risk of identity theft. For example, a financial institution or creditor could require the service provider by contract to have policies and procedures to detect relevant Red Flags that may arise in the performance of the service provider's activities, and either report the Red Flags to the financial institution or creditor, or to take appropriate steps to prevent or mitigate identity theft.",
+      "order": 259
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, VII",
+      "parent": "17 CFR Part 162, Appendix B",
+      "kind": "heading",
+      "label": "17 CFR Part 162, Appendix B, VII",
+      "title": "Other Applicable Legal Requirements",
+      "text": "Financial institutions and creditors should be mindful of other related legal requirements that may be applicable, such as:\n(a) For financial institutions and creditors that are subject to 31 U.S.C. 5318(g), filing a Suspicious Activity Report in accordance with applicable law and regulation;\n(b) Implementing any requirements under 15 U.S.C. 1681c-1(h) regarding the circumstances under which credit may be extended when the financial institution or creditor detects a fraud or active duty alert;\n(c) Implementing any requirements for furnishers of information to consumer reporting agencies under 15 U.S.C. 1681s-2, for example, to correct or update inaccurate or incomplete information, and to not report information that the furnisher has reasonable cause to believe is inaccurate; and\n(d) Complying with the prohibitions in 15 U.S.C. 1681m on the sale, transfer, and placement for collection of certain debts resulting from identity theft.",
+      "order": 260
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A",
+      "parent": "17 CFR Part 162, Appendix B",
+      "kind": "supplement",
+      "label": "17 CFR Part 162, Appendix B, Supplement A",
+      "title": "Supplement A to Appendix B",
+      "text": "In addition to incorporating Red Flags from the sources recommended in section II(b) of the Guidelines in Appendix B of this part, each financial institution or creditor may consider incorporating into its Identity Theft Prevention Program, whether singly or in combination, Red Flags from the following illustrative examples in connection with covered accounts:",
+      "order": 261
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A",
+      "kind": "heading",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar",
+      "title": "Alerts, Notifications or Warnings From a Consumer Reporting Agency",
+      "order": 262
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.1",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.1",
+      "text": "A fraud or active duty alert is included with a consumer report.",
+      "order": 263
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.2",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.2",
+      "text": "A consumer reporting agency provides a notice of credit freeze in response to a request for a consumer report.",
+      "order": 264
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.3",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.3",
+      "text": "A consumer reporting agency provides a notice of address discrepancy, as defined in Sec. 603(f) of the Fair Credit Reporting Act (15 U.S.C. 1681a(f)).",
+      "order": 265
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.4",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.4",
+      "text": "A consumer report indicates a pattern of activity that is inconsistent with the history and usual pattern of activity of an applicant or customer, such as:",
+      "order": 266
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.4.a",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.4",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.4.a",
+      "text": "A recent and significant increase in the volume of inquiries;",
+      "order": 267
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.4.b",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.4",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.4.b",
+      "text": "An unusual number of recently established credit relationships;",
+      "order": 268
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.4.c",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.4",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.4.c",
+      "text": "A material change in the use of credit, especially with respect to recently established credit relationships; or",
+      "order": 269
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.4.d",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.4",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.4.d",
+      "text": "An account that was closed for cause or identified for abuse of account privileges by a financial institution or creditor.",
+      "order": 270
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar",
+      "kind": "heading",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments",
+      "title": "Suspicious Documents",
+      "order": 271
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.5",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.5",
+      "text": "Documents provided for identification appear to have been altered or forged.",
+      "order": 272
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.6",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.6",
+      "text": "The photograph or physical description on the identification is not consistent with the appearance of the applicant or customer presenting the identification.",
+      "order": 273
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.7",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.7",
+      "text": "Other information on the identification is not consistent with information provided by the person opening a new covered account or customer presenting the identification.",
+      "order": 274
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.8",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.8",
+      "text": "Other information on the identification is not consistent with readily accessible information that is on file with the financial institution or creditor, such as a signature card or a recent check.",
+      "order": 275
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.9",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.9",
+      "text": "An application appears to have been altered or forged, or gives the appearance of having been destroyed and reassembled.",
+      "order": 276
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments",
+      "kind": "heading",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti",
+      "title": "Suspicious Personal Identifying Information",
+      "order": 277
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.10",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.10",
+      "text": "Personal identifying information provided is inconsistent when compared against external information sources used by the financial institution or creditor. For example:",
+      "order": 278
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.10.a",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.10",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.10.a",
+      "text": "The address does not match any address in the consumer report; or",
+      "order": 279
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.10.b",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.10",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.10.b",
+      "text": "The Social Security Number (SSN) has not been issued, or is listed on the Social Security Administration's Death Master File.",
+      "order": 280
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.11",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.11",
+      "text": "Personal identifying information provided by the customer is not consistent with other personal identifying information provided by the customer. For example, there is a lack of correlation between the SSN range and date of birth.",
+      "order": 281
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.12",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.12",
+      "text": "Personal identifying information provided is associated with known fraudulent activity as indicated by internal or third-party sources used by the financial institution or creditor. For example:",
+      "order": 282
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.12.a",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.12",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.12.a",
+      "text": "The address on an application is the same as the address provided on a fraudulent application; or",
+      "order": 283
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.12.b",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.12",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.12.b",
+      "text": "The phone number on an application is the same as the number provided on a fraudulent application.",
+      "order": 284
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.13",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.13",
+      "text": "Personal identifying information provided is of a type commonly associated with fraudulent activity as indicated by internal or third-party sources used by the financial institution or creditor. For example:",
+      "order": 285
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.13.a",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.13",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.13.a",
+      "text": "The address on an application is fictitious, a mail drop, or a prison; or",
+      "order": 286
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.13.b",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.13",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.13.b",
+      "text": "The phone number is invalid, or is associated with a pager or answering service.",
+      "order": 287
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.14",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.14",
+      "text": "The SSN provided is the same as that submitted by other persons opening an account or other customers.",
+      "order": 288
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.15",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.15",
+      "text": "The address or telephone number provided is the same as or similar to the address or telephone number submitted by an unusually large number of other persons opening accounts or by other customers.",
+      "order": 289
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.16",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.16",
+      "text": "The person opening the covered account or the customer fails to provide all required personal identifying information on an application or in response to notification that the application is incomplete.",
+      "order": 290
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.17",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.17",
+      "text": "Personal identifying information provided is not consistent with personal identifying information that is on file with the financial institution or creditor.",
+      "order": 291
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.18",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.SuspiciousPersonalIdenti.18",
+      "text": "For financial institutions or creditors that use challenge questions, the person opening the covered account or the customer cannot provide authenticating information beyond that which generally would be available from a wallet or consumer report.",
+      "order": 292
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments",
+      "kind": "heading",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious",
+      "title": "Unusual Use of, or Suspicious Activity Related to, the Covered Account",
+      "order": 293
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.19",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.19",
+      "text": "Shortly following the notice of a change of address for a covered account, the institution or creditor receives a request for a new, additional, or replacement means of accessing the account or for the addition of an authorized user on the account.",
+      "order": 294
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.20",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.20",
+      "text": "A new revolving credit account is used in a manner commonly associated with known patterns of fraud. For example:",
+      "order": 295
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.20.a",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.20",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.20.a",
+      "text": "The majority of available credit is used for cash advances or merchandise that is easily convertible to cash (e.g., electronics equipment or jewelry); or",
+      "order": 296
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.20.b",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.20",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.20.b",
+      "text": "The customer fails to make the first payment or makes an initial payment but no subsequent payments.",
+      "order": 297
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.21",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.21",
+      "text": "A covered account is used in a manner that is not consistent with established patterns of activity on the account. There is, for example:",
+      "order": 298
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.21.a",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.21",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.21.a",
+      "text": "Nonpayment when there is no history of late or missed payments;",
+      "order": 299
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.21.b",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.21",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.21.b",
+      "text": "A material increase in the use of available credit;",
+      "order": 300
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.21.c",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.21",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.21.c",
+      "text": "A material change in purchasing or spending patterns;",
+      "order": 301
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.21.d",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.21",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.21.d",
+      "text": "A material change in electronic fund transfer patterns in connection with a deposit account; or",
+      "order": 302
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.21.e",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.21",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.21.e",
+      "text": "A material change in telephone call patterns in connection with a cellular phone account.",
+      "order": 303
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.22",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.22",
+      "text": "A covered account that has been inactive for a reasonably lengthy period of time is used (taking into consideration the type of account, the expected pattern of usage and other relevant factors).",
+      "order": 304
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.23",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.23",
+      "text": "Mail sent to the customer is returned repeatedly as undeliverable although transactions continue to be conducted in connection with the customer's covered account.",
+      "order": 305
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.24",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.24",
+      "text": "The financial institution or creditor is notified that the customer is not receiving paper account statements.",
+      "order": 306
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.25",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.UnusualUseoforSuspicious.25",
+      "text": "The financial institution or creditor is notified of unauthorized charges or transactions in connection with a customer's covered account.",
+      "order": 307
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.NoticeFromCustomersVicti",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments",
+      "kind": "heading",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.NoticeFromCustomersVicti",
+      "title": "Notice From Customers, Victims of Identity Theft, Law Enforcement Authorities, or Other Persons Regarding Possible Identity Theft in Connection With Covered Accounts Held by the Financial Institution or Creditor",
+      "order": 308
+    },
+    {
+      "id": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.NoticeFromCustomersVicti.26",
+      "parent": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.NoticeFromCustomersVicti",
+      "kind": "paragraph",
+      "label": "17 CFR Part 162, Appendix B, Supplement A, AlertsNotificationsorWar.SuspiciousDocuments.NoticeFromCustomersVicti.26",
+      "text": "The financial institution or creditor is notified by a customer, a victim of identity theft, a law enforcement authority, or any other person that it has opened a fraudulent account for a person engaged in identity theft.",
+      "order": 309
+    }
+  ]
+}

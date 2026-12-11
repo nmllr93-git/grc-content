@@ -3,7 +3,7 @@ name: "SEC Regulation S-P: Privacy and Safeguarding of Customer Information (17 
 owner: Securities and Exchange Commission (SEC)
 jurisdiction: US federal regulation
 content-level: full
-status: planned
+status: active
 official-url: https://www.ecfr.gov/current/title-17/part-248/subpart-A
 license: US federal regulation, public domain
 notes: "Amended 2024: incident response program and 30-day customer notification."
