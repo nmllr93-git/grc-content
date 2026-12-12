@@ -1,5 +1,6 @@
 id: nist-sp800-171-r3
 name: "NIST SP 800-171 Rev. 3 Protecting Controlled Unclassified Information"
+short-name: "NIST 800-171r3"
 owner: National Institute of Standards and Technology (NIST)
 jurisdiction: US (federal contractors handling CUI)
 content-level: full

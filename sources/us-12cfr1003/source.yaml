@@ -1,5 +1,6 @@
 id: us-12cfr1003
 name: "Regulation C: Home Mortgage Disclosure (12 CFR Part 1003)"
+short-name: "Reg C (HMDA)"
 owner: Consumer Financial Protection Bureau (CFPB)
 jurisdiction: US federal regulation
 content-level: full

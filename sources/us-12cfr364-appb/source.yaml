@@ -1,5 +1,6 @@
 id: us-12cfr364-appb
 name: "Interagency Guidelines Establishing Information Security Standards (FDIC, 12 CFR Part 364 Appendix B)"
+short-name: "GLBA Guidelines (FDIC)"
 owner: Federal Deposit Insurance Corporation (FDIC)
 jurisdiction: US federal regulation
 content-level: full

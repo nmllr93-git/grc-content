@@ -1,5 +1,6 @@
 id: cis-controls-v8
 name: "CIS Critical Security Controls v8.1"
+short-name: "CIS Controls v8.1"
 owner: Center for Internet Security (CIS)
 jurisdiction: Global (voluntary)
 content-level: reference

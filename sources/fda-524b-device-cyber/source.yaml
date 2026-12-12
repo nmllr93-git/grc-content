@@ -1,5 +1,6 @@
 id: fda-524b-device-cyber
 name: "FDA medical device cybersecurity requirements (FD&C Act section 524B)"
+short-name: "FDA 524B"
 owner: Food and Drug Administration (FDA)
 jurisdiction: US (medical device makers)
 content-level: full

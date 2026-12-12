@@ -1,5 +1,6 @@
 id: us-17cfr242-reg-sci
 name: "SEC Regulation SCI: Systems Compliance and Integrity (17 CFR Part 242)"
+short-name: "Reg SCI"
 owner: Securities and Exchange Commission (SEC)
 jurisdiction: US federal regulation
 content-level: full

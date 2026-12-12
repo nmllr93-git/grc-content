@@ -44,12 +44,12 @@ public class ValidatorTests : IDisposable
 
     public void Dispose() => Directory.Delete(_root, recursive: true);
 
-    private void Source(string id, string level, string status = "planned")
+    private void Source(string id, string level, string status = "planned", string? shortName = null)
     {
         var dir = Path.Combine(_root, "sources", id);
         Directory.CreateDirectory(dir);
         File.WriteAllText(Path.Combine(dir, "source.yaml"),
-            $"id: {id}\nname: Example {id}\nowner: Example body\njurisdiction: US\ncontent-level: {level}\nstatus: {status}\nofficial-url: https://example.test/{id}\n");
+            $"id: {id}\nname: Example {id}\n" + (shortName is null ? "" : $"short-name: \"{shortName}\"\n") + $"owner: Example body\njurisdiction: US\ncontent-level: {level}\nstatus: {status}\nofficial-url: https://example.test/{id}\n");
     }
 
     private void Pack(params string[] sources) =>
@@ -76,6 +76,19 @@ public class ValidatorTests : IDisposable
             Items = [new Citation { Id = "A.5.1", Kind = "control", Label = "A.5.1", Text = "copied text", Order = 1 }],
         }, "");
         Assert.Contains(Validator.Run(repo), e => e.Contains("has official text"));
+    }
+
+    [Fact]
+    public void Short_name_is_read_and_checked()
+    {
+        Source("one", "full", shortName: "EX 1");
+        Source("two", "full", shortName: new string('x', 51));
+        Pack("one", "two");
+        var repo = new ContentRepo(_root);
+        Assert.Equal("EX 1", repo.LoadSources().Single(s => s.Id == "one").ShortName);
+        var errors = Validator.Run(repo);
+        Assert.Single(errors);
+        Assert.Contains("short-name", errors[0]);
     }
 
     [Fact]
