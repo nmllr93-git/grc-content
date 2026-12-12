@@ -1,5 +1,6 @@
 id: us-45cfr164-subpart-e
 name: "HIPAA Privacy Rule (45 CFR Part 164 Subpart E)"
+short-name: "HIPAA Privacy Rule"
 owner: HHS Office for Civil Rights (OCR)
 jurisdiction: US federal regulation
 content-level: full

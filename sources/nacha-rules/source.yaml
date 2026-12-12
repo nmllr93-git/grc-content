@@ -1,5 +1,6 @@
 id: nacha-rules
 name: "Nacha Operating Rules"
+short-name: "Nacha Rules"
 owner: Nacha
 jurisdiction: US (ACH)
 content-level: reference

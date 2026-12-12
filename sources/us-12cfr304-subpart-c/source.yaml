@@ -1,5 +1,6 @@
 id: us-12cfr304-subpart-c
 name: "Computer-Security Incident Notification (FDIC, 12 CFR Part 304 Subpart C)"
+short-name: "Incident Notification (FDIC)"
 owner: Federal Deposit Insurance Corporation (FDIC)
 jurisdiction: US federal regulation
 content-level: full

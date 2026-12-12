@@ -1,5 +1,6 @@
 id: us-17cfr162
 name: "CFTC Protection of Consumer Information (17 CFR Part 162)"
+short-name: "CFTC Part 162"
 owner: Commodity Futures Trading Commission (CFTC)
 jurisdiction: US federal regulation
 content-level: full

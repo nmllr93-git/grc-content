@@ -1,5 +1,6 @@
 id: us-12cfr225-subpart-n
 name: "Computer-Security Incident Notification (Federal Reserve, 12 CFR Part 225 Subpart N)"
+short-name: "Incident Notification (FRB)"
 owner: Board of Governors of the Federal Reserve System
 jurisdiction: US federal regulation
 content-level: full

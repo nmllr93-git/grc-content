@@ -1,5 +1,6 @@
 id: ncua-acet
 name: "NCUA Automated Cybersecurity Examination Tool (ACET)"
+short-name: "NCUA ACET"
 owner: National Credit Union Administration (NCUA)
 jurisdiction: US (credit unions)
 content-level: full

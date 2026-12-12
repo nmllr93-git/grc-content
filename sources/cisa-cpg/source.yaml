@@ -1,5 +1,6 @@
 id: cisa-cpg
 name: "CISA Cross-Sector Cybersecurity Performance Goals"
+short-name: "CISA CPGs"
 owner: Cybersecurity and Infrastructure Security Agency (CISA)
 jurisdiction: US (voluntary)
 content-level: full

@@ -1,5 +1,6 @@
 id: ffiec-bsa-aml-manual
 name: "FFIEC BSA/AML Examination Manual"
+short-name: "FFIEC BSA/AML"
 owner: Federal Financial Institutions Examination Council (FFIEC)
 jurisdiction: US (examination guidance)
 content-level: full

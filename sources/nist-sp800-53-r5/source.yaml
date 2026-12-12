@@ -1,5 +1,6 @@
 id: nist-sp800-53-r5
 name: "NIST SP 800-53 Rev. 5 Security and Privacy Controls"
+short-name: "NIST 800-53r5"
 owner: National Institute of Standards and Technology (NIST)
 jurisdiction: US (federal systems; widely used voluntarily)
 content-level: full
