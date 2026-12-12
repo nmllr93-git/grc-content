@@ -1,5 +1,6 @@
 id: us-12cfr345
 name: "FDIC Community Reinvestment (12 CFR Part 345)"
+short-name: "FDIC CRA (Part 345)"
 owner: Federal Deposit Insurance Corporation (FDIC)
 jurisdiction: US federal regulation
 content-level: full

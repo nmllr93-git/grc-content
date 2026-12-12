@@ -15,6 +15,8 @@ public static class Validator
             if (s.Id != s.Folder) errors.Add($"{at}: id '{s.Id}' must match its folder name.");
             if (!ids.Add(s.Id)) errors.Add($"{at}: duplicate id '{s.Id}'.");
             if (string.IsNullOrWhiteSpace(s.Name)) errors.Add($"{at}: name is required.");
+            if (s.ShortName is { } shortName && (shortName.Trim().Length == 0 || shortName.Length > 50))
+                errors.Add($"{at}: short-name must be 1 to 50 characters.");
             if (string.IsNullOrWhiteSpace(s.Owner)) errors.Add($"{at}: owner is required.");
             if (string.IsNullOrWhiteSpace(s.OfficialUrl)) errors.Add($"{at}: official-url is required.");
             if (!SourceManifest.ContentLevels.Contains(s.ContentLevel)) errors.Add($"{at}: content-level must be one of {string.Join(", ", SourceManifest.ContentLevels)}.");

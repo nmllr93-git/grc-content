@@ -1,5 +1,6 @@
 id: aicpa-soc2-tsc
 name: "SOC 2 Trust Services Criteria (2017, revised points of focus 2022)"
+short-name: "SOC 2 TSC"
 owner: AICPA
 jurisdiction: US (attestation)
 content-level: reference

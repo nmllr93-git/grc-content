@@ -36,7 +36,7 @@ public static class ReleaseBuilder
                 mappableCount = mappable.Count;
                 shipped.Add(s.Id);
             }
-            entries.Add(new { id = s.Id, name = s.Name, contentLevel = s.ContentLevel, status = s.Status, version, mappable = mappableCount, sha256 = sha });
+            entries.Add(new { id = s.Id, name = s.Name, shortName = s.ShortName, contentLevel = s.ContentLevel, status = s.Status, version, mappable = mappableCount, sha256 = sha });
         }
 
         CopyDir(repo.PacksDir, Path.Combine(stage, "packs"));

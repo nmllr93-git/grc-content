@@ -1,5 +1,6 @@
 id: us-45cfr164-subpart-d
 name: "HIPAA Breach Notification Rule (45 CFR Part 164 Subpart D)"
+short-name: "HIPAA Breach Rule"
 owner: HHS Office for Civil Rights (OCR)
 jurisdiction: US federal regulation
 content-level: full

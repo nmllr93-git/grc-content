@@ -1,5 +1,6 @@
 id: pci-dss-v4
 name: "PCI DSS v4.0.1"
+short-name: "PCI DSS 4.0.1"
 owner: PCI Security Standards Council
 jurisdiction: Global (card payments)
 content-level: reference

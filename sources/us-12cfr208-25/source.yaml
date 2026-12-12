@@ -1,5 +1,6 @@
 id: us-12cfr208-25
 name: "Federal Reserve Loans in Areas Having Special Flood Hazards (12 CFR 208.25)"
+short-name: "FRB Flood (208.25)"
 owner: Board of Governors of the Federal Reserve System
 jurisdiction: US federal regulation
 content-level: full

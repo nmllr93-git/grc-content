@@ -1,5 +1,6 @@
 id: us-45cfr164-subpart-c
 name: "HIPAA Security Rule (45 CFR Part 164 Subpart C)"
+short-name: "HIPAA Security Rule"
 owner: HHS Office for Civil Rights (OCR)
 jurisdiction: US federal regulation
 content-level: full

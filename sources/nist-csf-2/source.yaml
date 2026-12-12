@@ -1,5 +1,6 @@
 id: nist-csf-2
 name: "NIST Cybersecurity Framework 2.0"
+short-name: "NIST CSF 2.0"
 owner: National Institute of Standards and Technology (NIST)
 jurisdiction: US (voluntary)
 content-level: full

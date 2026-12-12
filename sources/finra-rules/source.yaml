@@ -1,5 +1,6 @@
 id: finra-rules
 name: "FINRA Rules (cybersecurity, supervision, books and records)"
+short-name: "FINRA Rules"
 owner: Financial Industry Regulatory Authority (FINRA)
 jurisdiction: US (broker-dealers)
 content-level: reference

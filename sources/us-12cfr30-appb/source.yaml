@@ -1,5 +1,6 @@
 id: us-12cfr30-appb
 name: "Interagency Guidelines Establishing Information Security Standards (OCC, 12 CFR Part 30 Appendix B)"
+short-name: "GLBA Guidelines (OCC)"
 owner: Office of the Comptroller of the Currency (OCC)
 jurisdiction: US federal regulation
 content-level: full

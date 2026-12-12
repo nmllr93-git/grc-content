@@ -1,5 +1,6 @@
 id: us-12cfr53
 name: "Computer-Security Incident Notification (OCC, 12 CFR Part 53)"
+short-name: "Incident Notification (OCC)"
 owner: Office of the Comptroller of the Currency (OCC)
 jurisdiction: US federal regulation
 content-level: full

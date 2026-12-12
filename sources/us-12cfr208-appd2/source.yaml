@@ -1,5 +1,6 @@
 id: us-12cfr208-appd2
 name: "Interagency Guidelines Establishing Information Security Standards (Federal Reserve, 12 CFR Part 208 Appendix D-2)"
+short-name: "GLBA Guidelines (FRB)"
 owner: Board of Governors of the Federal Reserve System
 jurisdiction: US federal regulation
 content-level: full

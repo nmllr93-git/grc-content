@@ -8,6 +8,8 @@ public sealed class SourceManifest
 {
     public string Id { get; set; } = "";
     public string Name { get; set; } = "";
+    /// <summary>Common abbreviation people search by, e.g. "NIST CSF 2.0" or "Reg E". Up to 50 characters.</summary>
+    public string? ShortName { get; set; }
     public string Owner { get; set; } = "";
     public string Jurisdiction { get; set; } = "";
     /// <summary>full | summary | reference | licensed. See README.</summary>

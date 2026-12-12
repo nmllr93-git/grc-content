@@ -1,5 +1,6 @@
 id: us-45cfr160
 name: "HIPAA General Administrative Requirements (45 CFR Part 160)"
+short-name: "HIPAA Part 160"
 owner: HHS Office for Civil Rights (OCR)
 jurisdiction: US federal regulation
 content-level: full
