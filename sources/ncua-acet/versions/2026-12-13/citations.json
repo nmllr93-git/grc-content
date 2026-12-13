@@ -1,0 +1,62 @@
+{
+  "source": "ncua-acet",
+  "version": "2026-12-13",
+  "upstream": {
+    "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/automated-cybersecurity-evaluation-toolbox",
+    "sha256": "b40cd6d4ea5749864a60f27e0e51ab89baa4d0b8b72f4591803b63ab308fceb7",
+    "retrievedAt": "2026-12-13T05:46:29.7108757+00:00",
+    "publisherVersion": "Curated in manual-citations.json, version 2026-12-13."
+  },
+  "items": [
+    {
+      "id": "cyber-risk-management-and-oversight",
+      "kind": "domain",
+      "label": "Domain 1",
+      "title": "Cyber Risk Management and Oversight",
+      "order": 1,
+      "props": {
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/automated-cybersecurity-evaluation-toolbox"
+      }
+    },
+    {
+      "id": "threat-intelligence-and-collaboration",
+      "kind": "domain",
+      "label": "Domain 2",
+      "title": "Threat Intelligence and Collaboration",
+      "order": 2,
+      "props": {
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/automated-cybersecurity-evaluation-toolbox"
+      }
+    },
+    {
+      "id": "cybersecurity-controls",
+      "kind": "domain",
+      "label": "Domain 3",
+      "title": "Cybersecurity Controls",
+      "order": 3,
+      "props": {
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/automated-cybersecurity-evaluation-toolbox"
+      }
+    },
+    {
+      "id": "external-dependency-management",
+      "kind": "domain",
+      "label": "Domain 4",
+      "title": "External Dependency Management",
+      "order": 4,
+      "props": {
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/automated-cybersecurity-evaluation-toolbox"
+      }
+    },
+    {
+      "id": "cyber-incident-management-and-resilience",
+      "kind": "domain",
+      "label": "Domain 5",
+      "title": "Cyber Incident Management and Resilience",
+      "order": 5,
+      "props": {
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/automated-cybersecurity-evaluation-toolbox"
+      }
+    }
+  ]
+}
