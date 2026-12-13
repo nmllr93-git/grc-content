@@ -1,0 +1,20 @@
+# Temporary probe (Dec 2026): can this runner reach the FFIEC sites? The FFIEC handbook and
+# BSA/AML loaders wait on this answer (ffiec.gov 403s from the build PC). Dispatch-only; delete
+# this file once the loaders are written (or the answer is no).
+name: FFIEC reachability probe
+on:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: [self-hosted, linux]
+    steps:
+      - name: Probe FFIEC sites with the sync user agent
+        run: |
+          for u in \
+            "https://ithandbook.ffiec.gov/" \
+            "https://ithandbook.ffiec.gov/booklets.aspx" \
+            "https://www.ffiec.gov/" \
+            "https://bsaaml.ffiec.gov/manual"; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 -A 'grc-content-sync/1.0' "$u" || echo "curl-exit-$?")
+            echo "$code  $u"
+          done
