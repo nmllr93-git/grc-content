@@ -1,0 +1,964 @@
+{
+  "source": "aicpa-soc2-tsc",
+  "version": "2026-12-13.1",
+  "upstream": {
+    "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022",
+    "sha256": "da4e38955d272e4691b3752594fde0afb98aa4809221311d42c29a59a7a4df5c",
+    "retrievedAt": "2026-12-13T06:47:33.8338762+00:00",
+    "publisherVersion": "Curated in manual-citations.json, version 2026-12-13.1."
+  },
+  "items": [
+    {
+      "id": "cc1",
+      "kind": "category",
+      "label": "CC1",
+      "title": "Control Environment",
+      "order": 1,
+      "props": {
+        "code": "CC1",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc1-1",
+      "parent": "cc1",
+      "kind": "criterion",
+      "label": "CC1.1",
+      "title": "Commitment to integrity and ethical values demonstrated",
+      "order": 2,
+      "props": {
+        "code": "CC1.1",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc1-2",
+      "parent": "cc1",
+      "kind": "criterion",
+      "label": "CC1.2",
+      "title": "Board independence and oversight of internal control",
+      "order": 3,
+      "props": {
+        "code": "CC1.2",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc1-3",
+      "parent": "cc1",
+      "kind": "criterion",
+      "label": "CC1.3",
+      "title": "Structures, reporting lines, and authorities established",
+      "order": 4,
+      "props": {
+        "code": "CC1.3",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc1-4",
+      "parent": "cc1",
+      "kind": "criterion",
+      "label": "CC1.4",
+      "title": "Commitment to competence",
+      "order": 5,
+      "props": {
+        "code": "CC1.4",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc1-5",
+      "parent": "cc1",
+      "kind": "criterion",
+      "label": "CC1.5",
+      "title": "Accountability for internal control responsibilities",
+      "order": 6,
+      "props": {
+        "code": "CC1.5",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc2",
+      "kind": "category",
+      "label": "CC2",
+      "title": "Communication and Information",
+      "order": 7,
+      "props": {
+        "code": "CC2",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc2-1",
+      "parent": "cc2",
+      "kind": "criterion",
+      "label": "CC2.1",
+      "title": "Relevant, quality information generated to support internal control",
+      "order": 8,
+      "props": {
+        "code": "CC2.1",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc2-2",
+      "parent": "cc2",
+      "kind": "criterion",
+      "label": "CC2.2",
+      "title": "Internal communication of objectives and responsibilities",
+      "order": 9,
+      "props": {
+        "code": "CC2.2",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc2-3",
+      "parent": "cc2",
+      "kind": "criterion",
+      "label": "CC2.3",
+      "title": "Communication with external parties",
+      "order": 10,
+      "props": {
+        "code": "CC2.3",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc3",
+      "kind": "category",
+      "label": "CC3",
+      "title": "Risk Assessment",
+      "order": 11,
+      "props": {
+        "code": "CC3",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc3-1",
+      "parent": "cc3",
+      "kind": "criterion",
+      "label": "CC3.1",
+      "title": "Suitable objectives specified",
+      "order": 12,
+      "props": {
+        "code": "CC3.1",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc3-2",
+      "parent": "cc3",
+      "kind": "criterion",
+      "label": "CC3.2",
+      "title": "Risks to objective achievement identified and assessed",
+      "order": 13,
+      "props": {
+        "code": "CC3.2",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc3-3",
+      "parent": "cc3",
+      "kind": "criterion",
+      "label": "CC3.3",
+      "title": "Fraud considered in risk assessment",
+      "order": 14,
+      "props": {
+        "code": "CC3.3",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc3-4",
+      "parent": "cc3",
+      "kind": "criterion",
+      "label": "CC3.4",
+      "title": "Changes that could impact internal control identified and assessed",
+      "order": 15,
+      "props": {
+        "code": "CC3.4",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc4",
+      "kind": "category",
+      "label": "CC4",
+      "title": "Monitoring Activities",
+      "order": 16,
+      "props": {
+        "code": "CC4",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc4-1",
+      "parent": "cc4",
+      "kind": "criterion",
+      "label": "CC4.1",
+      "title": "Ongoing and separate evaluations performed; results used to improve controls",
+      "order": 17,
+      "props": {
+        "code": "CC4.1",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc4-2",
+      "parent": "cc4",
+      "kind": "criterion",
+      "label": "CC4.2",
+      "title": "Control deficiencies evaluated and communicated timely",
+      "order": 18,
+      "props": {
+        "code": "CC4.2",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc5",
+      "kind": "category",
+      "label": "CC5",
+      "title": "Control Activities",
+      "order": 19,
+      "props": {
+        "code": "CC5",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc5-1",
+      "parent": "cc5",
+      "kind": "criterion",
+      "label": "CC5.1",
+      "title": "Control activities selected and developed",
+      "order": 20,
+      "props": {
+        "code": "CC5.1",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc5-2",
+      "parent": "cc5",
+      "kind": "criterion",
+      "label": "CC5.2",
+      "title": "Control activities over technology selected and developed",
+      "order": 21,
+      "props": {
+        "code": "CC5.2",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc5-3",
+      "parent": "cc5",
+      "kind": "criterion",
+      "label": "CC5.3",
+      "title": "Control activities deployed through policies and procedures",
+      "order": 22,
+      "props": {
+        "code": "CC5.3",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc6",
+      "kind": "category",
+      "label": "CC6",
+      "title": "Logical and Physical Access",
+      "order": 23,
+      "props": {
+        "code": "CC6",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc6-1",
+      "parent": "cc6",
+      "kind": "criterion",
+      "label": "CC6.1",
+      "title": "Logical access security measures implemented",
+      "order": 24,
+      "props": {
+        "code": "CC6.1",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc6-2",
+      "parent": "cc6",
+      "kind": "criterion",
+      "label": "CC6.2",
+      "title": "Access security measures prioritized by risk",
+      "order": 25,
+      "props": {
+        "code": "CC6.2",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc6-3",
+      "parent": "cc6",
+      "kind": "criterion",
+      "label": "CC6.3",
+      "title": "User access permissions managed",
+      "order": 26,
+      "props": {
+        "code": "CC6.3",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc6-4",
+      "parent": "cc6",
+      "kind": "criterion",
+      "label": "CC6.4",
+      "title": "Logical access restricted to authorized users",
+      "order": 27,
+      "props": {
+        "code": "CC6.4",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc6-5",
+      "parent": "cc6",
+      "kind": "criterion",
+      "label": "CC6.5",
+      "title": "Logical access discontinued for terminated users",
+      "order": 28,
+      "props": {
+        "code": "CC6.5",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc6-6",
+      "parent": "cc6",
+      "kind": "criterion",
+      "label": "CC6.6",
+      "title": "Logical access protected against threats from outside system boundaries",
+      "order": 29,
+      "props": {
+        "code": "CC6.6",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc6-7",
+      "parent": "cc6",
+      "kind": "criterion",
+      "label": "CC6.7",
+      "title": "Information movement restricted to authorized users and processes",
+      "order": 30,
+      "props": {
+        "code": "CC6.7",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc6-8",
+      "parent": "cc6",
+      "kind": "criterion",
+      "label": "CC6.8",
+      "title": "Unauthorized software installation prevented or detected",
+      "order": 31,
+      "props": {
+        "code": "CC6.8",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc7",
+      "kind": "category",
+      "label": "CC7",
+      "title": "System Operations",
+      "order": 32,
+      "props": {
+        "code": "CC7",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc7-1",
+      "parent": "cc7",
+      "kind": "criterion",
+      "label": "CC7.1",
+      "title": "Changes and vulnerabilities detected and monitored",
+      "order": 33,
+      "props": {
+        "code": "CC7.1",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc7-2",
+      "parent": "cc7",
+      "kind": "criterion",
+      "label": "CC7.2",
+      "title": "System components and operations monitored for anomalies",
+      "order": 34,
+      "props": {
+        "code": "CC7.2",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc7-3",
+      "parent": "cc7",
+      "kind": "criterion",
+      "label": "CC7.3",
+      "title": "Security events evaluated to determine whether incidents occurred",
+      "order": 35,
+      "props": {
+        "code": "CC7.3",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc7-4",
+      "parent": "cc7",
+      "kind": "criterion",
+      "label": "CC7.4",
+      "title": "Identified security incidents responded to",
+      "order": 36,
+      "props": {
+        "code": "CC7.4",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc7-5",
+      "parent": "cc7",
+      "kind": "criterion",
+      "label": "CC7.5",
+      "title": "Data restored following loss or corruption",
+      "order": 37,
+      "props": {
+        "code": "CC7.5",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc8",
+      "kind": "category",
+      "label": "CC8",
+      "title": "Change Management",
+      "order": 38,
+      "props": {
+        "code": "CC8",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc8-1",
+      "parent": "cc8",
+      "kind": "criterion",
+      "label": "CC8.1",
+      "title": "Changes authorized, designed, tested, and approved before implementation",
+      "order": 39,
+      "props": {
+        "code": "CC8.1",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc9",
+      "kind": "category",
+      "label": "CC9",
+      "title": "Risk Mitigation",
+      "order": 40,
+      "props": {
+        "code": "CC9",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc9-1",
+      "parent": "cc9",
+      "kind": "criterion",
+      "label": "CC9.1",
+      "title": "Risks from vendors and business partners identified, assessed, and responded to",
+      "order": 41,
+      "props": {
+        "code": "CC9.1",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "cc9-2",
+      "parent": "cc9",
+      "kind": "criterion",
+      "label": "CC9.2",
+      "title": "Vendor and partner disruption and recovery risks assessed and mitigated",
+      "order": 42,
+      "props": {
+        "code": "CC9.2",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "a1",
+      "kind": "category",
+      "label": "A1",
+      "title": "Availability",
+      "order": 43,
+      "props": {
+        "code": "A1",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "a1-1",
+      "parent": "a1",
+      "kind": "criterion",
+      "label": "A1.1",
+      "title": "Capacity monitored against thresholds and planned for future demand",
+      "order": 44,
+      "props": {
+        "code": "A1.1",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "a1-2",
+      "parent": "a1",
+      "kind": "criterion",
+      "label": "A1.2",
+      "title": "Recovery processes maintain availability commitments",
+      "order": 45,
+      "props": {
+        "code": "A1.2",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "a1-3",
+      "parent": "a1",
+      "kind": "criterion",
+      "label": "A1.3",
+      "title": "Disaster recovery plan tested",
+      "order": 46,
+      "props": {
+        "code": "A1.3",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "pi1",
+      "kind": "category",
+      "label": "PI1",
+      "title": "Processing Integrity",
+      "order": 47,
+      "props": {
+        "code": "PI1",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "pi1-1",
+      "parent": "pi1",
+      "kind": "criterion",
+      "label": "PI1.1",
+      "title": "Inputs validated before processing",
+      "order": 48,
+      "props": {
+        "code": "PI1.1",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "pi1-2",
+      "parent": "pi1",
+      "kind": "criterion",
+      "label": "PI1.2",
+      "title": "Processing complete, valid, accurate, timely, and authorized",
+      "order": 49,
+      "props": {
+        "code": "PI1.2",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "pi1-3",
+      "parent": "pi1",
+      "kind": "criterion",
+      "label": "PI1.3",
+      "title": "Processing errors detected and corrected",
+      "order": 50,
+      "props": {
+        "code": "PI1.3",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "pi1-4",
+      "parent": "pi1",
+      "kind": "criterion",
+      "label": "PI1.4",
+      "title": "Outputs made available only to authorized users",
+      "order": 51,
+      "props": {
+        "code": "PI1.4",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "pi1-5",
+      "parent": "pi1",
+      "kind": "criterion",
+      "label": "PI1.5",
+      "title": "Stored data protected from unauthorized modification",
+      "order": 52,
+      "props": {
+        "code": "PI1.5",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "c1",
+      "kind": "category",
+      "label": "C1",
+      "title": "Confidentiality",
+      "order": 53,
+      "props": {
+        "code": "C1",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "c1-1",
+      "parent": "c1",
+      "kind": "criterion",
+      "label": "C1.1",
+      "title": "Confidential information identified and classified",
+      "order": 54,
+      "props": {
+        "code": "C1.1",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "c1-2",
+      "parent": "c1",
+      "kind": "criterion",
+      "label": "C1.2",
+      "title": "Confidential information disposed of when retention ends",
+      "order": 55,
+      "props": {
+        "code": "C1.2",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "p1",
+      "kind": "category",
+      "label": "P1",
+      "title": "Notice",
+      "order": 56,
+      "props": {
+        "code": "P1",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "p1-1",
+      "parent": "p1",
+      "kind": "criterion",
+      "label": "P1.1",
+      "title": "Privacy notice communicated and kept accurate",
+      "order": 57,
+      "props": {
+        "code": "P1.1",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "p2",
+      "kind": "category",
+      "label": "P2",
+      "title": "Choice and Consent",
+      "order": 58,
+      "props": {
+        "code": "P2",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "p2-1",
+      "parent": "p2",
+      "kind": "criterion",
+      "label": "P2.1",
+      "title": "Choice and consent for collection, use, and disclosure",
+      "order": 59,
+      "props": {
+        "code": "P2.1",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "p3",
+      "kind": "category",
+      "label": "P3",
+      "title": "Collection",
+      "order": 60,
+      "props": {
+        "code": "P3",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "p3-1",
+      "parent": "p3",
+      "kind": "criterion",
+      "label": "P3.1",
+      "title": "Collection only for the purposes in the notice",
+      "order": 61,
+      "props": {
+        "code": "P3.1",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "p3-2",
+      "parent": "p3",
+      "kind": "criterion",
+      "label": "P3.2",
+      "title": "Collected personal information relevant to the stated purpose",
+      "order": 62,
+      "props": {
+        "code": "P3.2",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "p4",
+      "kind": "category",
+      "label": "P4",
+      "title": "Use, Retention, and Disposal",
+      "order": 63,
+      "props": {
+        "code": "P4",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "p4-1",
+      "parent": "p4",
+      "kind": "criterion",
+      "label": "P4.1",
+      "title": "Use consistent with the notice",
+      "order": 64,
+      "props": {
+        "code": "P4.1",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "p4-2",
+      "parent": "p4",
+      "kind": "criterion",
+      "label": "P4.2",
+      "title": "Retention periods defined, implemented, and enforced",
+      "order": 65,
+      "props": {
+        "code": "P4.2",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "p4-3",
+      "parent": "p4",
+      "kind": "criterion",
+      "label": "P4.3",
+      "title": "Disposal when the retention period ends",
+      "order": 66,
+      "props": {
+        "code": "P4.3",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "p5",
+      "kind": "category",
+      "label": "P5",
+      "title": "Access",
+      "order": 67,
+      "props": {
+        "code": "P5",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "p5-1",
+      "parent": "p5",
+      "kind": "criterion",
+      "label": "P5.1",
+      "title": "Access to personal information provided to individuals",
+      "order": 68,
+      "props": {
+        "code": "P5.1",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "p5-2",
+      "parent": "p5",
+      "kind": "criterion",
+      "label": "P5.2",
+      "title": "Correction or completion of personal information",
+      "order": 69,
+      "props": {
+        "code": "P5.2",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "p6",
+      "kind": "category",
+      "label": "P6",
+      "title": "Disclosure to Third Parties",
+      "order": 70,
+      "props": {
+        "code": "P6",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "p6-1",
+      "parent": "p6",
+      "kind": "criterion",
+      "label": "P6.1",
+      "title": "Disclosure to third parties with the individual's consent",
+      "order": 71,
+      "props": {
+        "code": "P6.1",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "p6-2",
+      "parent": "p6",
+      "kind": "criterion",
+      "label": "P6.2",
+      "title": "Records of authorized disclosures kept",
+      "order": 72,
+      "props": {
+        "code": "P6.2",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "p6-3",
+      "parent": "p6",
+      "kind": "criterion",
+      "label": "P6.3",
+      "title": "Records of unauthorized disclosures kept",
+      "order": 73,
+      "props": {
+        "code": "P6.3",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "p6-4",
+      "parent": "p6",
+      "kind": "criterion",
+      "label": "P6.4",
+      "title": "Privacy commitments obtained from third-party processors",
+      "order": 74,
+      "props": {
+        "code": "P6.4",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "p6-5",
+      "parent": "p6",
+      "kind": "criterion",
+      "label": "P6.5",
+      "title": "Third-party commitments to notify breaches",
+      "order": 75,
+      "props": {
+        "code": "P6.5",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "p6-6",
+      "parent": "p6",
+      "kind": "criterion",
+      "label": "P6.6",
+      "title": "Breach notification to affected parties",
+      "order": 76,
+      "props": {
+        "code": "P6.6",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "p6-7",
+      "parent": "p6",
+      "kind": "criterion",
+      "label": "P6.7",
+      "title": "Accounting of personal information held and disclosed, on request",
+      "order": 77,
+      "props": {
+        "code": "P6.7",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "p7",
+      "kind": "category",
+      "label": "P7",
+      "title": "Quality",
+      "order": 78,
+      "props": {
+        "code": "P7",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "p7-1",
+      "parent": "p7",
+      "kind": "criterion",
+      "label": "P7.1",
+      "title": "Personal information kept complete, accurate, and relevant",
+      "order": 79,
+      "props": {
+        "code": "P7.1",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "p8",
+      "kind": "category",
+      "label": "P8",
+      "title": "Monitoring and Enforcement",
+      "order": 80,
+      "props": {
+        "code": "P8",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    },
+    {
+      "id": "p8-1",
+      "parent": "p8",
+      "kind": "criterion",
+      "label": "P8.1",
+      "title": "Privacy compliance monitored; inquiries and complaints addressed",
+      "order": 81,
+      "props": {
+        "code": "P8.1",
+        "url": "https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022"
+      }
+    }
+  ]
+}
