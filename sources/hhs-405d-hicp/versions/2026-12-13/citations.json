@@ -1,0 +1,112 @@
+{
+  "source": "hhs-405d-hicp",
+  "version": "2026-12-13",
+  "upstream": {
+    "url": "https://405d.hhs.gov/",
+    "sha256": "ad8e773dc9544637ce2e44d9ca823eadbfc4ed82f960a9af8c74567a27762c2c",
+    "retrievedAt": "2026-12-13T05:46:31.2395778+00:00",
+    "publisherVersion": "Curated in manual-citations.json, version 2026-12-13."
+  },
+  "items": [
+    {
+      "id": "email-protection-systems",
+      "kind": "practice",
+      "label": "Practice 1",
+      "title": "Email Protection Systems",
+      "order": 1,
+      "props": {
+        "url": "https://405d.hhs.gov/"
+      }
+    },
+    {
+      "id": "endpoint-protection-systems",
+      "kind": "practice",
+      "label": "Practice 2",
+      "title": "Endpoint Protection Systems",
+      "order": 2,
+      "props": {
+        "url": "https://405d.hhs.gov/"
+      }
+    },
+    {
+      "id": "access-management",
+      "kind": "practice",
+      "label": "Practice 3",
+      "title": "Access Management",
+      "order": 3,
+      "props": {
+        "url": "https://405d.hhs.gov/"
+      }
+    },
+    {
+      "id": "data-protection-and-loss-prevention",
+      "kind": "practice",
+      "label": "Practice 4",
+      "title": "Data Protection and Loss Prevention",
+      "order": 4,
+      "props": {
+        "url": "https://405d.hhs.gov/"
+      }
+    },
+    {
+      "id": "asset-management",
+      "kind": "practice",
+      "label": "Practice 5",
+      "title": "Asset Management",
+      "order": 5,
+      "props": {
+        "url": "https://405d.hhs.gov/"
+      }
+    },
+    {
+      "id": "network-management",
+      "kind": "practice",
+      "label": "Practice 6",
+      "title": "Network Management",
+      "order": 6,
+      "props": {
+        "url": "https://405d.hhs.gov/"
+      }
+    },
+    {
+      "id": "vulnerability-management",
+      "kind": "practice",
+      "label": "Practice 7",
+      "title": "Vulnerability Management",
+      "order": 7,
+      "props": {
+        "url": "https://405d.hhs.gov/"
+      }
+    },
+    {
+      "id": "incident-response",
+      "kind": "practice",
+      "label": "Practice 8",
+      "title": "Incident Response",
+      "order": 8,
+      "props": {
+        "url": "https://405d.hhs.gov/"
+      }
+    },
+    {
+      "id": "medical-device-security",
+      "kind": "practice",
+      "label": "Practice 9",
+      "title": "Medical Device Security",
+      "order": 9,
+      "props": {
+        "url": "https://405d.hhs.gov/"
+      }
+    },
+    {
+      "id": "cybersecurity-policies",
+      "kind": "practice",
+      "label": "Practice 10",
+      "title": "Cybersecurity Policies",
+      "order": 10,
+      "props": {
+        "url": "https://405d.hhs.gov/"
+      }
+    }
+  ]
+}

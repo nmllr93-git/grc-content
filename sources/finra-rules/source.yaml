@@ -4,8 +4,10 @@ short-name: "FINRA Rules"
 owner: Financial Industry Regulatory Authority (FINRA)
 jurisdiction: US (broker-dealers)
 content-level: reference
-status: planned
+status: active
 official-url: https://www.finra.org/rules-guidance/rulebooks/finra-rules
-notes: "Free to read online; reuse terms need the lawyer check before any text ships. Start with rule IDs only (e.g. 3110, 4370, 4511)."
+notes: "Manual index (Dec 2026): rule and notice IDs and titles only, no rule text. FINRA rules are free to read online, but reuse terms still need the lawyer check before any text ships (CNT-003), so v1 stays at ID level: Rules 2010, 3110, 4370, 4511 and 4512, plus Regulatory Notices 15-09 (cybersecurity practices) and 21-29 (outsourcing supervision). Edit manual-citations.json to change entries; sync writes the version folder."
+mappable:
+  kinds: [rule, notice]
 loader:
   type: manual
