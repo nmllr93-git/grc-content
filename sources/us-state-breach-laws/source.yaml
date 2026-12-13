@@ -4,8 +4,10 @@ short-name: "State Breach Laws"
 owner: State legislatures
 jurisdiction: US states, DC and territories
 content-level: reference
-status: planned
+status: active
 official-url: https://www.ncsl.org/technology-and-communication/security-breach-notification-laws
-notes: "v1 ships one entry per state with the statute citation and a link to the official text. No summaries of our own in v1 (decided Dec 10)."
+notes: "v1 ships one entry per jurisdiction (50 states, DC, Guam, Puerto Rico, USVI) with the statute citation and, where the official text is freely linked, a link to it. Citations curated Dec 12 2026 from the NCSL index (https://www.ncsl.org/technology-and-communication/security-breach-notification-laws); no summaries of our own in v1 (decided Dec 10). Edit manual-citations.json and bump its version to change this source; sync writes the version folder."
+mappable:
+  kinds: [statute]
 loader:
   type: manual

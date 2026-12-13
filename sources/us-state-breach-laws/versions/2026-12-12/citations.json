@@ -1,0 +1,525 @@
+{
+  "source": "us-state-breach-laws",
+  "version": "2026-12-12",
+  "upstream": {
+    "url": "https://www.ncsl.org/technology-and-communication/security-breach-notification-laws",
+    "sha256": "4fd3e3745a48b509ba97b71775edb63b77f38de90a26166c2ff7073ee2189b38",
+    "retrievedAt": "2026-12-13T00:14:33.5628864+00:00",
+    "publisherVersion": "Curated in manual-citations.json, version 2026-12-12."
+  },
+  "items": [
+    {
+      "id": "al",
+      "kind": "statute",
+      "label": "Ala. Code § 8-38-1 et seq.",
+      "title": "Alabama",
+      "order": 1,
+      "props": {
+        "url": "http://alisondb.legislature.state.al.us/alison/CodeOfAlabama/1975/8-38-2.htm"
+      }
+    },
+    {
+      "id": "ak",
+      "kind": "statute",
+      "label": "Alaska Stat. § 45.48.010 et seq.",
+      "title": "Alaska",
+      "order": 2
+    },
+    {
+      "id": "az",
+      "kind": "statute",
+      "label": "Ariz. Rev. Stat. §§ 18-551 to -552",
+      "title": "Arizona",
+      "order": 3,
+      "props": {
+        "url": "https://www.azleg.gov/viewdocument/?docName=https://www.azleg.gov/ars/18/00551.htm"
+      }
+    },
+    {
+      "id": "ar",
+      "kind": "statute",
+      "label": "Ark. Code §§ 4-110-101 et seq.",
+      "title": "Arkansas",
+      "order": 4
+    },
+    {
+      "id": "ca",
+      "kind": "statute",
+      "label": "Cal. Civ. Code § 1798.82",
+      "title": "California",
+      "order": 5,
+      "props": {
+        "url": "http://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.82."
+      }
+    },
+    {
+      "id": "co",
+      "kind": "statute",
+      "label": "Colo. Rev. Stat. § 6-1-716",
+      "title": "Colorado",
+      "order": 6
+    },
+    {
+      "id": "ct",
+      "kind": "statute",
+      "label": "Conn. Gen. Stat. §§ 36a-701b, 4e-70",
+      "title": "Connecticut",
+      "order": 7,
+      "props": {
+        "url": "http://www.cga.ct.gov/current/pub/chap_669.htm#sec_36a-701b"
+      }
+    },
+    {
+      "id": "de",
+      "kind": "statute",
+      "label": "Del. Code tit. 6, § 12B-101 et seq.",
+      "title": "Delaware",
+      "order": 8,
+      "props": {
+        "url": "http://delcode.delaware.gov/title6/c012b/index.shtml"
+      }
+    },
+    {
+      "id": "fl",
+      "kind": "statute",
+      "label": "Fla. Stat. § 501.171",
+      "title": "Florida",
+      "order": 9,
+      "props": {
+        "url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0500-0599/0501/Sections/0501.171.html"
+      }
+    },
+    {
+      "id": "ga",
+      "kind": "statute",
+      "label": "Ga. Code §§ 10-1-910 to -912; 46-5-214",
+      "title": "Georgia",
+      "order": 10
+    },
+    {
+      "id": "hi",
+      "kind": "statute",
+      "label": "Haw. Rev. Stat. § 487N-1 et seq.",
+      "title": "Hawaii",
+      "order": 11,
+      "props": {
+        "url": "http://www.capitol.hawaii.gov/hrscurrent/Vol11_Ch0476-0490/HRS0487N/HRS_0487N-0001.htm"
+      }
+    },
+    {
+      "id": "id",
+      "kind": "statute",
+      "label": "Idaho Stat. §§ 28-51-104 to -107",
+      "title": "Idaho",
+      "order": 12,
+      "props": {
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/Title28/T28CH51/"
+      }
+    },
+    {
+      "id": "il",
+      "kind": "statute",
+      "label": "815 ILCS §§ 530/1 to 530/25",
+      "title": "Illinois (Personal Information Protection Act)",
+      "order": 13,
+      "props": {
+        "url": "http://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=2702&ChapAct=815%20ILCS%20530/&ChapterID=67&ChapterName=BUSINESS+TRANSACTIONS&ActName=Personal+Information+Protection+Act."
+      }
+    },
+    {
+      "id": "in",
+      "kind": "statute",
+      "label": "Ind. Code § 24-4.9 et seq.",
+      "title": "Indiana",
+      "order": 14,
+      "props": {
+        "url": "http://iga.in.gov/legislative/laws/2020/ic/titles/024#24-4.9"
+      }
+    },
+    {
+      "id": "ia",
+      "kind": "statute",
+      "label": "Iowa Code §§ 715C.1, 715C.2",
+      "title": "Iowa",
+      "order": 15,
+      "props": {
+        "url": "https://www.legis.iowa.gov/docs/code/715c.pdf"
+      }
+    },
+    {
+      "id": "ks",
+      "kind": "statute",
+      "label": "Kan. Stat. § 50-7a01 et seq.",
+      "title": "Kansas",
+      "order": 16,
+      "props": {
+        "url": "http://www.kslegislature.org/li/b2021_22/statute/050_000_0000_chapter/050_007a_0000_article/"
+      }
+    },
+    {
+      "id": "ky",
+      "kind": "statute",
+      "label": "KRS § 365.732",
+      "title": "Kentucky",
+      "order": 17,
+      "props": {
+        "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=43326"
+      }
+    },
+    {
+      "id": "la",
+      "kind": "statute",
+      "label": "La. Rev. Stat. §§ 51:3071 et seq.",
+      "title": "Louisiana",
+      "order": 18,
+      "props": {
+        "url": "https://legis.la.gov/Legis/Law.aspx?d=322027"
+      }
+    },
+    {
+      "id": "me",
+      "kind": "statute",
+      "label": "Me. Rev. Stat. tit. 10, § 1346 et seq.",
+      "title": "Maine",
+      "order": 19,
+      "props": {
+        "url": "https://legislature.maine.gov/legis/statutes/10/title10ch210-Bsec0.html"
+      }
+    },
+    {
+      "id": "md",
+      "kind": "statute",
+      "label": "Md. Code, Com. Law § 14-3504",
+      "title": "Maryland",
+      "order": 20,
+      "props": {
+        "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-3504&enactments=False&archived=False"
+      }
+    },
+    {
+      "id": "ma",
+      "kind": "statute",
+      "label": "Mass. Gen. Laws § 93H-1 et seq.",
+      "title": "Massachusetts",
+      "order": 21,
+      "props": {
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter93H/Section3"
+      }
+    },
+    {
+      "id": "mi",
+      "kind": "statute",
+      "label": "Mich. Comp. Laws §§ 445.63, 445.72",
+      "title": "Michigan",
+      "order": 22,
+      "props": {
+        "url": "http://legislature.mi.gov/doc.aspx?mcl-445-63"
+      }
+    },
+    {
+      "id": "mn",
+      "kind": "statute",
+      "label": "Minn. Stat. §§ 325E.61, 325E.64",
+      "title": "Minnesota",
+      "order": 23,
+      "props": {
+        "url": "https://www.revisor.mn.gov/statutes/?id=325E.61"
+      }
+    },
+    {
+      "id": "ms",
+      "kind": "statute",
+      "label": "Miss. Code § 75-24-29",
+      "title": "Mississippi",
+      "order": 24
+    },
+    {
+      "id": "mo",
+      "kind": "statute",
+      "label": "Mo. Rev. Stat. § 407.1500",
+      "title": "Missouri",
+      "order": 25,
+      "props": {
+        "url": "https://revisor.mo.gov/main/OneSection.aspx?section=407.1500&bid=23329&hl="
+      }
+    },
+    {
+      "id": "mt",
+      "kind": "statute",
+      "label": "Mont. Code §§ 30-14-1704, 33-19-321",
+      "title": "Montana",
+      "order": 26,
+      "props": {
+        "url": "https://leg.mt.gov/bills/mca/title_0300/chapter_0140/part_0170/section_0040/0300-0140-0170-0040.html"
+      }
+    },
+    {
+      "id": "ne",
+      "kind": "statute",
+      "label": "Neb. Rev. Stat. §§ 87-801 et seq.",
+      "title": "Nebraska",
+      "order": 27,
+      "props": {
+        "url": "http://nebraskalegislature.gov/laws/statutes.php?statute=87-801"
+      }
+    },
+    {
+      "id": "nv",
+      "kind": "statute",
+      "label": "Nev. Rev. Stat. §§ 603A.010 et seq.",
+      "title": "Nevada",
+      "order": 28,
+      "props": {
+        "url": "http://www.leg.state.nv.us/NRS/NRS-603A.html"
+      }
+    },
+    {
+      "id": "nh",
+      "kind": "statute",
+      "label": "N.H. Rev. Stat. §§ 359-C:19 to :21",
+      "title": "New Hampshire",
+      "order": 29,
+      "props": {
+        "url": "http://www.gencourt.state.nh.us/rsa/html/XXXI/359-C/359-C-19.htm"
+      }
+    },
+    {
+      "id": "nj",
+      "kind": "statute",
+      "label": "N.J. Stat. §§ 56:8-161, 163",
+      "title": "New Jersey",
+      "order": 30,
+      "props": {
+        "url": "https://lis.njleg.state.nj.us/nxt/gateway.dll?f=templates&fn=default.htm&vid=Publish:10.1048/Enu"
+      }
+    },
+    {
+      "id": "nm",
+      "kind": "statute",
+      "label": "N.M. Stat. §§ 57-12C-1 et seq.",
+      "title": "New Mexico",
+      "order": 31,
+      "props": {
+        "url": "https://laws.nmonesource.com/w/nmos/Chapter-57-NMSA-1978#!b/57-12C-1"
+      }
+    },
+    {
+      "id": "ny",
+      "kind": "statute",
+      "label": "N.Y. Gen. Bus. Law § 899-aa",
+      "title": "New York (SHIELD Act)",
+      "order": 32,
+      "props": {
+        "url": "https://www.nysenate.gov/legislation/laws/GBS/899-AA"
+      }
+    },
+    {
+      "id": "nc",
+      "kind": "statute",
+      "label": "N.C. Gen. Stat. §§ 75-61, 75-65",
+      "title": "North Carolina",
+      "order": 33,
+      "props": {
+        "url": "http://www.ncga.state.nc.us/EnactedLegislation/Statutes/HTML/BySection/Chapter_75/GS_75-61.html"
+      }
+    },
+    {
+      "id": "nd",
+      "kind": "statute",
+      "label": "N.D. Cent. Code ch. 51-30",
+      "title": "North Dakota",
+      "order": 34,
+      "props": {
+        "url": "http://www.legis.nd.gov/cencode/t51c30.pdf"
+      }
+    },
+    {
+      "id": "oh",
+      "kind": "statute",
+      "label": "Ohio Rev. Code §§ 1349.19, 1349.191",
+      "title": "Ohio",
+      "order": 35,
+      "props": {
+        "url": "http://codes.ohio.gov/orc/1349.19"
+      }
+    },
+    {
+      "id": "ok",
+      "kind": "statute",
+      "label": "Okla. Stat. tit. 24, §§ 161 to 166",
+      "title": "Oklahoma",
+      "order": 36,
+      "props": {
+        "url": "http://www.oklegislature.gov/osStatuesTitle.aspx"
+      }
+    },
+    {
+      "id": "or",
+      "kind": "statute",
+      "label": "Oregon Rev. Stat. §§ 646A.600 to .628",
+      "title": "Oregon",
+      "order": 37,
+      "props": {
+        "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors646A.html"
+      }
+    },
+    {
+      "id": "pa",
+      "kind": "statute",
+      "label": "73 Pa. Stat. § 2301 et seq.",
+      "title": "Pennsylvania",
+      "order": 38
+    },
+    {
+      "id": "ri",
+      "kind": "statute",
+      "label": "R.I. Gen. Laws §§ 11-49.3-1 et seq.",
+      "title": "Rhode Island",
+      "order": 39,
+      "props": {
+        "url": "http://webserver.rilin.state.ri.us/Statutes/TITLE11/11-49.3/INDEX.HTM"
+      }
+    },
+    {
+      "id": "sc",
+      "kind": "statute",
+      "label": "S.C. Code § 39-1-90",
+      "title": "South Carolina",
+      "order": 40,
+      "props": {
+        "url": "http://www.scstatehouse.gov/code/t39c001.php"
+      }
+    },
+    {
+      "id": "sd",
+      "kind": "statute",
+      "label": "S.D. Codified Laws §§ 20-40-19 to -26",
+      "title": "South Dakota",
+      "order": 41,
+      "props": {
+        "url": "https://sdlegislature.gov/Statutes/Codified_Laws/DisplayStatute.aspx?Type=Statute&Statute=20-40-19"
+      }
+    },
+    {
+      "id": "tn",
+      "kind": "statute",
+      "label": "Tenn. Code § 47-18-2107",
+      "title": "Tennessee",
+      "order": 42
+    },
+    {
+      "id": "tx",
+      "kind": "statute",
+      "label": "Tex. Bus. & Com. Code §§ 521.002, 521.053",
+      "title": "Texas",
+      "order": 43,
+      "props": {
+        "url": "http://www.statutes.legis.state.tx.us/Docs/BC/htm/BC.521.htm#521.002"
+      }
+    },
+    {
+      "id": "ut",
+      "kind": "statute",
+      "label": "Utah Code §§ 13-44-101 et seq.",
+      "title": "Utah",
+      "order": 44,
+      "props": {
+        "url": "http://le.utah.gov/xcode/Title13/Chapter44/13-44.html?v=C13-44_1800010118000101"
+      }
+    },
+    {
+      "id": "vt",
+      "kind": "statute",
+      "label": "Vt. Stat. tit. 9, §§ 2430, 2435",
+      "title": "Vermont",
+      "order": 45,
+      "props": {
+        "url": "https://legislature.vermont.gov/statutes/chapter/09/062"
+      }
+    },
+    {
+      "id": "va",
+      "kind": "statute",
+      "label": "Va. Code §§ 18.2-186.6, 32.1-127.1:05",
+      "title": "Virginia",
+      "order": 46,
+      "props": {
+        "url": "http://law.lis.virginia.gov/vacode/title18.2/chapter6/section18.2-186.6/"
+      }
+    },
+    {
+      "id": "wa",
+      "kind": "statute",
+      "label": "Wash. Rev. Code § 19.255.010",
+      "title": "Washington",
+      "order": 47,
+      "props": {
+        "url": "http://apps.leg.wa.gov/RCW/default.aspx?cite=19.255.010"
+      }
+    },
+    {
+      "id": "wv",
+      "kind": "statute",
+      "label": "W. Va. Code §§ 46A-2A-101 et seq.",
+      "title": "West Virginia",
+      "order": 48,
+      "props": {
+        "url": "https://code.wvlegislature.gov/46A-2A-101/"
+      }
+    },
+    {
+      "id": "wi",
+      "kind": "statute",
+      "label": "Wis. Stat. § 134.98",
+      "title": "Wisconsin",
+      "order": 49,
+      "props": {
+        "url": "https://docs.legis.wisconsin.gov/statutes/statutes/134/98"
+      }
+    },
+    {
+      "id": "wy",
+      "kind": "statute",
+      "label": "Wyo. Stat. §§ 40-12-501 to -502",
+      "title": "Wyoming",
+      "order": 50,
+      "props": {
+        "url": "https://wyoleg.gov/statutes/compress/title40.pdf"
+      }
+    },
+    {
+      "id": "dc",
+      "kind": "statute",
+      "label": "D.C. Code §§ 28-3851 et seq.",
+      "title": "District of Columbia",
+      "order": 51,
+      "props": {
+        "url": "https://code.dccouncil.us/us/dc/council/code/titles/28/chapters/38/subchapters/II"
+      }
+    },
+    {
+      "id": "gu",
+      "kind": "statute",
+      "label": "9 Guam Code §§ 48-10 et seq.",
+      "title": "Guam",
+      "order": 52,
+      "props": {
+        "url": "http://www.guamcourts.org/CompilerofLaws/GCA/09gca/9gc048.pdf"
+      }
+    },
+    {
+      "id": "pr",
+      "kind": "statute",
+      "label": "10 L.P.R.A. §§ 4051 et seq.",
+      "title": "Puerto Rico",
+      "order": 53
+    },
+    {
+      "id": "vi",
+      "kind": "statute",
+      "label": "V.I. Code tit. 14, § 2209",
+      "title": "U.S. Virgin Islands",
+      "order": 54
+    }
+  ]
+}

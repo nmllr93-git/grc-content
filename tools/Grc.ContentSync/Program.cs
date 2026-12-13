@@ -33,6 +33,7 @@ switch (argList.FirstOrDefault())
         {
             "oscal" => new OscalLoader(http),
             "ecfr" => new EcfrLoader(http),
+            "manual" => new ManualLoader(repo.SourcesDir),
             _ => null,
         }, Console.Out, new OlirXlsxLoader(http, Opt("--file")));
         if (Opt("--file") is not null && Opt("--only") is null)
