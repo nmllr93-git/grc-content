@@ -1,0 +1,1161 @@
+{
+  "version": "2026-12-13",
+  "items": [
+    {
+      "id": "organizational",
+      "kind": "theme",
+      "label": "A.5",
+      "title": "Organizational controls",
+      "order": 1,
+      "props": {
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-1",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.1",
+      "title": "Policies for information security",
+      "order": 2,
+      "props": {
+        "code": "A.5.1",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-2",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.2",
+      "title": "Information security roles and responsibilities",
+      "order": 3,
+      "props": {
+        "code": "A.5.2",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-3",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.3",
+      "title": "Segregation of duties",
+      "order": 4,
+      "props": {
+        "code": "A.5.3",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-4",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.4",
+      "title": "Management responsibilities",
+      "order": 5,
+      "props": {
+        "code": "A.5.4",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-5",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.5",
+      "title": "Contact with authorities",
+      "order": 6,
+      "props": {
+        "code": "A.5.5",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-6",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.6",
+      "title": "Contact with special interest groups",
+      "order": 7,
+      "props": {
+        "code": "A.5.6",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-7",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.7",
+      "title": "Threat intelligence",
+      "order": 8,
+      "props": {
+        "code": "A.5.7",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-8",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.8",
+      "title": "Information security in project management",
+      "order": 9,
+      "props": {
+        "code": "A.5.8",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-9",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.9",
+      "title": "Inventory of information and other associated assets",
+      "order": 10,
+      "props": {
+        "code": "A.5.9",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-10",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.10",
+      "title": "Acceptable use of information and other associated assets",
+      "order": 11,
+      "props": {
+        "code": "A.5.10",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-11",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.11",
+      "title": "Return of assets",
+      "order": 12,
+      "props": {
+        "code": "A.5.11",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-12",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.12",
+      "title": "Classification of information",
+      "order": 13,
+      "props": {
+        "code": "A.5.12",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-13",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.13",
+      "title": "Labelling of information",
+      "order": 14,
+      "props": {
+        "code": "A.5.13",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-14",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.14",
+      "title": "Information transfer",
+      "order": 15,
+      "props": {
+        "code": "A.5.14",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-15",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.15",
+      "title": "Access control",
+      "order": 16,
+      "props": {
+        "code": "A.5.15",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-16",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.16",
+      "title": "Identity management",
+      "order": 17,
+      "props": {
+        "code": "A.5.16",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-17",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.17",
+      "title": "Authentication information",
+      "order": 18,
+      "props": {
+        "code": "A.5.17",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-18",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.18",
+      "title": "Access rights",
+      "order": 19,
+      "props": {
+        "code": "A.5.18",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-19",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.19",
+      "title": "Information security in supplier relationships",
+      "order": 20,
+      "props": {
+        "code": "A.5.19",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-20",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.20",
+      "title": "Addressing information security within supplier agreements",
+      "order": 21,
+      "props": {
+        "code": "A.5.20",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-21",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.21",
+      "title": "Managing information security in the ICT supply chain",
+      "order": 22,
+      "props": {
+        "code": "A.5.21",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-22",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.22",
+      "title": "Monitoring, review and change management of supplier services",
+      "order": 23,
+      "props": {
+        "code": "A.5.22",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-23",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.23",
+      "title": "Information security for use of cloud services",
+      "order": 24,
+      "props": {
+        "code": "A.5.23",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-24",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.24",
+      "title": "Information security incident management planning and preparation",
+      "order": 25,
+      "props": {
+        "code": "A.5.24",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-25",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.25",
+      "title": "Assessment and decision on information security events",
+      "order": 26,
+      "props": {
+        "code": "A.5.25",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-26",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.26",
+      "title": "Response to information security incidents",
+      "order": 27,
+      "props": {
+        "code": "A.5.26",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-27",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.27",
+      "title": "Learning from information security incidents",
+      "order": 28,
+      "props": {
+        "code": "A.5.27",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-28",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.28",
+      "title": "Collection of evidence",
+      "order": 29,
+      "props": {
+        "code": "A.5.28",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-29",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.29",
+      "title": "Information security during disruption",
+      "order": 30,
+      "props": {
+        "code": "A.5.29",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-30",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.30",
+      "title": "ICT readiness for business continuity",
+      "order": 31,
+      "props": {
+        "code": "A.5.30",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-31",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.31",
+      "title": "Legal, statutory, regulatory and contractual requirements",
+      "order": 32,
+      "props": {
+        "code": "A.5.31",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-32",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.32",
+      "title": "Intellectual property rights",
+      "order": 33,
+      "props": {
+        "code": "A.5.32",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-33",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.33",
+      "title": "Protection of records",
+      "order": 34,
+      "props": {
+        "code": "A.5.33",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-34",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.34",
+      "title": "Privacy and protection of personal information",
+      "order": 35,
+      "props": {
+        "code": "A.5.34",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-35",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.35",
+      "title": "Independent review of information security",
+      "order": 36,
+      "props": {
+        "code": "A.5.35",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-36",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.36",
+      "title": "Compliance with policies, rules and standards for information security",
+      "order": 37,
+      "props": {
+        "code": "A.5.36",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-5-37",
+      "parent": "organizational",
+      "kind": "control",
+      "label": "A.5.37",
+      "title": "Documented operating procedures",
+      "order": 38,
+      "props": {
+        "code": "A.5.37",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "people",
+      "kind": "theme",
+      "label": "A.6",
+      "title": "People controls",
+      "order": 39,
+      "props": {
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-6-1",
+      "parent": "people",
+      "kind": "control",
+      "label": "A.6.1",
+      "title": "Screening",
+      "order": 40,
+      "props": {
+        "code": "A.6.1",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-6-2",
+      "parent": "people",
+      "kind": "control",
+      "label": "A.6.2",
+      "title": "Terms and conditions of employment",
+      "order": 41,
+      "props": {
+        "code": "A.6.2",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-6-3",
+      "parent": "people",
+      "kind": "control",
+      "label": "A.6.3",
+      "title": "Information security awareness, education and training",
+      "order": 42,
+      "props": {
+        "code": "A.6.3",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-6-4",
+      "parent": "people",
+      "kind": "control",
+      "label": "A.6.4",
+      "title": "Disciplinary process",
+      "order": 43,
+      "props": {
+        "code": "A.6.4",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-6-5",
+      "parent": "people",
+      "kind": "control",
+      "label": "A.6.5",
+      "title": "Responsibilities after termination or change of employment",
+      "order": 44,
+      "props": {
+        "code": "A.6.5",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-6-6",
+      "parent": "people",
+      "kind": "control",
+      "label": "A.6.6",
+      "title": "Confidentiality or non-disclosure agreements",
+      "order": 45,
+      "props": {
+        "code": "A.6.6",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-6-7",
+      "parent": "people",
+      "kind": "control",
+      "label": "A.6.7",
+      "title": "Remote working",
+      "order": 46,
+      "props": {
+        "code": "A.6.7",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-6-8",
+      "parent": "people",
+      "kind": "control",
+      "label": "A.6.8",
+      "title": "Information security event reporting",
+      "order": 47,
+      "props": {
+        "code": "A.6.8",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "physical",
+      "kind": "theme",
+      "label": "A.7",
+      "title": "Physical controls",
+      "order": 48,
+      "props": {
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-7-1",
+      "parent": "physical",
+      "kind": "control",
+      "label": "A.7.1",
+      "title": "Physical security perimeters",
+      "order": 49,
+      "props": {
+        "code": "A.7.1",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-7-2",
+      "parent": "physical",
+      "kind": "control",
+      "label": "A.7.2",
+      "title": "Physical entry",
+      "order": 50,
+      "props": {
+        "code": "A.7.2",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-7-3",
+      "parent": "physical",
+      "kind": "control",
+      "label": "A.7.3",
+      "title": "Securing offices, rooms and facilities",
+      "order": 51,
+      "props": {
+        "code": "A.7.3",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-7-4",
+      "parent": "physical",
+      "kind": "control",
+      "label": "A.7.4",
+      "title": "Physical security monitoring",
+      "order": 52,
+      "props": {
+        "code": "A.7.4",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-7-5",
+      "parent": "physical",
+      "kind": "control",
+      "label": "A.7.5",
+      "title": "Protecting against physical and environmental threats",
+      "order": 53,
+      "props": {
+        "code": "A.7.5",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-7-6",
+      "parent": "physical",
+      "kind": "control",
+      "label": "A.7.6",
+      "title": "Working in secure areas",
+      "order": 54,
+      "props": {
+        "code": "A.7.6",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-7-7",
+      "parent": "physical",
+      "kind": "control",
+      "label": "A.7.7",
+      "title": "Clear desk and clear screen",
+      "order": 55,
+      "props": {
+        "code": "A.7.7",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-7-8",
+      "parent": "physical",
+      "kind": "control",
+      "label": "A.7.8",
+      "title": "Equipment siting and protection",
+      "order": 56,
+      "props": {
+        "code": "A.7.8",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-7-9",
+      "parent": "physical",
+      "kind": "control",
+      "label": "A.7.9",
+      "title": "Security of assets off-premises",
+      "order": 57,
+      "props": {
+        "code": "A.7.9",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-7-10",
+      "parent": "physical",
+      "kind": "control",
+      "label": "A.7.10",
+      "title": "Storage media",
+      "order": 58,
+      "props": {
+        "code": "A.7.10",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-7-11",
+      "parent": "physical",
+      "kind": "control",
+      "label": "A.7.11",
+      "title": "Supporting utilities",
+      "order": 59,
+      "props": {
+        "code": "A.7.11",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-7-12",
+      "parent": "physical",
+      "kind": "control",
+      "label": "A.7.12",
+      "title": "Cabling security",
+      "order": 60,
+      "props": {
+        "code": "A.7.12",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-7-13",
+      "parent": "physical",
+      "kind": "control",
+      "label": "A.7.13",
+      "title": "Equipment maintenance",
+      "order": 61,
+      "props": {
+        "code": "A.7.13",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-7-14",
+      "parent": "physical",
+      "kind": "control",
+      "label": "A.7.14",
+      "title": "Secure disposal or re-use of equipment",
+      "order": 62,
+      "props": {
+        "code": "A.7.14",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "technological",
+      "kind": "theme",
+      "label": "A.8",
+      "title": "Technological controls",
+      "order": 63,
+      "props": {
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-1",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.1",
+      "title": "User endpoint devices",
+      "order": 64,
+      "props": {
+        "code": "A.8.1",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-2",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.2",
+      "title": "Privileged access rights",
+      "order": 65,
+      "props": {
+        "code": "A.8.2",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-3",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.3",
+      "title": "Information access restriction",
+      "order": 66,
+      "props": {
+        "code": "A.8.3",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-4",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.4",
+      "title": "Access to source code",
+      "order": 67,
+      "props": {
+        "code": "A.8.4",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-5",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.5",
+      "title": "Secure authentication",
+      "order": 68,
+      "props": {
+        "code": "A.8.5",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-6",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.6",
+      "title": "Capacity management",
+      "order": 69,
+      "props": {
+        "code": "A.8.6",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-7",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.7",
+      "title": "Protection against malware",
+      "order": 70,
+      "props": {
+        "code": "A.8.7",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-8",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.8",
+      "title": "Management of technical vulnerabilities",
+      "order": 71,
+      "props": {
+        "code": "A.8.8",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-9",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.9",
+      "title": "Configuration management",
+      "order": 72,
+      "props": {
+        "code": "A.8.9",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-10",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.10",
+      "title": "Information deletion",
+      "order": 73,
+      "props": {
+        "code": "A.8.10",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-11",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.11",
+      "title": "Data masking",
+      "order": 74,
+      "props": {
+        "code": "A.8.11",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-12",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.12",
+      "title": "Data leakage prevention",
+      "order": 75,
+      "props": {
+        "code": "A.8.12",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-13",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.13",
+      "title": "Information backup",
+      "order": 76,
+      "props": {
+        "code": "A.8.13",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-14",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.14",
+      "title": "Redundancy of information processing facilities",
+      "order": 77,
+      "props": {
+        "code": "A.8.14",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-15",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.15",
+      "title": "Logging",
+      "order": 78,
+      "props": {
+        "code": "A.8.15",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-16",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.16",
+      "title": "Monitoring activities",
+      "order": 79,
+      "props": {
+        "code": "A.8.16",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-17",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.17",
+      "title": "Clock synchronization",
+      "order": 80,
+      "props": {
+        "code": "A.8.17",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-18",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.18",
+      "title": "Use of privileged utility programs",
+      "order": 81,
+      "props": {
+        "code": "A.8.18",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-19",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.19",
+      "title": "Installation of software on operational systems",
+      "order": 82,
+      "props": {
+        "code": "A.8.19",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-20",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.20",
+      "title": "Networks security",
+      "order": 83,
+      "props": {
+        "code": "A.8.20",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-21",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.21",
+      "title": "Security of network services",
+      "order": 84,
+      "props": {
+        "code": "A.8.21",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-22",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.22",
+      "title": "Segregation of networks",
+      "order": 85,
+      "props": {
+        "code": "A.8.22",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-23",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.23",
+      "title": "Web filtering",
+      "order": 86,
+      "props": {
+        "code": "A.8.23",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-24",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.24",
+      "title": "Use of cryptography",
+      "order": 87,
+      "props": {
+        "code": "A.8.24",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-25",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.25",
+      "title": "Secure development life cycle",
+      "order": 88,
+      "props": {
+        "code": "A.8.25",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-26",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.26",
+      "title": "Application security requirements",
+      "order": 89,
+      "props": {
+        "code": "A.8.26",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-27",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.27",
+      "title": "Secure system architecture and engineering principles",
+      "order": 90,
+      "props": {
+        "code": "A.8.27",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-28",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.28",
+      "title": "Secure coding",
+      "order": 91,
+      "props": {
+        "code": "A.8.28",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-29",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.29",
+      "title": "Security testing in development and acceptance",
+      "order": 92,
+      "props": {
+        "code": "A.8.29",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-30",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.30",
+      "title": "Outsourced development",
+      "order": 93,
+      "props": {
+        "code": "A.8.30",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-31",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.31",
+      "title": "Separation of development, test and production environments",
+      "order": 94,
+      "props": {
+        "code": "A.8.31",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-32",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.32",
+      "title": "Change management",
+      "order": 95,
+      "props": {
+        "code": "A.8.32",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-33",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.33",
+      "title": "Test information",
+      "order": 96,
+      "props": {
+        "code": "A.8.33",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    },
+    {
+      "id": "a-8-34",
+      "parent": "technological",
+      "kind": "control",
+      "label": "A.8.34",
+      "title": "Protection of information systems during audit testing",
+      "order": 97,
+      "props": {
+        "code": "A.8.34",
+        "url": "https://www.iso.org/standard/27001"
+      }
+    }
+  ]
+}
