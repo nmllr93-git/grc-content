@@ -46,12 +46,22 @@ public class ManualLoaderTests : IDisposable
     }
 
     [Fact]
-    public async Task Missing_or_empty_manual_file_fails_loudly()
+    public async Task Missing_file_skips_a_planned_source_but_fails_an_active_one()
     {
         var loader = new ManualLoader(Path.Combine(_root, "sources"));
-        await Assert.ThrowsAsync<InvalidDataException>(() => loader.LoadAsync(Source()));
+        var ex = await Assert.ThrowsAsync<ManualLoader.ManualNotCuratedException>(() => loader.LoadAsync(Source()));
+        Assert.Equal("manual-one", ex.SourceId);
+        SourceManifest active = Source();
+        active.Status = "active";
+        await Assert.ThrowsAsync<InvalidDataException>(() => loader.LoadAsync(active));
+    }
+
+    [Fact]
+    public async Task Empty_manual_file_fails_loudly()
+    {
         Manual("{ \"version\": \"2026-12-12\", \"items\": [] }");
-        await Assert.ThrowsAsync<InvalidDataException>(() => loader.LoadAsync(Source()));
+        await Assert.ThrowsAsync<InvalidDataException>(
+            () => new ManualLoader(Path.Combine(_root, "sources")).LoadAsync(Source()));
     }
 
     [Fact]

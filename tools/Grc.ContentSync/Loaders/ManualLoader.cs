@@ -14,6 +14,12 @@ public sealed class ManualLoader(string sourcesDir) : ILoader
         var path = Path.Combine(sourcesDir, source.Folder, "manual-citations.json");
         if (!File.Exists(path))
         {
+            // Not curated yet: a planned manual source is skipped by sync, not a failure.
+            // (An active source missing its file is a real error and fails loudly.)
+            if (source.Status == "planned")
+            {
+                throw new ManualNotCuratedException(source.Id);
+            }
             throw new InvalidDataException($"{source.Id}: manual loader needs {path} (curated citations).");
         }
         var bytes = File.ReadAllBytes(path);
@@ -57,6 +63,13 @@ public sealed class ManualLoader(string sourcesDir) : ILoader
             },
             Items = items,
         });
+    }
+
+    /// <summary>A planned manual source with no curated file yet: sync skips it instead of failing.</summary>
+    public sealed class ManualNotCuratedException(string sourceId)
+        : Exception($"{sourceId}: planned manual source has no manual-citations.json yet; skipping.")
+    {
+        public string SourceId { get; } = sourceId;
     }
 
     private sealed class ManualSet
