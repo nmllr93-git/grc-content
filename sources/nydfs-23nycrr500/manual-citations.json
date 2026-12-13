@@ -1,0 +1,29 @@
+{
+  "version": "2026-12-13",
+  "items": [
+    { "id": "500-0", "kind": "section", "label": "500.0", "title": "Introduction", "order": 1, "props": { "url": "https://www.dfs.ny.gov/industry-guidance/cybersecurity" } },
+    { "id": "500-1", "kind": "section", "label": "500.1", "title": "Definitions", "order": 2, "props": { "url": "https://www.dfs.ny.gov/industry-guidance/cybersecurity" } },
+    { "id": "500-2", "kind": "section", "label": "500.2", "title": "Cybersecurity program", "order": 3, "props": { "url": "https://www.dfs.ny.gov/industry-guidance/cybersecurity" } },
+    { "id": "500-3", "kind": "section", "label": "500.3", "title": "Cybersecurity policy", "order": 4, "props": { "url": "https://www.dfs.ny.gov/industry-guidance/cybersecurity" } },
+    { "id": "500-4", "kind": "section", "label": "500.4", "title": "Cybersecurity governance", "order": 5, "props": { "url": "https://www.dfs.ny.gov/industry-guidance/cybersecurity" } },
+    { "id": "500-5", "kind": "section", "label": "500.5", "title": "Vulnerability management", "order": 6, "props": { "url": "https://www.dfs.ny.gov/industry-guidance/cybersecurity" } },
+    { "id": "500-6", "kind": "section", "label": "500.6", "title": "Audit trail", "order": 7, "props": { "url": "https://www.dfs.ny.gov/industry-guidance/cybersecurity" } },
+    { "id": "500-7", "kind": "section", "label": "500.7", "title": "Access privileges and management", "order": 8, "props": { "url": "https://www.dfs.ny.gov/industry-guidance/cybersecurity" } },
+    { "id": "500-8", "kind": "section", "label": "500.8", "title": "Application security", "order": 9, "props": { "url": "https://www.dfs.ny.gov/industry-guidance/cybersecurity" } },
+    { "id": "500-9", "kind": "section", "label": "500.9", "title": "Risk assessment", "order": 10, "props": { "url": "https://www.dfs.ny.gov/industry-guidance/cybersecurity" } },
+    { "id": "500-10", "kind": "section", "label": "500.10", "title": "Cybersecurity personnel and intelligence", "order": 11, "props": { "url": "https://www.dfs.ny.gov/industry-guidance/cybersecurity" } },
+    { "id": "500-11", "kind": "section", "label": "500.11", "title": "Third-party service provider security policy", "order": 12, "props": { "url": "https://www.dfs.ny.gov/industry-guidance/cybersecurity" } },
+    { "id": "500-12", "kind": "section", "label": "500.12", "title": "Multi-factor authentication", "order": 13, "props": { "url": "https://www.dfs.ny.gov/industry-guidance/cybersecurity" } },
+    { "id": "500-13", "kind": "section", "label": "500.13", "title": "Asset management and data retention requirements", "order": 14, "props": { "url": "https://www.dfs.ny.gov/industry-guidance/cybersecurity" } },
+    { "id": "500-14", "kind": "section", "label": "500.14", "title": "Monitoring and training", "order": 15, "props": { "url": "https://www.dfs.ny.gov/industry-guidance/cybersecurity" } },
+    { "id": "500-15", "kind": "section", "label": "500.15", "title": "Encryption of nonpublic information", "order": 16, "props": { "url": "https://www.dfs.ny.gov/industry-guidance/cybersecurity" } },
+    { "id": "500-16", "kind": "section", "label": "500.16", "title": "Incident response and business continuity management", "order": 17, "props": { "url": "https://www.dfs.ny.gov/industry-guidance/cybersecurity" } },
+    { "id": "500-17", "kind": "section", "label": "500.17", "title": "Notices to superintendent", "order": 18, "props": { "url": "https://www.dfs.ny.gov/industry-guidance/cybersecurity" } },
+    { "id": "500-19", "kind": "section", "label": "500.19", "title": "Exemptions", "order": 19, "props": { "url": "https://www.dfs.ny.gov/industry-guidance/cybersecurity" } },
+    { "id": "500-20", "kind": "section", "label": "500.20", "title": "Enforcement", "order": 20, "props": { "url": "https://www.dfs.ny.gov/industry-guidance/cybersecurity" } },
+    { "id": "500-21", "kind": "section", "label": "500.21", "title": "Effective date", "order": 21, "props": { "url": "https://www.dfs.ny.gov/industry-guidance/cybersecurity" } },
+    { "id": "500-22", "kind": "section", "label": "500.22", "title": "Transitional periods", "order": 22, "props": { "url": "https://www.dfs.ny.gov/industry-guidance/cybersecurity" } },
+    { "id": "500-23", "kind": "section", "label": "500.23", "title": "Severability", "order": 23, "props": { "url": "https://www.dfs.ny.gov/industry-guidance/cybersecurity" } },
+    { "id": "500-24", "kind": "section", "label": "500.24", "title": "Exemptions from electronic filing and submission requirements", "order": 24, "props": { "url": "https://www.dfs.ny.gov/industry-guidance/cybersecurity" } }
+  ]
+}
