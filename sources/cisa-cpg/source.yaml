@@ -3,9 +3,11 @@ name: "CISA Cross-Sector Cybersecurity Performance Goals"
 short-name: "CISA CPGs"
 owner: Cybersecurity and Infrastructure Security Agency (CISA)
 jurisdiction: US (voluntary)
-content-level: full
-status: planned
+content-level: reference
+status: active
 official-url: https://www.cisa.gov/cross-sector-cybersecurity-performance-goals
-notes: "Small; load by hand from the published goals."
+notes: "Manual index (Dec 2026): one entry per Performance Goals 2.0 goal (34 goals in the Govern, Identify, Protect, Detect, Respond and Recover functions), taken from CISA's published CPG 2.0 list. Reference level for now: titles and codes only, no publisher text, until a fuller loader is justified. Edit manual-citations.json to change entries; sync writes the version folder."
+mappable:
+  kinds: [goal]
 loader:
   type: manual
