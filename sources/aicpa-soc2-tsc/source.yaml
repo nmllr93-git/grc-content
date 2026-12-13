@@ -6,7 +6,7 @@ jurisdiction: US (attestation)
 content-level: reference
 status: active
 official-url: https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022
-notes: "Manual index (Dec 2026): the 33 Common Criteria (CC1.1 to CC9.2) that every SOC 2 report covers, grouped under CC1 to CC9. Criteria IDs and our own short titles only; the criteria text is AICPA's and does not ship here. The optional Availability, Confidentiality, Processing Integrity and Privacy criteria (28 more) follow in a later version. Edit manual-citations.json to change entries; sync writes the version folder."
+notes: "Manual index (Dec 2026): all 61 Trust Services Criteria. The 33 Common Criteria (CC1.1 to CC9.2) every SOC 2 report covers, plus the optional categories engagements add: Availability A1.1-A1.3, Processing Integrity PI1.1-PI1.5, Confidentiality C1.1-C1.2, and Privacy P1.1-P8.1 (18). Criteria IDs and our own short titles only; the criteria text is AICPA's and does not ship here. Counts cross-checked against independent TSC listings. Edit manual-citations.json to change entries; sync writes the version folder."
 mappable:
   kinds: [criterion]
 loader:
