@@ -1,5 +1,7 @@
 id: defense
 name: Defense and federal contractors
-description: Controlled Unclassified Information and CMMC. Rev. 2 and the CMMC rules come next.
+description: Controlled Unclassified Information and CMMC. SP 800-171 Rev. 3, SP 800-171 Rev. 2 (the CMMC Level 2 basis) and CMMC 2.0 levels 1-3.
 sources:
   - nist-sp800-171-r3
+  - nist-sp800-171-r2
+  - cmmc-2.0

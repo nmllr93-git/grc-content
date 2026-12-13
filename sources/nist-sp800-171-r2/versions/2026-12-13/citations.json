@@ -1,0 +1,1487 @@
+{
+  "source": "nist-sp800-171-r2",
+  "version": "2026-12-13",
+  "edition": "Rev. 2",
+  "upstream": {
+    "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final",
+    "sha256": "777518f624319bd477d91a55ea39cf98659e5457237014f9536348715151c7b4",
+    "retrievedAt": "2026-12-13T22:01:13.9782821+00:00",
+    "publisherVersion": "Curated in manual-citations.json, version 2026-12-13."
+  },
+  "items": [
+    {
+      "id": "sp800-171-r2-f1",
+      "kind": "family",
+      "label": "3.1",
+      "title": "Access Control",
+      "order": 1,
+      "props": {
+        "code": "AC",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-1-1",
+      "parent": "sp800-171-r2-f1",
+      "kind": "control",
+      "label": "3.1.1",
+      "title": "Authorize system access",
+      "order": 2,
+      "props": {
+        "code": "3.1.1",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-1-2",
+      "parent": "sp800-171-r2-f1",
+      "kind": "control",
+      "label": "3.1.2",
+      "title": "Limit transactions and functions by authorization",
+      "order": 3,
+      "props": {
+        "code": "3.1.2",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-1-3",
+      "parent": "sp800-171-r2-f1",
+      "kind": "control",
+      "label": "3.1.3",
+      "title": "Control CUI flow by authorization",
+      "order": 4,
+      "props": {
+        "code": "3.1.3",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-1-4",
+      "parent": "sp800-171-r2-f1",
+      "kind": "control",
+      "label": "3.1.4",
+      "title": "Separation of duties",
+      "order": 5,
+      "props": {
+        "code": "3.1.4",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-1-5",
+      "parent": "sp800-171-r2-f1",
+      "kind": "control",
+      "label": "3.1.5",
+      "title": "Least privilege, including privileged accounts",
+      "order": 6,
+      "props": {
+        "code": "3.1.5",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-1-6",
+      "parent": "sp800-171-r2-f1",
+      "kind": "control",
+      "label": "3.1.6",
+      "title": "Non-privileged accounts for nonsecurity functions",
+      "order": 7,
+      "props": {
+        "code": "3.1.6",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-1-7",
+      "parent": "sp800-171-r2-f1",
+      "kind": "control",
+      "label": "3.1.7",
+      "title": "Privileged functions: prevent and audit",
+      "order": 8,
+      "props": {
+        "code": "3.1.7",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-1-8",
+      "parent": "sp800-171-r2-f1",
+      "kind": "control",
+      "label": "3.1.8",
+      "title": "Limit unsuccessful logon attempts",
+      "order": 9,
+      "props": {
+        "code": "3.1.8",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-1-9",
+      "parent": "sp800-171-r2-f1",
+      "kind": "control",
+      "label": "3.1.9",
+      "title": "Privacy and security notices",
+      "order": 10,
+      "props": {
+        "code": "3.1.9",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-1-10",
+      "parent": "sp800-171-r2-f1",
+      "kind": "control",
+      "label": "3.1.10",
+      "title": "Session lock with hidden displays",
+      "order": 11,
+      "props": {
+        "code": "3.1.10",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-1-11",
+      "parent": "sp800-171-r2-f1",
+      "kind": "control",
+      "label": "3.1.11",
+      "title": "Automatic session termination",
+      "order": 12,
+      "props": {
+        "code": "3.1.11",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-1-12",
+      "parent": "sp800-171-r2-f1",
+      "kind": "control",
+      "label": "3.1.12",
+      "title": "Remote access session monitoring and control",
+      "order": 13,
+      "props": {
+        "code": "3.1.12",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-1-13",
+      "parent": "sp800-171-r2-f1",
+      "kind": "control",
+      "label": "3.1.13",
+      "title": "Encrypt remote access sessions",
+      "order": 14,
+      "props": {
+        "code": "3.1.13",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-1-14",
+      "parent": "sp800-171-r2-f1",
+      "kind": "control",
+      "label": "3.1.14",
+      "title": "Route remote access through managed points",
+      "order": 15,
+      "props": {
+        "code": "3.1.14",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-1-15",
+      "parent": "sp800-171-r2-f1",
+      "kind": "control",
+      "label": "3.1.15",
+      "title": "Authorize remote privileged commands and access",
+      "order": 16,
+      "props": {
+        "code": "3.1.15",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-1-16",
+      "parent": "sp800-171-r2-f1",
+      "kind": "control",
+      "label": "3.1.16",
+      "title": "Authorize wireless connections first",
+      "order": 17,
+      "props": {
+        "code": "3.1.16",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-1-17",
+      "parent": "sp800-171-r2-f1",
+      "kind": "control",
+      "label": "3.1.17",
+      "title": "Protect wireless access with authentication and encryption",
+      "order": 18,
+      "props": {
+        "code": "3.1.17",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-1-18",
+      "parent": "sp800-171-r2-f1",
+      "kind": "control",
+      "label": "3.1.18",
+      "title": "Control mobile device connections",
+      "order": 19,
+      "props": {
+        "code": "3.1.18",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-1-19",
+      "parent": "sp800-171-r2-f1",
+      "kind": "control",
+      "label": "3.1.19",
+      "title": "Encrypt CUI on mobile devices",
+      "order": 20,
+      "props": {
+        "code": "3.1.19",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-1-20",
+      "parent": "sp800-171-r2-f1",
+      "kind": "control",
+      "label": "3.1.20",
+      "title": "Verify and limit external system connections",
+      "order": 21,
+      "props": {
+        "code": "3.1.20",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-1-21",
+      "parent": "sp800-171-r2-f1",
+      "kind": "control",
+      "label": "3.1.21",
+      "title": "Limit portable storage on external systems",
+      "order": 22,
+      "props": {
+        "code": "3.1.21",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-1-22",
+      "parent": "sp800-171-r2-f1",
+      "kind": "control",
+      "label": "3.1.22",
+      "title": "Control CUI on publicly accessible systems",
+      "order": 23,
+      "props": {
+        "code": "3.1.22",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-f2",
+      "kind": "family",
+      "label": "3.2",
+      "title": "Awareness and Training",
+      "order": 24,
+      "props": {
+        "code": "AT",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-2-1",
+      "parent": "sp800-171-r2-f2",
+      "kind": "control",
+      "label": "3.2.1",
+      "title": "Security awareness of risks, policies and procedures",
+      "order": 25,
+      "props": {
+        "code": "3.2.1",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-2-2",
+      "parent": "sp800-171-r2-f2",
+      "kind": "control",
+      "label": "3.2.2",
+      "title": "Role-based security training",
+      "order": 26,
+      "props": {
+        "code": "3.2.2",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-2-3",
+      "parent": "sp800-171-r2-f2",
+      "kind": "control",
+      "label": "3.2.3",
+      "title": "Insider threat awareness training",
+      "order": 27,
+      "props": {
+        "code": "3.2.3",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-f3",
+      "kind": "family",
+      "label": "3.3",
+      "title": "Audit and Accountability",
+      "order": 28,
+      "props": {
+        "code": "AU",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-3-1",
+      "parent": "sp800-171-r2-f3",
+      "kind": "control",
+      "label": "3.3.1",
+      "title": "Create and retain audit logs",
+      "order": 29,
+      "props": {
+        "code": "3.3.1",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-3-2",
+      "parent": "sp800-171-r2-f3",
+      "kind": "control",
+      "label": "3.3.2",
+      "title": "Trace actions to individual users",
+      "order": 30,
+      "props": {
+        "code": "3.3.2",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-3-3",
+      "parent": "sp800-171-r2-f3",
+      "kind": "control",
+      "label": "3.3.3",
+      "title": "Review and update logged events",
+      "order": 31,
+      "props": {
+        "code": "3.3.3",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-3-4",
+      "parent": "sp800-171-r2-f3",
+      "kind": "control",
+      "label": "3.3.4",
+      "title": "Alert on audit logging failure",
+      "order": 32,
+      "props": {
+        "code": "3.3.4",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-3-5",
+      "parent": "sp800-171-r2-f3",
+      "kind": "control",
+      "label": "3.3.5",
+      "title": "Correlate audit review for investigation",
+      "order": 33,
+      "props": {
+        "code": "3.3.5",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-3-6",
+      "parent": "sp800-171-r2-f3",
+      "kind": "control",
+      "label": "3.3.6",
+      "title": "Audit record reduction and reporting",
+      "order": 34,
+      "props": {
+        "code": "3.3.6",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-3-7",
+      "parent": "sp800-171-r2-f3",
+      "kind": "control",
+      "label": "3.3.7",
+      "title": "Synchronize clocks with authoritative source",
+      "order": 35,
+      "props": {
+        "code": "3.3.7",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-3-8",
+      "parent": "sp800-171-r2-f3",
+      "kind": "control",
+      "label": "3.3.8",
+      "title": "Protect audit information and tools",
+      "order": 36,
+      "props": {
+        "code": "3.3.8",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-3-9",
+      "parent": "sp800-171-r2-f3",
+      "kind": "control",
+      "label": "3.3.9",
+      "title": "Limit audit management to privileged subset",
+      "order": 37,
+      "props": {
+        "code": "3.3.9",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-f4",
+      "kind": "family",
+      "label": "3.4",
+      "title": "Configuration Management",
+      "order": 38,
+      "props": {
+        "code": "CM",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-4-1",
+      "parent": "sp800-171-r2-f4",
+      "kind": "control",
+      "label": "3.4.1",
+      "title": "Baseline configurations and inventories",
+      "order": 39,
+      "props": {
+        "code": "3.4.1",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-4-2",
+      "parent": "sp800-171-r2-f4",
+      "kind": "control",
+      "label": "3.4.2",
+      "title": "Security configuration settings",
+      "order": 40,
+      "props": {
+        "code": "3.4.2",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-4-3",
+      "parent": "sp800-171-r2-f4",
+      "kind": "control",
+      "label": "3.4.3",
+      "title": "Track and approve changes",
+      "order": 41,
+      "props": {
+        "code": "3.4.3",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-4-4",
+      "parent": "sp800-171-r2-f4",
+      "kind": "control",
+      "label": "3.4.4",
+      "title": "Analyze security impact of changes",
+      "order": 42,
+      "props": {
+        "code": "3.4.4",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-4-5",
+      "parent": "sp800-171-r2-f4",
+      "kind": "control",
+      "label": "3.4.5",
+      "title": "Access restrictions for changes",
+      "order": 43,
+      "props": {
+        "code": "3.4.5",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-4-6",
+      "parent": "sp800-171-r2-f4",
+      "kind": "control",
+      "label": "3.4.6",
+      "title": "Least functionality",
+      "order": 44,
+      "props": {
+        "code": "3.4.6",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-4-7",
+      "parent": "sp800-171-r2-f4",
+      "kind": "control",
+      "label": "3.4.7",
+      "title": "Restrict nonessential programs, ports and services",
+      "order": 45,
+      "props": {
+        "code": "3.4.7",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-4-8",
+      "parent": "sp800-171-r2-f4",
+      "kind": "control",
+      "label": "3.4.8",
+      "title": "Deny-by-exception or allow-by-exception software policy",
+      "order": 46,
+      "props": {
+        "code": "3.4.8",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-4-9",
+      "parent": "sp800-171-r2-f4",
+      "kind": "control",
+      "label": "3.4.9",
+      "title": "Control and monitor user-installed software",
+      "order": 47,
+      "props": {
+        "code": "3.4.9",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-f5",
+      "kind": "family",
+      "label": "3.5",
+      "title": "Identification and Authentication",
+      "order": 48,
+      "props": {
+        "code": "IA",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-5-1",
+      "parent": "sp800-171-r2-f5",
+      "kind": "control",
+      "label": "3.5.1",
+      "title": "Identify users, processes and devices",
+      "order": 49,
+      "props": {
+        "code": "3.5.1",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-5-2",
+      "parent": "sp800-171-r2-f5",
+      "kind": "control",
+      "label": "3.5.2",
+      "title": "Authenticate identities before access",
+      "order": 50,
+      "props": {
+        "code": "3.5.2",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-5-3",
+      "parent": "sp800-171-r2-f5",
+      "kind": "control",
+      "label": "3.5.3",
+      "title": "Multifactor authentication for privileged and network access",
+      "order": 51,
+      "props": {
+        "code": "3.5.3",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-5-4",
+      "parent": "sp800-171-r2-f5",
+      "kind": "control",
+      "label": "3.5.4",
+      "title": "Replay-resistant authentication",
+      "order": 52,
+      "props": {
+        "code": "3.5.4",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-5-5",
+      "parent": "sp800-171-r2-f5",
+      "kind": "control",
+      "label": "3.5.5",
+      "title": "Prevent identifier reuse",
+      "order": 53,
+      "props": {
+        "code": "3.5.5",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-5-6",
+      "parent": "sp800-171-r2-f5",
+      "kind": "control",
+      "label": "3.5.6",
+      "title": "Disable inactive identifiers",
+      "order": 54,
+      "props": {
+        "code": "3.5.6",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-5-7",
+      "parent": "sp800-171-r2-f5",
+      "kind": "control",
+      "label": "3.5.7",
+      "title": "Password complexity and change of characters",
+      "order": 55,
+      "props": {
+        "code": "3.5.7",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-5-8",
+      "parent": "sp800-171-r2-f5",
+      "kind": "control",
+      "label": "3.5.8",
+      "title": "Password reuse limits",
+      "order": 56,
+      "props": {
+        "code": "3.5.8",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-5-9",
+      "parent": "sp800-171-r2-f5",
+      "kind": "control",
+      "label": "3.5.9",
+      "title": "Temporary passwords changed immediately",
+      "order": 57,
+      "props": {
+        "code": "3.5.9",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-5-10",
+      "parent": "sp800-171-r2-f5",
+      "kind": "control",
+      "label": "3.5.10",
+      "title": "Cryptographically protect passwords",
+      "order": 58,
+      "props": {
+        "code": "3.5.10",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-5-11",
+      "parent": "sp800-171-r2-f5",
+      "kind": "control",
+      "label": "3.5.11",
+      "title": "Obscure authentication feedback",
+      "order": 59,
+      "props": {
+        "code": "3.5.11",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-f6",
+      "kind": "family",
+      "label": "3.6",
+      "title": "Incident Response",
+      "order": 60,
+      "props": {
+        "code": "IR",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-6-1",
+      "parent": "sp800-171-r2-f6",
+      "kind": "control",
+      "label": "3.6.1",
+      "title": "Incident handling capability",
+      "order": 61,
+      "props": {
+        "code": "3.6.1",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-6-2",
+      "parent": "sp800-171-r2-f6",
+      "kind": "control",
+      "label": "3.6.2",
+      "title": "Track, document and report incidents",
+      "order": 62,
+      "props": {
+        "code": "3.6.2",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-6-3",
+      "parent": "sp800-171-r2-f6",
+      "kind": "control",
+      "label": "3.6.3",
+      "title": "Test incident response capability",
+      "order": 63,
+      "props": {
+        "code": "3.6.3",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-f7",
+      "kind": "family",
+      "label": "3.7",
+      "title": "Maintenance",
+      "order": 64,
+      "props": {
+        "code": "MA",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-7-1",
+      "parent": "sp800-171-r2-f7",
+      "kind": "control",
+      "label": "3.7.1",
+      "title": "Perform system maintenance",
+      "order": 65,
+      "props": {
+        "code": "3.7.1",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-7-2",
+      "parent": "sp800-171-r2-f7",
+      "kind": "control",
+      "label": "3.7.2",
+      "title": "Control maintenance tools and personnel",
+      "order": 66,
+      "props": {
+        "code": "3.7.2",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-7-3",
+      "parent": "sp800-171-r2-f7",
+      "kind": "control",
+      "label": "3.7.3",
+      "title": "Sanitize CUI from equipment sent off-site",
+      "order": 67,
+      "props": {
+        "code": "3.7.3",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-7-4",
+      "parent": "sp800-171-r2-f7",
+      "kind": "control",
+      "label": "3.7.4",
+      "title": "Inspect diagnostic media for malicious code",
+      "order": 68,
+      "props": {
+        "code": "3.7.4",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-7-5",
+      "parent": "sp800-171-r2-f7",
+      "kind": "control",
+      "label": "3.7.5",
+      "title": "Multifactor nonlocal maintenance sessions",
+      "order": 69,
+      "props": {
+        "code": "3.7.5",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-7-6",
+      "parent": "sp800-171-r2-f7",
+      "kind": "control",
+      "label": "3.7.6",
+      "title": "Supervise unauthorized maintenance personnel",
+      "order": 70,
+      "props": {
+        "code": "3.7.6",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-f8",
+      "kind": "family",
+      "label": "3.8",
+      "title": "Media Protection",
+      "order": 71,
+      "props": {
+        "code": "MP",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-8-1",
+      "parent": "sp800-171-r2-f8",
+      "kind": "control",
+      "label": "3.8.1",
+      "title": "Protect CUI media (paper and digital)",
+      "order": 72,
+      "props": {
+        "code": "3.8.1",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-8-2",
+      "parent": "sp800-171-r2-f8",
+      "kind": "control",
+      "label": "3.8.2",
+      "title": "Limit access to CUI on media",
+      "order": 73,
+      "props": {
+        "code": "3.8.2",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-8-3",
+      "parent": "sp800-171-r2-f8",
+      "kind": "control",
+      "label": "3.8.3",
+      "title": "Sanitize or destroy media before disposal",
+      "order": 74,
+      "props": {
+        "code": "3.8.3",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-8-4",
+      "parent": "sp800-171-r2-f8",
+      "kind": "control",
+      "label": "3.8.4",
+      "title": "Mark media with CUI markings",
+      "order": 75,
+      "props": {
+        "code": "3.8.4",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-8-5",
+      "parent": "sp800-171-r2-f8",
+      "kind": "control",
+      "label": "3.8.5",
+      "title": "Control media in transport",
+      "order": 76,
+      "props": {
+        "code": "3.8.5",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-8-6",
+      "parent": "sp800-171-r2-f8",
+      "kind": "control",
+      "label": "3.8.6",
+      "title": "Encrypt CUI on digital media in transport",
+      "order": 77,
+      "props": {
+        "code": "3.8.6",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-8-7",
+      "parent": "sp800-171-r2-f8",
+      "kind": "control",
+      "label": "3.8.7",
+      "title": "Control removable media use",
+      "order": 78,
+      "props": {
+        "code": "3.8.7",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-8-8",
+      "parent": "sp800-171-r2-f8",
+      "kind": "control",
+      "label": "3.8.8",
+      "title": "Prohibit portable storage without owner",
+      "order": 79,
+      "props": {
+        "code": "3.8.8",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-8-9",
+      "parent": "sp800-171-r2-f8",
+      "kind": "control",
+      "label": "3.8.9",
+      "title": "Protect backup CUI confidentiality",
+      "order": 80,
+      "props": {
+        "code": "3.8.9",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-f9",
+      "kind": "family",
+      "label": "3.9",
+      "title": "Personnel Security",
+      "order": 81,
+      "props": {
+        "code": "PS",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-9-1",
+      "parent": "sp800-171-r2-f9",
+      "kind": "control",
+      "label": "3.9.1",
+      "title": "Screen individuals before access",
+      "order": 82,
+      "props": {
+        "code": "3.9.1",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-9-2",
+      "parent": "sp800-171-r2-f9",
+      "kind": "control",
+      "label": "3.9.2",
+      "title": "Protect systems during personnel actions",
+      "order": 83,
+      "props": {
+        "code": "3.9.2",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-f10",
+      "kind": "family",
+      "label": "3.10",
+      "title": "Physical Protection",
+      "order": 84,
+      "props": {
+        "code": "PE",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-10-1",
+      "parent": "sp800-171-r2-f10",
+      "kind": "control",
+      "label": "3.10.1",
+      "title": "Limit physical access to authorized individuals",
+      "order": 85,
+      "props": {
+        "code": "3.10.1",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-10-2",
+      "parent": "sp800-171-r2-f10",
+      "kind": "control",
+      "label": "3.10.2",
+      "title": "Protect and monitor physical facilities",
+      "order": 86,
+      "props": {
+        "code": "3.10.2",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-10-3",
+      "parent": "sp800-171-r2-f10",
+      "kind": "control",
+      "label": "3.10.3",
+      "title": "Escort and monitor visitors",
+      "order": 87,
+      "props": {
+        "code": "3.10.3",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-10-4",
+      "parent": "sp800-171-r2-f10",
+      "kind": "control",
+      "label": "3.10.4",
+      "title": "Audit logs of physical access",
+      "order": 88,
+      "props": {
+        "code": "3.10.4",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-10-5",
+      "parent": "sp800-171-r2-f10",
+      "kind": "control",
+      "label": "3.10.5",
+      "title": "Control physical access devices",
+      "order": 89,
+      "props": {
+        "code": "3.10.5",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-10-6",
+      "parent": "sp800-171-r2-f10",
+      "kind": "control",
+      "label": "3.10.6",
+      "title": "Safeguards at alternate work sites",
+      "order": 90,
+      "props": {
+        "code": "3.10.6",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-f11",
+      "kind": "family",
+      "label": "3.11",
+      "title": "Risk Assessment",
+      "order": 91,
+      "props": {
+        "code": "RA",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-11-1",
+      "parent": "sp800-171-r2-f11",
+      "kind": "control",
+      "label": "3.11.1",
+      "title": "Periodic risk assessment",
+      "order": 92,
+      "props": {
+        "code": "3.11.1",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-11-2",
+      "parent": "sp800-171-r2-f11",
+      "kind": "control",
+      "label": "3.11.2",
+      "title": "Vulnerability scanning",
+      "order": 93,
+      "props": {
+        "code": "3.11.2",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-11-3",
+      "parent": "sp800-171-r2-f11",
+      "kind": "control",
+      "label": "3.11.3",
+      "title": "Remediate vulnerabilities by risk",
+      "order": 94,
+      "props": {
+        "code": "3.11.3",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-f12",
+      "kind": "family",
+      "label": "3.12",
+      "title": "Security Assessment",
+      "order": 95,
+      "props": {
+        "code": "CA",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-12-1",
+      "parent": "sp800-171-r2-f12",
+      "kind": "control",
+      "label": "3.12.1",
+      "title": "Periodic control effectiveness assessment",
+      "order": 96,
+      "props": {
+        "code": "3.12.1",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-12-2",
+      "parent": "sp800-171-r2-f12",
+      "kind": "control",
+      "label": "3.12.2",
+      "title": "Plans of action for deficiencies",
+      "order": 97,
+      "props": {
+        "code": "3.12.2",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-12-3",
+      "parent": "sp800-171-r2-f12",
+      "kind": "control",
+      "label": "3.12.3",
+      "title": "Ongoing control monitoring",
+      "order": 98,
+      "props": {
+        "code": "3.12.3",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-12-4",
+      "parent": "sp800-171-r2-f12",
+      "kind": "control",
+      "label": "3.12.4",
+      "title": "System security plans",
+      "order": 99,
+      "props": {
+        "code": "3.12.4",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-f13",
+      "kind": "family",
+      "label": "3.13",
+      "title": "System and Communications Protection",
+      "order": 100,
+      "props": {
+        "code": "SC",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-13-1",
+      "parent": "sp800-171-r2-f13",
+      "kind": "control",
+      "label": "3.13.1",
+      "title": "Boundary communications monitoring and protection",
+      "order": 101,
+      "props": {
+        "code": "3.13.1",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-13-2",
+      "parent": "sp800-171-r2-f13",
+      "kind": "control",
+      "label": "3.13.2",
+      "title": "Secure architecture and engineering principles",
+      "order": 102,
+      "props": {
+        "code": "3.13.2",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-13-3",
+      "parent": "sp800-171-r2-f13",
+      "kind": "control",
+      "label": "3.13.3",
+      "title": "Separate user and system management functionality",
+      "order": 103,
+      "props": {
+        "code": "3.13.3",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-13-4",
+      "parent": "sp800-171-r2-f13",
+      "kind": "control",
+      "label": "3.13.4",
+      "title": "Prevent unauthorized transfer via shared resources",
+      "order": 104,
+      "props": {
+        "code": "3.13.4",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-13-5",
+      "parent": "sp800-171-r2-f13",
+      "kind": "control",
+      "label": "3.13.5",
+      "title": "Separate publicly accessible components (subnetworks)",
+      "order": 105,
+      "props": {
+        "code": "3.13.5",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-13-6",
+      "parent": "sp800-171-r2-f13",
+      "kind": "control",
+      "label": "3.13.6",
+      "title": "Deny-by-default network traffic",
+      "order": 106,
+      "props": {
+        "code": "3.13.6",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-13-7",
+      "parent": "sp800-171-r2-f13",
+      "kind": "control",
+      "label": "3.13.7",
+      "title": "Prevent split tunneling",
+      "order": 107,
+      "props": {
+        "code": "3.13.7",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-13-8",
+      "parent": "sp800-171-r2-f13",
+      "kind": "control",
+      "label": "3.13.8",
+      "title": "Encrypt CUI in transmission",
+      "order": 108,
+      "props": {
+        "code": "3.13.8",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-13-9",
+      "parent": "sp800-171-r2-f13",
+      "kind": "control",
+      "label": "3.13.9",
+      "title": "Terminate network sessions",
+      "order": 109,
+      "props": {
+        "code": "3.13.9",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-13-10",
+      "parent": "sp800-171-r2-f13",
+      "kind": "control",
+      "label": "3.13.10",
+      "title": "Cryptographic key management",
+      "order": 110,
+      "props": {
+        "code": "3.13.10",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-13-11",
+      "parent": "sp800-171-r2-f13",
+      "kind": "control",
+      "label": "3.13.11",
+      "title": "FIPS-validated cryptography for CUI",
+      "order": 111,
+      "props": {
+        "code": "3.13.11",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-13-12",
+      "parent": "sp800-171-r2-f13",
+      "kind": "control",
+      "label": "3.13.12",
+      "title": "Collaborative computing device activation control",
+      "order": 112,
+      "props": {
+        "code": "3.13.12",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-13-13",
+      "parent": "sp800-171-r2-f13",
+      "kind": "control",
+      "label": "3.13.13",
+      "title": "Mobile code control",
+      "order": 113,
+      "props": {
+        "code": "3.13.13",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-13-14",
+      "parent": "sp800-171-r2-f13",
+      "kind": "control",
+      "label": "3.13.14",
+      "title": "VoIP technology control",
+      "order": 114,
+      "props": {
+        "code": "3.13.14",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-13-15",
+      "parent": "sp800-171-r2-f13",
+      "kind": "control",
+      "label": "3.13.15",
+      "title": "Session authenticity protection",
+      "order": 115,
+      "props": {
+        "code": "3.13.15",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-13-16",
+      "parent": "sp800-171-r2-f13",
+      "kind": "control",
+      "label": "3.13.16",
+      "title": "Protect CUI at rest",
+      "order": 116,
+      "props": {
+        "code": "3.13.16",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-f14",
+      "kind": "family",
+      "label": "3.14",
+      "title": "System and Information Integrity",
+      "order": 117,
+      "props": {
+        "code": "SI",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-14-1",
+      "parent": "sp800-171-r2-f14",
+      "kind": "control",
+      "label": "3.14.1",
+      "title": "Identify, report and correct flaws",
+      "order": 118,
+      "props": {
+        "code": "3.14.1",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-14-2",
+      "parent": "sp800-171-r2-f14",
+      "kind": "control",
+      "label": "3.14.2",
+      "title": "Malicious code protection",
+      "order": 119,
+      "props": {
+        "code": "3.14.2",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-14-3",
+      "parent": "sp800-171-r2-f14",
+      "kind": "control",
+      "label": "3.14.3",
+      "title": "Monitor security alerts and advisories",
+      "order": 120,
+      "props": {
+        "code": "3.14.3",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-14-4",
+      "parent": "sp800-171-r2-f14",
+      "kind": "control",
+      "label": "3.14.4",
+      "title": "Update malicious code protection",
+      "order": 121,
+      "props": {
+        "code": "3.14.4",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-14-5",
+      "parent": "sp800-171-r2-f14",
+      "kind": "control",
+      "label": "3.14.5",
+      "title": "Periodic and real-time malware scans",
+      "order": 122,
+      "props": {
+        "code": "3.14.5",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-14-6",
+      "parent": "sp800-171-r2-f14",
+      "kind": "control",
+      "label": "3.14.6",
+      "title": "Detect attacks and attack indicators",
+      "order": 123,
+      "props": {
+        "code": "3.14.6",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    },
+    {
+      "id": "sp800-171-r2-3-14-7",
+      "parent": "sp800-171-r2-f14",
+      "kind": "control",
+      "label": "3.14.7",
+      "title": "Identify unauthorized system use",
+      "order": 124,
+      "props": {
+        "code": "3.14.7",
+        "url": "https://csrc.nist.gov/pubs/sp/800/171/r2/final"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2160 @@
+{
+  "source": "cmmc-2.0",
+  "version": "2026-12-13",
+  "edition": "2.0",
+  "upstream": {
+    "url": "https://dodcio.osd.mil/cmmc/",
+    "sha256": "be7260038a1b6b0af97f32d8ad9794698c55a230c3e3da7e0282f394ec898e3e",
+    "retrievedAt": "2026-12-13T22:01:15.4892654+00:00",
+    "publisherVersion": "Curated in manual-citations.json, version 2026-12-13."
+  },
+  "items": [
+    {
+      "id": "cmmc-level-1",
+      "kind": "level",
+      "label": "Level 1",
+      "title": "Level 1 (Foundational)",
+      "order": 1,
+      "props": {
+        "code": "L1",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ac-l1-3-1-1",
+      "parent": "cmmc-level-1",
+      "kind": "control",
+      "label": "AC.L1-3.1.1",
+      "title": "Authorize system access",
+      "order": 2,
+      "props": {
+        "code": "AC.L1-3.1.1",
+        "level": "Level 1",
+        "requirement": "3.1.1",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ac-l1-3-1-2",
+      "parent": "cmmc-level-1",
+      "kind": "control",
+      "label": "AC.L1-3.1.2",
+      "title": "Limit transactions and functions by authorization",
+      "order": 3,
+      "props": {
+        "code": "AC.L1-3.1.2",
+        "level": "Level 1",
+        "requirement": "3.1.2",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ac-l1-3-1-20",
+      "parent": "cmmc-level-1",
+      "kind": "control",
+      "label": "AC.L1-3.1.20",
+      "title": "Verify and limit external system connections",
+      "order": 4,
+      "props": {
+        "code": "AC.L1-3.1.20",
+        "level": "Level 1",
+        "requirement": "3.1.20",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ac-l1-3-1-22",
+      "parent": "cmmc-level-1",
+      "kind": "control",
+      "label": "AC.L1-3.1.22",
+      "title": "Control CUI on publicly accessible systems",
+      "order": 5,
+      "props": {
+        "code": "AC.L1-3.1.22",
+        "level": "Level 1",
+        "requirement": "3.1.22",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ia-l1-3-5-1",
+      "parent": "cmmc-level-1",
+      "kind": "control",
+      "label": "IA.L1-3.5.1",
+      "title": "Identify users, processes and devices",
+      "order": 6,
+      "props": {
+        "code": "IA.L1-3.5.1",
+        "level": "Level 1",
+        "requirement": "3.5.1",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ia-l1-3-5-2",
+      "parent": "cmmc-level-1",
+      "kind": "control",
+      "label": "IA.L1-3.5.2",
+      "title": "Authenticate identities before access",
+      "order": 7,
+      "props": {
+        "code": "IA.L1-3.5.2",
+        "level": "Level 1",
+        "requirement": "3.5.2",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-mp-l1-3-8-3",
+      "parent": "cmmc-level-1",
+      "kind": "control",
+      "label": "MP.L1-3.8.3",
+      "title": "Sanitize or destroy media before disposal",
+      "order": 8,
+      "props": {
+        "code": "MP.L1-3.8.3",
+        "level": "Level 1",
+        "requirement": "3.8.3",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-pe-l1-3-10-1",
+      "parent": "cmmc-level-1",
+      "kind": "control",
+      "label": "PE.L1-3.10.1",
+      "title": "Limit physical access to authorized individuals",
+      "order": 9,
+      "props": {
+        "code": "PE.L1-3.10.1",
+        "level": "Level 1",
+        "requirement": "3.10.1",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-pe-l1-3-10-3",
+      "parent": "cmmc-level-1",
+      "kind": "control",
+      "label": "PE.L1-3.10.3",
+      "title": "Escort and monitor visitors",
+      "order": 10,
+      "props": {
+        "code": "PE.L1-3.10.3",
+        "level": "Level 1",
+        "requirement": "3.10.3",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-pe-l1-3-10-4",
+      "parent": "cmmc-level-1",
+      "kind": "control",
+      "label": "PE.L1-3.10.4",
+      "title": "Audit logs of physical access",
+      "order": 11,
+      "props": {
+        "code": "PE.L1-3.10.4",
+        "level": "Level 1",
+        "requirement": "3.10.4",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-pe-l1-3-10-5",
+      "parent": "cmmc-level-1",
+      "kind": "control",
+      "label": "PE.L1-3.10.5",
+      "title": "Control physical access devices",
+      "order": 12,
+      "props": {
+        "code": "PE.L1-3.10.5",
+        "level": "Level 1",
+        "requirement": "3.10.5",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-sc-l1-3-13-1",
+      "parent": "cmmc-level-1",
+      "kind": "control",
+      "label": "SC.L1-3.13.1",
+      "title": "Boundary communications monitoring and protection",
+      "order": 13,
+      "props": {
+        "code": "SC.L1-3.13.1",
+        "level": "Level 1",
+        "requirement": "3.13.1",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-sc-l1-3-13-5",
+      "parent": "cmmc-level-1",
+      "kind": "control",
+      "label": "SC.L1-3.13.5",
+      "title": "Separate publicly accessible components (subnetworks)",
+      "order": 14,
+      "props": {
+        "code": "SC.L1-3.13.5",
+        "level": "Level 1",
+        "requirement": "3.13.5",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-si-l1-3-14-1",
+      "parent": "cmmc-level-1",
+      "kind": "control",
+      "label": "SI.L1-3.14.1",
+      "title": "Identify, report and correct flaws",
+      "order": 15,
+      "props": {
+        "code": "SI.L1-3.14.1",
+        "level": "Level 1",
+        "requirement": "3.14.1",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-si-l1-3-14-2",
+      "parent": "cmmc-level-1",
+      "kind": "control",
+      "label": "SI.L1-3.14.2",
+      "title": "Malicious code protection",
+      "order": 16,
+      "props": {
+        "code": "SI.L1-3.14.2",
+        "level": "Level 1",
+        "requirement": "3.14.2",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-si-l1-3-14-4",
+      "parent": "cmmc-level-1",
+      "kind": "control",
+      "label": "SI.L1-3.14.4",
+      "title": "Update malicious code protection",
+      "order": 17,
+      "props": {
+        "code": "SI.L1-3.14.4",
+        "level": "Level 1",
+        "requirement": "3.14.4",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-si-l1-3-14-5",
+      "parent": "cmmc-level-1",
+      "kind": "control",
+      "label": "SI.L1-3.14.5",
+      "title": "Periodic and real-time malware scans",
+      "order": 18,
+      "props": {
+        "code": "SI.L1-3.14.5",
+        "level": "Level 1",
+        "requirement": "3.14.5",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-level-2",
+      "kind": "level",
+      "label": "Level 2",
+      "title": "Level 2 (Advanced)",
+      "order": 19,
+      "props": {
+        "code": "L2",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ac-l2-3-1-1",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AC.L2-3.1.1",
+      "title": "Authorize system access",
+      "order": 20,
+      "props": {
+        "code": "AC.L2-3.1.1",
+        "level": "Level 2",
+        "requirement": "3.1.1",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ac-l2-3-1-2",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AC.L2-3.1.2",
+      "title": "Limit transactions and functions by authorization",
+      "order": 21,
+      "props": {
+        "code": "AC.L2-3.1.2",
+        "level": "Level 2",
+        "requirement": "3.1.2",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ac-l2-3-1-3",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AC.L2-3.1.3",
+      "title": "Control CUI flow by authorization",
+      "order": 22,
+      "props": {
+        "code": "AC.L2-3.1.3",
+        "level": "Level 2",
+        "requirement": "3.1.3",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ac-l2-3-1-4",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AC.L2-3.1.4",
+      "title": "Separation of duties",
+      "order": 23,
+      "props": {
+        "code": "AC.L2-3.1.4",
+        "level": "Level 2",
+        "requirement": "3.1.4",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ac-l2-3-1-5",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AC.L2-3.1.5",
+      "title": "Least privilege, including privileged accounts",
+      "order": 24,
+      "props": {
+        "code": "AC.L2-3.1.5",
+        "level": "Level 2",
+        "requirement": "3.1.5",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ac-l2-3-1-6",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AC.L2-3.1.6",
+      "title": "Non-privileged accounts for nonsecurity functions",
+      "order": 25,
+      "props": {
+        "code": "AC.L2-3.1.6",
+        "level": "Level 2",
+        "requirement": "3.1.6",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ac-l2-3-1-7",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AC.L2-3.1.7",
+      "title": "Privileged functions: prevent and audit",
+      "order": 26,
+      "props": {
+        "code": "AC.L2-3.1.7",
+        "level": "Level 2",
+        "requirement": "3.1.7",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ac-l2-3-1-8",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AC.L2-3.1.8",
+      "title": "Limit unsuccessful logon attempts",
+      "order": 27,
+      "props": {
+        "code": "AC.L2-3.1.8",
+        "level": "Level 2",
+        "requirement": "3.1.8",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ac-l2-3-1-9",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AC.L2-3.1.9",
+      "title": "Privacy and security notices",
+      "order": 28,
+      "props": {
+        "code": "AC.L2-3.1.9",
+        "level": "Level 2",
+        "requirement": "3.1.9",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ac-l2-3-1-10",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AC.L2-3.1.10",
+      "title": "Session lock with hidden displays",
+      "order": 29,
+      "props": {
+        "code": "AC.L2-3.1.10",
+        "level": "Level 2",
+        "requirement": "3.1.10",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ac-l2-3-1-11",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AC.L2-3.1.11",
+      "title": "Automatic session termination",
+      "order": 30,
+      "props": {
+        "code": "AC.L2-3.1.11",
+        "level": "Level 2",
+        "requirement": "3.1.11",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ac-l2-3-1-12",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AC.L2-3.1.12",
+      "title": "Remote access session monitoring and control",
+      "order": 31,
+      "props": {
+        "code": "AC.L2-3.1.12",
+        "level": "Level 2",
+        "requirement": "3.1.12",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ac-l2-3-1-13",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AC.L2-3.1.13",
+      "title": "Encrypt remote access sessions",
+      "order": 32,
+      "props": {
+        "code": "AC.L2-3.1.13",
+        "level": "Level 2",
+        "requirement": "3.1.13",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ac-l2-3-1-14",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AC.L2-3.1.14",
+      "title": "Route remote access through managed points",
+      "order": 33,
+      "props": {
+        "code": "AC.L2-3.1.14",
+        "level": "Level 2",
+        "requirement": "3.1.14",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ac-l2-3-1-15",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AC.L2-3.1.15",
+      "title": "Authorize remote privileged commands and access",
+      "order": 34,
+      "props": {
+        "code": "AC.L2-3.1.15",
+        "level": "Level 2",
+        "requirement": "3.1.15",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ac-l2-3-1-16",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AC.L2-3.1.16",
+      "title": "Authorize wireless connections first",
+      "order": 35,
+      "props": {
+        "code": "AC.L2-3.1.16",
+        "level": "Level 2",
+        "requirement": "3.1.16",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ac-l2-3-1-17",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AC.L2-3.1.17",
+      "title": "Protect wireless access with authentication and encryption",
+      "order": 36,
+      "props": {
+        "code": "AC.L2-3.1.17",
+        "level": "Level 2",
+        "requirement": "3.1.17",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ac-l2-3-1-18",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AC.L2-3.1.18",
+      "title": "Control mobile device connections",
+      "order": 37,
+      "props": {
+        "code": "AC.L2-3.1.18",
+        "level": "Level 2",
+        "requirement": "3.1.18",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ac-l2-3-1-19",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AC.L2-3.1.19",
+      "title": "Encrypt CUI on mobile devices",
+      "order": 38,
+      "props": {
+        "code": "AC.L2-3.1.19",
+        "level": "Level 2",
+        "requirement": "3.1.19",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ac-l2-3-1-20",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AC.L2-3.1.20",
+      "title": "Verify and limit external system connections",
+      "order": 39,
+      "props": {
+        "code": "AC.L2-3.1.20",
+        "level": "Level 2",
+        "requirement": "3.1.20",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ac-l2-3-1-21",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AC.L2-3.1.21",
+      "title": "Limit portable storage on external systems",
+      "order": 40,
+      "props": {
+        "code": "AC.L2-3.1.21",
+        "level": "Level 2",
+        "requirement": "3.1.21",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ac-l2-3-1-22",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AC.L2-3.1.22",
+      "title": "Control CUI on publicly accessible systems",
+      "order": 41,
+      "props": {
+        "code": "AC.L2-3.1.22",
+        "level": "Level 2",
+        "requirement": "3.1.22",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-at-l2-3-2-1",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AT.L2-3.2.1",
+      "title": "Security awareness of risks, policies and procedures",
+      "order": 42,
+      "props": {
+        "code": "AT.L2-3.2.1",
+        "level": "Level 2",
+        "requirement": "3.2.1",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-at-l2-3-2-2",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AT.L2-3.2.2",
+      "title": "Role-based security training",
+      "order": 43,
+      "props": {
+        "code": "AT.L2-3.2.2",
+        "level": "Level 2",
+        "requirement": "3.2.2",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-at-l2-3-2-3",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AT.L2-3.2.3",
+      "title": "Insider threat awareness training",
+      "order": 44,
+      "props": {
+        "code": "AT.L2-3.2.3",
+        "level": "Level 2",
+        "requirement": "3.2.3",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-au-l2-3-3-1",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AU.L2-3.3.1",
+      "title": "Create and retain audit logs",
+      "order": 45,
+      "props": {
+        "code": "AU.L2-3.3.1",
+        "level": "Level 2",
+        "requirement": "3.3.1",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-au-l2-3-3-2",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AU.L2-3.3.2",
+      "title": "Trace actions to individual users",
+      "order": 46,
+      "props": {
+        "code": "AU.L2-3.3.2",
+        "level": "Level 2",
+        "requirement": "3.3.2",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-au-l2-3-3-3",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AU.L2-3.3.3",
+      "title": "Review and update logged events",
+      "order": 47,
+      "props": {
+        "code": "AU.L2-3.3.3",
+        "level": "Level 2",
+        "requirement": "3.3.3",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-au-l2-3-3-4",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AU.L2-3.3.4",
+      "title": "Alert on audit logging failure",
+      "order": 48,
+      "props": {
+        "code": "AU.L2-3.3.4",
+        "level": "Level 2",
+        "requirement": "3.3.4",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-au-l2-3-3-5",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AU.L2-3.3.5",
+      "title": "Correlate audit review for investigation",
+      "order": 49,
+      "props": {
+        "code": "AU.L2-3.3.5",
+        "level": "Level 2",
+        "requirement": "3.3.5",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-au-l2-3-3-6",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AU.L2-3.3.6",
+      "title": "Audit record reduction and reporting",
+      "order": 50,
+      "props": {
+        "code": "AU.L2-3.3.6",
+        "level": "Level 2",
+        "requirement": "3.3.6",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-au-l2-3-3-7",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AU.L2-3.3.7",
+      "title": "Synchronize clocks with authoritative source",
+      "order": 51,
+      "props": {
+        "code": "AU.L2-3.3.7",
+        "level": "Level 2",
+        "requirement": "3.3.7",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-au-l2-3-3-8",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AU.L2-3.3.8",
+      "title": "Protect audit information and tools",
+      "order": 52,
+      "props": {
+        "code": "AU.L2-3.3.8",
+        "level": "Level 2",
+        "requirement": "3.3.8",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-au-l2-3-3-9",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "AU.L2-3.3.9",
+      "title": "Limit audit management to privileged subset",
+      "order": 53,
+      "props": {
+        "code": "AU.L2-3.3.9",
+        "level": "Level 2",
+        "requirement": "3.3.9",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-cm-l2-3-4-1",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "CM.L2-3.4.1",
+      "title": "Baseline configurations and inventories",
+      "order": 54,
+      "props": {
+        "code": "CM.L2-3.4.1",
+        "level": "Level 2",
+        "requirement": "3.4.1",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-cm-l2-3-4-2",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "CM.L2-3.4.2",
+      "title": "Security configuration settings",
+      "order": 55,
+      "props": {
+        "code": "CM.L2-3.4.2",
+        "level": "Level 2",
+        "requirement": "3.4.2",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-cm-l2-3-4-3",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "CM.L2-3.4.3",
+      "title": "Track and approve changes",
+      "order": 56,
+      "props": {
+        "code": "CM.L2-3.4.3",
+        "level": "Level 2",
+        "requirement": "3.4.3",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-cm-l2-3-4-4",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "CM.L2-3.4.4",
+      "title": "Analyze security impact of changes",
+      "order": 57,
+      "props": {
+        "code": "CM.L2-3.4.4",
+        "level": "Level 2",
+        "requirement": "3.4.4",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-cm-l2-3-4-5",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "CM.L2-3.4.5",
+      "title": "Access restrictions for changes",
+      "order": 58,
+      "props": {
+        "code": "CM.L2-3.4.5",
+        "level": "Level 2",
+        "requirement": "3.4.5",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-cm-l2-3-4-6",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "CM.L2-3.4.6",
+      "title": "Least functionality",
+      "order": 59,
+      "props": {
+        "code": "CM.L2-3.4.6",
+        "level": "Level 2",
+        "requirement": "3.4.6",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-cm-l2-3-4-7",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "CM.L2-3.4.7",
+      "title": "Restrict nonessential programs, ports and services",
+      "order": 60,
+      "props": {
+        "code": "CM.L2-3.4.7",
+        "level": "Level 2",
+        "requirement": "3.4.7",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-cm-l2-3-4-8",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "CM.L2-3.4.8",
+      "title": "Deny-by-exception or allow-by-exception software policy",
+      "order": 61,
+      "props": {
+        "code": "CM.L2-3.4.8",
+        "level": "Level 2",
+        "requirement": "3.4.8",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-cm-l2-3-4-9",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "CM.L2-3.4.9",
+      "title": "Control and monitor user-installed software",
+      "order": 62,
+      "props": {
+        "code": "CM.L2-3.4.9",
+        "level": "Level 2",
+        "requirement": "3.4.9",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ia-l2-3-5-1",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "IA.L2-3.5.1",
+      "title": "Identify users, processes and devices",
+      "order": 63,
+      "props": {
+        "code": "IA.L2-3.5.1",
+        "level": "Level 2",
+        "requirement": "3.5.1",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ia-l2-3-5-2",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "IA.L2-3.5.2",
+      "title": "Authenticate identities before access",
+      "order": 64,
+      "props": {
+        "code": "IA.L2-3.5.2",
+        "level": "Level 2",
+        "requirement": "3.5.2",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ia-l2-3-5-3",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "IA.L2-3.5.3",
+      "title": "Multifactor authentication for privileged and network access",
+      "order": 65,
+      "props": {
+        "code": "IA.L2-3.5.3",
+        "level": "Level 2",
+        "requirement": "3.5.3",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ia-l2-3-5-4",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "IA.L2-3.5.4",
+      "title": "Replay-resistant authentication",
+      "order": 66,
+      "props": {
+        "code": "IA.L2-3.5.4",
+        "level": "Level 2",
+        "requirement": "3.5.4",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ia-l2-3-5-5",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "IA.L2-3.5.5",
+      "title": "Prevent identifier reuse",
+      "order": 67,
+      "props": {
+        "code": "IA.L2-3.5.5",
+        "level": "Level 2",
+        "requirement": "3.5.5",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ia-l2-3-5-6",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "IA.L2-3.5.6",
+      "title": "Disable inactive identifiers",
+      "order": 68,
+      "props": {
+        "code": "IA.L2-3.5.6",
+        "level": "Level 2",
+        "requirement": "3.5.6",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ia-l2-3-5-7",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "IA.L2-3.5.7",
+      "title": "Password complexity and change of characters",
+      "order": 69,
+      "props": {
+        "code": "IA.L2-3.5.7",
+        "level": "Level 2",
+        "requirement": "3.5.7",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ia-l2-3-5-8",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "IA.L2-3.5.8",
+      "title": "Password reuse limits",
+      "order": 70,
+      "props": {
+        "code": "IA.L2-3.5.8",
+        "level": "Level 2",
+        "requirement": "3.5.8",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ia-l2-3-5-9",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "IA.L2-3.5.9",
+      "title": "Temporary passwords changed immediately",
+      "order": 71,
+      "props": {
+        "code": "IA.L2-3.5.9",
+        "level": "Level 2",
+        "requirement": "3.5.9",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ia-l2-3-5-10",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "IA.L2-3.5.10",
+      "title": "Cryptographically protect passwords",
+      "order": 72,
+      "props": {
+        "code": "IA.L2-3.5.10",
+        "level": "Level 2",
+        "requirement": "3.5.10",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ia-l2-3-5-11",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "IA.L2-3.5.11",
+      "title": "Obscure authentication feedback",
+      "order": 73,
+      "props": {
+        "code": "IA.L2-3.5.11",
+        "level": "Level 2",
+        "requirement": "3.5.11",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ir-l2-3-6-1",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "IR.L2-3.6.1",
+      "title": "Incident handling capability",
+      "order": 74,
+      "props": {
+        "code": "IR.L2-3.6.1",
+        "level": "Level 2",
+        "requirement": "3.6.1",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ir-l2-3-6-2",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "IR.L2-3.6.2",
+      "title": "Track, document and report incidents",
+      "order": 75,
+      "props": {
+        "code": "IR.L2-3.6.2",
+        "level": "Level 2",
+        "requirement": "3.6.2",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ir-l2-3-6-3",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "IR.L2-3.6.3",
+      "title": "Test incident response capability",
+      "order": 76,
+      "props": {
+        "code": "IR.L2-3.6.3",
+        "level": "Level 2",
+        "requirement": "3.6.3",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ma-l2-3-7-1",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "MA.L2-3.7.1",
+      "title": "Perform system maintenance",
+      "order": 77,
+      "props": {
+        "code": "MA.L2-3.7.1",
+        "level": "Level 2",
+        "requirement": "3.7.1",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ma-l2-3-7-2",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "MA.L2-3.7.2",
+      "title": "Control maintenance tools and personnel",
+      "order": 78,
+      "props": {
+        "code": "MA.L2-3.7.2",
+        "level": "Level 2",
+        "requirement": "3.7.2",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ma-l2-3-7-3",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "MA.L2-3.7.3",
+      "title": "Sanitize CUI from equipment sent off-site",
+      "order": 79,
+      "props": {
+        "code": "MA.L2-3.7.3",
+        "level": "Level 2",
+        "requirement": "3.7.3",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ma-l2-3-7-4",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "MA.L2-3.7.4",
+      "title": "Inspect diagnostic media for malicious code",
+      "order": 80,
+      "props": {
+        "code": "MA.L2-3.7.4",
+        "level": "Level 2",
+        "requirement": "3.7.4",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ma-l2-3-7-5",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "MA.L2-3.7.5",
+      "title": "Multifactor nonlocal maintenance sessions",
+      "order": 81,
+      "props": {
+        "code": "MA.L2-3.7.5",
+        "level": "Level 2",
+        "requirement": "3.7.5",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ma-l2-3-7-6",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "MA.L2-3.7.6",
+      "title": "Supervise unauthorized maintenance personnel",
+      "order": 82,
+      "props": {
+        "code": "MA.L2-3.7.6",
+        "level": "Level 2",
+        "requirement": "3.7.6",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-mp-l2-3-8-1",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "MP.L2-3.8.1",
+      "title": "Protect CUI media (paper and digital)",
+      "order": 83,
+      "props": {
+        "code": "MP.L2-3.8.1",
+        "level": "Level 2",
+        "requirement": "3.8.1",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-mp-l2-3-8-2",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "MP.L2-3.8.2",
+      "title": "Limit access to CUI on media",
+      "order": 84,
+      "props": {
+        "code": "MP.L2-3.8.2",
+        "level": "Level 2",
+        "requirement": "3.8.2",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-mp-l2-3-8-3",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "MP.L2-3.8.3",
+      "title": "Sanitize or destroy media before disposal",
+      "order": 85,
+      "props": {
+        "code": "MP.L2-3.8.3",
+        "level": "Level 2",
+        "requirement": "3.8.3",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-mp-l2-3-8-4",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "MP.L2-3.8.4",
+      "title": "Mark media with CUI markings",
+      "order": 86,
+      "props": {
+        "code": "MP.L2-3.8.4",
+        "level": "Level 2",
+        "requirement": "3.8.4",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-mp-l2-3-8-5",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "MP.L2-3.8.5",
+      "title": "Control media in transport",
+      "order": 87,
+      "props": {
+        "code": "MP.L2-3.8.5",
+        "level": "Level 2",
+        "requirement": "3.8.5",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-mp-l2-3-8-6",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "MP.L2-3.8.6",
+      "title": "Encrypt CUI on digital media in transport",
+      "order": 88,
+      "props": {
+        "code": "MP.L2-3.8.6",
+        "level": "Level 2",
+        "requirement": "3.8.6",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-mp-l2-3-8-7",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "MP.L2-3.8.7",
+      "title": "Control removable media use",
+      "order": 89,
+      "props": {
+        "code": "MP.L2-3.8.7",
+        "level": "Level 2",
+        "requirement": "3.8.7",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-mp-l2-3-8-8",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "MP.L2-3.8.8",
+      "title": "Prohibit portable storage without owner",
+      "order": 90,
+      "props": {
+        "code": "MP.L2-3.8.8",
+        "level": "Level 2",
+        "requirement": "3.8.8",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-mp-l2-3-8-9",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "MP.L2-3.8.9",
+      "title": "Protect backup CUI confidentiality",
+      "order": 91,
+      "props": {
+        "code": "MP.L2-3.8.9",
+        "level": "Level 2",
+        "requirement": "3.8.9",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ps-l2-3-9-1",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "PS.L2-3.9.1",
+      "title": "Screen individuals before access",
+      "order": 92,
+      "props": {
+        "code": "PS.L2-3.9.1",
+        "level": "Level 2",
+        "requirement": "3.9.1",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ps-l2-3-9-2",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "PS.L2-3.9.2",
+      "title": "Protect systems during personnel actions",
+      "order": 93,
+      "props": {
+        "code": "PS.L2-3.9.2",
+        "level": "Level 2",
+        "requirement": "3.9.2",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-pe-l2-3-10-1",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "PE.L2-3.10.1",
+      "title": "Limit physical access to authorized individuals",
+      "order": 94,
+      "props": {
+        "code": "PE.L2-3.10.1",
+        "level": "Level 2",
+        "requirement": "3.10.1",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-pe-l2-3-10-2",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "PE.L2-3.10.2",
+      "title": "Protect and monitor physical facilities",
+      "order": 95,
+      "props": {
+        "code": "PE.L2-3.10.2",
+        "level": "Level 2",
+        "requirement": "3.10.2",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-pe-l2-3-10-3",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "PE.L2-3.10.3",
+      "title": "Escort and monitor visitors",
+      "order": 96,
+      "props": {
+        "code": "PE.L2-3.10.3",
+        "level": "Level 2",
+        "requirement": "3.10.3",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-pe-l2-3-10-4",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "PE.L2-3.10.4",
+      "title": "Audit logs of physical access",
+      "order": 97,
+      "props": {
+        "code": "PE.L2-3.10.4",
+        "level": "Level 2",
+        "requirement": "3.10.4",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-pe-l2-3-10-5",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "PE.L2-3.10.5",
+      "title": "Control physical access devices",
+      "order": 98,
+      "props": {
+        "code": "PE.L2-3.10.5",
+        "level": "Level 2",
+        "requirement": "3.10.5",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-pe-l2-3-10-6",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "PE.L2-3.10.6",
+      "title": "Safeguards at alternate work sites",
+      "order": 99,
+      "props": {
+        "code": "PE.L2-3.10.6",
+        "level": "Level 2",
+        "requirement": "3.10.6",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ra-l2-3-11-1",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "RA.L2-3.11.1",
+      "title": "Periodic risk assessment",
+      "order": 100,
+      "props": {
+        "code": "RA.L2-3.11.1",
+        "level": "Level 2",
+        "requirement": "3.11.1",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ra-l2-3-11-2",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "RA.L2-3.11.2",
+      "title": "Vulnerability scanning",
+      "order": 101,
+      "props": {
+        "code": "RA.L2-3.11.2",
+        "level": "Level 2",
+        "requirement": "3.11.2",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ra-l2-3-11-3",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "RA.L2-3.11.3",
+      "title": "Remediate vulnerabilities by risk",
+      "order": 102,
+      "props": {
+        "code": "RA.L2-3.11.3",
+        "level": "Level 2",
+        "requirement": "3.11.3",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ca-l2-3-12-1",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "CA.L2-3.12.1",
+      "title": "Periodic control effectiveness assessment",
+      "order": 103,
+      "props": {
+        "code": "CA.L2-3.12.1",
+        "level": "Level 2",
+        "requirement": "3.12.1",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ca-l2-3-12-2",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "CA.L2-3.12.2",
+      "title": "Plans of action for deficiencies",
+      "order": 104,
+      "props": {
+        "code": "CA.L2-3.12.2",
+        "level": "Level 2",
+        "requirement": "3.12.2",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ca-l2-3-12-3",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "CA.L2-3.12.3",
+      "title": "Ongoing control monitoring",
+      "order": 105,
+      "props": {
+        "code": "CA.L2-3.12.3",
+        "level": "Level 2",
+        "requirement": "3.12.3",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ca-l2-3-12-4",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "CA.L2-3.12.4",
+      "title": "System security plans",
+      "order": 106,
+      "props": {
+        "code": "CA.L2-3.12.4",
+        "level": "Level 2",
+        "requirement": "3.12.4",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-sc-l2-3-13-1",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "SC.L2-3.13.1",
+      "title": "Boundary communications monitoring and protection",
+      "order": 107,
+      "props": {
+        "code": "SC.L2-3.13.1",
+        "level": "Level 2",
+        "requirement": "3.13.1",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-sc-l2-3-13-2",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "SC.L2-3.13.2",
+      "title": "Secure architecture and engineering principles",
+      "order": 108,
+      "props": {
+        "code": "SC.L2-3.13.2",
+        "level": "Level 2",
+        "requirement": "3.13.2",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-sc-l2-3-13-3",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "SC.L2-3.13.3",
+      "title": "Separate user and system management functionality",
+      "order": 109,
+      "props": {
+        "code": "SC.L2-3.13.3",
+        "level": "Level 2",
+        "requirement": "3.13.3",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-sc-l2-3-13-4",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "SC.L2-3.13.4",
+      "title": "Prevent unauthorized transfer via shared resources",
+      "order": 110,
+      "props": {
+        "code": "SC.L2-3.13.4",
+        "level": "Level 2",
+        "requirement": "3.13.4",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-sc-l2-3-13-5",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "SC.L2-3.13.5",
+      "title": "Separate publicly accessible components (subnetworks)",
+      "order": 111,
+      "props": {
+        "code": "SC.L2-3.13.5",
+        "level": "Level 2",
+        "requirement": "3.13.5",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-sc-l2-3-13-6",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "SC.L2-3.13.6",
+      "title": "Deny-by-default network traffic",
+      "order": 112,
+      "props": {
+        "code": "SC.L2-3.13.6",
+        "level": "Level 2",
+        "requirement": "3.13.6",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-sc-l2-3-13-7",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "SC.L2-3.13.7",
+      "title": "Prevent split tunneling",
+      "order": 113,
+      "props": {
+        "code": "SC.L2-3.13.7",
+        "level": "Level 2",
+        "requirement": "3.13.7",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-sc-l2-3-13-8",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "SC.L2-3.13.8",
+      "title": "Encrypt CUI in transmission",
+      "order": 114,
+      "props": {
+        "code": "SC.L2-3.13.8",
+        "level": "Level 2",
+        "requirement": "3.13.8",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-sc-l2-3-13-9",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "SC.L2-3.13.9",
+      "title": "Terminate network sessions",
+      "order": 115,
+      "props": {
+        "code": "SC.L2-3.13.9",
+        "level": "Level 2",
+        "requirement": "3.13.9",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-sc-l2-3-13-10",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "SC.L2-3.13.10",
+      "title": "Cryptographic key management",
+      "order": 116,
+      "props": {
+        "code": "SC.L2-3.13.10",
+        "level": "Level 2",
+        "requirement": "3.13.10",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-sc-l2-3-13-11",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "SC.L2-3.13.11",
+      "title": "FIPS-validated cryptography for CUI",
+      "order": 117,
+      "props": {
+        "code": "SC.L2-3.13.11",
+        "level": "Level 2",
+        "requirement": "3.13.11",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-sc-l2-3-13-12",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "SC.L2-3.13.12",
+      "title": "Collaborative computing device activation control",
+      "order": 118,
+      "props": {
+        "code": "SC.L2-3.13.12",
+        "level": "Level 2",
+        "requirement": "3.13.12",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-sc-l2-3-13-13",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "SC.L2-3.13.13",
+      "title": "Mobile code control",
+      "order": 119,
+      "props": {
+        "code": "SC.L2-3.13.13",
+        "level": "Level 2",
+        "requirement": "3.13.13",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-sc-l2-3-13-14",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "SC.L2-3.13.14",
+      "title": "VoIP technology control",
+      "order": 120,
+      "props": {
+        "code": "SC.L2-3.13.14",
+        "level": "Level 2",
+        "requirement": "3.13.14",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-sc-l2-3-13-15",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "SC.L2-3.13.15",
+      "title": "Session authenticity protection",
+      "order": 121,
+      "props": {
+        "code": "SC.L2-3.13.15",
+        "level": "Level 2",
+        "requirement": "3.13.15",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-sc-l2-3-13-16",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "SC.L2-3.13.16",
+      "title": "Protect CUI at rest",
+      "order": 122,
+      "props": {
+        "code": "SC.L2-3.13.16",
+        "level": "Level 2",
+        "requirement": "3.13.16",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-si-l2-3-14-1",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "SI.L2-3.14.1",
+      "title": "Identify, report and correct flaws",
+      "order": 123,
+      "props": {
+        "code": "SI.L2-3.14.1",
+        "level": "Level 2",
+        "requirement": "3.14.1",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-si-l2-3-14-2",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "SI.L2-3.14.2",
+      "title": "Malicious code protection",
+      "order": 124,
+      "props": {
+        "code": "SI.L2-3.14.2",
+        "level": "Level 2",
+        "requirement": "3.14.2",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-si-l2-3-14-3",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "SI.L2-3.14.3",
+      "title": "Monitor security alerts and advisories",
+      "order": 125,
+      "props": {
+        "code": "SI.L2-3.14.3",
+        "level": "Level 2",
+        "requirement": "3.14.3",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-si-l2-3-14-4",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "SI.L2-3.14.4",
+      "title": "Update malicious code protection",
+      "order": 126,
+      "props": {
+        "code": "SI.L2-3.14.4",
+        "level": "Level 2",
+        "requirement": "3.14.4",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-si-l2-3-14-5",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "SI.L2-3.14.5",
+      "title": "Periodic and real-time malware scans",
+      "order": 127,
+      "props": {
+        "code": "SI.L2-3.14.5",
+        "level": "Level 2",
+        "requirement": "3.14.5",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-si-l2-3-14-6",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "SI.L2-3.14.6",
+      "title": "Detect attacks and attack indicators",
+      "order": 128,
+      "props": {
+        "code": "SI.L2-3.14.6",
+        "level": "Level 2",
+        "requirement": "3.14.6",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-si-l2-3-14-7",
+      "parent": "cmmc-level-2",
+      "kind": "control",
+      "label": "SI.L2-3.14.7",
+      "title": "Identify unauthorized system use",
+      "order": 129,
+      "props": {
+        "code": "SI.L2-3.14.7",
+        "level": "Level 2",
+        "requirement": "3.14.7",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-level-3",
+      "kind": "level",
+      "label": "Level 3",
+      "title": "Level 3 (Expert)",
+      "order": 130,
+      "props": {
+        "code": "L3",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ac-l3-3-1-2e",
+      "parent": "cmmc-level-3",
+      "kind": "control",
+      "label": "AC.L3-3.1.2e",
+      "title": "Restrict use of non-organizational systems for CUI",
+      "order": 131,
+      "props": {
+        "code": "AC.L3-3.1.2e",
+        "level": "Level 3",
+        "requirement": "3.1.2",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ac-l3-3-1-3e",
+      "parent": "cmmc-level-3",
+      "kind": "control",
+      "label": "AC.L3-3.1.3e",
+      "title": "Secure information transfer between security domains",
+      "order": 132,
+      "props": {
+        "code": "AC.L3-3.1.3e",
+        "level": "Level 3",
+        "requirement": "3.1.3",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-at-l3-3-2-1e",
+      "parent": "cmmc-level-3",
+      "kind": "control",
+      "label": "AT.L3-3.2.1e",
+      "title": "Advanced awareness training (APT, social engineering)",
+      "order": 133,
+      "props": {
+        "code": "AT.L3-3.2.1e",
+        "level": "Level 3",
+        "requirement": "3.2.1",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-at-l3-3-2-2e",
+      "parent": "cmmc-level-3",
+      "kind": "control",
+      "label": "AT.L3-3.2.2e",
+      "title": "Practical exercises in awareness training",
+      "order": 134,
+      "props": {
+        "code": "AT.L3-3.2.2e",
+        "level": "Level 3",
+        "requirement": "3.2.2",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-cm-l3-3-4-1e",
+      "parent": "cmmc-level-3",
+      "kind": "control",
+      "label": "CM.L3-3.4.1e",
+      "title": "Authoritative component repository",
+      "order": 135,
+      "props": {
+        "code": "CM.L3-3.4.1e",
+        "level": "Level 3",
+        "requirement": "3.4.1",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-cm-l3-3-4-2e",
+      "parent": "cmmc-level-3",
+      "kind": "control",
+      "label": "CM.L3-3.4.2e",
+      "title": "Automated detection of unauthorized components",
+      "order": 136,
+      "props": {
+        "code": "CM.L3-3.4.2e",
+        "level": "Level 3",
+        "requirement": "3.4.2",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-cm-l3-3-4-3e",
+      "parent": "cmmc-level-3",
+      "kind": "control",
+      "label": "CM.L3-3.4.3e",
+      "title": "Automated component inventory maintenance",
+      "order": 137,
+      "props": {
+        "code": "CM.L3-3.4.3e",
+        "level": "Level 3",
+        "requirement": "3.4.3",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ia-l3-3-5-1e",
+      "parent": "cmmc-level-3",
+      "kind": "control",
+      "label": "IA.L3-3.5.1e",
+      "title": "Bidirectional cryptographic authentication",
+      "order": 138,
+      "props": {
+        "code": "IA.L3-3.5.1e",
+        "level": "Level 3",
+        "requirement": "3.5.1",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ia-l3-3-5-3e",
+      "parent": "cmmc-level-3",
+      "kind": "control",
+      "label": "IA.L3-3.5.3e",
+      "title": "Device identification by attestation",
+      "order": 139,
+      "props": {
+        "code": "IA.L3-3.5.3e",
+        "level": "Level 3",
+        "requirement": "3.5.3",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ir-l3-3-6-1e",
+      "parent": "cmmc-level-3",
+      "kind": "control",
+      "label": "IR.L3-3.6.1e",
+      "title": "Security operations center capability",
+      "order": 140,
+      "props": {
+        "code": "IR.L3-3.6.1e",
+        "level": "Level 3",
+        "requirement": "3.6.1",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ir-l3-3-6-2e",
+      "parent": "cmmc-level-3",
+      "kind": "control",
+      "label": "IR.L3-3.6.2e",
+      "title": "Cyber incident response team",
+      "order": 141,
+      "props": {
+        "code": "IR.L3-3.6.2e",
+        "level": "Level 3",
+        "requirement": "3.6.2",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ps-l3-3-9-2e",
+      "parent": "cmmc-level-3",
+      "kind": "control",
+      "label": "PS.L3-3.9.2e",
+      "title": "Protect systems when adverse personnel information arises",
+      "order": 142,
+      "props": {
+        "code": "PS.L3-3.9.2e",
+        "level": "Level 3",
+        "requirement": "3.9.2",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ra-l3-3-11-1e",
+      "parent": "cmmc-level-3",
+      "kind": "control",
+      "label": "RA.L3-3.11.1e",
+      "title": "Threat intelligence in risk assessment",
+      "order": 143,
+      "props": {
+        "code": "RA.L3-3.11.1e",
+        "level": "Level 3",
+        "requirement": "3.11.1",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ra-l3-3-11-2e",
+      "parent": "cmmc-level-3",
+      "kind": "control",
+      "label": "RA.L3-3.11.2e",
+      "title": "Cyber threat hunting",
+      "order": 144,
+      "props": {
+        "code": "RA.L3-3.11.2e",
+        "level": "Level 3",
+        "requirement": "3.11.2",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ra-l3-3-11-3e",
+      "parent": "cmmc-level-3",
+      "kind": "control",
+      "label": "RA.L3-3.11.3e",
+      "title": "Predictive analytics for risk",
+      "order": 145,
+      "props": {
+        "code": "RA.L3-3.11.3e",
+        "level": "Level 3",
+        "requirement": "3.11.3",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ra-l3-3-11-4e",
+      "parent": "cmmc-level-3",
+      "kind": "control",
+      "label": "RA.L3-3.11.4e",
+      "title": "Document security solution selection and rationale",
+      "order": 146,
+      "props": {
+        "code": "RA.L3-3.11.4e",
+        "level": "Level 3",
+        "requirement": "3.11.4",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ra-l3-3-11-5e",
+      "parent": "cmmc-level-3",
+      "kind": "control",
+      "label": "RA.L3-3.11.5e",
+      "title": "Assess security solution effectiveness",
+      "order": 147,
+      "props": {
+        "code": "RA.L3-3.11.5e",
+        "level": "Level 3",
+        "requirement": "3.11.5",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ra-l3-3-11-6e",
+      "parent": "cmmc-level-3",
+      "kind": "control",
+      "label": "RA.L3-3.11.6e",
+      "title": "Supply chain risk monitoring and response",
+      "order": 148,
+      "props": {
+        "code": "RA.L3-3.11.6e",
+        "level": "Level 3",
+        "requirement": "3.11.6",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ra-l3-3-11-7e",
+      "parent": "cmmc-level-3",
+      "kind": "control",
+      "label": "RA.L3-3.11.7e",
+      "title": "Supply chain risk management plan",
+      "order": 149,
+      "props": {
+        "code": "RA.L3-3.11.7e",
+        "level": "Level 3",
+        "requirement": "3.11.7",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-ca-l3-3-12-1e",
+      "parent": "cmmc-level-3",
+      "kind": "control",
+      "label": "CA.L3-3.12.1e",
+      "title": "Penetration testing",
+      "order": 150,
+      "props": {
+        "code": "CA.L3-3.12.1e",
+        "level": "Level 3",
+        "requirement": "3.12.1",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-sc-l3-3-13-4e",
+      "parent": "cmmc-level-3",
+      "kind": "control",
+      "label": "SC.L3-3.13.4e",
+      "title": "Isolate system components at boundaries",
+      "order": 151,
+      "props": {
+        "code": "SC.L3-3.13.4e",
+        "level": "Level 3",
+        "requirement": "3.13.4",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-si-l3-3-14-1e",
+      "parent": "cmmc-level-3",
+      "kind": "control",
+      "label": "SI.L3-3.14.1e",
+      "title": "Verify integrity of security-critical software",
+      "order": 152,
+      "props": {
+        "code": "SI.L3-3.14.1e",
+        "level": "Level 3",
+        "requirement": "3.14.1",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-si-l3-3-14-3e",
+      "parent": "cmmc-level-3",
+      "kind": "control",
+      "label": "SI.L3-3.14.3e",
+      "title": "Include systems in enhanced-requirement scope or segregate them",
+      "order": 153,
+      "props": {
+        "code": "SI.L3-3.14.3e",
+        "level": "Level 3",
+        "requirement": "3.14.3",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    },
+    {
+      "id": "cmmc-si-l3-3-14-6e",
+      "parent": "cmmc-level-3",
+      "kind": "control",
+      "label": "SI.L3-3.14.6e",
+      "title": "Threat-informed intrusion detection (external indicators)",
+      "order": 154,
+      "props": {
+        "code": "SI.L3-3.14.6e",
+        "level": "Level 3",
+        "requirement": "3.14.6",
+        "url": "https://dodcio.osd.mil/cmmc/"
+      }
+    }
+  ]
+}
