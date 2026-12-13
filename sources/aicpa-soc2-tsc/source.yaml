@@ -4,8 +4,10 @@ short-name: "SOC 2 TSC"
 owner: AICPA
 jurisdiction: US (attestation)
 content-level: reference
-status: planned
+status: active
 official-url: https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022
-notes: "Criteria IDs and our own titles only."
+notes: "Manual index (Dec 2026): the 33 Common Criteria (CC1.1 to CC9.2) that every SOC 2 report covers, grouped under CC1 to CC9. Criteria IDs and our own short titles only; the criteria text is AICPA's and does not ship here. The optional Availability, Confidentiality, Processing Integrity and Privacy criteria (28 more) follow in a later version. Edit manual-citations.json to change entries; sync writes the version folder."
+mappable:
+  kinds: [criterion]
 loader:
   type: manual
