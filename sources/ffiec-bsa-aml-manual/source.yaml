@@ -3,9 +3,11 @@ name: "FFIEC BSA/AML Examination Manual"
 short-name: "FFIEC BSA/AML"
 owner: Federal Financial Institutions Examination Council (FFIEC)
 jurisdiction: US (examination guidance)
-content-level: full
-status: planned
+content-level: reference
+status: active
 official-url: https://bsaaml.ffiec.gov/manual
-notes: "No API. Web page loader."
+notes: "Manual index (Dec 2026): one entry per manual topic section and appendix (76), titles taken from the April 2020 manual's table of contents in a public copy of that edition. ffiec.gov returns 403 from our build PC and from the home runner (probe Dec 12 2026), so a web loader cannot fetch the manual text from here. Reference level until a future loader can fetch full text; then restore full and bump the manual version. Edit manual-citations.json to change entries; sync writes the version folder."
+mappable:
+  kinds: [section]
 loader:
   type: manual

@@ -3,9 +3,11 @@ name: "FFIEC IT Examination Handbook"
 short-name: "FFIEC IT Handbook"
 owner: Federal Financial Institutions Examination Council (FFIEC)
 jurisdiction: US (examination guidance)
-content-level: full
-status: planned
+content-level: reference
+status: active
 official-url: https://ithandbook.ffiec.gov/
-notes: "No API. Needs a web page loader with change detection (next step)."
+notes: "Manual index (Dec 2026): one entry per current InfoBase booklet, with a link to the booklet list. ffiec.gov returns 403 from our build PC and from the home runner (probe Dec 12 2026), so a web loader cannot fetch the handbook text from here; booklet list corroborated against the FFIEC InfoBase index and secondary listings. Reference level until a future loader can fetch full text; then restore full and bump the manual version. Edit manual-citations.json to change entries; sync writes the version folder."
+mappable:
+  kinds: [booklet]
 loader:
   type: manual
