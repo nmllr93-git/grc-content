@@ -1,0 +1,142 @@
+{
+  "source": "naic-model-668",
+  "version": "2026-12-13",
+  "upstream": {
+    "url": "https://content.naic.org/sites/default/files/model-law-668.pdf",
+    "sha256": "a69b07764a13c901a7f632547ed2e2c15f19fb5095ab927638fcab53f56cf052",
+    "retrievedAt": "2026-12-13T05:45:51.7815201+00:00",
+    "publisherVersion": "Curated in manual-citations.json, version 2026-12-13."
+  },
+  "items": [
+    {
+      "id": "section-1",
+      "kind": "section",
+      "label": "Section 1",
+      "title": "Title",
+      "order": 1,
+      "props": {
+        "url": "https://content.naic.org/sites/default/files/model-law-668.pdf"
+      }
+    },
+    {
+      "id": "section-2",
+      "kind": "section",
+      "label": "Section 2",
+      "title": "Purpose and Intent",
+      "order": 2,
+      "props": {
+        "url": "https://content.naic.org/sites/default/files/model-law-668.pdf"
+      }
+    },
+    {
+      "id": "section-3",
+      "kind": "section",
+      "label": "Section 3",
+      "title": "Definitions",
+      "order": 3,
+      "props": {
+        "url": "https://content.naic.org/sites/default/files/model-law-668.pdf"
+      }
+    },
+    {
+      "id": "section-4",
+      "kind": "section",
+      "label": "Section 4",
+      "title": "Information Security Program",
+      "order": 4,
+      "props": {
+        "url": "https://content.naic.org/sites/default/files/model-law-668.pdf"
+      }
+    },
+    {
+      "id": "section-5",
+      "kind": "section",
+      "label": "Section 5",
+      "title": "Investigation of a Cybersecurity Event",
+      "order": 5,
+      "props": {
+        "url": "https://content.naic.org/sites/default/files/model-law-668.pdf"
+      }
+    },
+    {
+      "id": "section-6",
+      "kind": "section",
+      "label": "Section 6",
+      "title": "Notification of a Cybersecurity Event",
+      "order": 6,
+      "props": {
+        "url": "https://content.naic.org/sites/default/files/model-law-668.pdf"
+      }
+    },
+    {
+      "id": "section-7",
+      "kind": "section",
+      "label": "Section 7",
+      "title": "Power of Commissioner",
+      "order": 7,
+      "props": {
+        "url": "https://content.naic.org/sites/default/files/model-law-668.pdf"
+      }
+    },
+    {
+      "id": "section-8",
+      "kind": "section",
+      "label": "Section 8",
+      "title": "Confidentiality",
+      "order": 8,
+      "props": {
+        "url": "https://content.naic.org/sites/default/files/model-law-668.pdf"
+      }
+    },
+    {
+      "id": "section-9",
+      "kind": "section",
+      "label": "Section 9",
+      "title": "Exceptions",
+      "order": 9,
+      "props": {
+        "url": "https://content.naic.org/sites/default/files/model-law-668.pdf"
+      }
+    },
+    {
+      "id": "section-10",
+      "kind": "section",
+      "label": "Section 10",
+      "title": "Penalties",
+      "order": 10,
+      "props": {
+        "url": "https://content.naic.org/sites/default/files/model-law-668.pdf"
+      }
+    },
+    {
+      "id": "section-11",
+      "kind": "section",
+      "label": "Section 11",
+      "title": "Rules and Regulations [OPTIONAL]",
+      "order": 11,
+      "props": {
+        "url": "https://content.naic.org/sites/default/files/model-law-668.pdf"
+      }
+    },
+    {
+      "id": "section-12",
+      "kind": "section",
+      "label": "Section 12",
+      "title": "Severability",
+      "order": 12,
+      "props": {
+        "url": "https://content.naic.org/sites/default/files/model-law-668.pdf"
+      }
+    },
+    {
+      "id": "section-13",
+      "kind": "section",
+      "label": "Section 13",
+      "title": "Effective Date",
+      "order": 13,
+      "props": {
+        "url": "https://content.naic.org/sites/default/files/model-law-668.pdf"
+      }
+    }
+  ]
+}
