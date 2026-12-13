@@ -4,8 +4,10 @@ short-name: "State Privacy Laws"
 owner: State legislatures; California Privacy Protection Agency
 jurisdiction: US states
 content-level: reference
-status: planned
+status: active
 official-url: https://iapp.org/resources/article/us-state-privacy-legislation-tracker/
-notes: "24 states as of Oct 2026. v1 ships one entry per law with the statute citation and a link; no summaries of our own (decided Dec 10). Most exempt GLBA-covered institutions or data."
+notes: "Manual index (Dec 2026): one entry per enacted comprehensive consumer privacy law (24 states as of Oct 2026, in effective-date order: 20 in effect, Louisiana and Oklahoma from Jan 1 2027, Alabama from May 1 2027, Vermont from Jan 1 2028), with the statute citation, law name and effective date. Curated Dec 12 2026 from two independent trackers that agree on states, citations and dates (Privacy Law Map, Oct 12 2026; Privacy Law Network, Sep 21 2026); no summaries of our own. Most exempt GLBA-covered institutions or data. Edit manual-citations.json to change entries; sync writes the version folder."
+mappable:
+  kinds: [statute]
 loader:
   type: manual

@@ -1,0 +1,280 @@
+{
+  "source": "us-state-privacy-laws",
+  "version": "2026-12-13",
+  "upstream": {
+    "url": "https://iapp.org/resources/article/us-state-privacy-legislation-tracker/",
+    "sha256": "770f65b6b18a3446c9dbb072c774874ac7110bd8d1744bd228299577d79e7e30",
+    "retrievedAt": "2026-12-13T05:44:56.9278594+00:00",
+    "publisherVersion": "Curated in manual-citations.json, version 2026-12-13."
+  },
+  "items": [
+    {
+      "id": "ca",
+      "kind": "statute",
+      "label": "Cal. Civ. Code 1798.100 et seq.",
+      "title": "California",
+      "order": 1,
+      "props": {
+        "effective": "2020-01-01",
+        "law": "California Consumer Privacy Act, as amended by the CPRA (CCPA/CPRA)"
+      }
+    },
+    {
+      "id": "va",
+      "kind": "statute",
+      "label": "Va. Code 59.1-575 et seq. (tit. 59.1, ch. 53)",
+      "title": "Virginia",
+      "order": 2,
+      "props": {
+        "effective": "2023-01-01",
+        "law": "Virginia Consumer Data Protection Act (VCDPA)"
+      }
+    },
+    {
+      "id": "co",
+      "kind": "statute",
+      "label": "C.R.S. 6-1-1301 et seq. (art. 1, pt. 13)",
+      "title": "Colorado",
+      "order": 3,
+      "props": {
+        "effective": "2023-07-01",
+        "law": "Colorado Privacy Act (CPA)"
+      }
+    },
+    {
+      "id": "ct",
+      "kind": "statute",
+      "label": "Conn. Gen. Stat. 42-515 et seq.",
+      "title": "Connecticut",
+      "order": 4,
+      "props": {
+        "effective": "2023-07-01",
+        "law": "Connecticut Data Privacy Act (CTDPA)"
+      }
+    },
+    {
+      "id": "ut",
+      "kind": "statute",
+      "label": "Utah Code 13-61-101 et seq.",
+      "title": "Utah",
+      "order": 5,
+      "props": {
+        "effective": "2023-12-31",
+        "law": "Utah Consumer Privacy Act (UCPA)"
+      }
+    },
+    {
+      "id": "fl",
+      "kind": "statute",
+      "label": "Fla. Stat. 501.701-501.722",
+      "title": "Florida",
+      "order": 6,
+      "props": {
+        "effective": "2024-07-01",
+        "law": "Florida Digital Bill of Rights (FDBR)"
+      }
+    },
+    {
+      "id": "or",
+      "kind": "statute",
+      "label": "Or. Rev. Stat. 646A.570 to 646A.589",
+      "title": "Oregon",
+      "order": 7,
+      "props": {
+        "effective": "2024-07-01",
+        "law": "Oregon Consumer Privacy Act (OCPA)"
+      }
+    },
+    {
+      "id": "tx",
+      "kind": "statute",
+      "label": "Tex. Bus. & Com. Code ch. 541",
+      "title": "Texas",
+      "order": 8,
+      "props": {
+        "effective": "2024-07-01",
+        "law": "Texas Data Privacy and Security Act (TDPSA)"
+      }
+    },
+    {
+      "id": "mt",
+      "kind": "statute",
+      "label": "Mont. Code Ann. 30-14-2801 to 30-14-2820",
+      "title": "Montana",
+      "order": 9,
+      "props": {
+        "effective": "2024-10-01",
+        "law": "Montana Consumer Data Privacy Act (MCDPA)"
+      }
+    },
+    {
+      "id": "de",
+      "kind": "statute",
+      "label": "Del. Code tit. 6, ch. 12D",
+      "title": "Delaware",
+      "order": 10,
+      "props": {
+        "effective": "2025-01-01",
+        "law": "Delaware Personal Data Privacy Act (DPDPA)"
+      }
+    },
+    {
+      "id": "ia",
+      "kind": "statute",
+      "label": "Iowa Code ch. 715D",
+      "title": "Iowa",
+      "order": 11,
+      "props": {
+        "effective": "2025-01-01",
+        "law": "Iowa Consumer Data Protection Act (ICDPA)"
+      }
+    },
+    {
+      "id": "ne",
+      "kind": "statute",
+      "label": "Neb. Rev. Stat. 87-1101 to 87-1130",
+      "title": "Nebraska",
+      "order": 12,
+      "props": {
+        "effective": "2025-01-01",
+        "law": "Nebraska Data Privacy Act (NDPA)"
+      }
+    },
+    {
+      "id": "nh",
+      "kind": "statute",
+      "label": "N.H. Rev. Stat. Ann. ch. 507-H",
+      "title": "New Hampshire",
+      "order": 13,
+      "props": {
+        "effective": "2025-01-01",
+        "law": "New Hampshire Data Privacy Act (NHPA)"
+      }
+    },
+    {
+      "id": "nj",
+      "kind": "statute",
+      "label": "P.L.2023, c.266 (N.J.S.A. 56:8-166.4 et seq.)",
+      "title": "New Jersey",
+      "order": 14,
+      "props": {
+        "effective": "2025-01-15",
+        "law": "New Jersey Data Privacy Act (NJDPA)"
+      }
+    },
+    {
+      "id": "tn",
+      "kind": "statute",
+      "label": "Tenn. Code Ann. 47-18-3201 et seq.",
+      "title": "Tennessee",
+      "order": 15,
+      "props": {
+        "effective": "2025-07-01",
+        "law": "Tennessee Information Protection Act (TIPA)"
+      }
+    },
+    {
+      "id": "mn",
+      "kind": "statute",
+      "label": "Minn. Stat. 325M.10 to 325M.21",
+      "title": "Minnesota",
+      "order": 16,
+      "props": {
+        "effective": "2025-07-31",
+        "law": "Minnesota Consumer Data Privacy Act (MCDPA)"
+      }
+    },
+    {
+      "id": "md",
+      "kind": "statute",
+      "label": "Md. Code, Com. Law 14-4701 et seq.",
+      "title": "Maryland",
+      "order": 17,
+      "props": {
+        "effective": "2025-10-01",
+        "law": "Maryland Online Data Privacy Act (MODPA)"
+      }
+    },
+    {
+      "id": "in",
+      "kind": "statute",
+      "label": "Ind. Code art. 24-15",
+      "title": "Indiana",
+      "order": 18,
+      "props": {
+        "effective": "2026-01-01",
+        "law": "Indiana Consumer Data Protection Act (INCDPA)"
+      }
+    },
+    {
+      "id": "ky",
+      "kind": "statute",
+      "label": "Ky. Rev. Stat. 367.3611 to 367.3629",
+      "title": "Kentucky",
+      "order": 19,
+      "props": {
+        "effective": "2026-01-01",
+        "law": "Kentucky Consumer Data Protection Act (KCDPA)"
+      }
+    },
+    {
+      "id": "ri",
+      "kind": "statute",
+      "label": "R.I. Gen. Laws ch. 6-48.1",
+      "title": "Rhode Island",
+      "order": 20,
+      "props": {
+        "effective": "2026-01-01",
+        "law": "Rhode Island Data Transparency and Privacy Protection Act (RIDTPPA)"
+      }
+    },
+    {
+      "id": "la",
+      "kind": "statute",
+      "label": "Act 502 of 2026 (SB 386), La. R.S. 51:1780.1-1780.5",
+      "title": "Louisiana",
+      "order": 21,
+      "props": {
+        "effective": "2027-01-01",
+        "law": "Louisiana Data Privacy Act (LDPA)",
+        "status": "enacted, not yet in effect"
+      }
+    },
+    {
+      "id": "ok",
+      "kind": "statute",
+      "label": "SB 546 (2026), codified at 75A O.S. 300 et seq.",
+      "title": "Oklahoma",
+      "order": 22,
+      "props": {
+        "effective": "2027-01-01",
+        "law": "Oklahoma Consumer Data Privacy Act (OKCDPA)",
+        "status": "enacted, not yet in effect"
+      }
+    },
+    {
+      "id": "al",
+      "kind": "statute",
+      "label": "HB 351, 2026 Regular Session",
+      "title": "Alabama",
+      "order": 23,
+      "props": {
+        "effective": "2027-05-01",
+        "law": "Alabama Personal Data Protection Act (Alabama PDPA)",
+        "status": "enacted, not yet in effect"
+      }
+    },
+    {
+      "id": "vt",
+      "kind": "statute",
+      "label": "Act 145 of 2026 (S.71), 9 V.S.A. 2415a-2415k",
+      "title": "Vermont",
+      "order": 24,
+      "props": {
+        "effective": "2028-01-01",
+        "law": "Vermont Data Privacy and Online Surveillance Act (VDPOSA)",
+        "status": "enacted, not yet in effect"
+      }
+    }
+  ]
+}
