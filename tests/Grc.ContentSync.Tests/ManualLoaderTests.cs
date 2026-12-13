@@ -65,6 +65,16 @@ public class ManualLoaderTests : IDisposable
     }
 
     [Fact]
+    public async Task A_utf8_byte_order_mark_is_tolerated()
+    {
+        var json = "{ \"version\": \"2026-12-12\", \"items\": [ { \"id\": \"a\", \"kind\": \"statute\", \"label\": \"A Law\", \"order\": 1 } ] }";
+        File.WriteAllBytes(Path.Combine(_sourceDir, "manual-citations.json"),
+            [0xEF, 0xBB, 0xBF, .. System.Text.Encoding.UTF8.GetBytes(json)]);
+        CitationSet set = await new ManualLoader(Path.Combine(_root, "sources")).LoadAsync(Source());
+        Assert.Single(set.Items);
+    }
+
+    [Fact]
     public async Task Duplicate_ids_fail_loudly()
     {
         Manual("""

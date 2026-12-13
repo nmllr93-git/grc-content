@@ -1,0 +1,112 @@
+{
+  "source": "ffiec-it-handbook",
+  "version": "2026-12-13",
+  "upstream": {
+    "url": "https://ithandbook.ffiec.gov/",
+    "sha256": "96acd40a1538851f3c30deaf33e9c0a7f2714faa99825f6a651e3fb7dbb5e1ba",
+    "retrievedAt": "2026-12-13T04:38:38.4752061+00:00",
+    "publisherVersion": "Curated in manual-citations.json, version 2026-12-13."
+  },
+  "items": [
+    {
+      "id": "audit",
+      "kind": "booklet",
+      "label": "Audit",
+      "title": "Audit",
+      "order": 1,
+      "props": {
+        "url": "https://ithandbook.ffiec.gov/it-booklets"
+      }
+    },
+    {
+      "id": "business-continuity-management",
+      "kind": "booklet",
+      "label": "Business Continuity Management",
+      "title": "Business Continuity Management",
+      "order": 2,
+      "props": {
+        "url": "https://ithandbook.ffiec.gov/it-booklets"
+      }
+    },
+    {
+      "id": "development-acquisition-and-maintenance",
+      "kind": "booklet",
+      "label": "Development, Acquisition, and Maintenance",
+      "title": "Development, Acquisition, and Maintenance",
+      "order": 3,
+      "props": {
+        "url": "https://ithandbook.ffiec.gov/it-booklets"
+      }
+    },
+    {
+      "id": "information-security",
+      "kind": "booklet",
+      "label": "Information Security",
+      "title": "Information Security",
+      "order": 4,
+      "props": {
+        "url": "https://ithandbook.ffiec.gov/it-booklets"
+      }
+    },
+    {
+      "id": "management",
+      "kind": "booklet",
+      "label": "Management",
+      "title": "Management",
+      "order": 5,
+      "props": {
+        "url": "https://ithandbook.ffiec.gov/it-booklets"
+      }
+    },
+    {
+      "id": "architecture-infrastructure-and-operations",
+      "kind": "booklet",
+      "label": "Architecture, Infrastructure, and Operations",
+      "title": "Architecture, Infrastructure, and Operations",
+      "order": 6,
+      "props": {
+        "url": "https://ithandbook.ffiec.gov/it-booklets"
+      }
+    },
+    {
+      "id": "outsourcing-technology-services",
+      "kind": "booklet",
+      "label": "Outsourcing Technology Services",
+      "title": "Outsourcing Technology Services",
+      "order": 7,
+      "props": {
+        "url": "https://ithandbook.ffiec.gov/it-booklets"
+      }
+    },
+    {
+      "id": "retail-payment-systems",
+      "kind": "booklet",
+      "label": "Retail Payment Systems",
+      "title": "Retail Payment Systems",
+      "order": 8,
+      "props": {
+        "url": "https://ithandbook.ffiec.gov/it-booklets"
+      }
+    },
+    {
+      "id": "supervision-of-technology-service-providers",
+      "kind": "booklet",
+      "label": "Supervision of Technology Service Providers",
+      "title": "Supervision of Technology Service Providers",
+      "order": 9,
+      "props": {
+        "url": "https://ithandbook.ffiec.gov/it-booklets"
+      }
+    },
+    {
+      "id": "wholesale-payment-systems",
+      "kind": "booklet",
+      "label": "Wholesale Payment Systems",
+      "title": "Wholesale Payment Systems",
+      "order": 10,
+      "props": {
+        "url": "https://ithandbook.ffiec.gov/it-booklets"
+      }
+    }
+  ]
+}

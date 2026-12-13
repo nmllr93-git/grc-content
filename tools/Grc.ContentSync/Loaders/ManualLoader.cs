@@ -23,7 +23,8 @@ public sealed class ManualLoader(string sourcesDir) : ILoader
             throw new InvalidDataException($"{source.Id}: manual loader needs {path} (curated citations).");
         }
         var bytes = File.ReadAllBytes(path);
-        var manual = Json.Deserialize<ManualSet>(System.Text.Encoding.UTF8.GetString(bytes));
+        // Tolerate a UTF-8 byte-order mark (common from Windows editors).
+        var manual = Json.Deserialize<ManualSet>(System.Text.Encoding.UTF8.GetString(bytes).TrimStart('\uFEFF'));
         if (string.IsNullOrWhiteSpace(manual.Version))
         {
             throw new InvalidDataException($"{source.Id}: manual-citations.json needs a version (yyyy-MM-dd).");
