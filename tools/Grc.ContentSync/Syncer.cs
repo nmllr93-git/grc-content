@@ -44,6 +44,10 @@ public sealed class Syncer(ContentRepo repo, Func<string, ILoader?> loaderFor, T
                 if (repeated > 0) log.WriteLine($"{source.Id}: repeated IDs (check numbering): {string.Join("; ", repeatedIds.Take(8))}");
                 log.WriteLine($"{source.Id}: new version {current.Version} ({current.Items.Count} citations; +{diff.Added.Count} ~{diff.Changed.Count} -{diff.Removed.Count}; {repeated} repeated IDs).");
             }
+            catch (ManualLoader.ManualNotCuratedException ex)
+            {
+                log.WriteLine($"{source.Id}: skipped ({ex.Message})");
+            }
             catch (Exception ex) when (ex is not OperationCanceledException)
             {
                 failed++;
