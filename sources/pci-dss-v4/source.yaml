@@ -4,8 +4,10 @@ short-name: "PCI DSS 4.0.1"
 owner: PCI Security Standards Council
 jurisdiction: Global (card payments)
 content-level: reference
-status: planned
+status: active
 official-url: https://www.pcisecuritystandards.org/document_library/
-notes: "Requirement IDs and our own titles only."
+notes: "Manual index (Dec 2026): the 12 requirements, IDs and titles only (never requirement text; the standard itself is licensed). Titles follow the Council's published v4.0 highlights. Sub-requirements are not indexed in v1. Edit manual-citations.json to change entries; sync writes the version folder."
+mappable:
+  kinds: [requirement]
 loader:
   type: manual

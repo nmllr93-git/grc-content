@@ -1,0 +1,23 @@
+{
+  "version": "2026-12-13",
+  "items": [
+    { "id": "control-1", "kind": "control", "label": "CIS Control 1", "title": "Inventory and Control of Enterprise Assets", "order": 1, "props": { "url": "https://www.cisecurity.org/controls/cis-controls-list" } },
+    { "id": "control-2", "kind": "control", "label": "CIS Control 2", "title": "Inventory and Control of Software Assets", "order": 2, "props": { "url": "https://www.cisecurity.org/controls/cis-controls-list" } },
+    { "id": "control-3", "kind": "control", "label": "CIS Control 3", "title": "Data Protection", "order": 3, "props": { "url": "https://www.cisecurity.org/controls/cis-controls-list" } },
+    { "id": "control-4", "kind": "control", "label": "CIS Control 4", "title": "Secure Configuration of Enterprise Assets and Software", "order": 4, "props": { "url": "https://www.cisecurity.org/controls/cis-controls-list" } },
+    { "id": "control-5", "kind": "control", "label": "CIS Control 5", "title": "Account Management", "order": 5, "props": { "url": "https://www.cisecurity.org/controls/cis-controls-list" } },
+    { "id": "control-6", "kind": "control", "label": "CIS Control 6", "title": "Access Control Management", "order": 6, "props": { "url": "https://www.cisecurity.org/controls/cis-controls-list" } },
+    { "id": "control-7", "kind": "control", "label": "CIS Control 7", "title": "Continuous Vulnerability Management", "order": 7, "props": { "url": "https://www.cisecurity.org/controls/cis-controls-list" } },
+    { "id": "control-8", "kind": "control", "label": "CIS Control 8", "title": "Audit Log Management", "order": 8, "props": { "url": "https://www.cisecurity.org/controls/cis-controls-list" } },
+    { "id": "control-9", "kind": "control", "label": "CIS Control 9", "title": "Email and Web Browser Protections", "order": 9, "props": { "url": "https://www.cisecurity.org/controls/cis-controls-list" } },
+    { "id": "control-10", "kind": "control", "label": "CIS Control 10", "title": "Malware Defenses", "order": 10, "props": { "url": "https://www.cisecurity.org/controls/cis-controls-list" } },
+    { "id": "control-11", "kind": "control", "label": "CIS Control 11", "title": "Data Recovery", "order": 11, "props": { "url": "https://www.cisecurity.org/controls/cis-controls-list" } },
+    { "id": "control-12", "kind": "control", "label": "CIS Control 12", "title": "Network Infrastructure Management", "order": 12, "props": { "url": "https://www.cisecurity.org/controls/cis-controls-list" } },
+    { "id": "control-13", "kind": "control", "label": "CIS Control 13", "title": "Network Monitoring and Defense", "order": 13, "props": { "url": "https://www.cisecurity.org/controls/cis-controls-list" } },
+    { "id": "control-14", "kind": "control", "label": "CIS Control 14", "title": "Security Awareness and Skills Training", "order": 14, "props": { "url": "https://www.cisecurity.org/controls/cis-controls-list" } },
+    { "id": "control-15", "kind": "control", "label": "CIS Control 15", "title": "Service Provider Management", "order": 15, "props": { "url": "https://www.cisecurity.org/controls/cis-controls-list" } },
+    { "id": "control-16", "kind": "control", "label": "CIS Control 16", "title": "Application Software Security", "order": 16, "props": { "url": "https://www.cisecurity.org/controls/cis-controls-list" } },
+    { "id": "control-17", "kind": "control", "label": "CIS Control 17", "title": "Incident Response Management", "order": 17, "props": { "url": "https://www.cisecurity.org/controls/cis-controls-list" } },
+    { "id": "control-18", "kind": "control", "label": "CIS Control 18", "title": "Penetration Testing", "order": 18, "props": { "url": "https://www.cisecurity.org/controls/cis-controls-list" } }
+  ]
+}

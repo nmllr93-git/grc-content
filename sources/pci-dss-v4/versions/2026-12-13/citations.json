@@ -1,0 +1,132 @@
+{
+  "source": "pci-dss-v4",
+  "version": "2026-12-13",
+  "upstream": {
+    "url": "https://www.pcisecuritystandards.org/document_library/",
+    "sha256": "cab6b2d63b50ebd25a1b7f2a11156ae2b6dc5009d10f4a9001f8d7843da518d1",
+    "retrievedAt": "2026-12-13T05:47:19.5192223+00:00",
+    "publisherVersion": "Curated in manual-citations.json, version 2026-12-13."
+  },
+  "items": [
+    {
+      "id": "requirement-1",
+      "kind": "requirement",
+      "label": "Requirement 1",
+      "title": "Install and Maintain Network Security Controls",
+      "order": 1,
+      "props": {
+        "url": "https://www.pcisecuritystandards.org/document_library/"
+      }
+    },
+    {
+      "id": "requirement-2",
+      "kind": "requirement",
+      "label": "Requirement 2",
+      "title": "Apply Secure Configurations to All System Components",
+      "order": 2,
+      "props": {
+        "url": "https://www.pcisecuritystandards.org/document_library/"
+      }
+    },
+    {
+      "id": "requirement-3",
+      "kind": "requirement",
+      "label": "Requirement 3",
+      "title": "Protect Stored Account Data",
+      "order": 3,
+      "props": {
+        "url": "https://www.pcisecuritystandards.org/document_library/"
+      }
+    },
+    {
+      "id": "requirement-4",
+      "kind": "requirement",
+      "label": "Requirement 4",
+      "title": "Protect Cardholder Data with Strong Cryptography During Transmission over Open, Public Networks",
+      "order": 4,
+      "props": {
+        "url": "https://www.pcisecuritystandards.org/document_library/"
+      }
+    },
+    {
+      "id": "requirement-5",
+      "kind": "requirement",
+      "label": "Requirement 5",
+      "title": "Protect All Systems and Networks from Malicious Software",
+      "order": 5,
+      "props": {
+        "url": "https://www.pcisecuritystandards.org/document_library/"
+      }
+    },
+    {
+      "id": "requirement-6",
+      "kind": "requirement",
+      "label": "Requirement 6",
+      "title": "Develop and Maintain Secure Systems and Software",
+      "order": 6,
+      "props": {
+        "url": "https://www.pcisecuritystandards.org/document_library/"
+      }
+    },
+    {
+      "id": "requirement-7",
+      "kind": "requirement",
+      "label": "Requirement 7",
+      "title": "Restrict Access to System Components and Cardholder Data by Business Need to Know",
+      "order": 7,
+      "props": {
+        "url": "https://www.pcisecuritystandards.org/document_library/"
+      }
+    },
+    {
+      "id": "requirement-8",
+      "kind": "requirement",
+      "label": "Requirement 8",
+      "title": "Identify Users and Authenticate Access to System Components",
+      "order": 8,
+      "props": {
+        "url": "https://www.pcisecuritystandards.org/document_library/"
+      }
+    },
+    {
+      "id": "requirement-9",
+      "kind": "requirement",
+      "label": "Requirement 9",
+      "title": "Restrict Physical Access to Cardholder Data",
+      "order": 9,
+      "props": {
+        "url": "https://www.pcisecuritystandards.org/document_library/"
+      }
+    },
+    {
+      "id": "requirement-10",
+      "kind": "requirement",
+      "label": "Requirement 10",
+      "title": "Log and Monitor All Access to System Components and Cardholder Data",
+      "order": 10,
+      "props": {
+        "url": "https://www.pcisecuritystandards.org/document_library/"
+      }
+    },
+    {
+      "id": "requirement-11",
+      "kind": "requirement",
+      "label": "Requirement 11",
+      "title": "Test Security of Systems and Networks Regularly",
+      "order": 11,
+      "props": {
+        "url": "https://www.pcisecuritystandards.org/document_library/"
+      }
+    },
+    {
+      "id": "requirement-12",
+      "kind": "requirement",
+      "label": "Requirement 12",
+      "title": "Support Information Security with Organizational Policies and Programs",
+      "order": 12,
+      "props": {
+        "url": "https://www.pcisecuritystandards.org/document_library/"
+      }
+    }
+  ]
+}

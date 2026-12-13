@@ -4,8 +4,10 @@ short-name: "CIS Controls v8.1"
 owner: Center for Internet Security (CIS)
 jurisdiction: Global (voluntary)
 content-level: reference
-status: planned
+status: active
 official-url: https://www.cisecurity.org/controls/v8-1
-notes: "Reference level until a CIS Supporter or vendor license is signed; then switch to licensed."
+notes: "Manual index (Dec 2026): the 18 controls, numbers and titles only, taken from CIS's published controls list. Reference level until a CIS Supporter or vendor license is signed; then switch to licensed. Safeguards under each control are not indexed in v1. Never derive text from CIS content (license terms). Edit manual-citations.json to change entries; sync writes the version folder."
+mappable:
+  kinds: [control]
 loader:
   type: manual
