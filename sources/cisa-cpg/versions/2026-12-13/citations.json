@@ -1,0 +1,486 @@
+{
+  "source": "cisa-cpg",
+  "version": "2026-12-13",
+  "upstream": {
+    "url": "https://www.cisa.gov/cross-sector-cybersecurity-performance-goals",
+    "sha256": "a2140679b288acd48eabf154424187fb609c014250da185041819abe7d63e65a",
+    "retrievedAt": "2026-12-13T05:33:01.8733502+00:00",
+    "publisherVersion": "Curated in manual-citations.json, version 2026-12-13."
+  },
+  "items": [
+    {
+      "id": "govern",
+      "kind": "function",
+      "label": "Govern",
+      "title": "Govern",
+      "order": 1,
+      "props": {
+        "code": "1",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "establish-cybersecurity-responsibilities",
+      "parent": "govern",
+      "kind": "goal",
+      "label": "1.A",
+      "title": "Establish Cybersecurity Responsibilities",
+      "order": 2,
+      "props": {
+        "code": "1.A",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "manage-cybersecurity-oversight",
+      "parent": "govern",
+      "kind": "goal",
+      "label": "1.B",
+      "title": "Manage Cybersecurity Oversight",
+      "order": 3,
+      "props": {
+        "code": "1.B",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "manage-incident-response-plans",
+      "parent": "govern",
+      "kind": "goal",
+      "label": "1.C",
+      "title": "Manage Incident Response Plans",
+      "order": 4,
+      "props": {
+        "code": "1.C",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "supply-chain-incident-reporting-vulnerability-disclosure",
+      "parent": "govern",
+      "kind": "goal",
+      "label": "1.D",
+      "title": "Supply Chain Incident Reporting & Vulnerability Disclosure",
+      "order": 5,
+      "props": {
+        "code": "1.D",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "manage-risks-from-managed-service-providers",
+      "parent": "govern",
+      "kind": "goal",
+      "label": "1.E",
+      "title": "Manage Risks from Managed Service Providers",
+      "order": 6,
+      "props": {
+        "code": "1.E",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "identify",
+      "kind": "function",
+      "label": "Identify",
+      "title": "Identify",
+      "order": 7,
+      "props": {
+        "code": "2",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "manage-organizational-assets",
+      "parent": "identify",
+      "kind": "goal",
+      "label": "2.A",
+      "title": "Manage Organizational Assets",
+      "order": 8,
+      "props": {
+        "code": "2.A",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "mitigate-known-vulnerabilities",
+      "parent": "identify",
+      "kind": "goal",
+      "label": "2.B",
+      "title": "Mitigate Known Vulnerabilities",
+      "order": 9,
+      "props": {
+        "code": "2.B",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "obtain-independent-validation-of-cybersecurity-controls",
+      "parent": "identify",
+      "kind": "goal",
+      "label": "2.C",
+      "title": "Obtain Independent Validation of Cybersecurity Controls",
+      "order": 10,
+      "props": {
+        "code": "2.C",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "maintain-vulnerability-disclosure-reporting-process",
+      "parent": "identify",
+      "kind": "goal",
+      "label": "2.D",
+      "title": "Maintain Vulnerability Disclosure/Reporting Process",
+      "order": 11,
+      "props": {
+        "code": "2.D",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "document-network-topology",
+      "parent": "identify",
+      "kind": "goal",
+      "label": "2.E",
+      "title": "Document Network Topology",
+      "order": 12,
+      "props": {
+        "code": "2.E",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "protect",
+      "kind": "function",
+      "label": "Protect",
+      "title": "Protect",
+      "order": 13,
+      "props": {
+        "code": "3",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "changing-default-passwords",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.A",
+      "title": "Changing Default Passwords",
+      "order": 14,
+      "props": {
+        "code": "3.A",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "establish-minimum-password-strength",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.B",
+      "title": "Establish Minimum Password Strength",
+      "order": 15,
+      "props": {
+        "code": "3.B",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "create-unique-credentials",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.C",
+      "title": "Create Unique Credentials",
+      "order": 16,
+      "props": {
+        "code": "3.C",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "revoking-credentials-for-departing-staff",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.D",
+      "title": "Revoking Credentials for Departing Staff",
+      "order": 17,
+      "props": {
+        "code": "3.D",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "monitor-unsuccessful-login-attempts",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.E",
+      "title": "Monitor Unsuccessful (Automated) Login Attempts",
+      "order": 18,
+      "props": {
+        "code": "3.E",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "implement-multi-factor-authentication",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.F",
+      "title": "Implement Multi-factor Authentication",
+      "order": 19,
+      "props": {
+        "code": "3.F",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "administrators-separate-user-and-privileged-accounts",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.G",
+      "title": "Administrators Maintain Separate User and Privileged Accounts",
+      "order": 20,
+      "props": {
+        "code": "3.G",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "implement-least-privilege",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.H",
+      "title": "Implement the Principles of Least Privilege",
+      "order": 21,
+      "props": {
+        "code": "3.H",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "implement-network-segmentation",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.I",
+      "title": "Implement Logical/Physical Network Segmentation",
+      "order": 22,
+      "props": {
+        "code": "3.I",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "implement-cybersecurity-training",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.J",
+      "title": "Implement Cybersecurity Training",
+      "order": 23,
+      "props": {
+        "code": "3.J",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "utilize-strong-encryption",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.K",
+      "title": "Utilize Strong Encryption",
+      "order": 24,
+      "props": {
+        "code": "3.K",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "enable-email-security",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.L",
+      "title": "Enable Email Security",
+      "order": 25,
+      "props": {
+        "code": "3.L",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "disable-autorun-and-macros-by-default",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.M",
+      "title": "Disable Autorun & Macros By Default",
+      "order": 26,
+      "props": {
+        "code": "3.M",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "establish-change-management-processes",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.N",
+      "title": "Establish Change Management Processes",
+      "order": 27,
+      "props": {
+        "code": "3.N",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "maintain-system-backups-and-restoration",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.O",
+      "title": "Maintain System Backups & Restoration Ability",
+      "order": 28,
+      "props": {
+        "code": "3.O",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "maintain-hardware-and-software-approval-process",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.P",
+      "title": "Maintain Hardware & Software Approval Process",
+      "order": 29,
+      "props": {
+        "code": "3.P",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "maintain-log-collection-and-storage",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.Q",
+      "title": "Maintain Log Collection & Storage",
+      "order": 30,
+      "props": {
+        "code": "3.Q",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "prohibit-unauthorized-devices",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.R",
+      "title": "Prohibit Connection of Unauthorized Devices",
+      "order": 31,
+      "props": {
+        "code": "3.R",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "secure-internet-facing-devices",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.S",
+      "title": "Secure Internet Facing Devices",
+      "order": 32,
+      "props": {
+        "code": "3.S",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "detect",
+      "kind": "function",
+      "label": "Detect",
+      "title": "Detect",
+      "order": 33,
+      "props": {
+        "code": "4",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "establish-malicious-code-detection",
+      "parent": "detect",
+      "kind": "goal",
+      "label": "4.A",
+      "title": "Establish Malicious Code Detection",
+      "order": 34,
+      "props": {
+        "code": "4.A",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "identify-adverse-events",
+      "parent": "detect",
+      "kind": "goal",
+      "label": "4.B",
+      "title": "Identify Adverse Events",
+      "order": 35,
+      "props": {
+        "code": "4.B",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "respond",
+      "kind": "function",
+      "label": "Respond",
+      "title": "Respond",
+      "order": 36,
+      "props": {
+        "code": "5",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "establish-incident-communication-procedures",
+      "parent": "respond",
+      "kind": "goal",
+      "label": "5.A",
+      "title": "Establish Incident Communication Procedures",
+      "order": 37,
+      "props": {
+        "code": "5.A",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "establish-incident-reporting-procedures",
+      "parent": "respond",
+      "kind": "goal",
+      "label": "5.B",
+      "title": "Establish Incident Reporting Procedures",
+      "order": 38,
+      "props": {
+        "code": "5.B",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "recover",
+      "kind": "function",
+      "label": "Recover",
+      "title": "Recover",
+      "order": 39,
+      "props": {
+        "code": "6",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "incident-planning-and-preparedness",
+      "parent": "recover",
+      "kind": "goal",
+      "label": "6.A",
+      "title": "Incident Planning and Preparedness",
+      "order": 40,
+      "props": {
+        "code": "6.A",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    }
+  ]
+}
