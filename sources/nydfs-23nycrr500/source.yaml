@@ -3,9 +3,11 @@ name: "NYDFS Cybersecurity Regulation (23 NYCRR 500)"
 short-name: "NYDFS Part 500"
 owner: New York State Department of Financial Services
 jurisdiction: New York
-content-level: full
-status: planned
+content-level: reference
+status: active
 official-url: https://www.dfs.ny.gov/industry-guidance/cybersecurity
-notes: "State regulation text; no API. Web page loader."
+notes: "Manual index (Dec 2026): one entry per published Part 500 section (500.0 to 500.24 as amended in 2023; there is no 500.18), section numbers and headings only, taken from the official regulation text as published by NYDFS and corroborated against published indexes of the same text. Reference level until a fuller web loader is justified; state regulation text is not copied here. Edit manual-citations.json to change entries; sync writes the version folder."
+mappable:
+  kinds: [section]
 loader:
   type: manual
