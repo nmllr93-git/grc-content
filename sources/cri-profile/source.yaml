@@ -6,6 +6,6 @@ jurisdiction: US financial sector (voluntary)
 content-level: licensed
 status: planned
 official-url: https://cyberriskinstitute.org/the-profile/
-notes: "Free download; vendor terms must be checked before bundling."
+notes: "Licence checked Dec 12 2026 (CRI Profile FAQ): the Profile is licensed CC BY-NC-ND 4.0 (Creative Commons Attribution-NonCommercial-NoDerivatives). Bundling it in a commercial release is therefore not permitted without separate CRI permission, so this source stays planned at licensed level. Route: institutions download the Profile themselves and import it on their own server (the cri-profile__nist-csf-2 crosswalk is customer-import for the same reason); revisit only if CRI grants vendor terms."
 loader:
   type: manual

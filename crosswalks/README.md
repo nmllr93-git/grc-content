@@ -27,7 +27,7 @@ for concept crosswalks that list pairs without a type (NIST's CSF 2.0 to 800-53 
 | CSF 2.0 to SP 800-53 Rev. 5.2.0 | bundled | NIST's own mapping, public domain |
 | CIS Controls v8.1 to CSF 2.0 | customer-import | CIS terms (non-commercial without a CIS license) |
 | SOC 2 TSC to SP 800-53 | customer-import | AICPA copyright |
-| CRI Profile v2 to CSF 2.0 | customer-import | CRI terms not checked yet |
+| CRI Profile v2 to CSF 2.0 | customer-import | CC BY-NC-ND 4.0 (checked Dec 12 2026); NonCommercial bars bundling |
 
 The validator also checks that every bundled link points at a citation in the latest version of
 both sources. Releases carry `crosswalks/{id}/links.json` for bundled crosswalks and list all of them

@@ -6,7 +6,7 @@ jurisdiction: US (broker-dealers)
 content-level: reference
 status: active
 official-url: https://www.finra.org/rules-guidance/rulebooks/finra-rules
-notes: "Manual index (Dec 2026): rule and notice IDs and titles only, no rule text. FINRA rules are free to read online, but reuse terms still need the lawyer check before any text ships (CNT-003), so v1 stays at ID level: Rules 2010, 3110, 4370, 4511 and 4512, plus Regulatory Notices 15-09 (cybersecurity practices) and 21-29 (outsourcing supervision). Edit manual-citations.json to change entries; sync writes the version folder."
+notes: "Manual index (Dec 2026): rule and notice IDs and titles only, no rule text. Licence checked Dec 12 2026 (FINRA Terms of Use, Nov 2023): FINRA site content may not be copied or reproduced beyond the end user's own non-commercial personal or professional use, and other use needs FINRA's written permission. This index therefore stays at factual ID and title level; shipping any rule text needs that permission first. Rules 2010, 3110, 4370, 4511 and 4512, plus Regulatory Notices 15-09 (cybersecurity practices) and 21-29 (outsourcing supervision). Edit manual-citations.json to change entries; sync writes the version folder."
 mappable:
   kinds: [rule, notice]
 loader:

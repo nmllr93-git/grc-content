@@ -4,7 +4,7 @@ from: cri-profile
 to: nist-csf-2
 publisher: Cyber Risk Institute
 official-url: https://cyberriskinstitute.org/the-profile/
-license: "Not checked yet (CRI's vendor terms); treat as customer-import until they are"
+license: "CC BY-NC-ND 4.0 (checked Dec 12 2026, CRI Profile FAQ Q17); the NonCommercial term bars bundling in a commercial release, so customer-import"
 distribution: customer-import
 status: active
 notes: "For banks and credit unions moving off the FFIEC CAT. The CRI Profile extends CSF 2.0 (each diagnostic statement sits under a CSF subcategory), so the product's crosswalk import can link them from the Profile workbook the institution downloads. Also listed in NIST's OLIR catalog."
