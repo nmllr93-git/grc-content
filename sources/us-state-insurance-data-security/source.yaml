@@ -4,8 +4,10 @@ short-name: "State Insurance Data Security"
 owner: State legislatures and insurance departments
 jurisdiction: US states (insurance)
 content-level: reference
-status: planned
+status: active
 official-url: https://content.naic.org/
-notes: "One entry per adopting state with the statute citation and a link; no summaries of our own in v1 (decided Dec 10)."
+notes: "Manual index (Dec 2026): one entry per jurisdiction that has implemented the NAIC Insurance Data Security Model Law (#668): 28 jurisdictions (27 states plus Puerto Rico) as of the NAIC's Oct 8 2026 brief. Jurisdiction names only in v1; per-state statute citations follow in a later version. Enactment scope varies by state (the NAIC map does not decide whether a state law has every model element). Edit manual-citations.json to change entries; sync writes the version folder."
+mappable:
+  kinds: [statute]
 loader:
   type: manual

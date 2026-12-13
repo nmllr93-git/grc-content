@@ -4,8 +4,10 @@ short-name: "NAIC #668"
 owner: National Association of Insurance Commissioners (NAIC)
 jurisdiction: US states (insurance)
 content-level: summary
-status: planned
+status: active
 official-url: https://content.naic.org/sites/default/files/model-law-668.pdf
-notes: "NAIC models are copyrighted. Ship our own summary; state enactments carry the actual text."
+notes: "Manual index (Dec 2026): one entry per model section (Sections 1 to 13, headings from the model's published table of contents). NAIC models are copyrighted, so this stays summary level: section numbers and headings only, no model text, until a fuller route is cleared. State enactments (us-state-insurance-data-security) carry the operative law. Edit manual-citations.json to change entries; sync writes the version folder."
+mappable:
+  kinds: [section]
 loader:
   type: manual

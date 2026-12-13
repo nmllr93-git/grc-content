@@ -1,0 +1,33 @@
+{
+  "version": "2026-12-13",
+  "items": [
+    { "id": "al", "kind": "statute", "label": "NAIC Model #668 enactment", "title": "Alabama", "order": 1, "props": { "model": "NAIC Insurance Data Security Model Law (#668)" } },
+    { "id": "ak", "kind": "statute", "label": "NAIC Model #668 enactment", "title": "Alaska", "order": 2, "props": { "model": "NAIC Insurance Data Security Model Law (#668)" } },
+    { "id": "ct", "kind": "statute", "label": "NAIC Model #668 enactment", "title": "Connecticut", "order": 3, "props": { "model": "NAIC Insurance Data Security Model Law (#668)" } },
+    { "id": "de", "kind": "statute", "label": "NAIC Model #668 enactment", "title": "Delaware", "order": 4, "props": { "model": "NAIC Insurance Data Security Model Law (#668)" } },
+    { "id": "hi", "kind": "statute", "label": "NAIC Model #668 enactment", "title": "Hawaii", "order": 5, "props": { "model": "NAIC Insurance Data Security Model Law (#668)" } },
+    { "id": "il", "kind": "statute", "label": "NAIC Model #668 enactment", "title": "Illinois", "order": 6, "props": { "model": "NAIC Insurance Data Security Model Law (#668)" } },
+    { "id": "in", "kind": "statute", "label": "NAIC Model #668 enactment", "title": "Indiana", "order": 7, "props": { "model": "NAIC Insurance Data Security Model Law (#668)" } },
+    { "id": "ia", "kind": "statute", "label": "NAIC Model #668 enactment", "title": "Iowa", "order": 8, "props": { "model": "NAIC Insurance Data Security Model Law (#668)" } },
+    { "id": "ky", "kind": "statute", "label": "NAIC Model #668 enactment", "title": "Kentucky", "order": 9, "props": { "model": "NAIC Insurance Data Security Model Law (#668)" } },
+    { "id": "la", "kind": "statute", "label": "NAIC Model #668 enactment", "title": "Louisiana", "order": 10, "props": { "model": "NAIC Insurance Data Security Model Law (#668)" } },
+    { "id": "me", "kind": "statute", "label": "NAIC Model #668 enactment", "title": "Maine", "order": 11, "props": { "model": "NAIC Insurance Data Security Model Law (#668)" } },
+    { "id": "md", "kind": "statute", "label": "NAIC Model #668 enactment", "title": "Maryland", "order": 12, "props": { "model": "NAIC Insurance Data Security Model Law (#668)" } },
+    { "id": "mi", "kind": "statute", "label": "NAIC Model #668 enactment", "title": "Michigan", "order": 13, "props": { "model": "NAIC Insurance Data Security Model Law (#668)" } },
+    { "id": "mn", "kind": "statute", "label": "NAIC Model #668 enactment", "title": "Minnesota", "order": 14, "props": { "model": "NAIC Insurance Data Security Model Law (#668)" } },
+    { "id": "ms", "kind": "statute", "label": "NAIC Model #668 enactment", "title": "Mississippi", "order": 15, "props": { "model": "NAIC Insurance Data Security Model Law (#668)" } },
+    { "id": "mo", "kind": "statute", "label": "NAIC Model #668 enactment", "title": "Missouri", "order": 16, "props": { "model": "NAIC Insurance Data Security Model Law (#668)" } },
+    { "id": "nh", "kind": "statute", "label": "NAIC Model #668 enactment", "title": "New Hampshire", "order": 17, "props": { "model": "NAIC Insurance Data Security Model Law (#668)" } },
+    { "id": "nd", "kind": "statute", "label": "NAIC Model #668 enactment", "title": "North Dakota", "order": 18, "props": { "model": "NAIC Insurance Data Security Model Law (#668)" } },
+    { "id": "oh", "kind": "statute", "label": "NAIC Model #668 enactment", "title": "Ohio", "order": 19, "props": { "model": "NAIC Insurance Data Security Model Law (#668)" } },
+    { "id": "ok", "kind": "statute", "label": "NAIC Model #668 enactment", "title": "Oklahoma", "order": 20, "props": { "model": "NAIC Insurance Data Security Model Law (#668)" } },
+    { "id": "pa", "kind": "statute", "label": "NAIC Model #668 enactment", "title": "Pennsylvania", "order": 21, "props": { "model": "NAIC Insurance Data Security Model Law (#668)" } },
+    { "id": "pr", "kind": "statute", "label": "NAIC Model #668 enactment", "title": "Puerto Rico", "order": 22, "props": { "model": "NAIC Insurance Data Security Model Law (#668)" } },
+    { "id": "ri", "kind": "statute", "label": "NAIC Model #668 enactment", "title": "Rhode Island", "order": 23, "props": { "model": "NAIC Insurance Data Security Model Law (#668)" } },
+    { "id": "sc", "kind": "statute", "label": "NAIC Model #668 enactment", "title": "South Carolina", "order": 24, "props": { "model": "NAIC Insurance Data Security Model Law (#668)" } },
+    { "id": "tn", "kind": "statute", "label": "NAIC Model #668 enactment", "title": "Tennessee", "order": 25, "props": { "model": "NAIC Insurance Data Security Model Law (#668)" } },
+    { "id": "vt", "kind": "statute", "label": "NAIC Model #668 enactment", "title": "Vermont", "order": 26, "props": { "model": "NAIC Insurance Data Security Model Law (#668)" } },
+    { "id": "va", "kind": "statute", "label": "NAIC Model #668 enactment", "title": "Virginia", "order": 27, "props": { "model": "NAIC Insurance Data Security Model Law (#668)" } },
+    { "id": "wi", "kind": "statute", "label": "NAIC Model #668 enactment", "title": "Wisconsin", "order": 28, "props": { "model": "NAIC Insurance Data Security Model Law (#668)" } }
+  ]
+}
