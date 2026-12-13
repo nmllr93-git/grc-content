@@ -1,0 +1,15 @@
+id: nist-sp800-171-r2
+name: "NIST SP 800-171 Rev. 2 Protecting Controlled Unclassified Information in Nonfederal Systems and Organizations"
+short-name: "NIST 800-171r2"
+owner: National Institute of Standards and Technology (NIST)
+jurisdiction: US (federal contractors handling CUI)
+content-level: reference
+status: active
+edition: Rev. 2
+official-url: https://csrc.nist.gov/pubs/sp/800/171/r2/final
+license: US government work, public domain in the US
+notes: "Manual index (Dec 2026): one entry per Rev. 2 security requirement (110 requirements in 14 families), taken from NIST SP 800-171 Rev. 2 (Feb 2020). Reference level: short titles in our words, no publisher statement text. CMMC Level 2 assesses against this revision; see the cmmc-2.0 source. Edit manual-citations.json to change entries; sync writes the version folder."
+mappable:
+  kinds: [control]
+loader:
+  type: manual

@@ -1,0 +1,15 @@
+id: cmmc-2.0
+name: "Cybersecurity Maturity Model Certification (CMMC) 2.0"
+short-name: "CMMC 2.0"
+owner: Department of Defense (DoD CIO)
+jurisdiction: US (defense industrial base)
+content-level: reference
+status: active
+edition: 2.0
+official-url: https://dodcio.osd.mil/cmmc/
+license: US government work, public domain in the US
+notes: "Manual index (Dec 2026) from the CMMC Program final rule (32 CFR Part 170, 15 Oct 2024) and NIST SP 800-171 Rev. 2 / SP 800-172 Feb2021: Level 1 (17 practices), Level 2 (110 practices, the SP 800-171 Rev. 2 requirements), Level 3 (24 additional practices selected from SP 800-172). Reference level: practice codes and short titles in our words, no publisher text. Edit manual-citations.json to change entries; sync writes the version folder."
+mappable:
+  kinds: [control]
+loader:
+  type: manual
