@@ -9,6 +9,6 @@ official-url: https://ncua.gov/regulation-supervision/regulatory-compliance-reso
 license: US government work, public domain in the US
 notes: "Manual index (Dec 2026): the tool's five domains, their 15 assessment factors, and the 30 components under those factors, taken from the ACET workbook guide structure (domain, assessment factor, component) as described in the ACET User Manual. The workbook's roughly 500 declarative statements are not indexed; domains, factors, and components only, with short summaries in our words. Reference level: no workbook statement text is copied here; a fuller loader can follow because this is a US government work. Edit manual-citations.json to change entries; sync writes the version folder."
 mappable:
-  kinds: [domain]
+  kinds: [component]
 loader:
   type: manual

@@ -92,6 +92,30 @@ public class ValidatorTests : IDisposable
     }
 
     [Fact]
+    public void Mapping_levels_are_checked_on_the_latest_version_only()
+    {
+        Source("acet", "reference", "active");
+        File.AppendAllText(Path.Combine(_root, "sources", "acet", "source.yaml"), "mappable:\n  kinds: [component]\n");
+        Pack("acet");
+        var repo = new ContentRepo(_root);
+        CitationSet Version(string v, params string[] kinds) => new()
+        {
+            Source = "acet", Version = v,
+            Upstream = new Upstream { Url = "manual", Sha256 = "x", RetrievedAt = DateTimeOffset.UnixEpoch },
+            Items = [.. kinds.Select((k, i) => new Citation { Id = $"{k}-{i}", Kind = k, Label = k, Order = i + 1 })],
+        };
+
+        // An older version from before the source was deepened has domains only; that is history, not an error.
+        repo.Write(Version("2026-12-13", "domain"), "");
+        repo.Write(Version("2026-12-14", "domain", "component"), "");
+        Assert.Empty(Validator.Run(repo));
+
+        // The latest version must still contain something to map to.
+        repo.Write(Version("2026-12-15", "domain"), "");
+        Assert.Contains(Validator.Run(repo), e => e.Contains("2026-12-15") && e.Contains("no citation is mappable"));
+    }
+
+    [Fact]
     public void Unknown_pack_sources_and_orphan_sources_are_reported()
     {
         Source("one", "full");
