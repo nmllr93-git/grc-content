@@ -3,8 +3,8 @@
   "version": "2026-12-14",
   "upstream": {
     "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules",
-    "sha256": "113aaa80250d96e1ea72ae768e6d3e7cc85f98a455db7604e59266427893d4e6",
-    "retrievedAt": "2026-12-14T17:38:07.3288745+00:00",
+    "sha256": "3519bfb3382f23bab18e754a1521044cfe1ad5d23e3c59156c5bea2f2be56b61",
+    "retrievedAt": "2026-12-14T17:46:20.232591+00:00",
     "publisherVersion": "Curated in manual-citations.json, version 2026-12-14."
   },
   "items": [
@@ -12,7 +12,7 @@
       "id": "2010",
       "kind": "rule",
       "label": "Rule 2010",
-      "title": "Just and Equitable Principles of Trade",
+      "title": "Standards of Commercial Honor and Principles of Trade",
       "order": 1,
       "props": {
         "summary": "Broad standard of fair dealing that underpins FINRA's conduct rules.",
@@ -144,7 +144,7 @@
       "id": "notice-21-29",
       "kind": "notice",
       "label": "Regulatory Notice 21-29",
-      "title": "Supervisory Obligations Related to Outsourcing to Third-Party Vendors",
+      "title": "FINRA Reminds Firms of their Supervisory Obligations Related to Outsourcing to Third-Party Vendors",
       "order": 13,
       "props": {
         "summary": "Reminds firms that supervisory duties continue when core functions are outsourced to vendors.",

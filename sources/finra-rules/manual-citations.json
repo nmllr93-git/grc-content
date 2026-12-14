@@ -5,7 +5,7 @@
    "id": "2010",
    "kind": "rule",
    "label": "Rule 2010",
-   "title": "Just and Equitable Principles of Trade",
+   "title": "Standards of Commercial Honor and Principles of Trade",
    "order": 1,
    "props": {
     "summary": "Broad standard of fair dealing that underpins FINRA's conduct rules.",
@@ -137,7 +137,7 @@
    "id": "notice-21-29",
    "kind": "notice",
    "label": "Regulatory Notice 21-29",
-   "title": "Supervisory Obligations Related to Outsourcing to Third-Party Vendors",
+   "title": "FINRA Reminds Firms of their Supervisory Obligations Related to Outsourcing to Third-Party Vendors",
    "order": 13,
    "props": {
     "summary": "Reminds firms that supervisory duties continue when core functions are outsourced to vendors.",

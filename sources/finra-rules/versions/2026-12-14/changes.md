@@ -6,13 +6,13 @@ Upstream: https://www.finra.org/rules-guidance/rulebooks/finra-rules
 
 | Citation | Change |
 | --- | --- |
-| Rule 2010 | details |
+| Rule 2010 | title, details |
 | Rule 3110 | details |
 | Rule 4370 | details |
 | Rule 4511 | details |
 | Rule 4512 | details |
 | Regulatory Notice 15-09 | title, details |
-| Regulatory Notice 21-29 | details |
+| Regulatory Notice 21-29 | title, details |
 | Rule 3120 | added |
 | Rule 3130 | added |
 | Rule 3210 | added |
