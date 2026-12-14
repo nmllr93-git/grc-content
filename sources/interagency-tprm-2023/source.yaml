@@ -6,7 +6,7 @@ jurisdiction: US (banks)
 content-level: reference
 status: active
 official-url: https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management
-notes: "Manual index (Dec 2026): the guidance's four parts (Risk Management, Third-Party Relationship Life Cycle, Governance, Supervisory Reviews) and the five life-cycle stages (Planning, Due Diligence and Third-Party Selection, Contract Negotiation, Ongoing Monitoring, Termination), corroborated against the agencies' SR 23-4 text and agency summaries. Reference level: section and stage titles only, no publisher text, until a fuller loader is justified. Edit manual-citations.json to change entries; sync writes the version folder."
+notes: "Manual index (Dec 2026): the guidance's parts (Overview, Risk Management, Third-Party Relationship Life Cycle, Governance, Supervisory Reviews), the five life-cycle stages (Planning, Due Diligence and Third-Party Selection, Contract Negotiation, Ongoing Monitoring, Termination), the lettered due-diligence considerations (a-n) and contract-negotiation factors (a-q), and the governance subsections, all taken from the agencies' SR 23-4 attachment text. Reference level: headings only, no publisher text. Edit manual-citations.json to change entries; sync writes the version folder."
 mappable:
   kinds: [stage]
 loader:

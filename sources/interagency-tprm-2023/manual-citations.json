@@ -1,14 +1,484 @@
 {
-  "version": "2026-12-13",
-  "items": [
-    { "id": "risk-management", "kind": "section", "label": "Risk Management", "title": "Risk Management", "order": 1, "props": { "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management" } },
-    { "id": "life-cycle", "kind": "section", "label": "Third-Party Relationship Life Cycle", "title": "Third-Party Relationship Life Cycle", "order": 2, "props": { "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management" } },
-    { "id": "planning", "parent": "life-cycle", "kind": "stage", "label": "Planning", "title": "Planning", "order": 3, "props": { "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management" } },
-    { "id": "due-diligence-and-third-party-selection", "parent": "life-cycle", "kind": "stage", "label": "Due Diligence and Third-Party Selection", "title": "Due Diligence and Third-Party Selection", "order": 4, "props": { "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management" } },
-    { "id": "contract-negotiation", "parent": "life-cycle", "kind": "stage", "label": "Contract Negotiation", "title": "Contract Negotiation", "order": 5, "props": { "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management" } },
-    { "id": "ongoing-monitoring", "parent": "life-cycle", "kind": "stage", "label": "Ongoing Monitoring", "title": "Ongoing Monitoring", "order": 6, "props": { "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management" } },
-    { "id": "termination", "parent": "life-cycle", "kind": "stage", "label": "Termination", "title": "Termination", "order": 7, "props": { "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management" } },
-    { "id": "governance", "kind": "section", "label": "Governance", "title": "Governance", "order": 8, "props": { "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management" } },
-    { "id": "supervisory-reviews", "kind": "section", "label": "Supervisory Reviews of Third-Party Relationships", "title": "Supervisory Reviews of Third-Party Relationships", "order": 9, "props": { "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management" } }
-  ]
+ "version": "2026-12-14",
+ "items": [
+  {
+   "id": "overview",
+   "kind": "section",
+   "label": "Overview",
+   "title": "Overview",
+   "order": 1,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "risk-management",
+   "kind": "section",
+   "label": "Risk Management",
+   "title": "Risk Management",
+   "order": 2,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "life-cycle",
+   "kind": "section",
+   "label": "Third-Party Relationship Life Cycle",
+   "title": "Third-Party Relationship Life Cycle",
+   "order": 3,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "planning",
+   "parent": "life-cycle",
+   "kind": "stage",
+   "label": "Planning",
+   "title": "Planning",
+   "order": 4,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "due-diligence-and-third-party-selection",
+   "parent": "life-cycle",
+   "kind": "stage",
+   "label": "Due Diligence and Third-Party Selection",
+   "title": "Due Diligence and Third-Party Selection",
+   "order": 5,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "dd-strategies-and-goals",
+   "parent": "due-diligence-and-third-party-selection",
+   "kind": "practice",
+   "label": "Strategies and Goals",
+   "title": "Strategies and Goals",
+   "order": 6,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "dd-legal-and-regulatory-compliance",
+   "parent": "due-diligence-and-third-party-selection",
+   "kind": "practice",
+   "label": "Legal and Regulatory Compliance",
+   "title": "Legal and Regulatory Compliance",
+   "order": 7,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "dd-financial-condition",
+   "parent": "due-diligence-and-third-party-selection",
+   "kind": "practice",
+   "label": "Financial Condition",
+   "title": "Financial Condition",
+   "order": 8,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "dd-business-experience",
+   "parent": "due-diligence-and-third-party-selection",
+   "kind": "practice",
+   "label": "Business Experience",
+   "title": "Business Experience",
+   "order": 9,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "dd-qualifications-and-backgrounds",
+   "parent": "due-diligence-and-third-party-selection",
+   "kind": "practice",
+   "label": "Qualifications and Backgrounds of Key Personnel and Other Human Resources",
+   "title": "Qualifications and Backgrounds of Key Personnel and Other Human Resources",
+   "order": 10,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "dd-risk-management",
+   "parent": "due-diligence-and-third-party-selection",
+   "kind": "practice",
+   "label": "Risk Management",
+   "title": "Risk Management",
+   "order": 11,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "dd-information-security",
+   "parent": "due-diligence-and-third-party-selection",
+   "kind": "practice",
+   "label": "Information Security",
+   "title": "Information Security",
+   "order": 12,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "dd-management-of-information-systems",
+   "parent": "due-diligence-and-third-party-selection",
+   "kind": "practice",
+   "label": "Management of Information Systems",
+   "title": "Management of Information Systems",
+   "order": 13,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "dd-operational-resilience",
+   "parent": "due-diligence-and-third-party-selection",
+   "kind": "practice",
+   "label": "Operational Resilience",
+   "title": "Operational Resilience",
+   "order": 14,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "dd-incident-reporting-and-management-processes",
+   "parent": "due-diligence-and-third-party-selection",
+   "kind": "practice",
+   "label": "Incident Reporting and Management Processes",
+   "title": "Incident Reporting and Management Processes",
+   "order": 15,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "dd-physical-security",
+   "parent": "due-diligence-and-third-party-selection",
+   "kind": "practice",
+   "label": "Physical Security",
+   "title": "Physical Security",
+   "order": 16,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "dd-reliance-on-subcontractors",
+   "parent": "due-diligence-and-third-party-selection",
+   "kind": "practice",
+   "label": "Reliance on Subcontractors",
+   "title": "Reliance on Subcontractors",
+   "order": 17,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "dd-insurance-coverage",
+   "parent": "due-diligence-and-third-party-selection",
+   "kind": "practice",
+   "label": "Insurance Coverage",
+   "title": "Insurance Coverage",
+   "order": 18,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "dd-contractual-arrangements-with-other-parties",
+   "parent": "due-diligence-and-third-party-selection",
+   "kind": "practice",
+   "label": "Contractual Arrangements with Other Parties",
+   "title": "Contractual Arrangements with Other Parties",
+   "order": 19,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "contract-negotiation",
+   "parent": "life-cycle",
+   "kind": "stage",
+   "label": "Contract Negotiation",
+   "title": "Contract Negotiation",
+   "order": 20,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "cn-nature-and-scope-of-arrangement",
+   "parent": "contract-negotiation",
+   "kind": "practice",
+   "label": "Nature and Scope of Arrangement",
+   "title": "Nature and Scope of Arrangement",
+   "order": 21,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "cn-performance-measures-or-benchmarks",
+   "parent": "contract-negotiation",
+   "kind": "practice",
+   "label": "Performance Measures or Benchmarks",
+   "title": "Performance Measures or Benchmarks",
+   "order": 22,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "cn-responsibilities-for-information",
+   "parent": "contract-negotiation",
+   "kind": "practice",
+   "label": "Responsibilities for Providing, Receiving, and Retaining Information",
+   "title": "Responsibilities for Providing, Receiving, and Retaining Information",
+   "order": 23,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "cn-right-to-audit-and-require-remediation",
+   "parent": "contract-negotiation",
+   "kind": "practice",
+   "label": "The Right to Audit and Require Remediation",
+   "title": "The Right to Audit and Require Remediation",
+   "order": 24,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "cn-responsibility-for-compliance-with-laws",
+   "parent": "contract-negotiation",
+   "kind": "practice",
+   "label": "Responsibility for Compliance with Applicable Laws and Regulations",
+   "title": "Responsibility for Compliance with Applicable Laws and Regulations",
+   "order": 25,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "cn-costs-and-compensation",
+   "parent": "contract-negotiation",
+   "kind": "practice",
+   "label": "Costs and Compensation",
+   "title": "Costs and Compensation",
+   "order": 26,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "cn-ownership-and-license",
+   "parent": "contract-negotiation",
+   "kind": "practice",
+   "label": "Ownership and License",
+   "title": "Ownership and License",
+   "order": 27,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "cn-confidentiality-and-integrity",
+   "parent": "contract-negotiation",
+   "kind": "practice",
+   "label": "Confidentiality and Integrity",
+   "title": "Confidentiality and Integrity",
+   "order": 28,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "cn-operational-resilience-and-business-continuity",
+   "parent": "contract-negotiation",
+   "kind": "practice",
+   "label": "Operational Resilience and Business Continuity",
+   "title": "Operational Resilience and Business Continuity",
+   "order": 29,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "cn-indemnification-and-limits-on-liability",
+   "parent": "contract-negotiation",
+   "kind": "practice",
+   "label": "Indemnification and Limits on Liability",
+   "title": "Indemnification and Limits on Liability",
+   "order": 30,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "cn-insurance",
+   "parent": "contract-negotiation",
+   "kind": "practice",
+   "label": "Insurance",
+   "title": "Insurance",
+   "order": 31,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "cn-dispute-resolution",
+   "parent": "contract-negotiation",
+   "kind": "practice",
+   "label": "Dispute Resolution",
+   "title": "Dispute Resolution",
+   "order": 32,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "cn-customer-complaints",
+   "parent": "contract-negotiation",
+   "kind": "practice",
+   "label": "Customer Complaints",
+   "title": "Customer Complaints",
+   "order": 33,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "cn-subcontracting",
+   "parent": "contract-negotiation",
+   "kind": "practice",
+   "label": "Subcontracting",
+   "title": "Subcontracting",
+   "order": 34,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "cn-foreign-based-third-parties",
+   "parent": "contract-negotiation",
+   "kind": "practice",
+   "label": "Foreign-Based Third Parties",
+   "title": "Foreign-Based Third Parties",
+   "order": 35,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "cn-default-and-termination",
+   "parent": "contract-negotiation",
+   "kind": "practice",
+   "label": "Default and Termination",
+   "title": "Default and Termination",
+   "order": 36,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "cn-regulatory-supervision",
+   "parent": "contract-negotiation",
+   "kind": "practice",
+   "label": "Regulatory Supervision",
+   "title": "Regulatory Supervision",
+   "order": 37,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "ongoing-monitoring",
+   "parent": "life-cycle",
+   "kind": "stage",
+   "label": "Ongoing Monitoring",
+   "title": "Ongoing Monitoring",
+   "order": 38,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "termination",
+   "parent": "life-cycle",
+   "kind": "stage",
+   "label": "Termination",
+   "title": "Termination",
+   "order": 39,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "governance",
+   "kind": "section",
+   "label": "Governance",
+   "title": "Governance",
+   "order": 40,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "gov-oversight-and-accountability",
+   "parent": "governance",
+   "kind": "section",
+   "label": "Oversight and Accountability",
+   "title": "Oversight and Accountability",
+   "order": 41,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "gov-independent-reviews",
+   "parent": "governance",
+   "kind": "section",
+   "label": "Independent Reviews",
+   "title": "Independent Reviews",
+   "order": 42,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "gov-documentation-and-reporting",
+   "parent": "governance",
+   "kind": "section",
+   "label": "Documentation and Reporting",
+   "title": "Documentation and Reporting",
+   "order": 43,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  },
+  {
+   "id": "supervisory-reviews",
+   "kind": "section",
+   "label": "Supervisory Reviews of Third-Party Relationships",
+   "title": "Supervisory Reviews of Third-Party Relationships",
+   "order": 44,
+   "props": {
+    "url": "https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management"
+   }
+  }
+ ]
 }
