@@ -1,0 +1,100 @@
+{
+  "source": "nacha-rules",
+  "version": "2026-12-13",
+  "upstream": {
+    "url": "https://www.nacha.org/rules",
+    "sha256": "f0736ca9bae502bcf7524ed51e3bfca1d946f5bb1c6f66c3dedc498634fc8144",
+    "retrievedAt": "2026-12-13T23:56:44.5023615+00:00",
+    "publisherVersion": "Curated in manual-citations.json, version 2026-12-13."
+  },
+  "items": [
+    {
+      "id": "article-1",
+      "kind": "article",
+      "label": "Article One",
+      "title": "General rules",
+      "order": 1,
+      "props": {
+        "code": "Article One",
+        "url": "https://www.nacha.org/rules"
+      }
+    },
+    {
+      "id": "article-2",
+      "kind": "article",
+      "label": "Article Two",
+      "title": "ODFIs, originators and third-party senders",
+      "order": 2,
+      "props": {
+        "code": "Article Two",
+        "url": "https://www.nacha.org/rules"
+      }
+    },
+    {
+      "id": "article-3",
+      "kind": "article",
+      "label": "Article Three",
+      "title": "RDFIs and receivers",
+      "order": 3,
+      "props": {
+        "code": "Article Three",
+        "url": "https://www.nacha.org/rules"
+      }
+    },
+    {
+      "id": "article-4",
+      "kind": "article",
+      "label": "Article Four",
+      "title": "ACH operators",
+      "order": 4,
+      "props": {
+        "code": "Article Four",
+        "url": "https://www.nacha.org/rules"
+      }
+    },
+    {
+      "id": "article-5",
+      "kind": "article",
+      "label": "Article Five",
+      "title": "Gateways for IAT entries",
+      "order": 5,
+      "props": {
+        "code": "Article Five",
+        "url": "https://www.nacha.org/rules"
+      }
+    },
+    {
+      "id": "article-6",
+      "kind": "article",
+      "label": "Article Six",
+      "title": "National Association",
+      "order": 6,
+      "props": {
+        "code": "Article Six",
+        "url": "https://www.nacha.org/rules"
+      }
+    },
+    {
+      "id": "article-7",
+      "kind": "article",
+      "label": "Article Seven",
+      "title": "Settlement",
+      "order": 7,
+      "props": {
+        "code": "Article Seven",
+        "url": "https://www.nacha.org/rules"
+      }
+    },
+    {
+      "id": "article-8",
+      "kind": "article",
+      "label": "Article Eight",
+      "title": "Definitions",
+      "order": 8,
+      "props": {
+        "code": "Article Eight",
+        "url": "https://www.nacha.org/rules"
+      }
+    }
+  ]
+}

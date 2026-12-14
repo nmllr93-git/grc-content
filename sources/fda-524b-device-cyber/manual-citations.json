@@ -1,0 +1,13 @@
+{
+  "version": "2026-12-13",
+  "items": [
+    { "id": "fda-524b", "kind": "section", "label": "FD&C Act § 524B", "title": "Ensuring cybersecurity of devices", "order": 1, "props": { "code": "524B", "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/cybersecurity" } },
+    { "id": "fda-524b-a", "parent": "fda-524b", "kind": "section", "label": "§ 524B(a)", "title": "Cybersecurity information in device submissions", "order": 2, "props": { "code": "524B(a)", "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/cybersecurity" } },
+    { "id": "fda-524b-b1", "parent": "fda-524b", "kind": "requirement", "label": "§ 524B(b)(1)", "title": "Postmarket vulnerability monitoring plan and coordinated disclosure", "order": 3, "props": { "code": "524B(b)(1)", "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/cybersecurity" } },
+    { "id": "fda-524b-b2", "parent": "fda-524b", "kind": "requirement", "label": "§ 524B(b)(2)", "title": "Cybersecure processes, updates and patches", "order": 4, "props": { "code": "524B(b)(2)", "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/cybersecurity" } },
+    { "id": "fda-524b-b3", "parent": "fda-524b", "kind": "requirement", "label": "§ 524B(b)(3)", "title": "Software bill of materials (SBOM)", "order": 5, "props": { "code": "524B(b)(3)", "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/cybersecurity" } },
+    { "id": "fda-524b-b4", "parent": "fda-524b", "kind": "requirement", "label": "§ 524B(b)(4)", "title": "Additional FDA-required cybersecurity showing", "order": 6, "props": { "code": "524B(b)(4)", "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/cybersecurity" } },
+    { "id": "fda-524b-c", "parent": "fda-524b", "kind": "section", "label": "§ 524B(c)", "title": "Definition of cyber device", "order": 7, "props": { "code": "524B(c)", "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/cybersecurity" } },
+    { "id": "fda-524b-d", "parent": "fda-524b", "kind": "section", "label": "§ 524B(d)", "title": "Exemptions", "order": 8, "props": { "code": "524B(d)", "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/cybersecurity" } }
+  ]
+}

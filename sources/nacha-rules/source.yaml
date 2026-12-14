@@ -4,8 +4,10 @@ short-name: "Nacha Rules"
 owner: Nacha
 jurisdiction: US (ACH)
 content-level: reference
-status: planned
+status: active
 official-url: https://www.nacha.org/rules
-notes: "Copyrighted; rule IDs and our own titles only."
+notes: "Manual index (Dec 2026): the eight articles of the Nacha Operating Rules, numbers and short titles only (in our words), corroborated against Nacha's published rule summaries. The Rules are copyrighted, so this stays at reference level: no rule text is copied. Section-level curation follows in a later version. Edit manual-citations.json to change entries; sync writes the version folder."
+mappable:
+  kinds: [article]
 loader:
   type: manual

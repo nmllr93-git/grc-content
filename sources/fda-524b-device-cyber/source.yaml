@@ -3,9 +3,12 @@ name: "FDA medical device cybersecurity requirements (FD&C Act section 524B)"
 short-name: "FDA 524B"
 owner: Food and Drug Administration (FDA)
 jurisdiction: US (medical device makers)
-content-level: full
-status: planned
+content-level: reference
+status: active
 official-url: https://www.fda.gov/medical-devices/digital-health-center-excellence/cybersecurity
-notes: "Statute plus FDA premarket guidance, not in the CFR. Load by hand."
+license: US government work, public domain in the US
+notes: "Manual index (Dec 2026): FD&C Act section 524B (21 U.S.C. 360n-2), subsections (a) to (d) and the four cybersecurity requirements in (b)(1) to (b)(4), with short titles in our words from the statute text (added Dec 29 2022) and FDA's premarket cybersecurity guidance (Feb 2026). Reference level in v1: no statutory text is copied here; this is a US government work, so a fuller loader can follow. Statute plus FDA premarket guidance, not in the CFR. Edit manual-citations.json to change entries; sync writes the version folder."
+mappable:
+  kinds: [requirement]
 loader:
   type: manual
