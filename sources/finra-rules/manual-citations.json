@@ -1,12 +1,181 @@
 {
-  "version": "2026-12-13",
-  "items": [
-    { "id": "2010", "kind": "rule", "label": "Rule 2010", "title": "Just and Equitable Principles of Trade", "order": 1, "props": { "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules" } },
-    { "id": "3110", "kind": "rule", "label": "Rule 3110", "title": "Supervision", "order": 2, "props": { "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules" } },
-    { "id": "4370", "kind": "rule", "label": "Rule 4370", "title": "Business Continuity Plans and Emergency Contact Information", "order": 3, "props": { "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules" } },
-    { "id": "4511", "kind": "rule", "label": "Rule 4511", "title": "General Requirements", "order": 4, "props": { "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules" } },
-    { "id": "4512", "kind": "rule", "label": "Rule 4512", "title": "Customer Account Information", "order": 5, "props": { "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules" } },
-    { "id": "notice-15-09", "kind": "notice", "label": "Regulatory Notice 15-09", "title": "Report on Cybersecurity Practices", "order": 6, "props": { "url": "https://www.finra.org/rules-guidance/notices/15-09" } },
-    { "id": "notice-21-29", "kind": "notice", "label": "Regulatory Notice 21-29", "title": "Supervisory Obligations Related to Outsourcing to Third-Party Vendors", "order": 7, "props": { "url": "https://www.finra.org/rules-guidance/notices/21-29" } }
-  ]
+ "version": "2026-12-14",
+ "items": [
+  {
+   "id": "2010",
+   "kind": "rule",
+   "label": "Rule 2010",
+   "title": "Just and Equitable Principles of Trade",
+   "order": 1,
+   "props": {
+    "summary": "Broad standard of fair dealing that underpins FINRA's conduct rules.",
+    "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/2010"
+   }
+  },
+  {
+   "id": "3110",
+   "kind": "rule",
+   "label": "Rule 3110",
+   "title": "Supervision",
+   "order": 2,
+   "props": {
+    "summary": "System to supervise associated persons, with written procedures tailored to the firm's business.",
+    "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3110"
+   }
+  },
+  {
+   "id": "3120",
+   "kind": "rule",
+   "label": "Rule 3120",
+   "title": "Supervisory Control System",
+   "order": 3,
+   "props": {
+    "summary": "Testing of the firm's supervisory controls to verify they are adequate and effective.",
+    "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3120"
+   }
+  },
+  {
+   "id": "3130",
+   "kind": "rule",
+   "label": "Rule 3130",
+   "title": "Annual Certification of Compliance and Supervisory Processes",
+   "order": 4,
+   "props": {
+    "summary": "Annual certification by senior management that compliance and supervisory processes are in place, with a supporting report.",
+    "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3130"
+   }
+  },
+  {
+   "id": "3210",
+   "kind": "rule",
+   "label": "Rule 3210",
+   "title": "Accounts at Other Broker-Dealers and Financial Institutions",
+   "order": 5,
+   "props": {
+    "summary": "Notice and oversight duties when associated persons hold accounts at other firms.",
+    "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3210"
+   }
+  },
+  {
+   "id": "3270",
+   "kind": "rule",
+   "label": "Rule 3270",
+   "title": "Outside Business Activities of Registered Persons",
+   "order": 6,
+   "props": {
+    "summary": "Disclosure and oversight of business activities outside the firm.",
+    "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3270"
+   }
+  },
+  {
+   "id": "3310",
+   "kind": "rule",
+   "label": "Rule 3310",
+   "title": "Anti-Money Laundering Compliance Program",
+   "order": 7,
+   "props": {
+    "summary": "Written anti-money laundering compliance program, including testing and review elements.",
+    "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3310"
+   }
+  },
+  {
+   "id": "4370",
+   "kind": "rule",
+   "label": "Rule 4370",
+   "title": "Business Continuity Plans and Emergency Contact Information",
+   "order": 8,
+   "props": {
+    "summary": "Written business continuity plan and emergency contact information for significant disruptions.",
+    "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4370"
+   }
+  },
+  {
+   "id": "4511",
+   "kind": "rule",
+   "label": "Rule 4511",
+   "title": "General Requirements",
+   "order": 9,
+   "props": {
+    "summary": "Books and records the firm must make and keep, in line with SEC recordkeeping rules.",
+    "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4511"
+   }
+  },
+  {
+   "id": "4512",
+   "kind": "rule",
+   "label": "Rule 4512",
+   "title": "Customer Account Information",
+   "order": 10,
+   "props": {
+    "summary": "Accurate and complete information on customer accounts that the firm must record and keep current.",
+    "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4512"
+   }
+  },
+  {
+   "id": "4513",
+   "kind": "rule",
+   "label": "Rule 4513",
+   "title": "Records of Written Customer Complaints",
+   "order": 11,
+   "props": {
+    "summary": "Records of customer complaints that the firm must make and keep.",
+    "url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4513"
+   }
+  },
+  {
+   "id": "notice-15-09",
+   "kind": "notice",
+   "label": "Regulatory Notice 15-09",
+   "title": "Guidance on Effective Supervision and Control Practices for Firms Engaging in Algorithmic Trading Strategies",
+   "order": 12,
+   "props": {
+    "summary": "Supervision and control practices for firms using algorithmic trading strategies.",
+    "url": "https://www.finra.org/rules-guidance/notices/15-09"
+   }
+  },
+  {
+   "id": "notice-21-29",
+   "kind": "notice",
+   "label": "Regulatory Notice 21-29",
+   "title": "Supervisory Obligations Related to Outsourcing to Third-Party Vendors",
+   "order": 13,
+   "props": {
+    "summary": "Reminds firms that supervisory duties continue when core functions are outsourced to vendors.",
+    "url": "https://www.finra.org/rules-guidance/notices/21-29"
+   }
+  },
+  {
+   "id": "notice-22-29",
+   "kind": "notice",
+   "label": "Regulatory Notice 22-29",
+   "title": "FINRA Alerts Firms to Increased Ransomware Risks",
+   "order": 14,
+   "props": {
+    "summary": "Alerts firms to ransomware risk and points to controls for assessing preparedness.",
+    "url": "https://www.finra.org/rules-guidance/notices/22-29"
+   }
+  },
+  {
+   "id": "notice-24-09",
+   "kind": "notice",
+   "label": "Regulatory Notice 24-09",
+   "title": "FINRA Reminds Members of Regulatory Obligations When Using Generative Artificial Intelligence and Large Language Models",
+   "order": 15,
+   "props": {
+    "summary": "Reminds firms that existing obligations apply when using generative AI and large language models.",
+    "url": "https://www.finra.org/rules-guidance/notices/24-09"
+   }
+  },
+  {
+   "id": "cybersecurity-practices-report-2015",
+   "kind": "report",
+   "label": "Report on Cybersecurity Practices (2015)",
+   "title": "Report on Cybersecurity Practices",
+   "order": 16,
+   "props": {
+    "summary": "FINRA's 2015 report highlighting effective cybersecurity practices observed across member firms.",
+    "url": "https://www.finra.org/sites/default/files/p602363%20Report%20on%20Cybersecurity%20Practices_0.pdf"
+   }
+  }
+ ]
 }
