@@ -1,15 +1,1243 @@
 {
-  "version": "2026-12-13",
-  "items": [
-    { "id": "email-protection-systems", "kind": "practice", "label": "Practice 1", "title": "Email Protection Systems", "order": 1, "props": { "url": "https://405d.hhs.gov/" } },
-    { "id": "endpoint-protection-systems", "kind": "practice", "label": "Practice 2", "title": "Endpoint Protection Systems", "order": 2, "props": { "url": "https://405d.hhs.gov/" } },
-    { "id": "access-management", "kind": "practice", "label": "Practice 3", "title": "Access Management", "order": 3, "props": { "url": "https://405d.hhs.gov/" } },
-    { "id": "data-protection-and-loss-prevention", "kind": "practice", "label": "Practice 4", "title": "Data Protection and Loss Prevention", "order": 4, "props": { "url": "https://405d.hhs.gov/" } },
-    { "id": "asset-management", "kind": "practice", "label": "Practice 5", "title": "Asset Management", "order": 5, "props": { "url": "https://405d.hhs.gov/" } },
-    { "id": "network-management", "kind": "practice", "label": "Practice 6", "title": "Network Management", "order": 6, "props": { "url": "https://405d.hhs.gov/" } },
-    { "id": "vulnerability-management", "kind": "practice", "label": "Practice 7", "title": "Vulnerability Management", "order": 7, "props": { "url": "https://405d.hhs.gov/" } },
-    { "id": "incident-response", "kind": "practice", "label": "Practice 8", "title": "Incident Response", "order": 8, "props": { "url": "https://405d.hhs.gov/" } },
-    { "id": "medical-device-security", "kind": "practice", "label": "Practice 9", "title": "Medical Device Security", "order": 9, "props": { "url": "https://405d.hhs.gov/" } },
-    { "id": "cybersecurity-policies", "kind": "practice", "label": "Practice 10", "title": "Cybersecurity Policies", "order": 10, "props": { "url": "https://405d.hhs.gov/" } }
-  ]
+ "version": "2026-12-14",
+ "items": [
+  {
+   "id": "email-protection-systems",
+   "kind": "practice",
+   "label": "Practice 1",
+   "title": "Email Protection Systems",
+   "order": 1,
+   "props": {
+    "summary": "Protecting email from phishing, malware, and unauthorized access.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/HICP-Main-508.pdf"
+   }
+  },
+  {
+   "id": "1-s-a-email-system-configuration",
+   "parent": "email-protection-systems",
+   "kind": "subpractice",
+   "label": "1.S.A",
+   "title": "Email System Configuration",
+   "order": 2,
+   "props": {
+    "summary": "Secure setup of the email system and its protections.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol1-508.pdf"
+   }
+  },
+  {
+   "id": "1-s-b-education",
+   "parent": "email-protection-systems",
+   "kind": "subpractice",
+   "label": "1.S.B",
+   "title": "Education",
+   "order": 3,
+   "props": {
+    "summary": "Teaching staff to spot and handle suspicious email.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol1-508.pdf"
+   }
+  },
+  {
+   "id": "1-s-c-phishing-simulations",
+   "parent": "email-protection-systems",
+   "kind": "subpractice",
+   "label": "1.S.C",
+   "title": "Phishing Simulations",
+   "order": 4,
+   "props": {
+    "summary": "Practice phishing exercises that test staff responses.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol1-508.pdf"
+   }
+  },
+  {
+   "id": "1-m-a-basic-email-protection-controls",
+   "parent": "email-protection-systems",
+   "kind": "subpractice",
+   "label": "1.M.A",
+   "title": "Basic Email Protection Controls",
+   "order": 5,
+   "props": {
+    "summary": "Core email protections against spam, malware, and phishing.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "1-m-b-multifactor-authentication-for-email-access",
+   "parent": "email-protection-systems",
+   "kind": "subpractice",
+   "label": "1.M.B",
+   "title": "Multi-Factor Authentication for Email Access",
+   "order": 6,
+   "props": {
+    "summary": "Extra verification step for reaching email systems.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "1-m-c-email-encryption",
+   "parent": "email-protection-systems",
+   "kind": "subpractice",
+   "label": "1.M.C",
+   "title": "Email Encryption",
+   "order": 7,
+   "props": {
+    "summary": "Encrypting email to protect it in transit and at rest.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "1-m-d-workforce-education",
+   "parent": "email-protection-systems",
+   "kind": "subpractice",
+   "label": "1.M.D",
+   "title": "Workforce Education",
+   "order": 8,
+   "props": {
+    "summary": "Training the workforce to recognize email threats.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "1-l-a-advanced-and-nextgeneration-tooling",
+   "parent": "email-protection-systems",
+   "kind": "subpractice",
+   "label": "1.L.A",
+   "title": "Advanced and Next-Generation Tooling",
+   "order": 9,
+   "props": {
+    "summary": "Newer email security tools beyond baseline filtering.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "1-l-b-digital-signatures",
+   "parent": "email-protection-systems",
+   "kind": "subpractice",
+   "label": "1.L.B",
+   "title": "Digital Signatures",
+   "order": 10,
+   "props": {
+    "summary": "Signing messages or documents to verify authenticity.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "1-l-c-analyticsdriven-education",
+   "parent": "email-protection-systems",
+   "kind": "subpractice",
+   "label": "1.L.C",
+   "title": "Analytics-Driven Education",
+   "order": 11,
+   "props": {
+    "summary": "Using analytics to target workforce email training.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "endpoint-protection-systems",
+   "kind": "practice",
+   "label": "Practice 2",
+   "title": "Endpoint Protection Systems",
+   "order": 12,
+   "props": {
+    "summary": "Protecting endpoints such as workstations, servers, and mobile devices.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/HICP-Main-508.pdf"
+   }
+  },
+  {
+   "id": "2-s-a-basic-endpoint-protection-controls",
+   "parent": "endpoint-protection-systems",
+   "kind": "subpractice",
+   "label": "2.S.A",
+   "title": "Basic Endpoint Protection Controls",
+   "order": 13,
+   "props": {
+    "summary": "Baseline protections on endpoints such as malware defenses and patching.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol1-508.pdf"
+   }
+  },
+  {
+   "id": "2-m-a-basic-endpoint-protection-controls",
+   "parent": "endpoint-protection-systems",
+   "kind": "subpractice",
+   "label": "2.M.A",
+   "title": "Basic Endpoint Protection Controls",
+   "order": 14,
+   "props": {
+    "summary": "Core protections for endpoints, including malware defenses.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "2-m-b-mobile-device-and-mobile-application-management",
+   "parent": "endpoint-protection-systems",
+   "kind": "subpractice",
+   "label": "2.M.B",
+   "title": "Mobile Device and Mobile Application Management",
+   "order": 15,
+   "props": {
+    "summary": "Managing security for mobile devices and their apps.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "2-l-a-automate-the-provisioning-of-endpoints",
+   "parent": "endpoint-protection-systems",
+   "kind": "subpractice",
+   "label": "2.L.A",
+   "title": "Automate the Provisioning of Endpoints",
+   "order": 16,
+   "props": {
+    "summary": "Automated setup of endpoints with standard protections.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "2-l-b-hostbased-intrusion-detection-and-prevention-systems",
+   "parent": "endpoint-protection-systems",
+   "kind": "subpractice",
+   "label": "2.L.B",
+   "title": "Host-Based Intrusion Detection and Prevention Systems",
+   "order": 17,
+   "props": {
+    "summary": "On-host detection and prevention of intrusions.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "2-l-c-endpoint-detection-and-response",
+   "parent": "endpoint-protection-systems",
+   "kind": "subpractice",
+   "label": "2.L.C",
+   "title": "Endpoint Detection and Response",
+   "order": 18,
+   "props": {
+    "summary": "Detecting endpoint threats and responding to them.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "2-l-d-application-allowlisting",
+   "parent": "endpoint-protection-systems",
+   "kind": "subpractice",
+   "label": "2.L.D",
+   "title": "Application Allowlisting",
+   "order": 19,
+   "props": {
+    "summary": "Running only approved applications on endpoints.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "2-l-e-microsegmentation-virtualization-strategies",
+   "parent": "endpoint-protection-systems",
+   "kind": "subpractice",
+   "label": "2.L.E",
+   "title": "Micro-Segmentation/Virtualization Strategies",
+   "order": 20,
+   "props": {
+    "summary": "Fine-grained segmentation, including virtualized separation.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "access-management",
+   "kind": "practice",
+   "label": "Practice 3",
+   "title": "Access Management",
+   "order": 21,
+   "props": {
+    "summary": "Controlling identities and access to systems and data.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/HICP-Main-508.pdf"
+   }
+  },
+  {
+   "id": "3-s-a-basic-access-management",
+   "parent": "access-management",
+   "kind": "subpractice",
+   "label": "3.S.A",
+   "title": "Basic Access Management",
+   "order": 22,
+   "props": {
+    "summary": "Basic control of who can access systems and data.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol1-508.pdf"
+   }
+  },
+  {
+   "id": "3-m-a-identity",
+   "parent": "access-management",
+   "kind": "subpractice",
+   "label": "3.M.A",
+   "title": "Identity",
+   "order": 23,
+   "props": {
+    "summary": "Managing identities for people and systems.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "3-m-b-provisioning-transfers-and-deprovisioning-procedures",
+   "parent": "access-management",
+   "kind": "subpractice",
+   "label": "3.M.B",
+   "title": "Provisioning, Transfers and Deprovisioning Procedures",
+   "order": 24,
+   "props": {
+    "summary": "Giving, moving, and removing access as roles change.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "3-m-c-authentication",
+   "parent": "access-management",
+   "kind": "subpractice",
+   "label": "3.M.C",
+   "title": "Authentication",
+   "order": 25,
+   "props": {
+    "summary": "Verifying identities before granting access.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "3-m-d-multifactor-authentication",
+   "parent": "access-management",
+   "kind": "subpractice",
+   "label": "3.M.D",
+   "title": "Multifactor Authentication",
+   "order": 26,
+   "props": {
+    "summary": "Requiring more than one factor to authenticate.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "3-l-a-federated-identity-management",
+   "parent": "access-management",
+   "kind": "subpractice",
+   "label": "3.L.A",
+   "title": "Federated Identity Management",
+   "order": 27,
+   "props": {
+    "summary": "Trusting identities managed by partner organizations.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "3-l-b-authorization",
+   "parent": "access-management",
+   "kind": "subpractice",
+   "label": "3.L.B",
+   "title": "Authorization",
+   "order": 28,
+   "props": {
+    "summary": "Deciding what authenticated users are allowed to do.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "3-l-c-access-governance",
+   "parent": "access-management",
+   "kind": "subpractice",
+   "label": "3.L.C",
+   "title": "Access Governance",
+   "order": 29,
+   "props": {
+    "summary": "Governing access rights, reviews, and accountability.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "3-l-d-single-signon-sso",
+   "parent": "access-management",
+   "kind": "subpractice",
+   "label": "3.L.D",
+   "title": "Single Sign-On (SSO)",
+   "order": 30,
+   "props": {
+    "summary": "One sign-in giving access across multiple applications.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "data-protection-and-loss-prevention",
+   "kind": "practice",
+   "label": "Practice 4",
+   "title": "Data Protection and Loss Prevention",
+   "order": 31,
+   "props": {
+    "summary": "Protecting sensitive data and preventing its accidental or malicious loss.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/HICP-Main-508.pdf"
+   }
+  },
+  {
+   "id": "4-s-a-policies",
+   "parent": "data-protection-and-loss-prevention",
+   "kind": "subpractice",
+   "label": "4.S.A",
+   "title": "Policies",
+   "order": 32,
+   "props": {
+    "summary": "Data protection policies that set handling expectations.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol1-508.pdf"
+   }
+  },
+  {
+   "id": "4-s-b-procedures",
+   "parent": "data-protection-and-loss-prevention",
+   "kind": "subpractice",
+   "label": "4.S.B",
+   "title": "Procedures",
+   "order": 33,
+   "props": {
+    "summary": "Day-to-day procedures for protecting data.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol1-508.pdf"
+   }
+  },
+  {
+   "id": "4-s-c-education",
+   "parent": "data-protection-and-loss-prevention",
+   "kind": "subpractice",
+   "label": "4.S.C",
+   "title": "Education",
+   "order": 34,
+   "props": {
+    "summary": "Staff education on handling and protecting data.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol1-508.pdf"
+   }
+  },
+  {
+   "id": "4-m-a-classification-of-data",
+   "parent": "data-protection-and-loss-prevention",
+   "kind": "subpractice",
+   "label": "4.M.A",
+   "title": "Classification of Data",
+   "order": 35,
+   "props": {
+    "summary": "Labeling data by sensitivity so protections can match.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "4-m-b-data-use-procedures",
+   "parent": "data-protection-and-loss-prevention",
+   "kind": "subpractice",
+   "label": "4.M.B",
+   "title": "Data Use Procedures",
+   "order": 36,
+   "props": {
+    "summary": "Procedures governing how data may be used and shared.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "4-m-c-data-security",
+   "parent": "data-protection-and-loss-prevention",
+   "kind": "subpractice",
+   "label": "4.M.C",
+   "title": "Data Security",
+   "order": 37,
+   "props": {
+    "summary": "Technical protections for data wherever it is stored or moves.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "4-m-d-backup-strategies",
+   "parent": "data-protection-and-loss-prevention",
+   "kind": "subpractice",
+   "label": "4.M.D",
+   "title": "Backup Strategies",
+   "order": 38,
+   "props": {
+    "summary": "Backing up data so it can be restored after loss or attack.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "4-m-e-data-loss-prevention-dlp",
+   "parent": "data-protection-and-loss-prevention",
+   "kind": "subpractice",
+   "label": "4.M.E",
+   "title": "Data Loss Prevention (DLP)",
+   "order": 39,
+   "props": {
+    "summary": "Controls that watch for and stop sensitive data from leaking.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "4-l-a-advanced-data-loss-prevention",
+   "parent": "data-protection-and-loss-prevention",
+   "kind": "subpractice",
+   "label": "4.L.A",
+   "title": "Advanced Data Loss Prevention",
+   "order": 40,
+   "props": {
+    "summary": "More advanced data loss prevention beyond basic monitoring.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "4-l-b-mapping-data-flows",
+   "parent": "data-protection-and-loss-prevention",
+   "kind": "subpractice",
+   "label": "4.L.B",
+   "title": "Mapping Data Flows",
+   "order": 41,
+   "props": {
+    "summary": "Tracing where sensitive data moves through the organization.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "asset-management",
+   "kind": "practice",
+   "label": "Practice 5",
+   "title": "Asset Management",
+   "order": 42,
+   "props": {
+    "summary": "Knowing what technology assets exist and managing them through their life cycle.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/HICP-Main-508.pdf"
+   }
+  },
+  {
+   "id": "5-s-a-inventory",
+   "parent": "asset-management",
+   "kind": "subpractice",
+   "label": "5.S.A",
+   "title": "Inventory",
+   "order": 43,
+   "props": {
+    "summary": "Keeping track of hardware and software assets.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol1-508.pdf"
+   }
+  },
+  {
+   "id": "5-s-b-procurement",
+   "parent": "asset-management",
+   "kind": "subpractice",
+   "label": "5.S.B",
+   "title": "Procurement",
+   "order": 44,
+   "props": {
+    "summary": "Buying assets with security needs in mind.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol1-508.pdf"
+   }
+  },
+  {
+   "id": "5-s-c-decommissioning",
+   "parent": "asset-management",
+   "kind": "subpractice",
+   "label": "5.S.C",
+   "title": "Decommissioning",
+   "order": 45,
+   "props": {
+    "summary": "Securely retiring and disposing of assets.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol1-508.pdf"
+   }
+  },
+  {
+   "id": "5-m-a-inventory-of-endpoints-and-servers",
+   "parent": "asset-management",
+   "kind": "subpractice",
+   "label": "5.M.A",
+   "title": "Inventory of Endpoints and Servers",
+   "order": 46,
+   "props": {
+    "summary": "Tracking endpoints and servers the organization is responsible for.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "5-m-b-procurement",
+   "parent": "asset-management",
+   "kind": "subpractice",
+   "label": "5.M.B",
+   "title": "Procurement",
+   "order": 47,
+   "props": {
+    "summary": "Buying technology with security requirements included.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "5-m-c-secure-storage-for-inactive-devices",
+   "parent": "asset-management",
+   "kind": "subpractice",
+   "label": "5.M.C",
+   "title": "Secure Storage for Inactive Devices",
+   "order": 48,
+   "props": {
+    "summary": "Keeping retired or spare devices stored safely.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "5-m-d-decommissioning-assets",
+   "parent": "asset-management",
+   "kind": "subpractice",
+   "label": "5.M.D",
+   "title": "Decommissioning Assets",
+   "order": 49,
+   "props": {
+    "summary": "Securely retiring assets at the end of their life.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "5-l-a-automated-discovery-and-maintenance",
+   "parent": "asset-management",
+   "kind": "subpractice",
+   "label": "5.L.A",
+   "title": "Automated Discovery and Maintenance",
+   "order": 50,
+   "props": {
+    "summary": "Automatically discovering assets and keeping records current.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "5-l-b-integration-with-network-access-control",
+   "parent": "asset-management",
+   "kind": "subpractice",
+   "label": "5.L.B",
+   "title": "Integration with Network Access Control",
+   "order": 51,
+   "props": {
+    "summary": "Linking asset records to network access decisions.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "network-management",
+   "kind": "practice",
+   "label": "Practice 6",
+   "title": "Network Management",
+   "order": 52,
+   "props": {
+    "summary": "Securing and managing the network and its traffic.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/HICP-Main-508.pdf"
+   }
+  },
+  {
+   "id": "6-s-a-network-segmentation",
+   "parent": "network-management",
+   "kind": "subpractice",
+   "label": "6.S.A",
+   "title": "Network Segmentation",
+   "order": 53,
+   "props": {
+    "summary": "Separating networks so problems do not spread easily.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol1-508.pdf"
+   }
+  },
+  {
+   "id": "6-s-b-physical-security-and-guest-access",
+   "parent": "network-management",
+   "kind": "subpractice",
+   "label": "6.S.B",
+   "title": "Physical Security and Guest Access",
+   "order": 54,
+   "props": {
+    "summary": "Physical safeguards and controlled guest access.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol1-508.pdf"
+   }
+  },
+  {
+   "id": "6-s-c-intrusion-prevention",
+   "parent": "network-management",
+   "kind": "subpractice",
+   "label": "6.S.C",
+   "title": "Intrusion Prevention",
+   "order": 55,
+   "props": {
+    "summary": "Blocking intrusions at the network boundary and inside.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol1-508.pdf"
+   }
+  },
+  {
+   "id": "6-m-a-network-profiles-and-firewalls",
+   "parent": "network-management",
+   "kind": "subpractice",
+   "label": "6.M.A",
+   "title": "Network Profiles and Firewalls",
+   "order": 56,
+   "props": {
+    "summary": "Defining trusted network profiles and filtering traffic with firewalls.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "6-m-b-network-segmentation",
+   "parent": "network-management",
+   "kind": "subpractice",
+   "label": "6.M.B",
+   "title": "Network Segmentation",
+   "order": 57,
+   "props": {
+    "summary": "Dividing the network into separated segments.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "6-m-c-intrusion-prevention-systems",
+   "parent": "network-management",
+   "kind": "subpractice",
+   "label": "6.M.C",
+   "title": "Intrusion Prevention Systems",
+   "order": 58,
+   "props": {
+    "summary": "Systems that detect and block intrusions.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "6-m-d-web-proxy-protection",
+   "parent": "network-management",
+   "kind": "subpractice",
+   "label": "6.M.D",
+   "title": "Web Proxy Protection",
+   "order": 59,
+   "props": {
+    "summary": "Proxy controls for web traffic leaving the network.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "6-m-e-physical-security-of-network-devices",
+   "parent": "network-management",
+   "kind": "subpractice",
+   "label": "6.M.E",
+   "title": "Physical Security of Network Devices",
+   "order": 60,
+   "props": {
+    "summary": "Physical safeguards for network equipment.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "6-l-a-additional-network-segmentation",
+   "parent": "network-management",
+   "kind": "subpractice",
+   "label": "6.L.A",
+   "title": "Additional Network Segmentation",
+   "order": 61,
+   "props": {
+    "summary": "Further segmentation beyond the medium-organization baseline.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "6-l-b-network-analytics-and-blocking",
+   "parent": "network-management",
+   "kind": "subpractice",
+   "label": "6.L.B",
+   "title": "Network Analytics and Blocking",
+   "order": 62,
+   "props": {
+    "summary": "Analyzing network traffic to spot and block malicious activity.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "6-l-c-network-access-control-nac",
+   "parent": "network-management",
+   "kind": "subpractice",
+   "label": "6.L.C",
+   "title": "Network Access Control (NAC)",
+   "order": 63,
+   "props": {
+    "summary": "Controlling which devices may join the network.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "vulnerability-management",
+   "kind": "practice",
+   "label": "Practice 7",
+   "title": "Vulnerability Management",
+   "order": 64,
+   "props": {
+    "summary": "Finding, prioritizing, and fixing weaknesses before they are exploited.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/HICP-Main-508.pdf"
+   }
+  },
+  {
+   "id": "7-s-a-vulnerability-management",
+   "parent": "vulnerability-management",
+   "kind": "subpractice",
+   "label": "7.S.A",
+   "title": "Vulnerability Management",
+   "order": 65,
+   "props": {
+    "summary": "Finding and fixing weaknesses in systems.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol1-508.pdf"
+   }
+  },
+  {
+   "id": "7-m-a-host-serverbased-scanning",
+   "parent": "vulnerability-management",
+   "kind": "subpractice",
+   "label": "7.M.A",
+   "title": "Host/Server-Based Scanning",
+   "order": 66,
+   "props": {
+    "summary": "Scanning hosts and servers for vulnerabilities.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "7-m-b-web-application-scanning",
+   "parent": "vulnerability-management",
+   "kind": "subpractice",
+   "label": "7.M.B",
+   "title": "Web Application Scanning",
+   "order": 67,
+   "props": {
+    "summary": "Scanning web applications for weaknesses.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "7-m-c-system-placement-and-data-classification",
+   "parent": "vulnerability-management",
+   "kind": "subpractice",
+   "label": "7.M.C",
+   "title": "System Placement and Data Classification",
+   "order": 68,
+   "props": {
+    "summary": "Placing systems according to the sensitivity of the data they hold.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "7-m-d-patch-management-configuration-management",
+   "parent": "vulnerability-management",
+   "kind": "subpractice",
+   "label": "7.M.D",
+   "title": "Patch Management, Configuration Management",
+   "order": 69,
+   "props": {
+    "summary": "Keeping systems patched and securely configured.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "7-m-e-change-management",
+   "parent": "vulnerability-management",
+   "kind": "subpractice",
+   "label": "7.M.E",
+   "title": "Change Management",
+   "order": 70,
+   "props": {
+    "summary": "Controlling changes to systems so they do not weaken security.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "7-l-a-penetration-testing",
+   "parent": "vulnerability-management",
+   "kind": "subpractice",
+   "label": "7.L.A",
+   "title": "Penetration Testing",
+   "order": 71,
+   "props": {
+    "summary": "Authorized simulated attacks to find weaknesses.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "7-l-b-vulnerability-remediation-planning",
+   "parent": "vulnerability-management",
+   "kind": "subpractice",
+   "label": "7.L.B",
+   "title": "Vulnerability Remediation Planning",
+   "order": 72,
+   "props": {
+    "summary": "Planning and tracking fixes for found vulnerabilities.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "7-l-c-attack-simulation",
+   "parent": "vulnerability-management",
+   "kind": "subpractice",
+   "label": "7.L.C",
+   "title": "Attack Simulation",
+   "order": 73,
+   "props": {
+    "summary": "Simulated attacks that test defenses and staff.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "incident-response",
+   "kind": "practice",
+   "label": "Practice 8",
+   "title": "Security Operations Centers and Incident Response",
+   "order": 74,
+   "props": {
+    "summary": "Monitoring for events and responding to incidents when they occur.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/HICP-Main-508.pdf"
+   }
+  },
+  {
+   "id": "8-s-a-incident-response",
+   "parent": "incident-response",
+   "kind": "subpractice",
+   "label": "8.S.A",
+   "title": "Incident Response",
+   "order": 75,
+   "props": {
+    "summary": "Basic plan and steps for responding to incidents.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol1-508.pdf"
+   }
+  },
+  {
+   "id": "8-s-b-information-sharing",
+   "parent": "incident-response",
+   "kind": "subpractice",
+   "label": "8.S.B",
+   "title": "Information Sharing",
+   "order": 76,
+   "props": {
+    "summary": "Sharing incident information with others who can help.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol1-508.pdf"
+   }
+  },
+  {
+   "id": "8-m-a-security-operations-center-soc",
+   "parent": "incident-response",
+   "kind": "subpractice",
+   "label": "8.M.A",
+   "title": "Security Operations Center (SOC)",
+   "order": 77,
+   "props": {
+    "summary": "A team and function that monitors and responds to security events.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "8-m-b-incident-response",
+   "parent": "incident-response",
+   "kind": "subpractice",
+   "label": "8.M.B",
+   "title": "Incident Response",
+   "order": 78,
+   "props": {
+    "summary": "Responding to and recovering from security incidents.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "8-m-c-information-sharing-and-isacs-isaos",
+   "parent": "incident-response",
+   "kind": "subpractice",
+   "label": "8.M.C",
+   "title": "Information Sharing and ISACs/ISAOs",
+   "order": 79,
+   "props": {
+    "summary": "Sharing threat and incident information through sector sharing groups.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "8-l-a-advanced-security-operations-center",
+   "parent": "incident-response",
+   "kind": "subpractice",
+   "label": "8.L.A",
+   "title": "Advanced Security Operations Center",
+   "order": 80,
+   "props": {
+    "summary": "A mature SOC with deeper monitoring and response capability.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "8-l-b-advanced-information-sharing",
+   "parent": "incident-response",
+   "kind": "subpractice",
+   "label": "8.L.B",
+   "title": "Advanced Information Sharing",
+   "order": 81,
+   "props": {
+    "summary": "Deeper, faster sharing of threat information.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "8-l-c-incident-response-orchestration",
+   "parent": "incident-response",
+   "kind": "subpractice",
+   "label": "8.L.C",
+   "title": "Incident Response Orchestration",
+   "order": 82,
+   "props": {
+    "summary": "Coordinating response actions across people and tools.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "8-l-d-baseline-network-traffic",
+   "parent": "incident-response",
+   "kind": "subpractice",
+   "label": "8.L.D",
+   "title": "Baseline Network Traffic",
+   "order": 83,
+   "props": {
+    "summary": "Understanding normal traffic so anomalies stand out.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "8-l-e-user-behavior-analytics",
+   "parent": "incident-response",
+   "kind": "subpractice",
+   "label": "8.L.E",
+   "title": "User Behavior Analytics",
+   "order": 84,
+   "props": {
+    "summary": "Analyzing user behavior to spot suspicious activity.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "8-l-f-deception-technologies",
+   "parent": "incident-response",
+   "kind": "subpractice",
+   "label": "8.L.F",
+   "title": "Deception Technologies",
+   "order": 85,
+   "props": {
+    "summary": "Decoys and traps that mislead attackers and reveal them.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "medical-device-security",
+   "kind": "practice",
+   "label": "Practice 9",
+   "title": "Network Connected Medical Devices",
+   "order": 86,
+   "props": {
+    "summary": "Securing medical devices that connect to the network.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/HICP-Main-508.pdf"
+   }
+  },
+  {
+   "id": "9-s-a-medical-device-security",
+   "parent": "medical-device-security",
+   "kind": "subpractice",
+   "label": "9.S.A",
+   "title": "Medical Device Security",
+   "order": 87,
+   "props": {
+    "summary": "Basic security for network-connected medical devices.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol1-508.pdf"
+   }
+  },
+  {
+   "id": "9-m-a-asset-management",
+   "parent": "medical-device-security",
+   "kind": "subpractice",
+   "label": "9.M.A",
+   "title": "Asset Management",
+   "order": 88,
+   "props": {
+    "summary": "Tracking medical devices as assets to be secured.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "9-m-b-endpoint-protections",
+   "parent": "medical-device-security",
+   "kind": "subpractice",
+   "label": "9.M.B",
+   "title": "Endpoint Protections",
+   "order": 89,
+   "props": {
+    "summary": "Applying endpoint protections to medical devices.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "9-m-c-identity-and-access-management",
+   "parent": "medical-device-security",
+   "kind": "subpractice",
+   "label": "9.M.C",
+   "title": "Identity and Access Management",
+   "order": 90,
+   "props": {
+    "summary": "Controlling who and what can access medical device systems.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "9-m-d-network-management",
+   "parent": "medical-device-security",
+   "kind": "subpractice",
+   "label": "9.M.D",
+   "title": "Network Management",
+   "order": 91,
+   "props": {
+    "summary": "Managing the network connections and traffic of medical devices.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "9-m-e-vulnerability-management",
+   "parent": "medical-device-security",
+   "kind": "subpractice",
+   "label": "9.M.E",
+   "title": "Vulnerability Management",
+   "order": 92,
+   "props": {
+    "summary": "Finding and fixing vulnerabilities in medical devices.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "9-m-f-contacting-the-fda",
+   "parent": "medical-device-security",
+   "kind": "subpractice",
+   "label": "9.M.F",
+   "title": "Contacting the FDA",
+   "order": 93,
+   "props": {
+    "summary": "Engaging FDA processes for medical device security concerns.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "9-l-a-security-operations-and-incident-response",
+   "parent": "medical-device-security",
+   "kind": "subpractice",
+   "label": "9.L.A",
+   "title": "Security Operations and Incident Response",
+   "order": 94,
+   "props": {
+    "summary": "Bringing medical devices into security operations and response.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "9-l-b-procurement-and-security-evaluations",
+   "parent": "medical-device-security",
+   "kind": "subpractice",
+   "label": "9.L.B",
+   "title": "Procurement and Security Evaluations",
+   "order": 95,
+   "props": {
+    "summary": "Evaluating device security before buying.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "cybersecurity-policies",
+   "kind": "practice",
+   "label": "Practice 10",
+   "title": "Cybersecurity Oversight and Governance",
+   "order": 96,
+   "props": {
+    "summary": "Governance, policies, and oversight of the cybersecurity program.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/HICP-Main-508.pdf"
+   }
+  },
+  {
+   "id": "10-s-a-policies",
+   "parent": "cybersecurity-policies",
+   "kind": "subpractice",
+   "label": "10.S.A",
+   "title": "Policies",
+   "order": 97,
+   "props": {
+    "summary": "Cybersecurity policies that set organizational expectations.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol1-508.pdf"
+   }
+  },
+  {
+   "id": "10-s-b-cybersecurity-risk-assessment-and-management",
+   "parent": "cybersecurity-policies",
+   "kind": "subpractice",
+   "label": "10.S.B",
+   "title": "Cybersecurity Risk Assessment and Management",
+   "order": 98,
+   "props": {
+    "summary": "Assessing cyber risk and deciding how to manage it.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol1-508.pdf"
+   }
+  },
+  {
+   "id": "10-s-c-security-awareness-and-training",
+   "parent": "cybersecurity-policies",
+   "kind": "subpractice",
+   "label": "10.S.C",
+   "title": "Security Awareness and Training",
+   "order": 99,
+   "props": {
+    "summary": "Awareness and training for the workforce.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol1-508.pdf"
+   }
+  },
+  {
+   "id": "10-s-d-cyber-insurance",
+   "parent": "cybersecurity-policies",
+   "kind": "subpractice",
+   "label": "10.S.D",
+   "title": "Cyber Insurance",
+   "order": 100,
+   "props": {
+    "summary": "Considering cyber insurance as part of risk management.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol1-508.pdf"
+   }
+  },
+  {
+   "id": "10-m-a-policies",
+   "parent": "cybersecurity-policies",
+   "kind": "subpractice",
+   "label": "10.M.A",
+   "title": "Policies",
+   "order": 101,
+   "props": {
+    "summary": "Cybersecurity policies setting organizational expectations.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "10-m-b-cybersecurity-risk-assessment-and-management",
+   "parent": "cybersecurity-policies",
+   "kind": "subpractice",
+   "label": "10.M.B",
+   "title": "Cybersecurity Risk Assessment and Management",
+   "order": 102,
+   "props": {
+    "summary": "Assessing cyber risk and managing it within governance.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "10-m-c-security-awareness-and-training",
+   "parent": "cybersecurity-policies",
+   "kind": "subpractice",
+   "label": "10.M.C",
+   "title": "Security Awareness and Training",
+   "order": 103,
+   "props": {
+    "summary": "Workforce awareness and training programs.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  },
+  {
+   "id": "10-l-a-cyber-insurance",
+   "parent": "cybersecurity-policies",
+   "kind": "subpractice",
+   "label": "10.L.A",
+   "title": "Cyber Insurance",
+   "order": 104,
+   "props": {
+    "summary": "Using cyber insurance within enterprise risk decisions.",
+    "url": "https://hhscyber.hhs.gov/Documents/HICP/tech-vol2-508.pdf"
+   }
+  }
+ ]
 }

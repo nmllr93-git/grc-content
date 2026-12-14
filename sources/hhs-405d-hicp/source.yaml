@@ -5,8 +5,9 @@ owner: HHS 405(d) Program
 jurisdiction: US healthcare (voluntary)
 content-level: reference
 status: active
-official-url: https://405d.hhs.gov/
-notes: "Manual index (Dec 2026): the ten HICP cybersecurity practices, titles only, from the published HICP document (small-practice and medium/large volumes share the same practice list). Reference level in v1; the guidance text itself can follow in a fuller loader. Edit manual-citations.json to change entries; sync writes the version folder."
+official-url: https://hhscyber.hhs.gov/
+license: US government work, public domain in the US
+notes: "Manual index (Dec 2026): the ten HICP cybersecurity practices and their sub-practices in the 2023 edition, taken from the contents of Technical Volume 1 (small organizations, 22 sub-practices coded S) and Technical Volume 2 (medium organizations, 41 coded M; large organizations, 31 coded L), with short summaries in our words. Practice titles for practices 8, 9, and 10 follow the 2023 main document; practice IDs are unchanged from the first index. Reference level: no guidance text is copied here; a fuller loader can follow because this is a US government work. Edit manual-citations.json to change entries; sync writes the version folder."
 mappable:
   kinds: [practice]
 loader:
