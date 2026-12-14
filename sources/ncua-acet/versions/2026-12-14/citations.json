@@ -1,0 +1,607 @@
+{
+  "source": "ncua-acet",
+  "version": "2026-12-14",
+  "upstream": {
+    "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools",
+    "sha256": "2292a09e5a154d3c7e12234707d4454be81168ac5f5d1aa1a81d2d8ea5a7215f",
+    "retrievedAt": "2026-12-14T17:37:27.9501598+00:00",
+    "publisherVersion": "Curated in manual-citations.json, version 2026-12-14."
+  },
+  "items": [
+    {
+      "id": "cyber-risk-management-and-oversight",
+      "kind": "domain",
+      "label": "Domain 1",
+      "title": "Cyber Risk Management and Oversight",
+      "order": 1,
+      "props": {
+        "summary": "How the credit union governs cybersecurity risk, assigns accountability, and funds the program.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d1-governance",
+      "parent": "cyber-risk-management-and-oversight",
+      "kind": "factor",
+      "label": "Governance",
+      "title": "Governance",
+      "order": 2,
+      "props": {
+        "summary": "Board and management structures that direct the cybersecurity program.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d1-governance-oversight",
+      "parent": "d1-governance",
+      "kind": "component",
+      "label": "Oversight",
+      "title": "Oversight",
+      "order": 3,
+      "props": {
+        "summary": "Board or committee responsibility for the cybersecurity and business continuity programs.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d1-governance-strategy-policies",
+      "parent": "d1-governance",
+      "kind": "component",
+      "label": "Strategy / Policies",
+      "title": "Strategy / Policies",
+      "order": 4,
+      "props": {
+        "summary": "Cybersecurity strategy, policies, and standards that guide the program.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d1-governance-it-asset-management",
+      "parent": "d1-governance",
+      "kind": "component",
+      "label": "IT Asset Management",
+      "title": "IT Asset Management",
+      "order": 5,
+      "props": {
+        "summary": "Inventory and lifecycle handling of technology assets.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d1-risk-management",
+      "parent": "cyber-risk-management-and-oversight",
+      "kind": "factor",
+      "label": "Risk Management",
+      "title": "Risk Management",
+      "order": 6,
+      "props": {
+        "summary": "Programs and assessments used to manage cyber risk.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d1-risk-management-risk-management-program",
+      "parent": "d1-risk-management",
+      "kind": "component",
+      "label": "Risk Management Program",
+      "title": "Risk Management Program",
+      "order": 7,
+      "props": {
+        "summary": "Formal program for managing cybersecurity risk across the institution.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d1-risk-management-risk-assessment",
+      "parent": "d1-risk-management",
+      "kind": "component",
+      "label": "Risk Assessment",
+      "title": "Risk Assessment",
+      "order": 8,
+      "props": {
+        "summary": "Identifying and evaluating cyber threats, vulnerabilities, and impacts.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d1-risk-management-audit",
+      "parent": "d1-risk-management",
+      "kind": "component",
+      "label": "Audit",
+      "title": "Audit",
+      "order": 9,
+      "props": {
+        "summary": "Independent audit coverage of cybersecurity controls and programs.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d1-resources",
+      "parent": "cyber-risk-management-and-oversight",
+      "kind": "factor",
+      "label": "Resources",
+      "title": "Resources",
+      "order": 10,
+      "props": {
+        "summary": "Staffing and resources needed to run the program.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d1-resources-staffing",
+      "parent": "d1-resources",
+      "kind": "component",
+      "label": "Staffing",
+      "title": "Staffing",
+      "order": 11,
+      "props": {
+        "summary": "Cybersecurity staffing levels, roles, and expertise.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d1-training-and-culture",
+      "parent": "cyber-risk-management-and-oversight",
+      "kind": "factor",
+      "label": "Training & Culture",
+      "title": "Training & Culture",
+      "order": 12,
+      "props": {
+        "summary": "Workforce training and security culture.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d1-training-and-culture-training",
+      "parent": "d1-training-and-culture",
+      "kind": "component",
+      "label": "Training",
+      "title": "Training",
+      "order": 13,
+      "props": {
+        "summary": "Cybersecurity education for staff and other relevant parties.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d1-training-and-culture-culture",
+      "parent": "d1-training-and-culture",
+      "kind": "component",
+      "label": "Culture",
+      "title": "Culture",
+      "order": 14,
+      "props": {
+        "summary": "Security-conscious behavior and accountability across the workforce.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "threat-intelligence-and-collaboration",
+      "kind": "domain",
+      "label": "Domain 2",
+      "title": "Threat Intelligence and Collaboration",
+      "order": 15,
+      "props": {
+        "summary": "Gathering threat information and working with others to anticipate attacks.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d2-threat-intelligence",
+      "parent": "threat-intelligence-and-collaboration",
+      "kind": "factor",
+      "label": "Threat Intelligence",
+      "title": "Threat Intelligence",
+      "order": 16,
+      "props": {
+        "summary": "Sources and processes for learning about threats and vulnerabilities.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d2-threat-intelligence-threat-intelligence-and-information",
+      "parent": "d2-threat-intelligence",
+      "kind": "component",
+      "label": "Threat Intelligence and Information",
+      "title": "Threat Intelligence and Information",
+      "order": 17,
+      "props": {
+        "summary": "Subscribing to and using threat and vulnerability information sources.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d2-monitoring-and-analyzing",
+      "parent": "threat-intelligence-and-collaboration",
+      "kind": "factor",
+      "label": "Monitoring & Analyzing",
+      "title": "Monitoring & Analyzing",
+      "order": 18,
+      "props": {
+        "summary": "Watching for threats and analyzing what is seen.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d2-monitoring-and-analyzing-monitoring-and-analyzing",
+      "parent": "d2-monitoring-and-analyzing",
+      "kind": "component",
+      "label": "Monitoring and Analyzing",
+      "title": "Monitoring and Analyzing",
+      "order": 19,
+      "props": {
+        "summary": "Ongoing monitoring of the environment and analysis of related data.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d2-information-sharing",
+      "parent": "threat-intelligence-and-collaboration",
+      "kind": "factor",
+      "label": "Information Sharing",
+      "title": "Information Sharing",
+      "order": 20,
+      "props": {
+        "summary": "Exchanging threat and incident information with peers and partners.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d2-information-sharing-information-sharing",
+      "parent": "d2-information-sharing",
+      "kind": "component",
+      "label": "Information Sharing",
+      "title": "Information Sharing",
+      "order": 21,
+      "props": {
+        "summary": "Sharing cyber threat and incident information with industry and government partners.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "cybersecurity-controls",
+      "kind": "domain",
+      "label": "Domain 3",
+      "title": "Cybersecurity Controls",
+      "order": 22,
+      "props": {
+        "summary": "Preventive, detective, and corrective technical controls.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d3-preventative-controls",
+      "parent": "cybersecurity-controls",
+      "kind": "factor",
+      "label": "Preventative Controls",
+      "title": "Preventative Controls",
+      "order": 23,
+      "props": {
+        "summary": "Controls intended to stop attacks and unauthorized access.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d3-preventative-controls-infrastructure-management",
+      "parent": "d3-preventative-controls",
+      "kind": "component",
+      "label": "Infrastructure Management",
+      "title": "Infrastructure Management",
+      "order": 24,
+      "props": {
+        "summary": "Secure configuration and management of network infrastructure.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d3-preventative-controls-access-and-data-management",
+      "parent": "d3-preventative-controls",
+      "kind": "component",
+      "label": "Access and Data Management",
+      "title": "Access and Data Management",
+      "order": 25,
+      "props": {
+        "summary": "Controls over who can access systems and how data is handled.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d3-preventative-controls-device-end-point-security",
+      "parent": "d3-preventative-controls",
+      "kind": "component",
+      "label": "Device / End-Point Security",
+      "title": "Device / End-Point Security",
+      "order": 26,
+      "props": {
+        "summary": "Protection of endpoints and devices, including removable media.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d3-preventative-controls-secure-coding",
+      "parent": "d3-preventative-controls",
+      "kind": "component",
+      "label": "Secure Coding",
+      "title": "Secure Coding",
+      "order": 27,
+      "props": {
+        "summary": "Secure development practices for software the institution builds or uses.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d3-detective-controls",
+      "parent": "cybersecurity-controls",
+      "kind": "factor",
+      "label": "Detective Controls",
+      "title": "Detective Controls",
+      "order": 28,
+      "props": {
+        "summary": "Controls intended to find attacks and suspicious activity.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d3-detective-controls-threat-and-vulnerability-detection",
+      "parent": "d3-detective-controls",
+      "kind": "component",
+      "label": "Threat and Vulnerability Detection",
+      "title": "Threat and Vulnerability Detection",
+      "order": 29,
+      "props": {
+        "summary": "Finding threats and weaknesses in systems.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d3-detective-controls-anomalous-activity-detection",
+      "parent": "d3-detective-controls",
+      "kind": "component",
+      "label": "Anomalous Activity Detection",
+      "title": "Anomalous Activity Detection",
+      "order": 30,
+      "props": {
+        "summary": "Spotting activity that departs from normal behavior.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d3-detective-controls-event-detection",
+      "parent": "d3-detective-controls",
+      "kind": "component",
+      "label": "Event Detection",
+      "title": "Event Detection",
+      "order": 31,
+      "props": {
+        "summary": "Collecting and alerting on security events.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d3-corrective-controls",
+      "parent": "cybersecurity-controls",
+      "kind": "factor",
+      "label": "Corrective Controls",
+      "title": "Corrective Controls",
+      "order": 32,
+      "props": {
+        "summary": "Fixing weaknesses and restoring systems after problems.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d3-corrective-controls-patch-management",
+      "parent": "d3-corrective-controls",
+      "kind": "component",
+      "label": "Patch Management",
+      "title": "Patch Management",
+      "order": 33,
+      "props": {
+        "summary": "Applying vendor updates to close vulnerabilities.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d3-corrective-controls-remediation",
+      "parent": "d3-corrective-controls",
+      "kind": "component",
+      "label": "Remediation",
+      "title": "Remediation",
+      "order": 34,
+      "props": {
+        "summary": "Correcting identified weaknesses and their root causes.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "external-dependency-management",
+      "kind": "domain",
+      "label": "Domain 4",
+      "title": "External Dependency Management",
+      "order": 35,
+      "props": {
+        "summary": "Risks from connections and third parties the credit union depends on.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d4-connections",
+      "parent": "external-dependency-management",
+      "kind": "factor",
+      "label": "Connections",
+      "title": "Connections",
+      "order": 36,
+      "props": {
+        "summary": "External connections into the institution's environment.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d4-connections-connections",
+      "parent": "d4-connections",
+      "kind": "component",
+      "label": "Connections",
+      "title": "Connections",
+      "order": 37,
+      "props": {
+        "summary": "Inventory and control of connections to outside parties and networks.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d4-relationship-management",
+      "parent": "external-dependency-management",
+      "kind": "factor",
+      "label": "Relationship Management",
+      "title": "Relationship Management",
+      "order": 38,
+      "props": {
+        "summary": "Managing third-party relationships over their lifecycle.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d4-relationship-management-due-diligence",
+      "parent": "d4-relationship-management",
+      "kind": "component",
+      "label": "Due Diligence",
+      "title": "Due Diligence",
+      "order": 39,
+      "props": {
+        "summary": "Evaluating providers before relying on them.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d4-relationship-management-contracts",
+      "parent": "d4-relationship-management",
+      "kind": "component",
+      "label": "Contracts",
+      "title": "Contracts",
+      "order": 40,
+      "props": {
+        "summary": "Contract terms that set security expectations for providers.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d4-relationship-management-ongoing-monitoring",
+      "parent": "d4-relationship-management",
+      "kind": "component",
+      "label": "Ongoing Monitoring",
+      "title": "Ongoing Monitoring",
+      "order": 41,
+      "props": {
+        "summary": "Continued oversight of provider performance and risk.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "cyber-incident-management-and-resilience",
+      "kind": "domain",
+      "label": "Domain 5",
+      "title": "Cyber Incident Management and Resilience",
+      "order": 42,
+      "props": {
+        "summary": "Preparing for, responding to, and recovering from cyber incidents.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d5-incident-resilience-planning-and-strategy",
+      "parent": "cyber-incident-management-and-resilience",
+      "kind": "factor",
+      "label": "Incident Resilience Planning and Strategy",
+      "title": "Incident Resilience Planning and Strategy",
+      "order": 43,
+      "props": {
+        "summary": "Plans and strategy for responding to and recovering from incidents.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d5-incident-resilience-planning-and-strategy-planning",
+      "parent": "d5-incident-resilience-planning-and-strategy",
+      "kind": "component",
+      "label": "Planning",
+      "title": "Planning",
+      "order": 44,
+      "props": {
+        "summary": "Documented response, recovery, and continuity arrangements.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d5-incident-resilience-planning-and-strategy-testing",
+      "parent": "d5-incident-resilience-planning-and-strategy",
+      "kind": "component",
+      "label": "Testing",
+      "title": "Testing",
+      "order": 45,
+      "props": {
+        "summary": "Exercises and tests of response and recovery arrangements.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d5-detection-response-and-mitigation",
+      "parent": "cyber-incident-management-and-resilience",
+      "kind": "factor",
+      "label": "Detection, Response, and Mitigation",
+      "title": "Detection, Response, and Mitigation",
+      "order": 46,
+      "props": {
+        "summary": "Finding incidents and limiting their impact.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d5-detection-response-and-mitigation-detection",
+      "parent": "d5-detection-response-and-mitigation",
+      "kind": "component",
+      "label": "Detection",
+      "title": "Detection",
+      "order": 47,
+      "props": {
+        "summary": "Detecting and alerting on security incidents.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d5-detection-response-and-mitigation-response-and-mitigation",
+      "parent": "d5-detection-response-and-mitigation",
+      "kind": "component",
+      "label": "Response and Mitigation",
+      "title": "Response and Mitigation",
+      "order": 48,
+      "props": {
+        "summary": "Containing incidents and reducing their effects.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d5-escalation-and-reporting",
+      "parent": "cyber-incident-management-and-resilience",
+      "kind": "factor",
+      "label": "Escalation and Reporting",
+      "title": "Escalation and Reporting",
+      "order": 49,
+      "props": {
+        "summary": "Deciding who to tell, and telling them promptly.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    },
+    {
+      "id": "d5-escalation-and-reporting-escalation-and-reporting",
+      "parent": "d5-escalation-and-reporting",
+      "kind": "component",
+      "label": "Escalation and Reporting",
+      "title": "Escalation and Reporting",
+      "order": 50,
+      "props": {
+        "summary": "Escalating incidents internally and reporting them to authorities and partners.",
+        "url": "https://ncua.gov/regulation-supervision/regulatory-compliance-resources/cybersecurity-resources/acet-and-other-assessment-tools"
+      }
+    }
+  ]
+}
