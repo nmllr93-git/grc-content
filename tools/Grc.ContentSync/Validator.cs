@@ -42,7 +42,7 @@ public static class Validator
 
             var versions = repo.Versions(s.Id);
             if (s.Status == "active" && versions.Count == 0) errors.Add($"{at}: status is active but no version has been loaded.");
-            foreach (var v in versions) errors.AddRange(CheckVersion(repo, s, v));
+            foreach (var v in versions) errors.AddRange(CheckVersion(repo, s, v, isLatest: v == versions[^1]));
         }
 
         var packIds = new HashSet<string>(StringComparer.Ordinal);
@@ -139,7 +139,9 @@ public static class Validator
         return errors;
     }
 
-    private static IEnumerable<string> CheckVersion(ContentRepo repo, SourceManifest s, string version)
+    // Mapping levels are applied at release time to the latest version only, so older versions
+    // may use kinds the current levels no longer name (e.g. a source deepened from domains to components).
+    private static IEnumerable<string> CheckVersion(ContentRepo repo, SourceManifest s, string version, bool isLatest)
     {
         var at = $"sources/{s.Id}/versions/{version}/citations.json";
         CitationSet set;
@@ -151,7 +153,7 @@ public static class Validator
         if (set.Version != version) errors.Add($"{at}: version is '{set.Version}', expected '{version}'.");
         if (set.Items.Count == 0) errors.Add($"{at}: has no citations.");
         if (set.Items.Any(i => i.Mappable is not null)) errors.Add($"{at}: mappable flags belong in releases, not in versions.");
-        if (Mappability.Effective(s) is not null && set.Items.Count > 0)
+        if (isLatest && Mappability.Effective(s) is not null && set.Items.Count > 0)
         {
             try
             {
