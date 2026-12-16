@@ -1,0 +1,5 @@
+id: eu-privacy
+name: EU data protection
+description: For organizations that handle personal data of people in the EU or EEA. The General Data Protection Regulation (full text, articles and recitals). UK GDPR, NIS2, DORA and the AI Act may follow.
+sources:
+  - eu-gdpr

@@ -29,6 +29,7 @@ public static class Mappability
     /// A citation is a requirement when it has text of its own, except:
     /// - definitions and anything under one (terms are context, not obligations);
     /// - official interpretations (Supplement I commentary explains the rules; it is not a rule);
+    /// - EU recitals (they explain why the articles say what they say; only articles bind);
     /// - lead-ins that end in ":" and only introduce their children ("...designed to:");
     /// - parts, subparts and appendices (containers).
     /// A section or heading with no text and no children is skipped (nothing to map to).
@@ -41,7 +42,7 @@ public static class Mappability
 
         foreach (var c in items)
         {
-            if (c.Kind is "part" or "subpart" or "appendix" or "supplement" or "definition" or "interpretation") continue;
+            if (c.Kind is "part" or "subpart" or "appendix" or "supplement" or "definition" or "interpretation" or "recital" or "recitals") continue;
             if (Under(c, byId, "definition") || Under(c, byId, "interpretation")) continue;
             if (string.IsNullOrWhiteSpace(c.Text)) continue;
             if (hasChildren.Contains(c.Id) && c.Text.TrimEnd().EndsWith(':')) continue;

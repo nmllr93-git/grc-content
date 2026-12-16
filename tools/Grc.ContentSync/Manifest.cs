@@ -39,6 +39,10 @@ public sealed class LoaderSpec
 
     /// <summary>fedramp-rules: the consolidated rules JSON. eurlex: the act's document URL.</summary>
     public string? Url { get; set; }
+    /// <summary>eurlex: Official Journal text the recitals are read from (consolidated texts leave them out).</summary>
+    public string? RecitalsUrl { get; set; }
+    /// <summary>eurlex: how citations start, e.g. "GDPR" gives "GDPR Art. 5(1)(a)". Defaults to short-name.</summary>
+    public string? CitePrefix { get; set; }
 
     // oscal
     public string? CatalogUrl { get; set; }
