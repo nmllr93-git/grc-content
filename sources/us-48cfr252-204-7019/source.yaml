@@ -1,0 +1,15 @@
+id: us-48cfr252-204-7019
+name: "DFARS 252.204-7019 Notice of NIST SP 800-171 DoD Assessment Requirements"
+short-name: "DFARS 252.204-7019"
+owner: Department of Defense (Defense Acquisition Regulations System)
+jurisdiction: US federal regulation (defense contracts)
+content-level: full
+status: planned
+official-url: https://www.ecfr.gov/current/title-48/chapter-2/subchapter-H/part-252/subpart-252.2/section-252.204-7019
+license: US federal regulation, public domain
+notes: "DFARS contract clause (48 CFR 252.204-7019), loaded on its own so contractors can map to it."
+loader:
+  type: ecfr
+  title: 48
+  part: "252"
+  section: "252.204-7019"

@@ -25,6 +25,7 @@ for concept crosswalks that list pairs without a type (NIST's CSF 2.0 to 800-53 
 | Crosswalk | Distribution | Why |
 | --- | --- | --- |
 | CSF 2.0 to SP 800-53 Rev. 5.2.0 | bundled | NIST's own mapping, public domain |
+| FedRAMP 2026 KSIs to SP 800-53 Rev. 5 | bundled | FedRAMP's own control lists (loader `fedramp-ksi`), public domain |
 | CIS Controls v8.1 to CSF 2.0 | customer-import | CIS terms (non-commercial without a CIS license) |
 | SOC 2 TSC to SP 800-53 | customer-import | AICPA copyright |
 | CRI Profile v2 to CSF 2.0 | customer-import | CC BY-NC-ND 4.0 (checked Dec 12 2026); NonCommercial bars bundling |

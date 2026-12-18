@@ -25,6 +25,13 @@ public sealed partial class OscalLoader(IFetcher fetcher) : ILoader
             }
         }
 
+        Dictionary<string, SortedSet<string>>? fedrampClasses = null;
+        if (source.Loader.FedrampClasses is { Length: > 0 } fedrampUrl)
+        {
+            using var rules = JsonDocument.Parse(await fetcher.GetBytesAsync(fedrampUrl, ct));
+            fedrampClasses = FedrampRulesLoader.ClassBaselines(rules.RootElement);
+        }
+
         using var doc = JsonDocument.Parse(bytes);
         var catalog = doc.RootElement.GetProperty("catalog");
         var metadata = catalog.GetProperty("metadata");
@@ -42,24 +49,27 @@ public sealed partial class OscalLoader(IFetcher fetcher) : ILoader
                 RetrievedAt = DateTimeOffset.UtcNow,
                 PublisherVersion = metadata.TryGetProperty("version", out var v) ? v.GetString() : null,
             },
-            Items = Flatten(catalog, baselines),
+            Items = Flatten(catalog, baselines, fedrampClasses),
         };
     }
 
     /// <summary>Pure function over a parsed catalog, so tests can run it on a small fixture.</summary>
-    internal static List<Citation> Flatten(JsonElement catalog, IReadOnlyDictionary<string, SortedSet<string>>? baselines = null)
+    internal static List<Citation> Flatten(JsonElement catalog, IReadOnlyDictionary<string, SortedSet<string>>? baselines = null,
+        IReadOnlyDictionary<string, SortedSet<string>>? fedrampClasses = null)
     {
         var parameters = new Dictionary<string, JsonElement>(StringComparer.Ordinal);
         CollectParams(catalog, parameters);
 
         var items = new List<Citation>();
-        var walker = new Walker(items, parameters, baselines ?? new Dictionary<string, SortedSet<string>>());
+        var walker = new Walker(items, parameters, baselines ?? new Dictionary<string, SortedSet<string>>(),
+            fedrampClasses ?? new Dictionary<string, SortedSet<string>>());
         foreach (var g in Array(catalog, "groups")) walker.Group(g, null);
         foreach (var c in Array(catalog, "controls")) walker.Control(c, null, false);
         return items;
     }
 
-    private sealed class Walker(List<Citation> items, Dictionary<string, JsonElement> parameters, IReadOnlyDictionary<string, SortedSet<string>> baselines)
+    private sealed class Walker(List<Citation> items, Dictionary<string, JsonElement> parameters, IReadOnlyDictionary<string, SortedSet<string>> baselines,
+        IReadOnlyDictionary<string, SortedSet<string>> fedrampClasses)
     {
         private static readonly HashSet<string> NamedKinds = ["function", "category", "subcategory", "family"];
 
@@ -103,6 +113,7 @@ public sealed partial class OscalLoader(IFetcher fetcher) : ILoader
                 if (moved.Count > 0) props["withdrawn-to"] = string.Join(", ", moved);
             }
             if (baselines.TryGetValue(id, out var b)) props["baselines"] = string.Join(", ", b);
+            if (fedrampClasses.TryGetValue(id, out var fc)) props["fedramp-classes"] = string.Join(", ", fc);
 
             items.Add(new Citation
             {

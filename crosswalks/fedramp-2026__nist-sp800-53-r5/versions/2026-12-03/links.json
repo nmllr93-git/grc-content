@@ -1,0 +1,2804 @@
+{
+  "crosswalk": "fedramp-2026__nist-sp800-53-r5",
+  "version": "2026-12-03",
+  "from": "fedramp-2026",
+  "to": "nist-sp800-53-r5",
+  "upstream": {
+    "url": "https://raw.githubusercontent.com/FedRAMP/rules/2026/fedramp-consolidated-rules.json",
+    "sha256": "f3f4efc9a25ce2610e6a5469c43b7ee77afb8029601272f01a688b89f83e8de4",
+    "retrievedAt": "2026-12-16T17:38:51.1397555+00:00",
+    "publisherVersion": "33"
+  },
+  "links": [
+    {
+      "from": "KSI-CED-RAT",
+      "to": "at-2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CED-RAT",
+      "to": "at-2.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CED-RAT",
+      "to": "at-2.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CED-RAT",
+      "to": "at-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CED-RAT",
+      "to": "at-3.5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CED-RAT",
+      "to": "at-4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CED-RAT",
+      "to": "cm-11",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CED-RAT",
+      "to": "cp-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CED-RAT",
+      "to": "cp-3.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CED-RAT",
+      "to": "ir-2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CED-RAT",
+      "to": "ir-2.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CED-RAT",
+      "to": "ir-2.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CED-RAT",
+      "to": "ir-2.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CED-RAT",
+      "to": "ir-9.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CED-RAT",
+      "to": "ir-9.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CED-RAT",
+      "to": "pl-4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CED-RAT",
+      "to": "pl-4.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CED-RAT",
+      "to": "ps-6",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CED-RAT",
+      "to": "sr-11.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CMT-LMC",
+      "to": "au-2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CMT-LMC",
+      "to": "ca-7.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CMT-LMC",
+      "to": "cm-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CMT-LMC",
+      "to": "cm-3.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CMT-LMC",
+      "to": "cm-3.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CMT-LMC",
+      "to": "cm-3.6",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CMT-LMC",
+      "to": "cm-4.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CMT-LMC",
+      "to": "cm-6",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CMT-LMC",
+      "to": "cm-8.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CMT-RMV",
+      "to": "cm-2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CMT-RMV",
+      "to": "cm-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CMT-RMV",
+      "to": "cm-5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CMT-RMV",
+      "to": "cm-6",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CMT-RMV",
+      "to": "cm-7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CMT-RMV",
+      "to": "cm-8.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CMT-RMV",
+      "to": "si-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CMT-RVP",
+      "to": "cm-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CMT-RVP",
+      "to": "cm-3.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CMT-RVP",
+      "to": "cm-3.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CMT-RVP",
+      "to": "cm-5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CMT-RVP",
+      "to": "cm-7.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CMT-RVP",
+      "to": "cm-9",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CMT-VTD",
+      "to": "cm-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CMT-VTD",
+      "to": "cm-3.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CMT-VTD",
+      "to": "cm-4.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CMT-VTD",
+      "to": "cm-6.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CMT-VTD",
+      "to": "ir-9.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CMT-VTD",
+      "to": "si-2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-DFP",
+      "to": "cm-2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-DFP",
+      "to": "cm-8.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-DFP",
+      "to": "cp-10.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-DFP",
+      "to": "ir-9.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-DFP",
+      "to": "si-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-EIS",
+      "to": "ca-2.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-EIS",
+      "to": "cm-11",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-EIS",
+      "to": "cm-6.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-EIS",
+      "to": "cp-10.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-EIS",
+      "to": "ir-9.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-EIS",
+      "to": "sc-24",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-EIS",
+      "to": "sc-7.18",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-EIS",
+      "to": "si-4.22",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-EIS",
+      "to": "si-7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-EIS",
+      "to": "si-7.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-EIS",
+      "to": "si-7.5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-EIS",
+      "to": "si-7.7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-IBP",
+      "to": "ac-17.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-IBP",
+      "to": "cm-2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-IBP",
+      "to": "pl-10",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-IBP",
+      "to": "sc-7.18",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-MAT",
+      "to": "ac-17.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-MAT",
+      "to": "ac-18.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-MAT",
+      "to": "ac-18.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-MAT",
+      "to": "ac-20.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-MAT",
+      "to": "ca-9",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-MAT",
+      "to": "sc-10",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-MAT",
+      "to": "sc-7.18",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-MAT",
+      "to": "sc-7.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-MAT",
+      "to": "sc-7.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-MAT",
+      "to": "sc-7.5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-MAT",
+      "to": "sc-7.8",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-MAT",
+      "to": "sc-8",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-MAT",
+      "to": "si-10",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-MAT",
+      "to": "si-11",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-MAT",
+      "to": "si-16",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-OFA",
+      "to": "cp-2.5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-OFA",
+      "to": "sc-12.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-RNT",
+      "to": "ac-17.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-RNT",
+      "to": "ca-9",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-RNT",
+      "to": "cm-7.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-RNT",
+      "to": "sc-7.10",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-RNT",
+      "to": "sc-7.18",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-RNT",
+      "to": "sc-7.20",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-RNT",
+      "to": "sc-7.21",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-RNT",
+      "to": "sc-7.5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-RNT",
+      "to": "si-10",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-RNT",
+      "to": "si-4.11",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-RNT",
+      "to": "si-4.18",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-RNT",
+      "to": "si-4.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-RNT",
+      "to": "si-8",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-RVP",
+      "to": "ir-4.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-RVP",
+      "to": "sc-5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-RVP",
+      "to": "sc-7.18",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-RVP",
+      "to": "si-8",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-RVP",
+      "to": "si-8.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-ULN",
+      "to": "ac-12",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-ULN",
+      "to": "ac-17.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-ULN",
+      "to": "ac-4.21",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-ULN",
+      "to": "ca-9",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-ULN",
+      "to": "cm-11",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-ULN",
+      "to": "sc-10",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-ULN",
+      "to": "sc-4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-ULN",
+      "to": "sc-7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-ULN",
+      "to": "sc-7.20",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-ULN",
+      "to": "sc-7.21",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-ULN",
+      "to": "sc-7.7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-CNA-ULN",
+      "to": "sc-8",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-AAM",
+      "to": "ac-2.13",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-AAM",
+      "to": "ac-2.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-AAM",
+      "to": "ac-2.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-AAM",
+      "to": "ac-6.7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-AAM",
+      "to": "ia-12",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-AAM",
+      "to": "ia-12.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-AAM",
+      "to": "ia-12.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-AAM",
+      "to": "ia-12.5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-AAM",
+      "to": "ia-4.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-AAM",
+      "to": "ia-8.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-APM",
+      "to": "ac-2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-APM",
+      "to": "ac-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-APM",
+      "to": "ia-2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-APM",
+      "to": "ia-2.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-APM",
+      "to": "ia-2.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-APM",
+      "to": "ia-2.6",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-APM",
+      "to": "ia-2.8",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-APM",
+      "to": "ia-5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-APM",
+      "to": "ia-5.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-APM",
+      "to": "ia-5.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-APM",
+      "to": "ia-5.6",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-APM",
+      "to": "ia-5.8",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-APM",
+      "to": "ia-6",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-APM",
+      "to": "ia-8",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-APM",
+      "to": "ia-8.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-APM",
+      "to": "ia-8.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-APM",
+      "to": "sc-23",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ac-12",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ac-14",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ac-17",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ac-17.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ac-17.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ac-17.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ac-18.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ac-2.11",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ac-2.5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ac-2.6",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ac-2.7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ac-2.9",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ac-20",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ac-20.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ac-21",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ac-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ac-4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ac-6",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ac-6.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ac-6.8",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "au-12.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "au-6.7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "cm-2.7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "cm-5.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "cm-5.5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "cm-7.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "cm-9",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ia-11",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ia-2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ia-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ia-4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ia-4.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ia-5.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ia-5.6",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ir-4.6",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ir-9.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ps-2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ps-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ps-4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ps-5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ps-6",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "ra-5.5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "sc-2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "sc-20",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "sc-21",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "sc-22",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "sc-23",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "sc-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "sc-39",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "sc-4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "si-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-ELP",
+      "to": "si-4.19",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ac-17",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ac-17.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ac-2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ac-2.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ac-2.11",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ac-2.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ac-2.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ac-2.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ac-2.6",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ac-2.7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ac-20.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ac-21",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ac-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ac-4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ac-5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ac-6",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ac-6.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ac-6.10",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ac-6.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ac-6.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ac-6.5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ac-6.7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ac-6.8",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ac-6.9",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ac-7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "au-10",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "au-12.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "au-9.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ca-3.6",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "cm-5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "cm-5.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "cm-5.5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "cm-7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "cm-7.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "cm-7.5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "cm-9",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ia-4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ia-4.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ia-7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ir-4.6",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ps-2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ps-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ps-4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ps-5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ps-6",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ps-9",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "ra-5.5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "sc-2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "sc-23",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "sc-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-JIT",
+      "to": "sc-39",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SNU",
+      "to": "ac-2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SNU",
+      "to": "ac-2.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SNU",
+      "to": "ac-2.9",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SNU",
+      "to": "ac-4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SNU",
+      "to": "ac-6.5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SNU",
+      "to": "au-10",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SNU",
+      "to": "ia-2.5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SNU",
+      "to": "ia-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SNU",
+      "to": "ia-5.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SNU",
+      "to": "ra-5.5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SUS",
+      "to": "ac-2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SUS",
+      "to": "ac-2.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SUS",
+      "to": "ac-2.11",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SUS",
+      "to": "ac-2.12",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SUS",
+      "to": "ac-2.13",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SUS",
+      "to": "ac-2.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SUS",
+      "to": "ac-7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SUS",
+      "to": "au-6.5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SUS",
+      "to": "cm-5.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SUS",
+      "to": "cm-6.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SUS",
+      "to": "ir-4.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SUS",
+      "to": "ir-4.6",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SUS",
+      "to": "ps-4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SUS",
+      "to": "ps-8",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SUS",
+      "to": "si-4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SUS",
+      "to": "si-4.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SUS",
+      "to": "si-4.19",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SUS",
+      "to": "si-4.20",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SUS",
+      "to": "si-4.22",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-IAM-SUS",
+      "to": "si-4.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-INR-AAR",
+      "to": "ir-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-INR-AAR",
+      "to": "ir-4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-INR-AAR",
+      "to": "ir-4.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-INR-AAR",
+      "to": "ir-5.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-INR-AAR",
+      "to": "ir-8",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-INR-AAR",
+      "to": "ir-9.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-INR-RIR",
+      "to": "ir-4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-INR-RIR",
+      "to": "ir-4.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-INR-RIR",
+      "to": "ir-4.11",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-INR-RIR",
+      "to": "ir-6",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-INR-RIR",
+      "to": "ir-6.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-INR-RIR",
+      "to": "ir-6.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-INR-RIR",
+      "to": "ir-7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-INR-RIR",
+      "to": "ir-7.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-INR-RIR",
+      "to": "ir-8",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-INR-RIR",
+      "to": "ir-8.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-INR-RIR",
+      "to": "ir-9.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-INR-RIR",
+      "to": "si-4.5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-INR-RPI",
+      "to": "ir-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-INR-RPI",
+      "to": "ir-4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-INR-RPI",
+      "to": "ir-4.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-INR-RPI",
+      "to": "ir-4.11",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-INR-RPI",
+      "to": "ir-4.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-INR-RPI",
+      "to": "ir-5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-INR-RPI",
+      "to": "ir-5.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-INR-RPI",
+      "to": "ir-8",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-INR-RPI",
+      "to": "ra-5.8",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-ALA",
+      "to": "au-12.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-ALA",
+      "to": "au-6.7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-ALA",
+      "to": "si-11",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-EVC",
+      "to": "ac-19",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-EVC",
+      "to": "ca-7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-EVC",
+      "to": "cm-2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-EVC",
+      "to": "cm-6",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-EVC",
+      "to": "cm-6.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-EVC",
+      "to": "ra-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-EVC",
+      "to": "si-7.7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-LET",
+      "to": "ac-17.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-LET",
+      "to": "ac-2.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-LET",
+      "to": "ac-20.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-LET",
+      "to": "ac-6.9",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-LET",
+      "to": "au-10",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-LET",
+      "to": "au-12",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-LET",
+      "to": "au-2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-LET",
+      "to": "au-7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-LET",
+      "to": "au-7.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-LET",
+      "to": "cm-5.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-LET",
+      "to": "ir-9.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-LET",
+      "to": "si-4.19",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-LET",
+      "to": "si-4.20",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-LET",
+      "to": "si-4.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-LET",
+      "to": "si-4.5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-LET",
+      "to": "si-7.7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-OSM",
+      "to": "ac-17.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-OSM",
+      "to": "ac-20.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-OSM",
+      "to": "au-11",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-OSM",
+      "to": "au-12.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-OSM",
+      "to": "au-2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-OSM",
+      "to": "au-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-OSM",
+      "to": "au-3.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-OSM",
+      "to": "au-4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-OSM",
+      "to": "au-5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-OSM",
+      "to": "au-5.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-OSM",
+      "to": "au-6.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-OSM",
+      "to": "au-6.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-OSM",
+      "to": "au-6.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-OSM",
+      "to": "au-6.5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-OSM",
+      "to": "au-7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-OSM",
+      "to": "au-7.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-OSM",
+      "to": "au-8",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-OSM",
+      "to": "au-9",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-OSM",
+      "to": "ir-4.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-OSM",
+      "to": "si-4.16",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-OSM",
+      "to": "si-4.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-OSM",
+      "to": "si-4.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-RVL",
+      "to": "ac-2.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-RVL",
+      "to": "ac-6.9",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-RVL",
+      "to": "au-2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-RVL",
+      "to": "au-6",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-RVL",
+      "to": "au-6.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-RVL",
+      "to": "au-7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-RVL",
+      "to": "ra-5.8",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-RVL",
+      "to": "si-4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-RVL",
+      "to": "si-4.19",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-MLA-RVL",
+      "to": "si-4.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-GIV",
+      "to": "cm-12",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-GIV",
+      "to": "cm-12.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-GIV",
+      "to": "cm-2.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-GIV",
+      "to": "cm-7.5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-GIV",
+      "to": "cm-8",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-GIV",
+      "to": "cm-8.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-GIV",
+      "to": "cm-8.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-GIV",
+      "to": "cm-8.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-GIV",
+      "to": "cp-2.8",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-RIS",
+      "to": "ac-5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-RIS",
+      "to": "ca-2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-RIS",
+      "to": "ca-2.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-RIS",
+      "to": "cp-2.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-RIS",
+      "to": "cp-4.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-RIS",
+      "to": "ir-3.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-RIS",
+      "to": "ir-4.11",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-RIS",
+      "to": "pm-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-RIS",
+      "to": "sa-2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-RIS",
+      "to": "sa-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-RIS",
+      "to": "sr-2.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-RSD",
+      "to": "ac-5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-RSD",
+      "to": "au-3.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-RSD",
+      "to": "cm-3.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-RSD",
+      "to": "ia-5.7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-RSD",
+      "to": "pl-8",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-RSD",
+      "to": "pm-7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-RSD",
+      "to": "ra-9",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-RSD",
+      "to": "sa-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-RSD",
+      "to": "sa-8",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-RSD",
+      "to": "sc-18",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-RSD",
+      "to": "sc-4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-RSD",
+      "to": "si-10",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-RSD",
+      "to": "si-11",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-RSD",
+      "to": "si-16",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-PIY-RVD",
+      "to": "ra-5.11",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-ABO",
+      "to": "cm-2.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-ABO",
+      "to": "cp-6",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-ABO",
+      "to": "cp-9",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-ABO",
+      "to": "cp-10",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-ABO",
+      "to": "cp-10.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-ARP",
+      "to": "cp-2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-ARP",
+      "to": "cp-2.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-ARP",
+      "to": "cp-2.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-ARP",
+      "to": "cp-4.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-ARP",
+      "to": "cp-6",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-ARP",
+      "to": "cp-6.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-ARP",
+      "to": "cp-6.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-ARP",
+      "to": "cp-7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-ARP",
+      "to": "cp-7.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-ARP",
+      "to": "cp-7.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-ARP",
+      "to": "cp-7.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-ARP",
+      "to": "cp-8",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-ARP",
+      "to": "cp-8.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-ARP",
+      "to": "cp-8.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-ARP",
+      "to": "cp-10",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-ARP",
+      "to": "cp-10.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-RRO",
+      "to": "cp-2.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-RRO",
+      "to": "cp-10",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-TRC",
+      "to": "cp-10",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-TRC",
+      "to": "cp-2.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-TRC",
+      "to": "cp-2.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-TRC",
+      "to": "cp-4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-TRC",
+      "to": "cp-4.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-TRC",
+      "to": "cp-6",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-TRC",
+      "to": "cp-6.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-TRC",
+      "to": "cp-9.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-TRC",
+      "to": "ir-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-TRC",
+      "to": "ir-3.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-TRC",
+      "to": "ir-9.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-RPL-TRC",
+      "to": "sc-12.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "ac-19",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "ac-20",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "ca-7.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "ra-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "ra-3.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "sa-10",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "sa-11",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "sa-11.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "sa-11.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "sa-15",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "sa-15.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "sa-16",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "sa-17",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "sa-21",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "sa-22",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "sa-4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "sa-4.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "sa-4.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "sa-4.5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "sa-4.9",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "sa-9",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "sa-9.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "sa-9.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "sa-9.5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "sc-18",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "si-7.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "si-7.15",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "sr-2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "sr-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "sr-5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MIT",
+      "to": "sr-6",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MON",
+      "to": "ac-19",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MON",
+      "to": "ac-20",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MON",
+      "to": "ca-2.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MON",
+      "to": "ca-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MON",
+      "to": "ir-6.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MON",
+      "to": "ps-7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MON",
+      "to": "ra-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MON",
+      "to": "ra-5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MON",
+      "to": "sa-9",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MON",
+      "to": "si-5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MON",
+      "to": "sr-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MON",
+      "to": "sr-5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MON",
+      "to": "sr-6",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SCR-MON",
+      "to": "sr-8",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-ACM",
+      "to": "ac-2.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-ACM",
+      "to": "ac-6.8",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-ACM",
+      "to": "cm-2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-ACM",
+      "to": "cm-2.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-ACM",
+      "to": "cm-2.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-ACM",
+      "to": "cm-6",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-ACM",
+      "to": "cm-7.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-ACM",
+      "to": "pl-10",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-ACM",
+      "to": "pl-9",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-ACM",
+      "to": "sa-5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-ACM",
+      "to": "sc-45",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-ACM",
+      "to": "sc-45.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-ACM",
+      "to": "sc-7.18",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-ACM",
+      "to": "si-5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-ACM",
+      "to": "sr-10",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-ASM",
+      "to": "ac-17.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-ASM",
+      "to": "ia-5.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-ASM",
+      "to": "ia-5.6",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-ASM",
+      "to": "sc-12",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-ASM",
+      "to": "sc-12.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-ASM",
+      "to": "sc-17",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-EIS",
+      "to": "ca-7.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-EIS",
+      "to": "cm-12.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-EIS",
+      "to": "cm-5.5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-EIS",
+      "to": "cm-7.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-EIS",
+      "to": "ir-9.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-EIS",
+      "to": "pl-8",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-EIS",
+      "to": "ra-3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-EIS",
+      "to": "sc-39",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-EIS",
+      "to": "sc-7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-EIS",
+      "to": "si-2.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-EIS",
+      "to": "si-4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-EIS",
+      "to": "sr-10",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-PRR",
+      "to": "ac-19",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-PRR",
+      "to": "ir-9.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-PRR",
+      "to": "sc-12.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-PRR",
+      "to": "sc-4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-PRR",
+      "to": "sc-7.18",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-RUD",
+      "to": "ir-9",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-RUD",
+      "to": "si-12.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-RUD",
+      "to": "si-18.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-RUD",
+      "to": "si-8",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-RUD",
+      "to": "si-8.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-SIN",
+      "to": "ac-11",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-SIN",
+      "to": "ac-11.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-SIN",
+      "to": "ac-17.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-SIN",
+      "to": "ac-19.5",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-SIN",
+      "to": "ac-21",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-SIN",
+      "to": "cp-9.8",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-SIN",
+      "to": "ir-9.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-SIN",
+      "to": "sc-13",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-SIN",
+      "to": "sc-20",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-SIN",
+      "to": "sc-21",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-SIN",
+      "to": "sc-22",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-SIN",
+      "to": "sc-23",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-SIN",
+      "to": "sc-28",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-SIN",
+      "to": "sc-28.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-SIN",
+      "to": "sc-4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-SIN",
+      "to": "sc-7.18",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-SIN",
+      "to": "sc-8",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-SIN",
+      "to": "sc-8.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-SIN",
+      "to": "si-4.18",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-VCM",
+      "to": "ac-10",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-VCM",
+      "to": "ac-17.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-VCM",
+      "to": "ac-18",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-VCM",
+      "to": "ac-19",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-VCM",
+      "to": "sc-23",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-VCM",
+      "to": "si-4.22",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-VCM",
+      "to": "si-7.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-VRI",
+      "to": "ac-17.4",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-VRI",
+      "to": "ac-18",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-VRI",
+      "to": "ac-19",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-VRI",
+      "to": "au-9.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-VRI",
+      "to": "cm-14",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-VRI",
+      "to": "cm-2.2",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-VRI",
+      "to": "cm-8.3",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-VRI",
+      "to": "sc-13",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-VRI",
+      "to": "sc-23",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-VRI",
+      "to": "si-7",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-VRI",
+      "to": "si-7.1",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-VRI",
+      "to": "si-7.15",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-VRI",
+      "to": "sr-10",
+      "relationship": "related"
+    },
+    {
+      "from": "KSI-SVC-VRI",
+      "to": "sr-11",
+      "relationship": "related"
+    }
+  ]
+}

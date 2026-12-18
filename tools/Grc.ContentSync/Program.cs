@@ -34,8 +34,14 @@ switch (argList.FirstOrDefault())
             "oscal" => new OscalLoader(http),
             "ecfr" => new EcfrLoader(http),
             "manual" => new ManualLoader(repo.SourcesDir),
+            "fedramp-rules" => new FedrampRulesLoader(http),
             _ => null,
-        }, Console.Out, new OlirXlsxLoader(http, Opt("--file")));
+        }, Console.Out, type => type switch
+        {
+            "olir-xlsx" => new OlirXlsxLoader(http, Opt("--file")),
+            "fedramp-ksi" => new FedrampKsiCrosswalkLoader(http),
+            _ => null,
+        });
         if (Opt("--file") is not null && Opt("--only") is null)
         {
             Console.Error.WriteLine("--file needs --only <crosswalk id>.");

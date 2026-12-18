@@ -1,0 +1,39 @@
+{
+  "info": { "title": "Synthetic rules", "version": "9.9", "last_updated": "2026-01-02" },
+  "FRD": {
+    "info": { "name": "FedRAMP Definitions", "purpose": "Terms." },
+    "data": { "all": { "FRD-ABC": { "term": "Sample Term", "definition": "A synthetic definition.", "alts": ["sample term"], "note": "A note." } } }
+  },
+  "FRR": {
+    "XYZ": {
+      "info": {
+        "name": "Sample Rules", "short_name": "XYZ", "purpose": "Synthetic ruleset.", "status": "stable",
+        "effective": { "is": "required", "date": { "obtain": "2026-02-01" } },
+        "subsets": {
+          "CSO": { "name": "General", "description": "All providers.", "applicability": { "classes": ["A", "B"], "affects": ["Providers"] } },
+          "CSF": { "name": "Rev5 only", "applicability": { "classes": ["B", "C", "D"] } }
+        }
+      },
+      "data": {
+        "all": { "CSO": {
+          "XYZ-CSO-ONE": { "name": "Rule One", "statement": "Providers MUST do one thing:", "force": "MUST", "affects": ["Providers"],
+            "following_information": ["first", "second"], "notes": ["n1", "n2"], "artifacts": { "all": ["a record"] },
+            "timeframe_type": "days", "timeframe_num": 7 },
+          "XYZ-CSO-TWO": { "name": "Rule Two", "affects": ["Providers"],
+            "varies_by_class": { "a": { "statement": "Providers MAY do two.", "force": "MAY" }, "b": { "statement": "Providers MUST do two.", "force": "MUST" } } }
+        } },
+        "rev5": { "CSF": {
+          "FRC-CSF-BSL": { "name": "Baselines", "affects": ["Providers"],
+            "varies_by_class": {
+              "b": { "statement": "Class B controls:", "rev5_controls_list": { "AC": ["AC-01", "AC-02 (01)"] } },
+              "c": { "statement": "Class C controls:", "rev5_controls_list": { "AC": ["AC-01", "AC-02 (01)", "AC-03"] } } } }
+        } }
+      }
+    }
+  },
+  "KSI": {
+    "IAM": { "id": "KSI-IAM", "name": "Identity", "status": "stable", "indicators": {
+      "KSI-IAM-AAA": { "name": "Indicator A", "statement": "Accounts are managed.", "controls": ["ac-2", "ac-2.3", "ac-2"] } } }
+  },
+  "CTL": { "IA": { "IA-05": { "guidance": ["Use strong authenticators."] } } }
+}

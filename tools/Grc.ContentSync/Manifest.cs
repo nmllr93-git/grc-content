@@ -34,12 +34,17 @@ public sealed class SourceManifest
 
 public sealed class LoaderSpec
 {
-    /// <summary>oscal | ecfr | manual.</summary>
+    /// <summary>oscal | ecfr | manual | fedramp-rules | eurlex.</summary>
     public string Type { get; set; } = "";
+
+    /// <summary>fedramp-rules: the consolidated rules JSON. eurlex: the act's document URL.</summary>
+    public string? Url { get; set; }
 
     // oscal
     public string? CatalogUrl { get; set; }
     public Dictionary<string, string>? Baselines { get; set; }
+    /// <summary>oscal (SP 800-53 only): FedRAMP consolidated rules JSON; its Rev5 class lists become a "fedramp-classes" detail.</summary>
+    public string? FedrampClasses { get; set; }
 
     // ecfr
     public int? Title { get; set; }

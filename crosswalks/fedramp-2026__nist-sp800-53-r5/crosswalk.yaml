@@ -1,0 +1,13 @@
+id: fedramp-2026__nist-sp800-53-r5
+name: "FedRAMP Key Security Indicators to SP 800-53 Rev. 5 (FedRAMP's own control list)"
+from: fedramp-2026
+to: nist-sp800-53-r5
+publisher: "FedRAMP (controls listed on each Key Security Indicator in the Consolidated Rules)"
+official-url: https://github.com/FedRAMP/rules
+license: US government work, public domain in the US
+distribution: bundled
+status: active
+notes: "Read from the same rules file as the fedramp-2026 source. FedRAMP lists related controls without an OLIR relationship type, so every link is 'related'."
+loader:
+  type: fedramp-ksi
+  url: https://raw.githubusercontent.com/FedRAMP/rules/2026/fedramp-consolidated-rules.json
