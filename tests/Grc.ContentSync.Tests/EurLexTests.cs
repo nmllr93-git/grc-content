@@ -71,6 +71,54 @@ public class EurLexTests
         Assert.Equal(set.Items.Count, set.Items.Select(i => i.Order).Distinct().Count());
     }
 
+    [Fact]
+    public async Task Pinned_copy_is_used_when_the_live_page_is_refused()
+    {
+        var root = Path.Combine(Path.GetTempPath(), "eurlex-pinned-" + Guid.NewGuid().ToString("N"));
+        var pinned = Path.Combine(root, "reg", "pinned");
+        Directory.CreateDirectory(pinned);
+        try
+        {
+            foreach (var (celex, fixture) in new[] { ("02099R0001-20990102", "eurlex-consolidated.html"), ("32099R0001", "eurlex-oj.html") })
+            {
+                await using var gz = new System.IO.Compression.GZipStream(File.Create(Path.Combine(pinned, celex + ".html.gz")), System.IO.Compression.CompressionLevel.Optimal);
+                await gz.WriteAsync(System.Text.Encoding.UTF8.GetBytes(Fixture(fixture)), TestContext.Current.CancellationToken);
+            }
+            var set = await new EurLexLoader(new RefusingFetcher(), root).LoadAsync(new SourceManifest
+            {
+                Id = "reg", ShortName = "REG", Folder = "reg",
+                Loader = new LoaderSpec
+                {
+                    Type = "eurlex", Url = "https://eur-lex.example/TXT/HTML/?uri=CELEX:02099R0001-20990102",
+                    RecitalsUrl = "https://eur-lex.example/TXT/HTML/?uri=CELEX:32099R0001",
+                },
+            }, TestContext.Current.CancellationToken);
+            Assert.Equal("2099-01-02", set.Version);
+            Assert.Contains(set.Items, i => i.Id == "REG Recital 1");
+            Assert.Contains("pinned copy", set.Upstream.PublisherVersion);
+        }
+        finally
+        {
+            Directory.Delete(root, true);
+        }
+    }
+
+    [Fact]
+    public async Task Refused_page_without_a_pinned_copy_still_fails()
+    {
+        await Assert.ThrowsAsync<HttpRequestException>(() => new EurLexLoader(new RefusingFetcher(), Path.GetTempPath()).LoadAsync(new SourceManifest
+        {
+            Id = "reg", Folder = "no-such-folder-" + Guid.NewGuid().ToString("N"),
+            Loader = new LoaderSpec { Type = "eurlex", Url = "https://eur-lex.example/TXT/HTML/?uri=CELEX:02099R0001-20990102" },
+        }, TestContext.Current.CancellationToken));
+    }
+
+    private sealed class RefusingFetcher : IFetcher
+    {
+        public Task<byte[]> GetBytesAsync(string url, CancellationToken ct = default) =>
+            throw new HttpRequestException($"202 with an empty body from {url} (bot check or not ready); treated as a failure.");
+    }
+
     private sealed class MapFetcher(Dictionary<string, string> pages) : IFetcher
     {
         public Task<byte[]> GetBytesAsync(string url, CancellationToken ct = default) =>

@@ -13,19 +13,51 @@ namespace Grc.ContentSync.Loaders;
 /// Ids follow the usual way of citing EU law, e.g. "GDPR Art. 5(1)(a)" and "GDPR Recital 39".
 /// EU legal texts may be reused with acknowledgement of the source (Commission Decision 2011/833/EU).
 /// </summary>
-public sealed partial class EurLexLoader(IFetcher fetcher) : ILoader
+public sealed partial class EurLexLoader(IFetcher fetcher, string? sourcesDir = null) : ILoader
 {
+    /// <summary>
+    /// EUR-Lex answers automated clients with a bot check (202, empty page). When the live page is
+    /// refused, fall back to a pinned copy saved once from a browser: sources/{folder}/pinned/{CELEX}.html.gz.
+    /// The live page is still tried first on every sync, so a newer upstream text wins when reachable.
+    /// </summary>
+    private async Task<(byte[] Bytes, bool Pinned)> GetAsync(SourceManifest source, string url, CancellationToken ct)
+    {
+        try
+        {
+            return (await fetcher.GetBytesAsync(url, ct), false);
+        }
+        catch (HttpRequestException ex) when (PinnedPath(source, url) is { } path && File.Exists(path))
+        {
+            Console.Error.WriteLine($"{source.Id}: live page refused ({ex.Message}); using pinned copy {Path.GetFileName(path)}.");
+            await using var gz = new System.IO.Compression.GZipStream(File.OpenRead(path), System.IO.Compression.CompressionMode.Decompress);
+            using var ms = new MemoryStream();
+            await gz.CopyToAsync(ms, ct);
+            return (ms.ToArray(), true);
+        }
+    }
+
+    private string? PinnedPath(SourceManifest source, string url)
+    {
+        if (sourcesDir is null) return null;
+        var m = CelexRegex().Match(url);
+        return m.Success ? Path.Combine(sourcesDir, source.Folder, "pinned", m.Groups[1].Value + ".html.gz") : null;
+    }
+
+    [GeneratedRegex(@"CELEX:([0-9A-Za-z\-()]+)")]
+    private static partial Regex CelexRegex();
+
     public async Task<CitationSet> LoadAsync(SourceManifest source, CancellationToken ct = default)
     {
         var url = source.Loader?.Url ?? throw new InvalidDataException($"{source.Id}: loader.url is required.");
         var prefix = source.Loader.CitePrefix ?? source.ShortName ?? source.Id;
-        var bytes = await fetcher.GetBytesAsync(url, ct);
+        var (bytes, pinned) = await GetAsync(source, url, ct);
         var items = ParseConsolidated(Encoding.UTF8.GetString(bytes), prefix);
 
         var hashInput = new List<byte>(bytes);
         if (source.Loader.RecitalsUrl is { Length: > 0 } recitalsUrl)
         {
-            var recitalBytes = await fetcher.GetBytesAsync(recitalsUrl, ct);
+            var (recitalBytes, recitalsPinned) = await GetAsync(source, recitalsUrl, ct);
+            pinned |= recitalsPinned;
             hashInput.AddRange(recitalBytes);
             items.AddRange(ParseRecitals(Encoding.UTF8.GetString(recitalBytes), prefix, items.Count));
         }
@@ -45,7 +77,11 @@ public sealed partial class EurLexLoader(IFetcher fetcher) : ILoader
                 Url = url,
                 Sha256 = Hashing.Sha256([.. hashInput]),
                 RetrievedAt = DateTimeOffset.UtcNow,
-                PublisherVersion = m.Success ? $"consolidated {m.Groups[1].Value}" : null,
+                PublisherVersion = string.Join(" ", new[]
+                {
+                    m.Success ? $"consolidated {m.Groups[1].Value}" : null,
+                    pinned ? "(pinned copy: EUR-Lex refused the automated download)" : null,
+                }.OfType<string>()) is { Length: > 0 } pv ? pv : null,
             },
             Items = items,
         };
