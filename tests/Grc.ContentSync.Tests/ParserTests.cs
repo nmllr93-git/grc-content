@@ -279,3 +279,35 @@ public class EcfrScopeTests
         Assert.Equal("17 CFR 999.206(4)-7(a)", items[1].Id);
     }
 }
+
+public class EcfrClauseTests
+{
+    // Synthetic clause shaped like DFARS 252.204-70xx: the clause text sits inside <EXTRACT>.
+    private const string Xml = """
+        <ECFR><DIV5 N="252" TYPE="PART"><HEAD>PART 252—SAMPLE CLAUSES</HEAD>
+        <DIV8 N="252.204-7999" TYPE="SECTION" hierarchy_metadata="{&quot;citation&quot;:&quot;48 CFR 252.204-7999&quot;}">
+        <HEAD>252.204-7999 Sample Safeguarding Clause.</HEAD>
+        <P>As prescribed in 204.9999, use the following clause:</P>
+        <EXTRACT>
+        <HD1>Sample Safeguarding Clause (JAN 2099)</HD1>
+        <P>(a) <I>Scope.</I> The Contractor shall protect sample data.</P>
+        <P>(b) <I>Reporting.</I> The Contractor shall—</P>
+        <P>(1) Report within 72 hours; and</P>
+        <P>(2) Keep records.</P>
+        </EXTRACT>
+        <HD3>(End of clause)</HD3>
+        <CITA TYPE="N">[99 FR 1, Jan. 1, 2099]</CITA>
+        </DIV8></DIV5></ECFR>
+        """;
+
+    [Fact]
+    public void Clause_paragraphs_inside_extract_become_paragraphs()
+    {
+        var items = EcfrParser.Parse(Xml);
+        var ids = items.Select(i => i.Id).ToList();
+        Assert.Contains("48 CFR 252.204-7999(a)", ids);
+        Assert.Contains("48 CFR 252.204-7999(b)(2)", ids);
+        Assert.Equal("Keep records.", items.Single(i => i.Id == "48 CFR 252.204-7999(b)(2)").Text);
+        Assert.DoesNotContain(items, i => i.Text?.Contains("End of clause", StringComparison.Ordinal) == true);
+    }
+}

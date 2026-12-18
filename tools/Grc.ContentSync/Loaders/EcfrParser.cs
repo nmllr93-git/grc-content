@@ -90,11 +90,14 @@ public static partial class EcfrParser
         Citation current = section, outerCurrent = section;
         var intro = new List<string>();
 
-        foreach (var el in div.Elements())
+        // Contract clauses (DFARS, FAR) print the clause itself inside <EXTRACT>; its paragraphs are the
+        // section's paragraphs. "(End of clause)" closes the extract and is not text of the last paragraph.
+        var elements = div.Elements().SelectMany(e => e.Name.LocalName == "EXTRACT" ? e.Elements() : [e]);
+        foreach (var el in elements)
         {
             if (Skip.Contains(el.Name.LocalName) || IsDiv(el)) continue;
             var (text, italics) = TextOf(el);
-            if (text.Length == 0) continue;
+            if (text.Length == 0 || EndOfClauseRegex().IsMatch(text)) continue;
             var isParagraph = el.Name.LocalName is "P" or "FP";
 
             var m = ParagraphMarkerRegex().Match(text);
@@ -536,6 +539,9 @@ public static partial class EcfrParser
 
     [GeneratedRegex(@"title-(\d+)")]
     private static partial Regex TitleRegex();
+
+    [GeneratedRegex(@"^\(End of (clause|provision)\)$")]
+    private static partial Regex EndOfClauseRegex();
 
     [GeneratedRegex(@"[ \t\r\u00a0]+")]
     private static partial Regex WhitespaceRegex();
