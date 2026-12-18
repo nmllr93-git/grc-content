@@ -33,6 +33,9 @@ public class EurLexTests
     {
         Assert.Equal("Processors shall help.\nA second subparagraph.", Get("REG Art. 1(2)").Text);
         Assert.DoesNotContain(Items, i => i.Text?.Contains('▼') == true);
+        // Real EUR-Lex pages often put the text straight into the div, with no p.
+        Assert.Equal("Text held directly in the inline div.", Get("REG Art. 1(3)").Text);
+        Assert.Equal(("REG Art. 1(4)", "their parliament;"), (Get("REG Art. 1(4), indent 1").Parent, Get("REG Art. 1(4), indent 1").Text));
         Assert.Equal("Controllers shall be nice.", Get("REG Art. 3").Text);
         Assert.Equal(("REG Art. 3", "to visitors.", "Art. 3, indent 2"), (Get("REG Art. 3, indent 2").Parent, Get("REG Art. 3, indent 2").Text, Get("REG Art. 3, indent 2").Label));
         Assert.DoesNotContain(Items, i => i.Id.Contains(" #", StringComparison.Ordinal));
@@ -46,7 +49,7 @@ public class EurLexTests
 
         var source = new SourceManifest { Id = "reg", Mappable = new MappableSpec { Rule = Mappability.RequirementText } };
         var mappable = Mappability.Mappable(source, Items);
-        Assert.Equal(["REG Art. 1(1)(a)", "REG Art. 1(1)(b)(i)", "REG Art. 1(2)", "REG Art. 3", "REG Art. 3, indent 1", "REG Art. 3, indent 2"], mappable.Order(StringComparer.Ordinal));
+        Assert.Equal(["REG Art. 1(1)(a)", "REG Art. 1(1)(b)(i)", "REG Art. 1(2)", "REG Art. 1(3)", "REG Art. 1(4), indent 1", "REG Art. 3", "REG Art. 3, indent 1", "REG Art. 3, indent 2"], mappable.Order(StringComparer.Ordinal));
     }
 
     [Fact]
