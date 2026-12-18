@@ -11,7 +11,7 @@ Citations apps. Plan and research: see the "Authoritative sources library" desig
 | `sources/{id}/source.yaml` | One file per source: owner, content level, status, official link, and how it is loaded. |
 | `sources/{id}/versions/{date}/citations.json` | One loaded version, flattened to citations (part, section, paragraph, control...). Never edited by hand. |
 | `sources/{id}/versions/{date}/changes.md` | What changed compared with the version before. |
-| `packs/*.yaml` | Sets of sources a customer switches on together (core, financial, defense, federal...). |
+| `packs/*.yaml` | Sets of sources a customer switches on together (core, financial, defense, federal, eu-privacy...). |
 | `crosswalks/{from}__{to}/` | Published mappings between sources (NIST OLIR relationship types) and whether we may ship them. See `crosswalks/README.md`. |
 | `summaries/` | Reserved for our own plain-language summaries. Not used in v1 (state laws ship as links). |
 | `tools/Grc.ContentSync` | The `grc-content` command-line tool: loaders, differ, validator, release builder. |
@@ -50,6 +50,9 @@ mapping targets, and release files carry a `mappable: true/false` flag on every 
    - FedRAMP Consolidated Rules from `FedRAMP/rules` (tag `2026`, newest release). The version is the file's `last_updated` date.
      The same file feeds the KSI to SP 800-53 crosswalk. (The oscal loader can also add a `fedramp-classes` detail
      to SP 800-53 via `fedramp-classes:`, but it is off until the product shows citation details.)
+   - EU regulations from EUR-Lex HTML (`eurlex` loader): articles from the consolidated text, recitals from the
+     Official Journal. The version is the consolidated text's date. EUR-Lex is blocked in the Claude sandbox; it
+     loads on the self-hosted runner.
 2. If any text changed, a new version folder is written (old ones are never touched) and a pull
    request opens with the list of changed citations. **Merging that pull request is the approval.**
 3. **Release** (`.github/workflows/release.yml`, run by hand): builds `grc-content-{version}.zip`

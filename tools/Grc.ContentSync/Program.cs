@@ -35,6 +35,7 @@ switch (argList.FirstOrDefault())
             "ecfr" => new EcfrLoader(http),
             "manual" => new ManualLoader(repo.SourcesDir),
             "fedramp-rules" => new FedrampRulesLoader(http),
+            "eurlex" => new EurLexLoader(http),
             _ => null,
         }, Console.Out, type => type switch
         {

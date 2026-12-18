@@ -1,0 +1,18 @@
+id: eu-gdpr
+name: "General Data Protection Regulation (Regulation (EU) 2016/679)"
+short-name: "GDPR"
+owner: European Parliament and Council of the European Union
+jurisdiction: EU and EEA (and anyone processing personal data of people there)
+content-level: full
+status: planned
+edition: "2016/679 (consolidated text with the 2018 corrigendum)"
+official-url: https://eur-lex.europa.eu/eli/reg/2016/679/oj
+license: "EU legal text, reuse allowed with acknowledgement of the source (Commission Decision 2011/833/EU; EUR-Lex legal notice). Source: EUR-Lex, (c) European Union, https://eur-lex.europa.eu. Only the Official Journal text is authentic; no EU endorsement implied."
+notes: "Articles come from the consolidated text (corrigendum OJ L 127, 23.5.2018 applied); recitals come from the Official Journal text, since consolidated texts leave them out. When EUR-Lex publishes a newer consolidated version, change loader.url to its CELEX date. Map to article paragraphs and points; recitals and Article 4 definitions are context only. EUR-Lex is not reachable from the build sandbox; sync runs on the self-hosted runner."
+loader:
+  type: eurlex
+  url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02016R0679-20160504
+  recitals-url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+  cite-prefix: GDPR
+mappable:
+  rule: requirement-text
