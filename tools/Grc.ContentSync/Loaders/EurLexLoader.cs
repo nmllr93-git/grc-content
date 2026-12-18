@@ -120,13 +120,17 @@ public sealed partial class EurLexLoader(IFetcher fetcher) : ILoader
 
     private static void Points(IEnumerable<XElement> elements, string parentId, string prefix, List<Citation> items, string kind)
     {
+        var indent = 0;
         foreach (var grid in elements.Where(e => HasClass(e, "grid-container")))
         {
             var marker = Clean(grid.Elements().FirstOrDefault(c => HasClass(c, "grid-list-column-1")));
             var content = grid.Elements().FirstOrDefault(c => HasClass(c, "grid-list-column-2"));
             if (marker is null || content is null) continue;
             var mark = marker.Trim();
-            var id = parentId + (mark.StartsWith('(') ? mark : $"({mark.TrimEnd('.')})");
+            // Dashed items carry no number of their own; EU practice cites them as "first indent", "second indent"...
+            var id = IndentMarkerRegex().IsMatch(mark)
+                ? $"{parentId}, indent {++indent}"
+                : parentId + (mark.StartsWith('(') ? mark : $"({mark.TrimEnd('.')})");
             var children = content.Elements().ToList();
             Add(items, id, parentId, kind, id[(prefix.Length + 1)..], null, OwnText(children));
             Points(children, id, prefix, items, kind == "definition" ? "definition" : "point");
@@ -237,6 +241,9 @@ public sealed partial class EurLexLoader(IFetcher fetcher) : ILoader
 
     [GeneratedRegex(@"<script\b[^>]*>.*?</script>", RegexOptions.Singleline | RegexOptions.IgnoreCase)]
     private static partial Regex ScriptRegex();
+
+    [GeneratedRegex(@"^[—–\-•]$")]
+    private static partial Regex IndentMarkerRegex();
 
     [GeneratedRegex(@"\s+")]
     private static partial Regex WhitespaceRegex();
