@@ -53,6 +53,9 @@ mapping targets, and release files carry a `mappable: true/false` flag on every 
    - EU regulations from EUR-Lex HTML (`eurlex` loader): articles from the consolidated text, recitals from the
      Official Journal. The version is the consolidated text's date. EUR-Lex is blocked in the Claude sandbox; it
      loads on the self-hosted runner.
+     EUR-Lex answers automated downloads with a bot check (HTTP 202, empty page). When that happens the loader
+     uses a pinned copy saved once from a browser, `sources/{id}/pinned/{CELEX}.html.gz`, and notes this in the
+     version's upstream details. The live page is always tried first.
 2. If any text changed, a new version folder is written (old ones are never touched) and a pull
    request opens with the list of changed citations. **Merging that pull request is the approval.**
 3. **Release** (`.github/workflows/release.yml`, run by hand): builds `grc-content-{version}.zip`
