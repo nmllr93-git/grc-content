@@ -311,3 +311,26 @@ public class EcfrClauseTests
         Assert.DoesNotContain(items, i => i.Text?.Contains("End of clause", StringComparison.Ordinal) == true);
     }
 }
+
+public class EcfrSampleExtractTests
+{
+    // Synthetic section quoting a sample notice: the quoted "(1)" items must not become paragraphs.
+    private const string Xml = """
+        <ECFR><DIV5 N="999" TYPE="PART"><HEAD>PART 999—SAMPLE</HEAD>
+        <DIV8 N="999.1" TYPE="SECTION" hierarchy_metadata="{&quot;citation&quot;:&quot;12 CFR 999.1&quot;}">
+        <HEAD>§ 999.1 Notices.</HEAD>
+        <P>(a) <I>Notice.</I> A bank shall give the following notice:</P>
+        <EXTRACT><P>Sample Notice</P><P>(1) You may lose your sample.</P></EXTRACT>
+        <P>(b) <I>Timing.</I> Give it early.</P>
+        </DIV8></DIV5></ECFR>
+        """;
+
+    [Fact]
+    public void Sample_notice_extract_stays_quoted_text()
+    {
+        var items = EcfrParser.Parse(Xml);
+        Assert.DoesNotContain(items, i => i.Id == "12 CFR 999.1(a)(1)");
+        Assert.Contains("You may lose your sample.", items.Single(i => i.Id == "12 CFR 999.1(a)").Text);
+        Assert.Contains(items, i => i.Id == "12 CFR 999.1(b)");
+    }
+}

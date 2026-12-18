@@ -90,9 +90,10 @@ public static partial class EcfrParser
         Citation current = section, outerCurrent = section;
         var intro = new List<string>();
 
-        // Contract clauses (DFARS, FAR) print the clause itself inside <EXTRACT>; its paragraphs are the
-        // section's paragraphs. "(End of clause)" closes the extract and is not text of the last paragraph.
-        var elements = div.Elements().SelectMany(e => e.Name.LocalName == "EXTRACT" ? e.Elements() : [e]);
+        // Contract clauses (DFARS, FAR) print the clause itself inside <EXTRACT> after "use the following
+        // clause:"; its paragraphs are the section's paragraphs. Other extracts (sample notices and forms)
+        // stay quoted text. "(End of clause)" closes the extract and is not text of the last paragraph.
+        var elements = div.Elements().SelectMany(e => IsClauseExtract(e) ? e.Elements() : [e]);
         foreach (var el in elements)
         {
             if (Skip.Contains(el.Name.LocalName) || IsDiv(el)) continue;
@@ -539,6 +540,14 @@ public static partial class EcfrParser
 
     [GeneratedRegex(@"title-(\d+)")]
     private static partial Regex TitleRegex();
+
+    private static bool IsClauseExtract(XElement e) =>
+        e.Name.LocalName == "EXTRACT"
+        && e.ElementsBeforeSelf().LastOrDefault(x => x.Name.LocalName is "P" or "FP") is { } lead
+        && ClauseLeadInRegex().IsMatch(lead.Value);
+
+    [GeneratedRegex(@"use the following (clause|provision)", RegexOptions.IgnoreCase)]
+    private static partial Regex ClauseLeadInRegex();
 
     [GeneratedRegex(@"^\(End of (clause|provision)\)$")]
     private static partial Regex EndOfClauseRegex();
