@@ -148,7 +148,7 @@ public sealed partial class EurLexLoader(IFetcher fetcher, string? sourcesDir = 
             var pid = $"{artId}({num})";
             var content = p.Elements().Where(c => !HasClass(c, "no-parag")).ToList();
             // The paragraph text usually sits in an "inline-element" div; flatten it.
-            var inner = content.SelectMany(c => HasClass(c, "inline-element") && c.Name.LocalName == "div" ? c.Elements() : [c]).ToList();
+            var inner = content.SelectMany(c => HasClass(c, "inline-element") && c.Name.LocalName == "div" && !IsTextDiv(c) ? c.Elements() : [c]).ToList();
             Add(items, pid, artId, "paragraph", $"Art. {number}({num})", null, OwnText(inner));
             Points(inner, pid, prefix, items, "point");
         }
@@ -177,12 +177,21 @@ public sealed partial class EurLexLoader(IFetcher fetcher, string? sourcesDir = 
     private static string? OwnText(IEnumerable<XElement> elements)
     {
         var lines = elements
-            .Where(e => e.Name.LocalName == "p" && !HasClass(e, "modref") && !HasClass(e, "arrow") && !HasClass(e, "footnote"))
+            .Where(e => (e.Name.LocalName == "p" || IsTextDiv(e)) && !HasClass(e, "modref") && !HasClass(e, "arrow") && !HasClass(e, "footnote"))
             .Select(Clean)
             .Where(s => !string.IsNullOrWhiteSpace(s))
             .ToList();
         return lines.Count == 0 ? null : string.Join("\n", lines);
     }
+
+    /// <summary>
+    /// A div that holds its text directly rather than in a p: a paragraph's "inline-element" with no p inside
+    /// (GDPR Art. 1(1)) or a dashed list item (div class="list"). Divs with block children are containers.
+    /// </summary>
+    private static bool IsTextDiv(XElement e) =>
+        e.Name.LocalName == "div"
+        && e.Nodes().OfType<XText>().Any(t => !string.IsNullOrWhiteSpace(t.Value))
+        && !e.Elements().Any(c => c.Name.LocalName is "p" or "div" or "table");
 
     private static (string? Label, string? Title) DivisionTitles(XElement div)
     {
