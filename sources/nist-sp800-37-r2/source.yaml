@@ -1,0 +1,15 @@
+id: nist-sp800-37-r2
+name: "NIST SP 800-37 Rev. 2 Risk Management Framework for Information Systems and Organizations"
+short-name: "NIST RMF (800-37r2)"
+owner: National Institute of Standards and Technology (NIST)
+jurisdiction: US (federal systems; used by contractors and voluntarily)
+content-level: reference
+status: active
+edition: Rev. 2
+official-url: https://csrc.nist.gov/pubs/sp/800/37/r2/final
+license: US government work, public domain in the US
+notes: "Manual index (Dec 2026): the seven RMF steps and their 47 tasks (P-1 to P-18, C-1 to C-3, S-1 to S-6, I-1 to I-2, A-1 to A-6, R-1 to R-5, M-1 to M-7), task names as NIST numbers them, step summaries in our words. NIST publishes no OSCAL file for 800-37. Reference level for now only because csrc.nist.gov is not reachable from the build sandbox; the text is public domain, so the plan is to add the task statements and outcomes (content-level full) once they can be fetched on the self-hosted runner. Edit manual-citations.json to change entries; sync writes the version folder."
+mappable:
+  kinds: [task]
+loader:
+  type: manual

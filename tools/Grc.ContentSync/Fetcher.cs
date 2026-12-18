@@ -33,6 +33,9 @@ public sealed class HttpFetcher : IFetcher, IDisposable
                     var snippet = System.Text.Encoding.UTF8.GetString(body, 0, Math.Min(body.Length, 200)).ReplaceLineEndings(" ");
                     throw new HttpRequestException($"{(int)resp.StatusCode} {resp.ReasonPhrase} from {url}: {snippet}", null, resp.StatusCode);
                 }
+                // Bot checks (EUR-Lex answers 202 with an empty page) must never pass as a successful load.
+                if (resp.StatusCode == System.Net.HttpStatusCode.Accepted || body.Length == 0)
+                    throw new HttpRequestException($"{(int)resp.StatusCode} with {(body.Length == 0 ? "an empty body" : "a holding page")} from {url} (bot check or not ready); treated as a failure.", null, null);
                 return body;
             }
             catch (HttpRequestException ex) when (attempt < 4 && ex.StatusCode is null or >= System.Net.HttpStatusCode.InternalServerError or System.Net.HttpStatusCode.TooManyRequests)

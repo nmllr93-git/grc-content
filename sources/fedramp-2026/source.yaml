@@ -1,0 +1,16 @@
+id: fedramp-2026
+name: "FedRAMP Consolidated Rules for 2026"
+short-name: "FedRAMP 2026"
+owner: General Services Administration (FedRAMP PMO)
+jurisdiction: US (cloud services used by federal agencies)
+content-level: full
+status: active
+edition: "2026"
+official-url: https://www.fedramp.gov/2026/rules/
+license: US government work, public domain in the US
+notes: "FedRAMP's machine-readable rules (GitHub FedRAMP/rules, tag 2026 = newest release): definitions, process rules by ruleset (applies to 20x, Rev5 or both), the 46 Key Security Indicators, and FedRAMP's guidance on SP 800-53 controls. Certification Classes A-D replaced Low/Moderate/High (B = Low/LI-SaaS, C = Moderate, D = High). Rev5 Class B/C/D control lists are the text of rule FRC-CSF-BSL. Map to rules and indicators; definitions and control guidance are context only."
+loader:
+  type: fedramp-rules
+  url: https://raw.githubusercontent.com/FedRAMP/rules/2026/fedramp-consolidated-rules.json
+mappable:
+  kinds: [rule, indicator]

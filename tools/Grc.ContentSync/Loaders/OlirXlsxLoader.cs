@@ -10,7 +10,7 @@ namespace Grc.ContentSync.Loaders;
 /// crosswalk.yaml. Rows without a "to" id (functions and categories listed for context) are skipped.
 /// The version is the workbook's last-modified date.
 /// </summary>
-public sealed class OlirXlsxLoader(IFetcher fetcher, string? localFile = null)
+public sealed class OlirXlsxLoader(IFetcher fetcher, string? localFile = null) : ICrosswalkLoader
 {
     /// <summary>
     /// Downloads the workbook, or reads <c>localFile</c> when given (sync --only {id} --file {path}, for

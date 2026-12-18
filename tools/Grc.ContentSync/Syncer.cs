@@ -4,7 +4,7 @@ using Grc.ContentSync.Loaders;
 namespace Grc.ContentSync;
 
 /// <summary>Runs every automated loader, writes new versions where the text changed, and summarizes.</summary>
-public sealed class Syncer(ContentRepo repo, Func<string, ILoader?> loaderFor, TextWriter log, OlirXlsxLoader? crosswalkLoader = null)
+public sealed class Syncer(ContentRepo repo, Func<string, ILoader?> loaderFor, TextWriter log, Func<string, ICrosswalkLoader?>? crosswalkLoaderFor = null)
 {
     public async Task<(int Changed, int Failed, string Summary)> RunAsync(string? only, CancellationToken ct = default)
     {
@@ -60,7 +60,8 @@ public sealed class Syncer(ContentRepo repo, Func<string, ILoader?> loaderFor, T
         foreach (var crosswalk in repo.LoadCrosswalks())
         {
             if (only is not null && crosswalk.Id != only) continue;
-            if (crosswalkLoader is null || crosswalk.Status == "archived" || crosswalk.Distribution != "bundled" || crosswalk.Loader?.Type != "olir-xlsx") continue;
+            if (crosswalk.Status == "archived" || crosswalk.Distribution != "bundled") continue;
+            if (crosswalkLoaderFor?.Invoke(crosswalk.Loader?.Type ?? "") is not { } crosswalkLoader) continue;
             try
             {
                 log.WriteLine($"{crosswalk.Id}: loading...");

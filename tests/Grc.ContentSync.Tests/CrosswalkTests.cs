@@ -196,13 +196,13 @@ public class CrosswalkValidationTests : IDisposable
         var fetcher = new FakeFetcher(OlirXlsxTests.Workbook(["From", "To"], ["GV.OC-01", "AC-01"]));
         var log = new StringWriter();
 
-        var (changed, failed, _) = await new Syncer(_repo, _ => null, log, new OlirXlsxLoader(fetcher)).RunAsync(null, TestContext.Current.CancellationToken);
+        var (changed, failed, _) = await new Syncer(_repo, _ => null, log, _ => new OlirXlsxLoader(fetcher)).RunAsync(null, TestContext.Current.CancellationToken);
         Assert.Equal((1, 0), (changed, failed));
         Assert.Equal("active", _repo.LoadCrosswalks().Single().Status);
         Assert.Equal(["2025-09-25"], _repo.CrosswalkVersions("hub__controls"));
         Assert.Empty(Validator.Run(_repo));
 
-        (changed, _, _) = await new Syncer(_repo, _ => null, log, new OlirXlsxLoader(fetcher)).RunAsync(null, TestContext.Current.CancellationToken);
+        (changed, _, _) = await new Syncer(_repo, _ => null, log, _ => new OlirXlsxLoader(fetcher)).RunAsync(null, TestContext.Current.CancellationToken);
         Assert.Equal(0, changed);
         Assert.Contains("no change", log.ToString());
     }

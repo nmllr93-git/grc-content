@@ -1,0 +1,711 @@
+{
+ "version": "2026-12-16",
+ "items": [
+  {
+   "id": "rmf-prepare",
+   "kind": "step",
+   "label": "Prepare",
+   "title": "Prepare step",
+   "props": {
+    "summary": "Get the organization and the system ready to manage security and privacy risk.",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 1
+  },
+  {
+   "id": "rmf-p-1",
+   "parent": "rmf-prepare",
+   "kind": "task",
+   "label": "P-1",
+   "title": "Risk Management Roles",
+   "props": {
+    "code": "P-1",
+    "step": "Prepare",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+    "level": "Organization level"
+   },
+   "order": 2
+  },
+  {
+   "id": "rmf-p-2",
+   "parent": "rmf-prepare",
+   "kind": "task",
+   "label": "P-2",
+   "title": "Risk Management Strategy",
+   "props": {
+    "code": "P-2",
+    "step": "Prepare",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+    "level": "Organization level"
+   },
+   "order": 3
+  },
+  {
+   "id": "rmf-p-3",
+   "parent": "rmf-prepare",
+   "kind": "task",
+   "label": "P-3",
+   "title": "Risk Assessment: Organization",
+   "props": {
+    "code": "P-3",
+    "step": "Prepare",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+    "level": "Organization level"
+   },
+   "order": 4
+  },
+  {
+   "id": "rmf-p-4",
+   "parent": "rmf-prepare",
+   "kind": "task",
+   "label": "P-4",
+   "title": "Organizationally-Tailored Control Baselines and Cybersecurity Framework Profiles (optional)",
+   "props": {
+    "code": "P-4",
+    "step": "Prepare",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+    "level": "Organization level"
+   },
+   "order": 5
+  },
+  {
+   "id": "rmf-p-5",
+   "parent": "rmf-prepare",
+   "kind": "task",
+   "label": "P-5",
+   "title": "Common Control Identification",
+   "props": {
+    "code": "P-5",
+    "step": "Prepare",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+    "level": "Organization level"
+   },
+   "order": 6
+  },
+  {
+   "id": "rmf-p-6",
+   "parent": "rmf-prepare",
+   "kind": "task",
+   "label": "P-6",
+   "title": "Impact-Level Prioritization (optional)",
+   "props": {
+    "code": "P-6",
+    "step": "Prepare",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+    "level": "Organization level"
+   },
+   "order": 7
+  },
+  {
+   "id": "rmf-p-7",
+   "parent": "rmf-prepare",
+   "kind": "task",
+   "label": "P-7",
+   "title": "Continuous Monitoring Strategy: Organization",
+   "props": {
+    "code": "P-7",
+    "step": "Prepare",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+    "level": "Organization level"
+   },
+   "order": 8
+  },
+  {
+   "id": "rmf-p-8",
+   "parent": "rmf-prepare",
+   "kind": "task",
+   "label": "P-8",
+   "title": "Mission or Business Focus",
+   "props": {
+    "code": "P-8",
+    "step": "Prepare",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+    "level": "System level"
+   },
+   "order": 9
+  },
+  {
+   "id": "rmf-p-9",
+   "parent": "rmf-prepare",
+   "kind": "task",
+   "label": "P-9",
+   "title": "System Stakeholders",
+   "props": {
+    "code": "P-9",
+    "step": "Prepare",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+    "level": "System level"
+   },
+   "order": 10
+  },
+  {
+   "id": "rmf-p-10",
+   "parent": "rmf-prepare",
+   "kind": "task",
+   "label": "P-10",
+   "title": "Asset Identification",
+   "props": {
+    "code": "P-10",
+    "step": "Prepare",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+    "level": "System level"
+   },
+   "order": 11
+  },
+  {
+   "id": "rmf-p-11",
+   "parent": "rmf-prepare",
+   "kind": "task",
+   "label": "P-11",
+   "title": "Authorization Boundary",
+   "props": {
+    "code": "P-11",
+    "step": "Prepare",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+    "level": "System level"
+   },
+   "order": 12
+  },
+  {
+   "id": "rmf-p-12",
+   "parent": "rmf-prepare",
+   "kind": "task",
+   "label": "P-12",
+   "title": "Information Types",
+   "props": {
+    "code": "P-12",
+    "step": "Prepare",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+    "level": "System level"
+   },
+   "order": 13
+  },
+  {
+   "id": "rmf-p-13",
+   "parent": "rmf-prepare",
+   "kind": "task",
+   "label": "P-13",
+   "title": "Information Life Cycle",
+   "props": {
+    "code": "P-13",
+    "step": "Prepare",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+    "level": "System level"
+   },
+   "order": 14
+  },
+  {
+   "id": "rmf-p-14",
+   "parent": "rmf-prepare",
+   "kind": "task",
+   "label": "P-14",
+   "title": "Risk Assessment: System",
+   "props": {
+    "code": "P-14",
+    "step": "Prepare",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+    "level": "System level"
+   },
+   "order": 15
+  },
+  {
+   "id": "rmf-p-15",
+   "parent": "rmf-prepare",
+   "kind": "task",
+   "label": "P-15",
+   "title": "Requirements Definition",
+   "props": {
+    "code": "P-15",
+    "step": "Prepare",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+    "level": "System level"
+   },
+   "order": 16
+  },
+  {
+   "id": "rmf-p-16",
+   "parent": "rmf-prepare",
+   "kind": "task",
+   "label": "P-16",
+   "title": "Enterprise Architecture",
+   "props": {
+    "code": "P-16",
+    "step": "Prepare",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+    "level": "System level"
+   },
+   "order": 17
+  },
+  {
+   "id": "rmf-p-17",
+   "parent": "rmf-prepare",
+   "kind": "task",
+   "label": "P-17",
+   "title": "Requirements Allocation",
+   "props": {
+    "code": "P-17",
+    "step": "Prepare",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+    "level": "System level"
+   },
+   "order": 18
+  },
+  {
+   "id": "rmf-p-18",
+   "parent": "rmf-prepare",
+   "kind": "task",
+   "label": "P-18",
+   "title": "System Registration",
+   "props": {
+    "code": "P-18",
+    "step": "Prepare",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+    "level": "System level"
+   },
+   "order": 19
+  },
+  {
+   "id": "rmf-categorize",
+   "kind": "step",
+   "label": "Categorize",
+   "title": "Categorize step",
+   "props": {
+    "summary": "Decide how much harm a loss of the system or its information could cause.",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 20
+  },
+  {
+   "id": "rmf-c-1",
+   "parent": "rmf-categorize",
+   "kind": "task",
+   "label": "C-1",
+   "title": "System Description",
+   "props": {
+    "code": "C-1",
+    "step": "Categorize",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 21
+  },
+  {
+   "id": "rmf-c-2",
+   "parent": "rmf-categorize",
+   "kind": "task",
+   "label": "C-2",
+   "title": "Security Categorization",
+   "props": {
+    "code": "C-2",
+    "step": "Categorize",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 22
+  },
+  {
+   "id": "rmf-c-3",
+   "parent": "rmf-categorize",
+   "kind": "task",
+   "label": "C-3",
+   "title": "Security Categorization Review and Approval",
+   "props": {
+    "code": "C-3",
+    "step": "Categorize",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 23
+  },
+  {
+   "id": "rmf-select",
+   "kind": "step",
+   "label": "Select",
+   "title": "Select step",
+   "props": {
+    "summary": "Choose, tailor and allocate the controls the system needs.",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 24
+  },
+  {
+   "id": "rmf-s-1",
+   "parent": "rmf-select",
+   "kind": "task",
+   "label": "S-1",
+   "title": "Control Selection",
+   "props": {
+    "code": "S-1",
+    "step": "Select",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 25
+  },
+  {
+   "id": "rmf-s-2",
+   "parent": "rmf-select",
+   "kind": "task",
+   "label": "S-2",
+   "title": "Control Tailoring",
+   "props": {
+    "code": "S-2",
+    "step": "Select",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 26
+  },
+  {
+   "id": "rmf-s-3",
+   "parent": "rmf-select",
+   "kind": "task",
+   "label": "S-3",
+   "title": "Control Allocation",
+   "props": {
+    "code": "S-3",
+    "step": "Select",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 27
+  },
+  {
+   "id": "rmf-s-4",
+   "parent": "rmf-select",
+   "kind": "task",
+   "label": "S-4",
+   "title": "Documentation of Planned Control Implementations",
+   "props": {
+    "code": "S-4",
+    "step": "Select",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 28
+  },
+  {
+   "id": "rmf-s-5",
+   "parent": "rmf-select",
+   "kind": "task",
+   "label": "S-5",
+   "title": "Continuous Monitoring Strategy: System",
+   "props": {
+    "code": "S-5",
+    "step": "Select",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 29
+  },
+  {
+   "id": "rmf-s-6",
+   "parent": "rmf-select",
+   "kind": "task",
+   "label": "S-6",
+   "title": "Plan Review and Approval",
+   "props": {
+    "code": "S-6",
+    "step": "Select",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 30
+  },
+  {
+   "id": "rmf-implement",
+   "kind": "step",
+   "label": "Implement",
+   "title": "Implement step",
+   "props": {
+    "summary": "Put the controls in place and record how they were implemented.",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 31
+  },
+  {
+   "id": "rmf-i-1",
+   "parent": "rmf-implement",
+   "kind": "task",
+   "label": "I-1",
+   "title": "Control Implementation",
+   "props": {
+    "code": "I-1",
+    "step": "Implement",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 32
+  },
+  {
+   "id": "rmf-i-2",
+   "parent": "rmf-implement",
+   "kind": "task",
+   "label": "I-2",
+   "title": "Update Control Implementation Information",
+   "props": {
+    "code": "I-2",
+    "step": "Implement",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 33
+  },
+  {
+   "id": "rmf-assess",
+   "kind": "step",
+   "label": "Assess",
+   "title": "Assess step",
+   "props": {
+    "summary": "Check that controls are implemented correctly and working as intended.",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 34
+  },
+  {
+   "id": "rmf-a-1",
+   "parent": "rmf-assess",
+   "kind": "task",
+   "label": "A-1",
+   "title": "Assessor Selection",
+   "props": {
+    "code": "A-1",
+    "step": "Assess",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 35
+  },
+  {
+   "id": "rmf-a-2",
+   "parent": "rmf-assess",
+   "kind": "task",
+   "label": "A-2",
+   "title": "Assessment Plan",
+   "props": {
+    "code": "A-2",
+    "step": "Assess",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 36
+  },
+  {
+   "id": "rmf-a-3",
+   "parent": "rmf-assess",
+   "kind": "task",
+   "label": "A-3",
+   "title": "Control Assessments",
+   "props": {
+    "code": "A-3",
+    "step": "Assess",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 37
+  },
+  {
+   "id": "rmf-a-4",
+   "parent": "rmf-assess",
+   "kind": "task",
+   "label": "A-4",
+   "title": "Assessment Reports",
+   "props": {
+    "code": "A-4",
+    "step": "Assess",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 38
+  },
+  {
+   "id": "rmf-a-5",
+   "parent": "rmf-assess",
+   "kind": "task",
+   "label": "A-5",
+   "title": "Remediation Actions",
+   "props": {
+    "code": "A-5",
+    "step": "Assess",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 39
+  },
+  {
+   "id": "rmf-a-6",
+   "parent": "rmf-assess",
+   "kind": "task",
+   "label": "A-6",
+   "title": "Plan of Action and Milestones",
+   "props": {
+    "code": "A-6",
+    "step": "Assess",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 40
+  },
+  {
+   "id": "rmf-authorize",
+   "kind": "step",
+   "label": "Authorize",
+   "title": "Authorize step",
+   "props": {
+    "summary": "A senior official decides whether the remaining risk is acceptable.",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 41
+  },
+  {
+   "id": "rmf-r-1",
+   "parent": "rmf-authorize",
+   "kind": "task",
+   "label": "R-1",
+   "title": "Authorization Package",
+   "props": {
+    "code": "R-1",
+    "step": "Authorize",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 42
+  },
+  {
+   "id": "rmf-r-2",
+   "parent": "rmf-authorize",
+   "kind": "task",
+   "label": "R-2",
+   "title": "Risk Analysis and Determination",
+   "props": {
+    "code": "R-2",
+    "step": "Authorize",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 43
+  },
+  {
+   "id": "rmf-r-3",
+   "parent": "rmf-authorize",
+   "kind": "task",
+   "label": "R-3",
+   "title": "Risk Response",
+   "props": {
+    "code": "R-3",
+    "step": "Authorize",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 44
+  },
+  {
+   "id": "rmf-r-4",
+   "parent": "rmf-authorize",
+   "kind": "task",
+   "label": "R-4",
+   "title": "Authorization Decision",
+   "props": {
+    "code": "R-4",
+    "step": "Authorize",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 45
+  },
+  {
+   "id": "rmf-r-5",
+   "parent": "rmf-authorize",
+   "kind": "task",
+   "label": "R-5",
+   "title": "Authorization Reporting",
+   "props": {
+    "code": "R-5",
+    "step": "Authorize",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 46
+  },
+  {
+   "id": "rmf-monitor",
+   "kind": "step",
+   "label": "Monitor",
+   "title": "Monitor step",
+   "props": {
+    "summary": "Keep watching the system and its controls, and act on changes.",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 47
+  },
+  {
+   "id": "rmf-m-1",
+   "parent": "rmf-monitor",
+   "kind": "task",
+   "label": "M-1",
+   "title": "System and Environment Changes",
+   "props": {
+    "code": "M-1",
+    "step": "Monitor",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 48
+  },
+  {
+   "id": "rmf-m-2",
+   "parent": "rmf-monitor",
+   "kind": "task",
+   "label": "M-2",
+   "title": "Ongoing Assessments",
+   "props": {
+    "code": "M-2",
+    "step": "Monitor",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 49
+  },
+  {
+   "id": "rmf-m-3",
+   "parent": "rmf-monitor",
+   "kind": "task",
+   "label": "M-3",
+   "title": "Ongoing Risk Response",
+   "props": {
+    "code": "M-3",
+    "step": "Monitor",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 50
+  },
+  {
+   "id": "rmf-m-4",
+   "parent": "rmf-monitor",
+   "kind": "task",
+   "label": "M-4",
+   "title": "Authorization Updates",
+   "props": {
+    "code": "M-4",
+    "step": "Monitor",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 51
+  },
+  {
+   "id": "rmf-m-5",
+   "parent": "rmf-monitor",
+   "kind": "task",
+   "label": "M-5",
+   "title": "Security and Privacy Reporting",
+   "props": {
+    "code": "M-5",
+    "step": "Monitor",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 52
+  },
+  {
+   "id": "rmf-m-6",
+   "parent": "rmf-monitor",
+   "kind": "task",
+   "label": "M-6",
+   "title": "Ongoing Authorization",
+   "props": {
+    "code": "M-6",
+    "step": "Monitor",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 53
+  },
+  {
+   "id": "rmf-m-7",
+   "parent": "rmf-monitor",
+   "kind": "task",
+   "label": "M-7",
+   "title": "System Disposal",
+   "props": {
+    "code": "M-7",
+    "step": "Monitor",
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+   },
+   "order": 54
+  }
+ ]
+}

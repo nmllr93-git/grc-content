@@ -1,0 +1,14 @@
+id: us-32cfr170
+name: "CMMC Program (32 CFR Part 170)"
+short-name: "32 CFR 170 (CMMC rule)"
+owner: Department of Defense (DoD CIO)
+jurisdiction: US federal regulation (defense industrial base)
+content-level: full
+status: planned
+official-url: https://www.ecfr.gov/current/title-32/subtitle-A/chapter-I/subchapter-G/part-170
+license: US federal regulation, public domain
+notes: "The CMMC Program rule: levels, assessments, POA&M limits, affirmations and the roles of C3PAOs and assessors. The cmmc-2.0 source indexes the practices; this is the rule text itself."
+loader:
+  type: ecfr
+  title: 32
+  part: "170"

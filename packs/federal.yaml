@@ -1,0 +1,6 @@
+id: federal
+name: Federal systems and cloud
+description: Selling to or running systems for US federal agencies. FedRAMP Consolidated Rules 2026 (20x Key Security Indicators and Rev5 rules, Certification Classes A-D) and the NIST Risk Management Framework (SP 800-37 Rev. 2). SP 800-53 Rev. 5 is in the core library; the Rev5 class control lists are in FedRAMP rule FRC-CSF-BSL.
+sources:
+  - fedramp-2026
+  - nist-sp800-37-r2

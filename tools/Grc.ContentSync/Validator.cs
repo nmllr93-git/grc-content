@@ -28,10 +28,12 @@ public static class Validator
                     errors.Add($"{at}: oscal loader needs catalog-url."); break;
                 case "ecfr" when s.Loader.Title is null || string.IsNullOrWhiteSpace(s.Loader.Part):
                     errors.Add($"{at}: ecfr loader needs title and part."); break;
-                case "oscal" or "ecfr" or "manual" or null: break;
+                case "fedramp-rules" or "eurlex" when string.IsNullOrWhiteSpace(s.Loader.Url):
+                    errors.Add($"{at}: {s.Loader.Type} loader needs url."); break;
+                case "oscal" or "ecfr" or "manual" or "fedramp-rules" or "eurlex" or null: break;
                 default: errors.Add($"{at}: unknown loader type '{s.Loader.Type}'."); break;
             }
-            if (s.Loader?.Type is "oscal" or "ecfr" && s.ContentLevel != "full")
+            if (s.Loader?.Type is "oscal" or "ecfr" or "fedramp-rules" or "eurlex" && s.ContentLevel != "full")
                 errors.Add($"{at}: automated loaders copy official text, so content-level must be 'full'.");
 
             var spec = Mappability.Effective(s);
@@ -108,7 +110,8 @@ public static class Validator
             }
             if (x.Distribution != "bundled") continue;
             if (string.IsNullOrWhiteSpace(x.License)) errors.Add($"{at}: bundled crosswalks must say which license lets us ship them.");
-            if (x.Loader?.Type is not ("olir-xlsx" or "manual")) errors.Add($"{at}: loader type must be olir-xlsx or manual.");
+            if (x.Loader?.Type is not ("olir-xlsx" or "fedramp-ksi" or "manual")) errors.Add($"{at}: loader type must be olir-xlsx, fedramp-ksi or manual.");
+            if (x.Loader?.Type == "fedramp-ksi" && string.IsNullOrWhiteSpace(x.Loader.Url)) errors.Add($"{at}: fedramp-ksi loader needs url.");
             if (x.Loader?.Type == "olir-xlsx" && (string.IsNullOrWhiteSpace(x.Loader.Url) || x.Loader.FromColumn is null || x.Loader.ToColumn is null))
                 errors.Add($"{at}: olir-xlsx loader needs url, from-column and to-column.");
             if (x.Status == "active" && versions.Count == 0) errors.Add($"{at}: status is active but no version has been loaded.");
