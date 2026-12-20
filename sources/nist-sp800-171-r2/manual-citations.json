@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-13",
+  "version": "2026-12-20",
   "items": [
     {"id":"sp800-171-r2-f1","kind":"family","label":"3.1","title":"Access Control","order":1,"props":{"code":"AC","url":"https://csrc.nist.gov/pubs/sp/800/171/r2/final"}},
     {"id":"sp800-171-r2-3-1-1","parent":"sp800-171-r2-f1","kind":"control","label":"3.1.1","title":"Authorize system access","order":2,"props":{"code":"3.1.1","url":"https://csrc.nist.gov/pubs/sp/800/171/r2/final"}},

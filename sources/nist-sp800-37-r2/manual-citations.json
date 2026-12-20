@@ -1,5 +1,5 @@
 {
- "version": "2026-12-16",
+ "version": "2026-12-20",
  "items": [
   {
    "id": "rmf-prepare",
@@ -8,7 +8,8 @@
    "title": "Prepare step",
    "props": {
     "summary": "Get the organization and the system ready to manage security and privacy risk.",
-    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+    "cprt-id": "P"
    },
    "order": 1
   },
@@ -271,7 +272,8 @@
    "title": "Categorize step",
    "props": {
     "summary": "Decide how much harm a loss of the system or its information could cause.",
-    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+    "cprt-id": "C"
    },
    "order": 20
   },
@@ -321,7 +323,8 @@
    "title": "Select step",
    "props": {
     "summary": "Choose, tailor and allocate the controls the system needs.",
-    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+    "cprt-id": "S"
    },
    "order": 24
   },
@@ -410,7 +413,8 @@
    "title": "Implement step",
    "props": {
     "summary": "Put the controls in place and record how they were implemented.",
-    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+    "cprt-id": "I"
    },
    "order": 31
   },
@@ -447,7 +451,8 @@
    "title": "Assess step",
    "props": {
     "summary": "Check that controls are implemented correctly and working as intended.",
-    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+    "cprt-id": "A"
    },
    "order": 34
   },
@@ -536,7 +541,8 @@
    "title": "Authorize step",
    "props": {
     "summary": "A senior official decides whether the remaining risk is acceptable.",
-    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+    "cprt-id": "R"
    },
    "order": 41
   },
@@ -612,7 +618,8 @@
    "title": "Monitor step",
    "props": {
     "summary": "Keep watching the system and its controls, and act on changes.",
-    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final"
+    "url": "https://csrc.nist.gov/pubs/sp/800/37/r2/final",
+    "cprt-id": "M"
    },
    "order": 47
   },
