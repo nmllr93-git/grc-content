@@ -3,13 +3,21 @@ name: "Cybersecurity Maturity Model Certification (CMMC) 2.0"
 short-name: "CMMC 2.0"
 owner: Department of Defense (DoD CIO)
 jurisdiction: US (defense industrial base)
-content-level: reference
+content-level: full
 status: active
 edition: 2.0
 official-url: https://dodcio.osd.mil/cmmc/
 license: US government work, public domain in the US
-notes: "Manual index (Dec 2026) from the CMMC Program final rule (32 CFR Part 170, 15 Oct 2024) and NIST SP 800-171 Rev. 2 / SP 800-172 Feb2021: Level 1 (17 practices), Level 2 (110 practices, the SP 800-171 Rev. 2 requirements), Level 3 (24 additional practices selected from SP 800-172). Reference level: practice codes and short titles in our words, no publisher text. Edit manual-citations.json to change entries; sync writes the version folder."
+notes: "Curated index (Dec 2026) from the CMMC Program final rule (32 CFR Part 170, 15 Oct 2024): Level 1 (17 practices), Level 2 (110 practices) and Level 3 (24 practices), codes and short titles in our words. Practice text comes from NIST CPRT at sync time: Levels 1 and 2 use the matching NIST SP 800-171 Rev. 2 requirement (Level 1 practices are written from FAR 52.204-21 in the rule, with the same intent), Level 3 uses the NIST SP 800-172 enhanced requirement. DoD's Level 3 parameter values are in 32 CFR 170.14(c)(4) (source us-32cfr170), not in this text. NIST discussion is kept as guidance. US government works. Edit manual-citations.json to change entries; sync runs on the self-hosted runner."
 mappable:
   kinds: [control]
 loader:
   type: manual
+  text-from:
+    - url: https://csrc.nist.gov/extensions/nudp/services/json/nudp/framework/version/sp_800_171_2_0_0/export/json?element=all
+      key: requirement
+      guidance: [discussion]
+    - url: https://csrc.nist.gov/extensions/nudp/services/json/nudp/framework/version/sp_800_172_1_0_0/export/json?element=all
+      key: requirement
+      kinds: [control]
+      guidance: [discussion]

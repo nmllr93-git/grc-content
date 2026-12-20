@@ -33,7 +33,7 @@ switch (argList.FirstOrDefault())
         {
             "oscal" => new OscalLoader(http),
             "ecfr" => new EcfrLoader(http),
-            "manual" => new ManualLoader(repo.SourcesDir),
+            "manual" => new ManualLoader(repo.SourcesDir, http),
             "fedramp-rules" => new FedrampRulesLoader(http),
             "eurlex" => new EurLexLoader(http, repo.SourcesDir),
             _ => null,

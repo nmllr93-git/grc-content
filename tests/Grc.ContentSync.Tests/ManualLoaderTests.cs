@@ -87,4 +87,77 @@ public class ManualLoaderTests : IDisposable
             () => new ManualLoader(Path.Combine(_root, "sources")).LoadAsync(Source()));
         Assert.Contains("duplicate citation id 'a'", ex.Message);
     }
+
+    // ---- text-from: NIST CPRT export (synthetic fixture in the export's shape) ----
+
+    private const string Cprt = """
+        { "response": { "requestType": 4, "elements": {
+          "documents": [ { "doc_identifier": "X_1_0_0", "name": "Synthetic" } ],
+          "elements": [
+            { "doc_identifier": "X_1_0_0", "element_identifier": "S", "element_type": "step", "title": "STEP", "text": "Purpose of  the step." },
+            { "doc_identifier": "X_1_0_0", "element_identifier": "S-1", "element_type": "task", "title": "TASK", "text": "Do  the synthetic\r\n   task." },
+            { "doc_identifier": "X_1_0_0", "element_identifier": "S-1.OUT-1", "element_type": "outcome", "title": "", "text": "First outcome." },
+            { "doc_identifier": "X_1_0_0", "element_identifier": "S-1.OUT-2", "element_type": "outcome", "title": "", "text": "Second outcome." },
+            { "doc_identifier": "X_1_0_0", "element_identifier": "S-1.DISC-1", "element_type": "discussion", "title": "", "text": "Why it matters." },
+            { "doc_identifier": "X_1_0_0", "element_identifier": "S-S-1", "element_type": "sort", "title": "", "text": "" } ],
+          "relationships": [
+            { "relationship_identifier": "projection", "source_element_identifier": "S", "dest_element_identifier": "S-1" },
+            { "relationship_identifier": "projection", "source_element_identifier": "S-1", "dest_element_identifier": "S-1.OUT-1" },
+            { "relationship_identifier": "projection", "source_element_identifier": "S-1", "dest_element_identifier": "S-1.OUT-2" },
+            { "relationship_identifier": "projection", "source_element_identifier": "S-1", "dest_element_identifier": "S-1.DISC-1" } ] } } }
+        """;
+
+    private SourceManifest CprtSource(string kinds) => new()
+    {
+        Id = "manual-one", Folder = "manual-one", Name = "Manual One", Owner = "Example body",
+        Jurisdiction = "US", ContentLevel = "full", Status = "active", OfficialUrl = "https://example.test/manual",
+        Loader = new LoaderSpec
+        {
+            Type = "manual",
+            TextFrom = [new TextFromSpec
+            {
+                Url = "https://example.test/cprt.json", Key = "code", Kinds = [.. kinds.Split(',')],
+                Append = new() { ["outcome"] = "Outcomes" }, Guidance = ["discussion"],
+            }],
+        },
+        Mappable = new MappableSpec { Kinds = ["task"] },
+    };
+
+    private sealed class OneFetcher(string body) : IFetcher
+    {
+        public Task<byte[]> GetBytesAsync(string url, CancellationToken ct = default) =>
+            Task.FromResult(System.Text.Encoding.UTF8.GetBytes(url == "https://example.test/cprt.json" ? body : throw new HttpRequestException(url)));
+    }
+
+    [Fact]
+    public async Task Text_from_fills_text_outcomes_and_guidance_from_a_cprt_export()
+    {
+        Manual("""
+            { "version": "2026-12-20", "items": [
+              { "id": "step", "kind": "step", "label": "Step", "title": "Step", "order": 1, "props": { "cprt-id": "S" } },
+              { "id": "s-1", "parent": "step", "kind": "task", "label": "S-1", "title": "Task in our words", "order": 2, "props": { "code": "S-1" } }
+            ] }
+            """);
+        CitationSet set = await new ManualLoader(Path.Combine(_root, "sources"), new OneFetcher(Cprt)).LoadAsync(CprtSource("step,task"));
+        Assert.Equal("Purpose of the step.", set.Items[0].Text);
+        Assert.Equal("Do the synthetic\ntask.\n\nOutcomes:\n- First outcome.\n- Second outcome.", set.Items[1].Text);
+        Assert.Equal("Why it matters.", set.Items[1].Guidance);
+        Assert.Equal("Task in our words", set.Items[1].Title);
+        Assert.Equal("https://example.test/cprt.json", set.Upstream.Url);
+    }
+
+    [Fact]
+    public async Task Text_from_fails_when_a_listed_kind_finds_no_element()
+    {
+        Manual("""
+            { "version": "2026-12-20", "items": [
+              { "id": "s-9", "kind": "task", "label": "S-9", "title": "Renumbered upstream", "order": 1, "props": { "code": "S-9" } }
+            ] }
+            """);
+        var ex = await Assert.ThrowsAsync<InvalidDataException>(
+            () => new ManualLoader(Path.Combine(_root, "sources"), new OneFetcher(Cprt)).LoadAsync(CprtSource("task")));
+        Assert.Contains("S-9", ex.Message);
+        await Assert.ThrowsAsync<InvalidDataException>(
+            () => new ManualLoader(Path.Combine(_root, "sources"), new OneFetcher("""{ "response": { "requestType": 4 } }""")).LoadAsync(CprtSource("task")));
+    }
 }

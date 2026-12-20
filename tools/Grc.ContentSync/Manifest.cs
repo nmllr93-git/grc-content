@@ -50,12 +50,33 @@ public sealed class LoaderSpec
     /// <summary>oscal (SP 800-53 only): FedRAMP consolidated rules JSON; its Rev5 class lists become a "fedramp-classes" detail.</summary>
     public string? FedrampClasses { get; set; }
 
+    /// <summary>
+    /// manual: fill each curated item's text (and guidance) from a NIST CPRT export, so a manual index
+    /// can carry the publisher's public-domain text. Fetched at sync time like any automated loader.
+    /// </summary>
+    public List<TextFromSpec>? TextFrom { get; set; }
+
     // ecfr
     public int? Title { get; set; }
     public string? Part { get; set; }
     public string? Subpart { get; set; }
     public string? Appendix { get; set; }
     public string? Section { get; set; }
+}
+
+/// <summary>One NIST CPRT export (JSON, "export/json?element=all") whose element text fills manual items.</summary>
+public sealed class TextFromSpec
+{
+    /// <summary>The CPRT export URL.</summary>
+    public string Url { get; set; } = "";
+    /// <summary>The item prop that holds the CPRT element id (default "code"). An item's own "cprt-id" prop wins.</summary>
+    public string Key { get; set; } = "code";
+    /// <summary>Item kinds that must find their element, or sync fails (so a renumbered upstream can't silently drop text).</summary>
+    public List<string>? Kinds { get; set; }
+    /// <summary>Element types linked from the matched element whose text is added after it under a heading, e.g. outcome: "Outcomes".</summary>
+    public Dictionary<string, string>? Append { get; set; }
+    /// <summary>Element types linked from the matched element whose text becomes the item's guidance, e.g. discussion.</summary>
+    public List<string>? Guidance { get; set; }
 }
 
 /// <summary>
