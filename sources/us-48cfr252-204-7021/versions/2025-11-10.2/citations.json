@@ -1,0 +1,442 @@
+{
+  "source": "us-48cfr252-204-7021",
+  "version": "2025-11-10.2",
+  "upstream": {
+    "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-17/title-48.xml?part=252&section=252.204-7021",
+    "sha256": "adafb7527244d0edd4d56d247275e5337bd40161cbc2db59acd43a2270d5ceec",
+    "retrievedAt": "2026-12-21T17:06:02.8726814+00:00",
+    "publisherVersion": "eCFR up to date as of 2026-12-17"
+  },
+  "items": [
+    {
+      "id": "48 CFR 252.204-7021",
+      "kind": "section",
+      "label": "48 CFR 252.204-7021",
+      "title": "252.204-7021 Contractor Compliance With the Cybersecurity Maturity Model Certification Level Requirements",
+      "text": "As prescribed in 204.7504(a), use the following clause:\nCONTRACTOR COMPLIANCE WITH THE CYBERSECURITY MATURITY MODEL CERTIFICATION LEVEL REQUIREMENTS (NOV 2025)",
+      "order": 1,
+      "props": {
+        "source-note": "90 FR 43575, Sept. 10, 2025"
+      }
+    },
+    {
+      "id": "48 CFR 252.204-7021(a)",
+      "parent": "48 CFR 252.204-7021",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(a)",
+      "title": "Definitions",
+      "text": "As used in this clause-",
+      "order": 2
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Controlled unclassified information\"",
+      "parent": "48 CFR 252.204-7021(a)",
+      "kind": "definition",
+      "label": "48 CFR 252.204-7021(a) \"Controlled unclassified information\"",
+      "title": "Controlled unclassified information",
+      "text": "Controlled unclassified information means information the Government creates or possesses, or information an entity creates or possesses for or on behalf of the Government, that a law, regulation, or Governmentwide policy requires or permits an agency to handle using safeguarding or dissemination controls (32 CFR 2002.4(h)).",
+      "order": 3
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Current\"",
+      "parent": "48 CFR 252.204-7021(a)",
+      "kind": "definition",
+      "label": "48 CFR 252.204-7021(a) \"Current\"",
+      "title": "Current",
+      "text": "Current means—",
+      "order": 4
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Current\"(1)",
+      "parent": "48 CFR 252.204-7021(a) \"Current\"",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(a) \"Current\"(1)",
+      "text": "With regard to Conditional Cybersecurity Maturity Model Certification (CMMC) Status—",
+      "order": 5
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Current\"(1)(i)",
+      "parent": "48 CFR 252.204-7021(a) \"Current\"(1)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(a) \"Current\"(1)(i)",
+      "text": "Not older than 180 days for Conditional Level 2 (Self) assessments and Conditional Level 2 (certified third-party assessment organization (C3PAO)) assessments, with—",
+      "order": 6
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Current\"(1)(i)(A)",
+      "parent": "48 CFR 252.204-7021(a) \"Current\"(1)(i)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(a) \"Current\"(1)(i)(A)",
+      "text": "No changes in compliance with the requirements at 32 CFR part 170 since the Conditional CMMC Status date (see 32 CFR 170.16 and 170.17); and",
+      "order": 7
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Current\"(1)(i)(B)",
+      "parent": "48 CFR 252.204-7021(a) \"Current\"(1)(i)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(a) \"Current\"(1)(i)(B)",
+      "text": "A corresponding affirmation of continuous compliance by an affirming official (see 32 CFR 170.4); and",
+      "order": 8
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Current\"(1)(ii)",
+      "parent": "48 CFR 252.204-7021(a) \"Current\"(1)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(a) \"Current\"(1)(ii)",
+      "text": "Not older than 180 days for Conditional Level 3 (Defense Industrial Base Cybersecurity Assessment Center (DIBCAC)) assessments, with—",
+      "order": 9
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Current\"(1)(ii)(A)",
+      "parent": "48 CFR 252.204-7021(a) \"Current\"(1)(ii)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(a) \"Current\"(1)(ii)(A)",
+      "text": "No changes in compliance with the requirements at 32 CFR part 170 since the Conditional CMMC Status date (see 32 CFR 170.18); and",
+      "order": 10
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Current\"(1)(ii)(B)",
+      "parent": "48 CFR 252.204-7021(a) \"Current\"(1)(ii)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(a) \"Current\"(1)(ii)(B)",
+      "text": "A corresponding affirmation of continuous compliance by an affirming official;",
+      "order": 11
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Current\"(2)",
+      "parent": "48 CFR 252.204-7021(a) \"Current\"",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(a) \"Current\"(2)",
+      "text": "With regard to Final CMMC Status—",
+      "order": 12
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Current\"(2)(i)",
+      "parent": "48 CFR 252.204-7021(a) \"Current\"(2)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(a) \"Current\"(2)(i)",
+      "text": "Not older than 1 year for Final Level 1 (Self), with—",
+      "order": 13
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Current\"(2)(i)(A)",
+      "parent": "48 CFR 252.204-7021(a) \"Current\"(2)(i)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(a) \"Current\"(2)(i)(A)",
+      "text": "No changes in compliance with the requirements at 32 CFR part 170 since the Final CMMC Status date (see 32 CFR 170.15); and",
+      "order": 14
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Current\"(2)(i)(B)",
+      "parent": "48 CFR 252.204-7021(a) \"Current\"(2)(i)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(a) \"Current\"(2)(i)(B)",
+      "text": "A corresponding affirmation of continuous compliance, not older than 1 year, by an affirming official;",
+      "order": 15
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Current\"(2)(ii)",
+      "parent": "48 CFR 252.204-7021(a) \"Current\"(2)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(a) \"Current\"(2)(ii)",
+      "text": "Not older than 3 years for Final Level 2 (Self) assessments and Final Level 2 (C3PAO) assessments, with—",
+      "order": 16
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Current\"(2)(ii)(A)",
+      "parent": "48 CFR 252.204-7021(a) \"Current\"(2)(ii)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(a) \"Current\"(2)(ii)(A)",
+      "text": "No changes in compliance with the requirements at 32 CFR part 170 since the Final CMMC Status date (see 32 CFR 170.16 and 170.17); and",
+      "order": 17
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Current\"(2)(ii)(B)",
+      "parent": "48 CFR 252.204-7021(a) \"Current\"(2)(ii)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(a) \"Current\"(2)(ii)(B)",
+      "text": "A corresponding affirmation of continuous compliance, not older than 1 year, by an affirming official; and",
+      "order": 18
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Current\"(2)(iii)",
+      "parent": "48 CFR 252.204-7021(a) \"Current\"(2)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(a) \"Current\"(2)(iii)",
+      "text": "Not older than 3 years for Final Level 3 (DIBCAC) assessments, with—",
+      "order": 19
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Current\"(2)(iii)(A)",
+      "parent": "48 CFR 252.204-7021(a) \"Current\"(2)(iii)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(a) \"Current\"(2)(iii)(A)",
+      "text": "No changes in compliance with the requirements at 32 CFR part 170 since the Final CMMC Status date (see 32 CFR 170.18); and",
+      "order": 20
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Current\"(2)(iii)(B)",
+      "parent": "48 CFR 252.204-7021(a) \"Current\"(2)(iii)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(a) \"Current\"(2)(iii)(B)",
+      "text": "A corresponding affirmation of continuous compliance, not older than 1 year, by an affirming official; and",
+      "order": 21
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Current\"(3)",
+      "parent": "48 CFR 252.204-7021(a) \"Current\"",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(a) \"Current\"(3)",
+      "text": "With regard to affirmation of continuous compliance (32 CFR 170.22), not older than 1 year with no changes in compliance with the requirements at 32 CFR part 170.",
+      "order": 22
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Cybersecurity Maturity Model Certification (CMMC) status\"",
+      "parent": "48 CFR 252.204-7021(a)",
+      "kind": "definition",
+      "label": "48 CFR 252.204-7021(a) \"Cybersecurity Maturity Model Certification (CMMC) status\"",
+      "title": "Cybersecurity Maturity Model Certification (CMMC) status",
+      "text": "Cybersecurity Maturity Model Certification (CMMC) status means the result of meeting or exceeding the minimum required score for the corresponding assessment. The potential statuses are as follows:",
+      "order": 23
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Cybersecurity Maturity Model Certification (CMMC) status\"(1)",
+      "parent": "48 CFR 252.204-7021(a) \"Cybersecurity Maturity Model Certification (CMMC) status\"",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(a) \"Cybersecurity Maturity Model Certification (CMMC) status\"(1)",
+      "text": "Final Level 1 (Self).",
+      "order": 24
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Cybersecurity Maturity Model Certification (CMMC) status\"(2)",
+      "parent": "48 CFR 252.204-7021(a) \"Cybersecurity Maturity Model Certification (CMMC) status\"",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(a) \"Cybersecurity Maturity Model Certification (CMMC) status\"(2)",
+      "text": "Conditional Level 2 (Self).",
+      "order": 25
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Cybersecurity Maturity Model Certification (CMMC) status\"(3)",
+      "parent": "48 CFR 252.204-7021(a) \"Cybersecurity Maturity Model Certification (CMMC) status\"",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(a) \"Cybersecurity Maturity Model Certification (CMMC) status\"(3)",
+      "text": "Final Level 2 (Self).",
+      "order": 26
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Cybersecurity Maturity Model Certification (CMMC) status\"(4)",
+      "parent": "48 CFR 252.204-7021(a) \"Cybersecurity Maturity Model Certification (CMMC) status\"",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(a) \"Cybersecurity Maturity Model Certification (CMMC) status\"(4)",
+      "text": "Conditional Level 2 (C3PAO).",
+      "order": 27
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Cybersecurity Maturity Model Certification (CMMC) status\"(5)",
+      "parent": "48 CFR 252.204-7021(a) \"Cybersecurity Maturity Model Certification (CMMC) status\"",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(a) \"Cybersecurity Maturity Model Certification (CMMC) status\"(5)",
+      "text": "Final Level 2 (C3PAO).",
+      "order": 28
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Cybersecurity Maturity Model Certification (CMMC) status\"(6)",
+      "parent": "48 CFR 252.204-7021(a) \"Cybersecurity Maturity Model Certification (CMMC) status\"",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(a) \"Cybersecurity Maturity Model Certification (CMMC) status\"(6)",
+      "text": "Conditional Level 3 (DIBCAC).",
+      "order": 29
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Cybersecurity Maturity Model Certification (CMMC) status\"(7)",
+      "parent": "48 CFR 252.204-7021(a) \"Cybersecurity Maturity Model Certification (CMMC) status\"",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(a) \"Cybersecurity Maturity Model Certification (CMMC) status\"(7)",
+      "text": "Final Level 3 (DIBCAC).",
+      "order": 30
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Cybersecurity Maturity Model Certification unique identifier (CMMC UID)\"",
+      "parent": "48 CFR 252.204-7021(a)",
+      "kind": "definition",
+      "label": "48 CFR 252.204-7021(a) \"Cybersecurity Maturity Model Certification unique identifier (CMMC UID)\"",
+      "title": "Cybersecurity Maturity Model Certification unique identifier (CMMC UID)",
+      "text": "Cybersecurity Maturity Model Certification unique identifier (CMMC UID) means 10 alpha-numeric characters assigned to each CMMC assessment and reflected in the Supplier Performance Risk System (SPRS) for each contractor information system.",
+      "order": 31
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Federal contract information (FCI)\"",
+      "parent": "48 CFR 252.204-7021(a)",
+      "kind": "definition",
+      "label": "48 CFR 252.204-7021(a) \"Federal contract information (FCI)\"",
+      "title": "Federal contract information (FCI)",
+      "text": "Federal contract information (FCI) means information, not intended for public release, that is provided by or generated for the Government under a contract to develop or deliver a product or service to the Government. It does not include information provided by the Government to the public, such as on public websites, or simple transactional information, such as information necessary to process payments.",
+      "order": 32
+    },
+    {
+      "id": "48 CFR 252.204-7021(a) \"Plan of action and milestones\"",
+      "parent": "48 CFR 252.204-7021(a)",
+      "kind": "definition",
+      "label": "48 CFR 252.204-7021(a) \"Plan of action and milestones\"",
+      "title": "Plan of action and milestones",
+      "text": "Plan of action and milestones means a document that identifies tasks to be accomplished. It details resources required to accomplish the elements of the plan, any milestones in meeting the tasks, and scheduled completion dates for the milestones, as defined in National Institute of Standards and Technology Special Publication 800-115 (32 CFR 170.21).",
+      "order": 33
+    },
+    {
+      "id": "48 CFR 252.204-7021(b)",
+      "parent": "48 CFR 252.204-7021",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(b)",
+      "title": "Framework",
+      "text": "The Cybersecurity Maturity Model Certification (CMMC) is a framework for assessing a contractor's compliance with applicable information security protections (see 32 CFR part 170).",
+      "order": 34
+    },
+    {
+      "id": "48 CFR 252.204-7021(c)",
+      "parent": "48 CFR 252.204-7021",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(c)",
+      "title": "Duplication",
+      "text": "The CMMC assessments will not duplicate efforts from any other comparable DoD assessment, except for rare circumstances when a reassessment may be necessary, for example, when there are indications of issues with cybersecurity and/or compliance with CMMC requirements.",
+      "order": 35
+    },
+    {
+      "id": "48 CFR 252.204-7021(d)",
+      "parent": "48 CFR 252.204-7021",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(d)",
+      "title": "Requirements",
+      "text": "The Contractor shall—",
+      "order": 36
+    },
+    {
+      "id": "48 CFR 252.204-7021(d)(1)",
+      "parent": "48 CFR 252.204-7021(d)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(d)(1)",
+      "order": 37
+    },
+    {
+      "id": "48 CFR 252.204-7021(d)(1)(i)",
+      "parent": "48 CFR 252.204-7021(d)(1)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(d)(1)(i)",
+      "text": "Have and maintain for the duration of the contract a current CMMC status at the following CMMC level, or higher: _____[Contracting Officer insert: CMMC Level 1 (Self); CMMC Level 2 (Self); CMMC Level 2 (C3PAO); or CMMC Level 3 (DIBCAC)] for all information systems used in performance of the contract, task order, or delivery order that process, store, or transmit FCI or CUI; and",
+      "order": 38
+    },
+    {
+      "id": "48 CFR 252.204-7021(d)(1)(ii)",
+      "parent": "48 CFR 252.204-7021(d)(1)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(d)(1)(ii)",
+      "text": "Consult 32 CFR 170.23 related to the flowdown of the CMMC requirements, and flow down the correct CMMC level to subcontracts and other contractual instruments;",
+      "order": 39
+    },
+    {
+      "id": "48 CFR 252.204-7021(d)(2)",
+      "parent": "48 CFR 252.204-7021(d)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(d)(2)",
+      "text": "Only process, store, or transmit FCI or CUI on contractor information systems that have a CMMC status at the CMMC level required in paragraph (d)(1) of this clause, or higher;",
+      "order": 40
+    },
+    {
+      "id": "48 CFR 252.204-7021(d)(3)",
+      "parent": "48 CFR 252.204-7021(d)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(d)(3)",
+      "text": "Complete on an annual basis, and maintain as current, an affirmation, by the affirming official (see 32 CFR 170.4), of continuous compliance with the requirements associated with the CMMC level required in paragraph (d)(1) of this clause in the Supplier Performance Risk System (SPRS) (https://piee.eb.mil) for each CMMC UID applicable to each of the contractor information systems that process, store, or transmit FCI or CUI and that are used in performance of the contract;",
+      "order": 41
+    },
+    {
+      "id": "48 CFR 252.204-7021(d)(4)",
+      "parent": "48 CFR 252.204-7021(d)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(d)(4)",
+      "text": "Ensure all subcontractors and suppliers complete prior to subcontract award, and maintain on an annual basis, an affirmation, by the affirming official (see 32 CFR 170.4), of continuous compliance with the requirements associated with the CMMC level required for the subcontract or other contractual instrument for each of the subcontractor information systems that process, store, or transmit FCI or CUI and that are used in performance of the subcontract; and",
+      "order": 42
+    },
+    {
+      "id": "48 CFR 252.204-7021(d)(5)",
+      "parent": "48 CFR 252.204-7021(d)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(d)(5)",
+      "text": "If the Contractor has a CMMC Status of Conditional, successfully close out a valid plan of action and milestones (32 CFR 170.21) to achieve a CMMC Status of Final.",
+      "order": 43
+    },
+    {
+      "id": "48 CFR 252.204-7021(e)",
+      "parent": "48 CFR 252.204-7021",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(e)",
+      "title": "Reporting",
+      "text": "The Contractor shall—",
+      "order": 44
+    },
+    {
+      "id": "48 CFR 252.204-7021(e)(1)",
+      "parent": "48 CFR 252.204-7021(e)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(e)(1)",
+      "text": "Submit to the Contracting Officer—",
+      "order": 45
+    },
+    {
+      "id": "48 CFR 252.204-7021(e)(1)(i)",
+      "parent": "48 CFR 252.204-7021(e)(1)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(e)(1)(i)",
+      "text": "The CMMC UID(s) issued by SPRS for contractor information systems that will process, store, or transmit FCI or CUI during performance of the contract; and",
+      "order": 46
+    },
+    {
+      "id": "48 CFR 252.204-7021(e)(1)(ii)",
+      "parent": "48 CFR 252.204-7021(e)(1)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(e)(1)(ii)",
+      "text": "Any changes in the CMMC UIDs generated in SPRS throughout the life of the contract, task order, or delivery order, if applicable;",
+      "order": 47
+    },
+    {
+      "id": "48 CFR 252.204-7021(e)(2)",
+      "parent": "48 CFR 252.204-7021(e)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(e)(2)",
+      "text": "Enter into SPRS the results of a current self-assessment for each CMMC UID, not covered by a C3PAO assessment or DIBCAC assessment, applicable to each of the contractor information systems that process, store, or transmit FCI or CUI and that are used in performance of the contract; and",
+      "order": 48
+    },
+    {
+      "id": "48 CFR 252.204-7021(e)(3)",
+      "parent": "48 CFR 252.204-7021(e)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(e)(3)",
+      "text": "Complete in SPRS on an annual basis and maintain as current an affirmation of continuous compliance by the affirming official (see 32 CFR 170.4) for each self-assessment, C3PAO assessment, or DIBCAC assessment required under the contract in SPRS.",
+      "order": 49
+    },
+    {
+      "id": "48 CFR 252.204-7021(f)",
+      "parent": "48 CFR 252.204-7021",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(f)",
+      "title": "Subcontracts",
+      "text": "The Contractor shall—",
+      "order": 50
+    },
+    {
+      "id": "48 CFR 252.204-7021(f)(1)",
+      "parent": "48 CFR 252.204-7021(f)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(f)(1)",
+      "text": "Insert the substance of this clause, including this paragraph (f) and excluding paragraph (e)(1), in subcontracts and other contractual instruments, including those for the acquisition of commercial products and commercial services, excluding commercially available off-the-shelf items, if the subcontract or other contractual instrument will contain a requirement to process, store, or transmit FCI or CUI; and",
+      "order": 51
+    },
+    {
+      "id": "48 CFR 252.204-7021(f)(2)",
+      "parent": "48 CFR 252.204-7021(f)",
+      "kind": "paragraph",
+      "label": "48 CFR 252.204-7021(f)(2)",
+      "text": "Prior to awarding a subcontract or other contractual instrument, ensure that the subcontractor has a current CMMC certificate or current CMMC status at the CMMC level that is appropriate for the information that is being flowed down to the subcontractor based on the requirements at 32 CFR 170.23.",
+      "order": 52
+    }
+  ]
+}
