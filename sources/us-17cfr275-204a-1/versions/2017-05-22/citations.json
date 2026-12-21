@@ -1,0 +1,441 @@
+{
+  "source": "us-17cfr275-204a-1",
+  "version": "2017-05-22",
+  "upstream": {
+    "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-17/title-17.xml?part=275&section=275.204A-1",
+    "sha256": "8838fac79726be747ebe03cb42aac79a649698da6776925bfa5a5dde1fa1f34a",
+    "retrievedAt": "2026-12-21T02:07:34.4412047+00:00",
+    "publisherVersion": "eCFR up to date as of 2026-12-17"
+  },
+  "items": [
+    {
+      "id": "17 CFR 275.204A-1",
+      "kind": "section",
+      "label": "17 CFR 275.204A-1",
+      "title": "Investment adviser codes of ethics",
+      "order": 1,
+      "props": {
+        "source-note": "69 FR 41708, July 9, 2004, as amended at 76 FR 81806, Dec. 29, 2011; 81 FR 83554, Nov. 21, 2016"
+      }
+    },
+    {
+      "id": "17 CFR 275.204A-1(a)",
+      "parent": "17 CFR 275.204A-1",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(a)",
+      "title": "Adoption of code of ethics",
+      "text": "If you are an investment adviser registered or required to be registered under section 203 of the Act (15 U.S.C. 80b-3), you must establish, maintain and enforce a written code of ethics that, at a minimum, includes:",
+      "order": 2
+    },
+    {
+      "id": "17 CFR 275.204A-1(a)(1)",
+      "parent": "17 CFR 275.204A-1(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(a)(1)",
+      "text": "A standard (or standards) of business conduct that you require of your supervised persons, which standard must reflect your fiduciary obligations and those of your supervised persons;",
+      "order": 3
+    },
+    {
+      "id": "17 CFR 275.204A-1(a)(2)",
+      "parent": "17 CFR 275.204A-1(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(a)(2)",
+      "text": "Provisions requiring your supervised persons to comply with applicable Federal securities laws;",
+      "order": 4
+    },
+    {
+      "id": "17 CFR 275.204A-1(a)(3)",
+      "parent": "17 CFR 275.204A-1(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(a)(3)",
+      "text": "Provisions that require all of your access persons to report, and you to review, their personal securities transactions and holdings periodically as provided below;",
+      "order": 5
+    },
+    {
+      "id": "17 CFR 275.204A-1(a)(4)",
+      "parent": "17 CFR 275.204A-1(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(a)(4)",
+      "text": "Provisions requiring supervised persons to report any violations of your code of ethics promptly to your chief compliance officer or, provided your chief compliance officer also receives reports of all violations, to other persons you designate in your code of ethics; and",
+      "order": 6
+    },
+    {
+      "id": "17 CFR 275.204A-1(a)(5)",
+      "parent": "17 CFR 275.204A-1(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(a)(5)",
+      "text": "Provisions requiring you to provide each of your supervised persons with a copy of your code of ethics and any amendments, and requiring your supervised persons to provide you with a written acknowledgment of their receipt of the code and any amendments.",
+      "order": 7
+    },
+    {
+      "id": "17 CFR 275.204A-1(b)",
+      "parent": "17 CFR 275.204A-1",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(b)",
+      "title": "Reporting requirements",
+      "order": 8
+    },
+    {
+      "id": "17 CFR 275.204A-1(b)(1)",
+      "parent": "17 CFR 275.204A-1(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(b)(1)",
+      "title": "Holdings reports",
+      "text": "The code of ethics must require your access persons to submit to your chief compliance officer or other persons you designate in your code of ethics a report of the access person's current securities holdings that meets the following requirements:",
+      "order": 9
+    },
+    {
+      "id": "17 CFR 275.204A-1(b)(1)(i)",
+      "parent": "17 CFR 275.204A-1(b)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(b)(1)(i)",
+      "title": "Content of holdings reports",
+      "text": "Each holdings report must contain, at a minimum:",
+      "order": 10
+    },
+    {
+      "id": "17 CFR 275.204A-1(b)(1)(i)(A)",
+      "parent": "17 CFR 275.204A-1(b)(1)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(b)(1)(i)(A)",
+      "text": "The title and type of security, and as applicable the exchange ticker symbol or CUSIP number, number of shares, and principal amount of each reportable security in which the access person has any direct or indirect beneficial ownership;",
+      "order": 11
+    },
+    {
+      "id": "17 CFR 275.204A-1(b)(1)(i)(B)",
+      "parent": "17 CFR 275.204A-1(b)(1)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(b)(1)(i)(B)",
+      "text": "The name of any broker, dealer or bank with which the access person maintains an account in which any securities are held for the access person's direct or indirect benefit; and",
+      "order": 12
+    },
+    {
+      "id": "17 CFR 275.204A-1(b)(1)(i)(C)",
+      "parent": "17 CFR 275.204A-1(b)(1)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(b)(1)(i)(C)",
+      "text": "The date the access person submits the report.",
+      "order": 13
+    },
+    {
+      "id": "17 CFR 275.204A-1(b)(1)(ii)",
+      "parent": "17 CFR 275.204A-1(b)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(b)(1)(ii)",
+      "title": "Timing of holdings reports",
+      "text": "Your access persons must each submit a holdings report:",
+      "order": 14
+    },
+    {
+      "id": "17 CFR 275.204A-1(b)(1)(ii)(A)",
+      "parent": "17 CFR 275.204A-1(b)(1)(ii)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(b)(1)(ii)(A)",
+      "text": "No later than 10 days after the person becomes an access person, and the information must be current as of a date no more than 45 days prior to the date the person becomes an access person.",
+      "order": 15
+    },
+    {
+      "id": "17 CFR 275.204A-1(b)(1)(ii)(B)",
+      "parent": "17 CFR 275.204A-1(b)(1)(ii)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(b)(1)(ii)(B)",
+      "text": "At least once each 12-month period thereafter on a date you select, and the information must be current as of a date no more than 45 days prior to the date the report was submitted.",
+      "order": 16
+    },
+    {
+      "id": "17 CFR 275.204A-1(b)(2)",
+      "parent": "17 CFR 275.204A-1(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(b)(2)",
+      "title": "Transaction reports",
+      "text": "The code of ethics must require access persons to submit to your chief compliance officer or other persons you designate in your code of ethics quarterly securities transactions reports that meet the following requirements:",
+      "order": 17
+    },
+    {
+      "id": "17 CFR 275.204A-1(b)(2)(i)",
+      "parent": "17 CFR 275.204A-1(b)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(b)(2)(i)",
+      "title": "Content of transaction reports",
+      "text": "Each transaction report must contain, at a minimum, the following information about each transaction involving a reportable security in which the access person had, or as a result of the transaction acquired, any direct or indirect beneficial ownership:",
+      "order": 18
+    },
+    {
+      "id": "17 CFR 275.204A-1(b)(2)(i)(A)",
+      "parent": "17 CFR 275.204A-1(b)(2)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(b)(2)(i)(A)",
+      "text": "The date of the transaction, the title, and as applicable the exchange ticker symbol or CUSIP number, interest rate and maturity date, number of shares, and principal amount of each reportable security involved;",
+      "order": 19
+    },
+    {
+      "id": "17 CFR 275.204A-1(b)(2)(i)(B)",
+      "parent": "17 CFR 275.204A-1(b)(2)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(b)(2)(i)(B)",
+      "text": "The nature of the transaction (i.e., purchase, sale or any other type of acquisition or disposition);",
+      "order": 20
+    },
+    {
+      "id": "17 CFR 275.204A-1(b)(2)(i)(C)",
+      "parent": "17 CFR 275.204A-1(b)(2)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(b)(2)(i)(C)",
+      "text": "The price of the security at which the transaction was effected;",
+      "order": 21
+    },
+    {
+      "id": "17 CFR 275.204A-1(b)(2)(i)(D)",
+      "parent": "17 CFR 275.204A-1(b)(2)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(b)(2)(i)(D)",
+      "text": "The name of the broker, dealer or bank with or through which the transaction was effected; and",
+      "order": 22
+    },
+    {
+      "id": "17 CFR 275.204A-1(b)(2)(i)(E)",
+      "parent": "17 CFR 275.204A-1(b)(2)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(b)(2)(i)(E)",
+      "text": "The date the access person submits the report.",
+      "order": 23
+    },
+    {
+      "id": "17 CFR 275.204A-1(b)(2)(ii)",
+      "parent": "17 CFR 275.204A-1(b)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(b)(2)(ii)",
+      "title": "Timing of transaction reports",
+      "text": "Each access person must submit a transaction report no later than 30 days after the end of each calendar quarter, which report must cover, at a minimum, all transactions during the quarter.",
+      "order": 24
+    },
+    {
+      "id": "17 CFR 275.204A-1(b)(3)",
+      "parent": "17 CFR 275.204A-1(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(b)(3)",
+      "title": "Exceptions from reporting requirements",
+      "text": "Your code of ethics need not require an access person to submit:",
+      "order": 25
+    },
+    {
+      "id": "17 CFR 275.204A-1(b)(3)(i)",
+      "parent": "17 CFR 275.204A-1(b)(3)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(b)(3)(i)",
+      "text": "Any report with respect to securities held in accounts over which the access person had no direct or indirect influence or control;",
+      "order": 26
+    },
+    {
+      "id": "17 CFR 275.204A-1(b)(3)(ii)",
+      "parent": "17 CFR 275.204A-1(b)(3)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(b)(3)(ii)",
+      "text": "A transaction report with respect to transactions effected pursuant to an automatic investment plan;",
+      "order": 27
+    },
+    {
+      "id": "17 CFR 275.204A-1(b)(3)(iii)",
+      "parent": "17 CFR 275.204A-1(b)(3)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(b)(3)(iii)",
+      "text": "A transaction report if the report would duplicate information contained in broker trade confirmations or account statements that you hold in your records so long as you receive the confirmations or statements no later than 30 days after the end of the applicable calendar quarter.",
+      "order": 28
+    },
+    {
+      "id": "17 CFR 275.204A-1(c)",
+      "parent": "17 CFR 275.204A-1",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(c)",
+      "title": "Pre-approval of certain investments",
+      "text": "Your code of ethics must require your access persons to obtain your approval before they directly or indirectly acquire beneficial ownership in any security in an initial public offering or in a limited offering.",
+      "order": 29
+    },
+    {
+      "id": "17 CFR 275.204A-1(d)",
+      "parent": "17 CFR 275.204A-1",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(d)",
+      "title": "Small advisers",
+      "text": "If you have only one access person (i.e., yourself), you are not required to submit reports to yourself or to obtain your own approval for investments in any security in an initial public offering or in a limited offering, if you maintain records of all of your holdings and transactions that this section would otherwise require you to report.",
+      "order": 30
+    },
+    {
+      "id": "17 CFR 275.204A-1(e)",
+      "parent": "17 CFR 275.204A-1",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(e)",
+      "title": "Definitions",
+      "text": "For the purpose of this section:",
+      "order": 31
+    },
+    {
+      "id": "17 CFR 275.204A-1(e)(1)",
+      "parent": "17 CFR 275.204A-1(e)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(e)(1)",
+      "text": "Access person means:",
+      "order": 32
+    },
+    {
+      "id": "17 CFR 275.204A-1(e)(1)(i)",
+      "parent": "17 CFR 275.204A-1(e)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(e)(1)(i)",
+      "text": "Any of your supervised persons:",
+      "order": 33
+    },
+    {
+      "id": "17 CFR 275.204A-1(e)(1)(i)(A)",
+      "parent": "17 CFR 275.204A-1(e)(1)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(e)(1)(i)(A)",
+      "text": "Who has access to nonpublic information regarding any clients' purchase or sale of securities, or nonpublic information regarding the portfolio holdings of any reportable fund, or",
+      "order": 34
+    },
+    {
+      "id": "17 CFR 275.204A-1(e)(1)(i)(B)",
+      "parent": "17 CFR 275.204A-1(e)(1)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(e)(1)(i)(B)",
+      "text": "Who is involved in making securities recommendations to clients, or who has access to such recommendations that are nonpublic.",
+      "order": 35
+    },
+    {
+      "id": "17 CFR 275.204A-1(e)(1)(ii)",
+      "parent": "17 CFR 275.204A-1(e)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(e)(1)(ii)",
+      "text": "If providing investment advice is your primary business, all of your directors, officers and partners are presumed to be access persons.",
+      "order": 36
+    },
+    {
+      "id": "17 CFR 275.204A-1(e)(2)",
+      "parent": "17 CFR 275.204A-1(e)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(e)(2)",
+      "text": "Automatic investment plan means a program in which regular periodic purchases (or withdrawals) are made automatically in (or from) investment accounts in accordance with a predetermined schedule and allocation. An automatic investment plan includes a dividend reinvestment plan.",
+      "order": 37
+    },
+    {
+      "id": "17 CFR 275.204A-1(e)(3)",
+      "parent": "17 CFR 275.204A-1(e)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(e)(3)",
+      "text": "Beneficial ownership is interpreted in the same manner as it would be under § 240.16a-1(a)(2) of this chapter in determining whether a person has beneficial ownership of a security for purposes of section 16 of the Securities Exchange Act of 1934 (15 U.S.C. 78p) and the rules and regulations thereunder. Any report required by paragraph (b) of this section may contain a statement that the report will not be construed as an admission that the person making the report has any direct or indirect beneficial ownership in the security to which the report relates.",
+      "order": 38
+    },
+    {
+      "id": "17 CFR 275.204A-1(e)(4)",
+      "parent": "17 CFR 275.204A-1(e)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(e)(4)",
+      "text": "Federal securities laws means the Securities Act of 1933 (15 U.S.C. 77a-aa), the Securities Exchange Act of 1934 (15 U.S.C. 78a-mm), the Sarbanes-Oxley Act of 2002 (Pub. L. 107-204, 116 Stat. 745 (2002)), the Investment Company Act of 1940 (15 U.S.C. 80a), the Investment Advisers Act of 1940 (15 U.S.C. 80b), title V of the Gramm-Leach-Bliley Act (Pub. L. 106-102, 113 Stat. 1338 (1999), any rules adopted by the Commission under any of these statutes, the Bank Secrecy Act (31 U.S.C. 5311-5314; 5316-5332) as it applies to funds and investment advisers, and any rules adopted thereunder by the Commission or the Department of the Treasury.",
+      "order": 39
+    },
+    {
+      "id": "17 CFR 275.204A-1(e)(5)",
+      "parent": "17 CFR 275.204A-1(e)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(e)(5)",
+      "text": "Fund means an investment company registered under the Investment Company Act.",
+      "order": 40
+    },
+    {
+      "id": "17 CFR 275.204A-1(e)(6)",
+      "parent": "17 CFR 275.204A-1(e)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(e)(6)",
+      "text": "Initial public offering means an offering of securities registered under the Securities Act of 1933 (15 U.S.C. 77a), the issuer of which, immediately before the registration, was not subject to the reporting requirements of sections 13 or 15(d) of the Securities Exchange Act of 1934 (15 U.S.C. 78m or 78o(d)).",
+      "order": 41
+    },
+    {
+      "id": "17 CFR 275.204A-1(e)(7)",
+      "parent": "17 CFR 275.204A-1(e)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(e)(7)",
+      "text": "Limited offering means an offering that is exempt from registration under the Securities Act of 1933 pursuant to section 4(a)(2) or section 4(a)(5) (15 U.S.C. 77d(a)(2) or 77d(a)(5)) or pursuant to §§ 230.504 or 230.506 of this chapter.",
+      "order": 42
+    },
+    {
+      "id": "17 CFR 275.204A-1(e)(8)",
+      "parent": "17 CFR 275.204A-1(e)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(e)(8)",
+      "text": "Purchase or sale of a security includes, among other things, the writing of an option to purchase or sell a security.",
+      "order": 43
+    },
+    {
+      "id": "17 CFR 275.204A-1(e)(9)",
+      "parent": "17 CFR 275.204A-1(e)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(e)(9)",
+      "text": "Reportable fund means:",
+      "order": 44
+    },
+    {
+      "id": "17 CFR 275.204A-1(e)(9)(i)",
+      "parent": "17 CFR 275.204A-1(e)(9)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(e)(9)(i)",
+      "text": "Any fund for which you serve as an investment adviser as defined in section 2(a)(20) of the Investment Company Act of 1940 (15 U.S.C. 80a-2(a)(20)) (i.e., in most cases you must be approved by the fund's board of directors before you can serve); or",
+      "order": 45
+    },
+    {
+      "id": "17 CFR 275.204A-1(e)(9)(ii)",
+      "parent": "17 CFR 275.204A-1(e)(9)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(e)(9)(ii)",
+      "text": "Any fund whose investment adviser or principal underwriter controls you, is controlled by you, or is under common control with you. For purposes of this section, control has the same meaning as it does in section 2(a)(9) of the Investment Company Act of 1940 (15 U.S.C. 80a-2(a)(9)).",
+      "order": 46
+    },
+    {
+      "id": "17 CFR 275.204A-1(e)(10)",
+      "parent": "17 CFR 275.204A-1(e)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(e)(10)",
+      "text": "Reportable security means a security as defined in section 202(a)(18) of the Act (15 U.S.C. 80b-2(a)(18)), except that it does not include:",
+      "order": 47
+    },
+    {
+      "id": "17 CFR 275.204A-1(e)(10)(i)",
+      "parent": "17 CFR 275.204A-1(e)(10)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(e)(10)(i)",
+      "text": "Direct obligations of the Government of the United States;",
+      "order": 48
+    },
+    {
+      "id": "17 CFR 275.204A-1(e)(10)(ii)",
+      "parent": "17 CFR 275.204A-1(e)(10)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(e)(10)(ii)",
+      "text": "Bankers' acceptances, bank certificates of deposit, commercial paper and high quality short-term debt instruments, including repurchase agreements;",
+      "order": 49
+    },
+    {
+      "id": "17 CFR 275.204A-1(e)(10)(iii)",
+      "parent": "17 CFR 275.204A-1(e)(10)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(e)(10)(iii)",
+      "text": "Shares issued by money market funds;",
+      "order": 50
+    },
+    {
+      "id": "17 CFR 275.204A-1(e)(10)(iv)",
+      "parent": "17 CFR 275.204A-1(e)(10)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(e)(10)(iv)",
+      "text": "Shares issued by open-end funds other than reportable funds; and",
+      "order": 51
+    },
+    {
+      "id": "17 CFR 275.204A-1(e)(10)(v)",
+      "parent": "17 CFR 275.204A-1(e)(10)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.204A-1(e)(10)(v)",
+      "text": "Shares issued by unit investment trusts that are invested exclusively in one or more open-end funds, none of which are reportable funds.",
+      "order": 52
+    }
+  ]
+}

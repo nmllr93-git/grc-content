@@ -1,0 +1,581 @@
+{
+  "source": "us-17cfr275-206-4-2",
+  "version": "2016-12-31",
+  "upstream": {
+    "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-17/title-17.xml?part=275&section=275.206%284%29-2",
+    "sha256": "c0f3a933c46dfe2403c02e0b7fffd7588e67d836c23c318d2c6b9be68e814320",
+    "retrievedAt": "2026-12-21T02:07:34.7857776+00:00",
+    "publisherVersion": "eCFR up to date as of 2026-12-17"
+  },
+  "items": [
+    {
+      "id": "17 CFR 275.206(4)-2",
+      "kind": "section",
+      "label": "17 CFR 275.206(4)-2",
+      "title": "Custody of funds or securities of clients by investment advisers",
+      "order": 1,
+      "props": {
+        "source-note": "75 FR 1484, Jan. 11, 2010"
+      }
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(a)",
+      "parent": "17 CFR 275.206(4)-2",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(a)",
+      "title": "Safekeeping required",
+      "text": "If you are an investment adviser registered or required to be registered under section 203 of the Act (15 U.S.C. 80b-3), it is a fraudulent, deceptive, or manipulative act, practice or course of business within the meaning of section 206(4) of the Act (15 U.S.C. 80b-6(4)) for you to have custody of client funds or securities unless:",
+      "order": 2
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(a)(1)",
+      "parent": "17 CFR 275.206(4)-2(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(a)(1)",
+      "title": "Qualified custodian",
+      "text": "A qualified custodian maintains those funds and securities:",
+      "order": 3
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(a)(1)(i)",
+      "parent": "17 CFR 275.206(4)-2(a)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(a)(1)(i)",
+      "text": "In a separate account for each client under that client's name; or",
+      "order": 4
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(a)(1)(ii)",
+      "parent": "17 CFR 275.206(4)-2(a)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(a)(1)(ii)",
+      "text": "In accounts that contain only your clients' funds and securities, under your name as agent or trustee for the clients.",
+      "order": 5
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(a)(2)",
+      "parent": "17 CFR 275.206(4)-2(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(a)(2)",
+      "title": "Notice to clients",
+      "text": "If you open an account with a qualified custodian on your client's behalf, either under the client's name or under your name as agent, you notify the client in writing of the qualified custodian's name, address, and the manner in which the funds or securities are maintained, promptly when the account is opened and following any changes to this information. If you send account statements to a client to which you are required to provide this notice, include in the notification provided to that client and in any subsequent account statement you send that client a statement urging the client to compare the account statements from the custodian with those from the adviser.",
+      "order": 6
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(a)(3)",
+      "parent": "17 CFR 275.206(4)-2(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(a)(3)",
+      "title": "Account statements to clients",
+      "text": "You have a reasonable basis, after due inquiry, for believing that the qualified custodian sends an account statement, at least quarterly, to each of your clients for which it maintains funds or securities, identifying the amount of funds and of each security in the account at the end of the period and setting forth all transactions in the account during that period.",
+      "order": 7
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(a)(4)",
+      "parent": "17 CFR 275.206(4)-2(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(a)(4)",
+      "title": "Independent verification",
+      "text": "The client funds and securities of which you have custody are verified by actual examination at least once during each calendar year, except as provided below, by an independent public accountant, pursuant to a written agreement between you and the accountant, at a time that is chosen by the accountant without prior notice or announcement to you and that is irregular from year to year. The written agreement must provide for the first examination to occur within six months of becoming subject to this paragraph, except that, if you maintain client funds or securities pursuant to this section as a qualified custodian, the agreement must provide for the first examination to occur no later than six months after obtaining the internal control report. The written agreement must require the accountant to:",
+      "order": 8
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(a)(4)(i)",
+      "parent": "17 CFR 275.206(4)-2(a)(4)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(a)(4)(i)",
+      "text": "File a certificate on Form ADV-E (17 CFR 279.8) with the Commission within 120 days of the time chosen by the accountant in paragraph (a)(4) of this section, stating that it has examined the funds and securities and describing the nature and extent of the examination;",
+      "order": 9
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(a)(4)(ii)",
+      "parent": "17 CFR 275.206(4)-2(a)(4)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(a)(4)(ii)",
+      "text": "Upon finding any material discrepancies during the course of the examination, notify the Commission within one business day of the finding, by means of a facsimile transmission or electronic mail, followed by first class mail, directed to the attention of the Director of the Office of Compliance Inspections and Examinations; and",
+      "order": 10
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(a)(4)(iii)",
+      "parent": "17 CFR 275.206(4)-2(a)(4)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(a)(4)(iii)",
+      "text": "Upon resignation or dismissal from, or other termination of, the engagement, or upon removing itself or being removed from consideration for being reappointed, file within four business days Form ADV-E accompanied by a statement that includes:",
+      "order": 11
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(a)(4)(iii)(A)",
+      "parent": "17 CFR 275.206(4)-2(a)(4)(iii)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(a)(4)(iii)(A)",
+      "text": "The date of such resignation, dismissal, removal, or other termination, and the name, address, and contact information of the accountant; and",
+      "order": 12
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(a)(4)(iii)(B)",
+      "parent": "17 CFR 275.206(4)-2(a)(4)(iii)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(a)(4)(iii)(B)",
+      "text": "An explanation of any problems relating to examination scope or procedure that contributed to such resignation, dismissal, removal, or other termination.",
+      "order": 13
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(a)(5)",
+      "parent": "17 CFR 275.206(4)-2(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(a)(5)",
+      "title": "Special rule for limited partnerships and limited liability companies",
+      "text": "If you or a related person is a general partner of a limited partnership (or managing member of a limited liability company, or hold a comparable position for another type of pooled investment vehicle), the account statements required under paragraph (a)(3) of this section must be sent to each limited partner (or member or other beneficial owner).",
+      "order": 14
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(a)(6)",
+      "parent": "17 CFR 275.206(4)-2(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(a)(6)",
+      "title": "Investment advisers acting as qualified custodians",
+      "text": "If you maintain, or if you have custody because a related person maintains, client funds or securities pursuant to this section as a qualified custodian in connection with advisory services you provide to clients:",
+      "order": 15
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(a)(6)(i)",
+      "parent": "17 CFR 275.206(4)-2(a)(6)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(a)(6)(i)",
+      "text": "The independent public accountant you retain to perform the independent verification required by paragraph (a)(4) of this section must be registered with, and subject to regular inspection as of the commencement of the professional engagement period, and as of each calendar year-end, by, the Public Company Accounting Oversight Board in accordance with its rules; and",
+      "order": 16
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(a)(6)(ii)",
+      "parent": "17 CFR 275.206(4)-2(a)(6)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(a)(6)(ii)",
+      "text": "You must obtain, or receive from your related person, within six months of becoming subject to this paragraph and thereafter no less frequently than once each calendar year a written internal control report prepared by an independent public accountant:",
+      "order": 17
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(a)(6)(ii)(A)",
+      "parent": "17 CFR 275.206(4)-2(a)(6)(ii)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(a)(6)(ii)(A)",
+      "text": "The internal control report must include an opinion of an independent public accountant as to whether controls have been placed in operation as of a specific date, and are suitably designed and are operating effectively to meet control objectives relating to custodial services, including the safeguarding of funds and securities held by either you or a related person on behalf of your advisory clients, during the year;",
+      "order": 18
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(a)(6)(ii)(B)",
+      "parent": "17 CFR 275.206(4)-2(a)(6)(ii)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(a)(6)(ii)(B)",
+      "text": "The independent public accountant must verify that the funds and securities are reconciled to a custodian other than you or your related person; and",
+      "order": 19
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(a)(6)(ii)(C)",
+      "parent": "17 CFR 275.206(4)-2(a)(6)(ii)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(a)(6)(ii)(C)",
+      "text": "The independent public accountant must be registered with, and subject to regular inspection as of the commencement of the professional engagement period, and as of each calendar year-end, by, the Public Company Accounting Oversight Board in accordance with its rules.",
+      "order": 20
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(a)(7)",
+      "parent": "17 CFR 275.206(4)-2(a)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(a)(7)",
+      "title": "Independent representatives",
+      "text": "A client may designate an independent representative to receive, on his behalf, notices and account statements as required under paragraphs (a)(2) and (a)(3) of this section.",
+      "order": 21
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(b)",
+      "parent": "17 CFR 275.206(4)-2",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(b)",
+      "title": "Exceptions",
+      "order": 22
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(b)(1)",
+      "parent": "17 CFR 275.206(4)-2(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(b)(1)",
+      "title": "Shares of mutual funds",
+      "text": "With respect to shares of an open-end company as defined in section 5(a)(1) of the Investment Company Act of 1940 (15 U.S.C. 80a-5(a)(1)) (“mutual fund”), you may use the mutual fund's transfer agent in lieu of a qualified custodian for purposes of complying with paragraph (a) of this section.",
+      "order": 23
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(b)(2)",
+      "parent": "17 CFR 275.206(4)-2(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(b)(2)",
+      "title": "Certain privately offered securities",
+      "order": 24
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(b)(2)(i)",
+      "parent": "17 CFR 275.206(4)-2(b)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(b)(2)(i)",
+      "text": "You are not required to comply with paragraph (a)(1) of this section with respect to securities that are:",
+      "order": 25
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(b)(2)(i)(A)",
+      "parent": "17 CFR 275.206(4)-2(b)(2)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(b)(2)(i)(A)",
+      "text": "Acquired from the issuer in a transaction or chain of transactions not involving any public offering;",
+      "order": 26
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(b)(2)(i)(B)",
+      "parent": "17 CFR 275.206(4)-2(b)(2)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(b)(2)(i)(B)",
+      "text": "Uncertificated, and ownership thereof is recorded only on the books of the issuer or its transfer agent in the name of the client; and",
+      "order": 27
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(b)(2)(i)(C)",
+      "parent": "17 CFR 275.206(4)-2(b)(2)(i)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(b)(2)(i)(C)",
+      "text": "Transferable only with prior consent of the issuer or holders of the outstanding securities of the issuer.",
+      "order": 28
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(b)(2)(ii)",
+      "parent": "17 CFR 275.206(4)-2(b)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(b)(2)(ii)",
+      "text": "Notwithstanding paragraph (b)(2)(i) of this section, the provisions of this paragraph (b)(2) are available with respect to securities held for the account of a limited partnership (or a limited liability company, or other type of pooled investment vehicle) only if the limited partnership is audited, and the audited financial statements are distributed, as described in paragraph (b)(4) of this section.",
+      "order": 29
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(b)(3)",
+      "parent": "17 CFR 275.206(4)-2(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(b)(3)",
+      "title": "Fee deduction",
+      "text": "Notwithstanding paragraph (a)(4) of this section, you are not required to obtain an independent verification of client funds and securities maintained by a qualified custodian if:",
+      "order": 30
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(b)(3)(i)",
+      "parent": "17 CFR 275.206(4)-2(b)(3)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(b)(3)(i)",
+      "text": "you have custody of the funds and securities solely as a consequence of your authority to make withdrawals from client accounts to pay your advisory fee; and",
+      "order": 31
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(b)(3)(ii)",
+      "parent": "17 CFR 275.206(4)-2(b)(3)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(b)(3)(ii)",
+      "text": "if the qualified custodian is a related person, you can rely on paragraph (b)(6) of this section.",
+      "order": 32
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(b)(4)",
+      "parent": "17 CFR 275.206(4)-2(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(b)(4)",
+      "title": "Limited partnerships subject to annual audit",
+      "text": "You are not required to comply with paragraphs (a)(2) and (a)(3) of this section and you shall be deemed to have complied with paragraph (a)(4) of this section with respect to the account of a limited partnership (or limited liability company, or another type of pooled investment vehicle) that is subject to audit (as defined in rule 1-02(d) of Regulation S-X (17 CFR 210.1-02(d))):",
+      "order": 33
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(b)(4)(i)",
+      "parent": "17 CFR 275.206(4)-2(b)(4)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(b)(4)(i)",
+      "text": "At least annually and distributes its audited financial statements prepared in accordance with generally accepted accounting principles to all limited partners (or members or other beneficial owners) within 120 days of the end of its fiscal year;",
+      "order": 34
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(b)(4)(ii)",
+      "parent": "17 CFR 275.206(4)-2(b)(4)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(b)(4)(ii)",
+      "text": "By an independent public accountant that is registered with, and subject to regular inspection as of the commencement of the professional engagement period, and as of each calendar year-end, by, the Public Company Accounting Oversight Board in accordance with its rules; and",
+      "order": 35
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(b)(4)(iii)",
+      "parent": "17 CFR 275.206(4)-2(b)(4)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(b)(4)(iii)",
+      "text": "Upon liquidation and distributes its audited financial statements prepared in accordance with generally accepted accounting principles to all limited partners (or members or other beneficial owners) promptly after the completion of such audit.",
+      "order": 36
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(b)(5)",
+      "parent": "17 CFR 275.206(4)-2(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(b)(5)",
+      "title": "Registered investment companies",
+      "text": "You are not required to comply with this section (17 CFR 275.206(4)-2) with respect to the account of an investment company registered under the Investment Company Act of 1940 (15 U.S.C. 80a-1 to 80a-64).",
+      "order": 37
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(b)(6)",
+      "parent": "17 CFR 275.206(4)-2(b)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(b)(6)",
+      "title": "Certain Related Persons",
+      "text": "Notwithstanding paragraph (a)(4) of this section, you are not required to obtain an independent verification of client funds and securities if:",
+      "order": 38
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(b)(6)(i)",
+      "parent": "17 CFR 275.206(4)-2(b)(6)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(b)(6)(i)",
+      "text": "you have custody under this rule solely because a related person holds, directly or indirectly, client funds or securities, or has any authority to obtain possession of them, in connection with advisory services you provide to clients; and",
+      "order": 39
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(b)(6)(ii)",
+      "parent": "17 CFR 275.206(4)-2(b)(6)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(b)(6)(ii)",
+      "text": "your related person is operationally independent of you.",
+      "order": 40
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(c)",
+      "parent": "17 CFR 275.206(4)-2",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(c)",
+      "title": "Delivery to Related Person",
+      "text": "Sending an account statement under paragraph (a)(5) of this section or distributing audited financial statements under paragraph (b)(4) of this section shall not satisfy the requirements of this section if such account statements or financial statements are sent solely to limited partners (or members or other beneficial owners) that themselves are limited partnerships (or limited liability companies, or another type of pooled investment vehicle) and are your related persons.",
+      "order": 41
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(d)",
+      "parent": "17 CFR 275.206(4)-2",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(d)",
+      "title": "Definitions",
+      "text": "For the purposes of this section:",
+      "order": 42
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(d)(1)",
+      "parent": "17 CFR 275.206(4)-2(d)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(d)(1)",
+      "text": "Control means the power, directly or indirectly, to direct the management or policies of a person, whether through ownership of securities, by contract, or otherwise. Control includes:",
+      "order": 43
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(d)(1)(i)",
+      "parent": "17 CFR 275.206(4)-2(d)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(d)(1)(i)",
+      "text": "Each of your firm's officers, partners, or directors exercising executive responsibility (or persons having similar status or functions) is presumed to control your firm;",
+      "order": 44
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(d)(1)(ii)",
+      "parent": "17 CFR 275.206(4)-2(d)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(d)(1)(ii)",
+      "text": "A person is presumed to control a corporation if the person:",
+      "order": 45
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(d)(1)(ii)(A)",
+      "parent": "17 CFR 275.206(4)-2(d)(1)(ii)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(d)(1)(ii)(A)",
+      "text": "Directly or indirectly has the right to vote 25 percent or more of a class of the corporation's voting securities; or",
+      "order": 46
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(d)(1)(ii)(B)",
+      "parent": "17 CFR 275.206(4)-2(d)(1)(ii)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(d)(1)(ii)(B)",
+      "text": "Has the power to sell or direct the sale of 25 percent or more of a class of the corporation's voting securities;",
+      "order": 47
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(d)(1)(iii)",
+      "parent": "17 CFR 275.206(4)-2(d)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(d)(1)(iii)",
+      "text": "A person is presumed to control a partnership if the person has the right to receive upon dissolution, or has contributed, 25 percent or more of the capital of the partnership;",
+      "order": 48
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(d)(1)(iv)",
+      "parent": "17 CFR 275.206(4)-2(d)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(d)(1)(iv)",
+      "text": "A person is presumed to control a limited liability company if the person:",
+      "order": 49
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(d)(1)(iv)(A)",
+      "parent": "17 CFR 275.206(4)-2(d)(1)(iv)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(d)(1)(iv)(A)",
+      "text": "Directly or indirectly has the right to vote 25 percent or more of a class of the interests of the limited liability company;",
+      "order": 50
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(d)(1)(iv)(B)",
+      "parent": "17 CFR 275.206(4)-2(d)(1)(iv)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(d)(1)(iv)(B)",
+      "text": "Has the right to receive upon dissolution, or has contributed, 25 percent or more of the capital of the limited liability company; or",
+      "order": 51
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(d)(1)(iv)(C)",
+      "parent": "17 CFR 275.206(4)-2(d)(1)(iv)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(d)(1)(iv)(C)",
+      "text": "Is an elected manager of the limited liability company; or",
+      "order": 52
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(d)(1)(v)",
+      "parent": "17 CFR 275.206(4)-2(d)(1)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(d)(1)(v)",
+      "text": "A person is presumed to control a trust if the person is a trustee or managing agent of the trust.",
+      "order": 53
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(d)(2)",
+      "parent": "17 CFR 275.206(4)-2(d)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(d)(2)",
+      "text": "Custody means holding, directly or indirectly, client funds or securities, or having any authority to obtain possession of them. You have custody if a related person holds, directly or indirectly, client funds or securities, or has any authority to obtain possession of them, in connection with advisory services you provide to clients. Custody includes:",
+      "order": 54
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(d)(2)(i)",
+      "parent": "17 CFR 275.206(4)-2(d)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(d)(2)(i)",
+      "text": "Possession of client funds or securities (but not of checks drawn by clients and made payable to third parties) unless you receive them inadvertently and you return them to the sender promptly but in any case within three business days of receiving them;",
+      "order": 55
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(d)(2)(ii)",
+      "parent": "17 CFR 275.206(4)-2(d)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(d)(2)(ii)",
+      "text": "Any arrangement (including a general power of attorney) under which you are authorized or permitted to withdraw client funds or securities maintained with a custodian upon your instruction to the custodian; and",
+      "order": 56
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(d)(2)(iii)",
+      "parent": "17 CFR 275.206(4)-2(d)(2)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(d)(2)(iii)",
+      "text": "Any capacity (such as general partner of a limited partnership, managing member of a limited liability company or a comparable position for another type of pooled investment vehicle, or trustee of a trust) that gives you or your supervised person legal ownership of or access to client funds or securities.",
+      "order": 57
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(d)(3)",
+      "parent": "17 CFR 275.206(4)-2(d)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(d)(3)",
+      "text": "Independent public accountant means a public accountant that meets the standards of independence described in rule 2-01(b) and (c) of Regulation S-X (17 CFR 210.2-01(b) and (c)).",
+      "order": 58
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(d)(4)",
+      "parent": "17 CFR 275.206(4)-2(d)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(d)(4)",
+      "text": "Independent representative means a person that:",
+      "order": 59
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(d)(4)(i)",
+      "parent": "17 CFR 275.206(4)-2(d)(4)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(d)(4)(i)",
+      "text": "Acts as agent for an advisory client, including in the case of a pooled investment vehicle, for limited partners of a limited partnership (or members of a limited liability company, or other beneficial owners of another type of pooled investment vehicle) and by law or contract is obliged to act in the best interest of the advisory client or the limited partners (or members, or other beneficial owners);",
+      "order": 60
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(d)(4)(ii)",
+      "parent": "17 CFR 275.206(4)-2(d)(4)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(d)(4)(ii)",
+      "text": "Does not control, is not controlled by, and is not under common control with you; and",
+      "order": 61
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(d)(4)(iii)",
+      "parent": "17 CFR 275.206(4)-2(d)(4)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(d)(4)(iii)",
+      "text": "Does not have, and has not had within the past two years, a material business relationship with you.",
+      "order": 62
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(d)(5)",
+      "parent": "17 CFR 275.206(4)-2(d)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(d)(5)",
+      "text": "Operationally independent: for purposes of paragraph (b)(6) of this section, a related person is presumed not to be operationally independent unless each of the following conditions is met and no other circumstances can reasonably be expected to compromise the operational independence of the related person: (i) Client assets in the custody of the related person are not subject to claims of the adviser's creditors; (ii) advisory personnel do not have custody or possession of, or direct or indirect access to client assets of which the related person has custody, or the power to control the disposition of such client assets to third parties for the benefit of the adviser or its related persons, or otherwise have the opportunity to misappropriate such client assets; (iii) advisory personnel and personnel of the related person who have access to advisory client assets are not under common supervision; and (iv) advisory personnel do not hold any position with the related person or share premises with the related person.",
+      "order": 63
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(d)(6)",
+      "parent": "17 CFR 275.206(4)-2(d)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(d)(6)",
+      "text": "Qualified custodian means:",
+      "order": 64
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(d)(6)(i)",
+      "parent": "17 CFR 275.206(4)-2(d)(6)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(d)(6)(i)",
+      "text": "A bank as defined in section 202(a)(2) of the Advisers Act (15 U.S.C. 80b-2(a)(2)) or a savings association as defined in section 3(b)(1) of the Federal Deposit Insurance Act (12 U.S.C. 1813(b)(1)) that has deposits insured by the Federal Deposit Insurance Corporation under the Federal Deposit Insurance Act (12 U.S.C. 1811);",
+      "order": 65
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(d)(6)(ii)",
+      "parent": "17 CFR 275.206(4)-2(d)(6)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(d)(6)(ii)",
+      "text": "A broker-dealer registered under section 15(b)(1) of the Securities Exchange Act of 1934 (15 U.S.C. 78o(b)(1)), holding the client assets in customer accounts;",
+      "order": 66
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(d)(6)(iii)",
+      "parent": "17 CFR 275.206(4)-2(d)(6)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(d)(6)(iii)",
+      "text": "A futures commission merchant registered under section 4f(a) of the Commodity Exchange Act (7 U.S.C. 6f(a)), holding the client assets in customer accounts, but only with respect to clients' funds and security futures, or other securities incidental to transactions in contracts for the purchase or sale of a commodity for future delivery and options thereon; and",
+      "order": 67
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(d)(6)(iv)",
+      "parent": "17 CFR 275.206(4)-2(d)(6)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(d)(6)(iv)",
+      "text": "A foreign financial institution that customarily holds financial assets for its customers, provided that the foreign financial institution keeps the advisory clients' assets in customer accounts segregated from its proprietary assets.",
+      "order": 68
+    },
+    {
+      "id": "17 CFR 275.206(4)-2(d)(7)",
+      "parent": "17 CFR 275.206(4)-2(d)",
+      "kind": "paragraph",
+      "label": "17 CFR 275.206(4)-2(d)(7)",
+      "text": "Related person means any person, directly or indirectly, controlling or controlled by you, and any person that is under common control with you.",
+      "order": 69
+    }
+  ]
+}
