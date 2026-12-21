@@ -8,7 +8,7 @@ status: active
 edition: Rev. 5
 official-url: https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final
 license: US government work, public domain in the US
-notes: "Includes SP 800-53B Low, Moderate and High baselines as a baselines detail on each control."
+notes: "Includes SP 800-53B Low, Moderate and High baselines as a baselines detail on each control, and the FedRAMP Rev5 Certification Class B, C and D lists (rule FRC-CSF-BSL in the FedRAMP rules file) as a fedramp-classes detail. The app shows both in the citation's Details field from grc ADR 0640 on, and refreshes an already loaded 2026-10-22 version in place."
 loader:
   type: oscal
   catalog-url: https://raw.githubusercontent.com/usnistgov/oscal-content/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json
@@ -16,5 +16,6 @@ loader:
     low: https://raw.githubusercontent.com/usnistgov/oscal-content/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_LOW-baseline_profile.json
     moderate: https://raw.githubusercontent.com/usnistgov/oscal-content/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_MODERATE-baseline_profile.json
     high: https://raw.githubusercontent.com/usnistgov/oscal-content/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_HIGH-baseline_profile.json
+  fedramp-classes: https://raw.githubusercontent.com/FedRAMP/rules/2026/fedramp-consolidated-rules.json
 mappable:
   kinds: [control, enhancement]

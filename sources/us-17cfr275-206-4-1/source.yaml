@@ -1,0 +1,15 @@
+id: us-17cfr275-206-4-1
+name: "SEC Investment Adviser Marketing Rule (17 CFR 275.206(4)-1)"
+short-name: "SEC 206(4)-1"
+owner: Securities and Exchange Commission (SEC)
+jurisdiction: US federal regulation
+content-level: full
+status: planned
+official-url: https://www.ecfr.gov/current/title-17/section-275.206(4)-1
+license: US federal regulation, public domain
+notes: "Advertisements, testimonials and endorsements, third-party ratings, performance presentation."
+loader:
+  type: ecfr
+  title: 17
+  part: "275"
+  section: "275.206(4)-1"
