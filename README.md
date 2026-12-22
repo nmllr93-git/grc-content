@@ -54,8 +54,14 @@ mapping targets, and release files carry a `mappable: true/false` flag on every 
      Official Journal. The version is the consolidated text's date. EUR-Lex is blocked in the Claude sandbox; it
      loads on the self-hosted runner.
      EUR-Lex answers automated downloads with a bot check (HTTP 202, empty page). When that happens the loader
-     uses a pinned copy saved once from a browser, `sources/{id}/pinned/{CELEX}.html.gz`, and notes this in the
-     version's upstream details. The live page is always tried first.
+     reads the same document from the EU Publications Office (Cellar), the EU's own service for automated downloads,
+     and only then a pinned copy saved once from a browser, `sources/{id}/pinned/{CELEX}.html.gz`. The live page is
+     always tried first. An act with no consolidated text yet (DORA) is read from the Official Journal and needs
+     `published:`.
+   - NIST frameworks from the CPRT JSON export (`cprt` loader). The export has no date, so `published:` sets the version.
+   - UK law from legislation.gov.uk XML (`uk-legislation` loader). The version is the date of the latest change in force.
+   - US Code chapters from govinfo HTML (`uscode` loader). The version is the "current through" date in the file; change
+     the year in `url:` when govinfo publishes the next edition.
 2. If any text changed, a new version folder is written (old ones are never touched) and a pull
    request opens with the list of changed citations. **Merging that pull request is the approval.**
 3. **Release** (`.github/workflows/release.yml`, run by hand): builds `grc-content-{version}.zip`

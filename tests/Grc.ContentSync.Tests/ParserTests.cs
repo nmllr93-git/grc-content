@@ -310,6 +310,13 @@ public class EcfrClauseTests
         Assert.Equal("Keep records.", items.Single(i => i.Id == "48 CFR 252.204-7999(b)(2)").Text);
         Assert.DoesNotContain(items, i => i.Text?.Contains("End of clause", StringComparison.Ordinal) == true);
     }
+
+    [Fact]
+    public void Far_wording_insert_the_following_clause_is_recognised()
+    {
+        var items = EcfrParser.Parse(Xml.Replace("use the following clause", "insert the following clause", StringComparison.Ordinal));
+        Assert.Contains(items, i => i.Id == "48 CFR 252.204-7999(b)(2)");
+    }
 }
 
 public class EcfrSampleExtractTests

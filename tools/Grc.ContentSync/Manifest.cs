@@ -34,15 +34,22 @@ public sealed class SourceManifest
 
 public sealed class LoaderSpec
 {
-    /// <summary>oscal | ecfr | manual | fedramp-rules | eurlex.</summary>
+    /// <summary>oscal | ecfr | manual | fedramp-rules | eurlex | cprt | uk-legislation | uscode.</summary>
     public string Type { get; set; } = "";
 
-    /// <summary>fedramp-rules: the consolidated rules JSON. eurlex: the act's document URL.</summary>
+    /// <summary>fedramp-rules: the consolidated rules JSON. eurlex, cprt, uk-legislation, uscode: the document URL.</summary>
     public string? Url { get; set; }
     /// <summary>eurlex: Official Journal text the recitals are read from (consolidated texts leave them out).</summary>
     public string? RecitalsUrl { get; set; }
     /// <summary>eurlex: how citations start, e.g. "GDPR" gives "GDPR Art. 5(1)(a)". Defaults to short-name.</summary>
     public string? CitePrefix { get; set; }
+
+    /// <summary>cprt: element types that make the tree, outermost first, e.g. function, category, subcategory.</summary>
+    public List<string>? Levels { get; set; }
+    /// <summary>cprt: element types joined into guidance, each with the heading of its list ("" for running text).</summary>
+    public Dictionary<string, string>? Guidance { get; set; }
+    /// <summary>cprt: the edition's date (yyyy-MM-dd), used as the version because the file carries none.</summary>
+    public string? Published { get; set; }
 
     // oscal
     public string? CatalogUrl { get; set; }
