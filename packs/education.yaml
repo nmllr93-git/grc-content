@@ -1,0 +1,6 @@
+id: education
+name: Education and children's privacy
+description: Schools, colleges and services for children. FERPA student records (34 CFR 99) and COPPA children's online privacy (16 CFR 312).
+sources:
+  - us-34cfr99
+  - us-16cfr312

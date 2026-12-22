@@ -1,0 +1,10 @@
+id: public-company
+name: Public companies (SOX)
+description: Internal control over financial reporting. The Sarbanes-Oxley Act, the SEC rules on management assessment and certifications (Regulation S-K Item 308, Rules 13a-14 and 13a-15), and the COSO internal control principles and COBIT objectives as indexes.
+sources:
+  - us-sox
+  - us-17cfr229-308
+  - us-17cfr240-13a-14
+  - us-17cfr240-13a-15
+  - coso-icif-2013
+  - isaca-cobit
