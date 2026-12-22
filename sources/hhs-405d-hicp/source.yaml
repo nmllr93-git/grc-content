@@ -3,11 +3,11 @@ name: "Health Industry Cybersecurity Practices (HICP, 405(d))"
 short-name: "HICP (405(d))"
 owner: HHS 405(d) Program
 jurisdiction: US healthcare (voluntary)
-content-level: reference
+content-level: full
 status: active
 official-url: https://hhscyber.hhs.gov/
 license: US government work, public domain in the US
-notes: "Manual index (Dec 2026): the ten HICP cybersecurity practices and their sub-practices in the 2023 edition, taken from the contents of Technical Volume 1 (small organizations, 22 sub-practices coded S) and Technical Volume 2 (medium organizations, 41 coded M; large organizations, 31 coded L), with short summaries in our words. Practice titles for practices 8, 9, and 10 follow the 2023 main document; practice IDs are unchanged from the first index. Reference level: no guidance text is copied here; a fuller loader can follow because this is a US government work. Edit manual-citations.json to change entries; sync writes the version folder."
+notes: "The ten HICP cybersecurity practices and their sub-practices in the 2023 edition, with the publisher text of each sub-practice from Technical Volume 1 (small organizations, 22 coded S) and Technical Volume 2 (medium, 41 coded M; large, 31 coded L), its NIST CSF 1.1 references as a detail, and a short summary in our words. Tables and side boxes are named but not copied; footnotes are left out. Edit manual-citations.json to change entries; sync writes the version folder."
 mappable:
   kinds: [subpractice]
 loader:

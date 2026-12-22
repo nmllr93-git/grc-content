@@ -1,0 +1,15 @@
+id: nist-sp800-30-r1
+name: "NIST SP 800-30 Rev. 1, Guide for Conducting Risk Assessments"
+short-name: "NIST SP 800-30 R1"
+owner: National Institute of Standards and Technology (NIST)
+jurisdiction: US (voluntary; federal agencies)
+content-level: full
+status: active
+edition: "Rev. 1 (September 2012)"
+official-url: https://csrc.nist.gov/pubs/sp/800/30/r1/final
+license: "US government work, public domain in the US; NIST asks to be credited."
+notes: "The risk assessment process in chapter 3: four steps and their tasks, with NIST's supplemental guidance and summaries of key activities. Background chapters, footnotes and the appendix tables (threat, likelihood and impact scales) are not included. Edit manual-citations.json to change entries; sync writes the version folder."
+loader:
+  type: manual
+mappable:
+  kinds: [task]

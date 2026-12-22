@@ -1,0 +1,15 @@
+id: nist-sp800-34-r1
+name: "NIST SP 800-34 Rev. 1, Contingency Planning Guide for Federal Information Systems"
+short-name: "NIST SP 800-34 R1"
+owner: National Institute of Standards and Technology (NIST)
+jurisdiction: US (voluntary; federal agencies)
+content-level: full
+status: active
+edition: "Rev. 1 (May 2010, updated November 2010)"
+official-url: https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final
+license: "US government work, public domain in the US; NIST asks to be credited."
+notes: "Chapters 3 and 4: the contingency planning process (policy, business impact analysis, preventive controls, strategies, testing and maintenance) and contingency plan development. Figures, tables, side boxes, footnotes and the platform chapter are not included. Edit manual-citations.json to change entries; sync writes the version folder."
+loader:
+  type: manual
+mappable:
+  kinds: [section, subsection]

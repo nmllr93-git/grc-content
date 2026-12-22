@@ -1,0 +1,1905 @@
+{
+ "version": "2026-12-08",
+ "items": [
+  {
+   "id": "ID-P",
+   "kind": "function",
+   "label": "ID-P",
+   "title": "Identify-P",
+   "text": "Develop the organizational understanding to manage privacy risk for individuals arising from data processing.",
+   "order": 1,
+   "props": {
+    "code": "ID-P"
+   }
+  },
+  {
+   "id": "ID.IM-P",
+   "parent": "ID-P",
+   "kind": "category",
+   "label": "ID.IM-P",
+   "title": "Inventory and Mapping",
+   "text": "Data processing by systems, products, or services is understood and informs the management of privacy risk.",
+   "order": 2,
+   "props": {
+    "code": "ID.IM-P"
+   }
+  },
+  {
+   "id": "ID.IM-P1",
+   "parent": "ID.IM-P",
+   "kind": "subcategory",
+   "label": "ID.IM-P1",
+   "text": "Systems/products/services that process data are inventoried.",
+   "order": 3,
+   "props": {
+    "code": "ID.IM-P1"
+   }
+  },
+  {
+   "id": "ID.IM-P2",
+   "parent": "ID.IM-P",
+   "kind": "subcategory",
+   "label": "ID.IM-P2",
+   "text": "Owners or operators (e.g., the organization or third parties such as service providers, partners, customers, and developers) and their roles with respect to the systems/products/services and components (e.g., internal or external) that process data are inventoried.",
+   "order": 4,
+   "props": {
+    "code": "ID.IM-P2"
+   }
+  },
+  {
+   "id": "ID.IM-P3",
+   "parent": "ID.IM-P",
+   "kind": "subcategory",
+   "label": "ID.IM-P3",
+   "text": "Categories of individuals (e.g., customers, employees or prospective employees, consumers) whose data are being processed are inventoried.",
+   "order": 5,
+   "props": {
+    "code": "ID.IM-P3"
+   }
+  },
+  {
+   "id": "ID.IM-P4",
+   "parent": "ID.IM-P",
+   "kind": "subcategory",
+   "label": "ID.IM-P4",
+   "text": "Data actions of the systems/products/services are inventoried.",
+   "order": 6,
+   "props": {
+    "code": "ID.IM-P4"
+   }
+  },
+  {
+   "id": "ID.IM-P5",
+   "parent": "ID.IM-P",
+   "kind": "subcategory",
+   "label": "ID.IM-P5",
+   "text": "The purposes for the data actions are inventoried.",
+   "order": 7,
+   "props": {
+    "code": "ID.IM-P5"
+   }
+  },
+  {
+   "id": "ID.IM-P6",
+   "parent": "ID.IM-P",
+   "kind": "subcategory",
+   "label": "ID.IM-P6",
+   "text": "Data elements within the data actions are inventoried.",
+   "order": 8,
+   "props": {
+    "code": "ID.IM-P6"
+   }
+  },
+  {
+   "id": "ID.IM-P7",
+   "parent": "ID.IM-P",
+   "kind": "subcategory",
+   "label": "ID.IM-P7",
+   "text": "The data processing environment is identified (e.g., geographic location, internal, cloud, third parties).",
+   "order": 9,
+   "props": {
+    "code": "ID.IM-P7"
+   }
+  },
+  {
+   "id": "ID.IM-P8",
+   "parent": "ID.IM-P",
+   "kind": "subcategory",
+   "label": "ID.IM-P8",
+   "text": "Data processing is mapped, illustrating the data actions and associated data elements for systems/products/services, including components; roles of the component owners/operators; and interactions of individuals or third parties with the systems/products/services.",
+   "order": 10,
+   "props": {
+    "code": "ID.IM-P8"
+   }
+  },
+  {
+   "id": "ID.BE-P",
+   "parent": "ID-P",
+   "kind": "category",
+   "label": "ID.BE-P",
+   "title": "Business Environment",
+   "text": "The organization’s mission, objectives, stakeholders, and activities are understood and prioritized; this information is used to inform privacy roles, responsibilities, and risk management decisions.",
+   "order": 11,
+   "props": {
+    "code": "ID.BE-P"
+   }
+  },
+  {
+   "id": "ID.BE-P1",
+   "parent": "ID.BE-P",
+   "kind": "subcategory",
+   "label": "ID.BE-P1",
+   "text": "The organization’s role(s) in the data processing ecosystem are identified, communicated, and understood.",
+   "order": 12,
+   "props": {
+    "code": "ID.BE-P1"
+   }
+  },
+  {
+   "id": "ID.BE-P2",
+   "parent": "ID.BE-P",
+   "kind": "subcategory",
+   "label": "ID.BE-P2",
+   "text": "The organizational mission is identified, communicated, and understood and informs privacy risk management.",
+   "order": 13,
+   "props": {
+    "code": "ID.BE-P2"
+   }
+  },
+  {
+   "id": "ID.BE-P3",
+   "parent": "ID.BE-P",
+   "kind": "subcategory",
+   "label": "ID.BE-P3",
+   "text": "Systems/products/services that support organizational priorities are identified and key requirements communicated and understood.",
+   "order": 14,
+   "props": {
+    "code": "ID.BE-P3"
+   }
+  },
+  {
+   "id": "ID.BE-P4",
+   "parent": "ID.BE-P",
+   "kind": "subcategory",
+   "label": "ID.BE-P4",
+   "text": "Data processing ecosystem parties (e.g., service providers, customers, partners, product manufacturers, application developers) are identified and prioritized.",
+   "order": 15,
+   "props": {
+    "code": "ID.BE-P4"
+   }
+  },
+  {
+   "id": "ID.BE-P5",
+   "parent": "ID.BE-P",
+   "kind": "subcategory",
+   "label": "ID.BE-P5",
+   "text": "Objectives, capabilities, and services that stakeholders depend on or expect from the organization are identified, communicated, and understood.",
+   "order": 16,
+   "props": {
+    "code": "ID.BE-P5"
+   }
+  },
+  {
+   "id": "ID.BE-P6",
+   "parent": "ID.BE-P",
+   "kind": "subcategory",
+   "label": "ID.BE-P6",
+   "text": "Outcomes, capabilities, and services that the organization depends on are identified, communicated, and understood.",
+   "order": 17,
+   "props": {
+    "code": "ID.BE-P6"
+   }
+  },
+  {
+   "id": "ID.RA-P",
+   "parent": "ID-P",
+   "kind": "category",
+   "label": "ID.RA-P",
+   "title": "Risk Assessment",
+   "text": "The organization understands the privacy risks to individuals and how such privacy risks may create follow-on impacts on organizational operations, including mission, functions, other risk management priorities (e.g., compliance, financial), reputation, workforce, and culture.",
+   "order": 18,
+   "props": {
+    "code": "ID.RA-P"
+   }
+  },
+  {
+   "id": "ID.RA-P1",
+   "parent": "ID.RA-P",
+   "kind": "subcategory",
+   "label": "ID.RA-P1",
+   "text": "Contextual factors related to the systems/products/services and the data actions are identified (e.g., demographic information and privacy interests or perceptions, data sensitivity and/or types, visibility of data processing to individuals and third parties).",
+   "order": 19,
+   "props": {
+    "code": "ID.RA-P1"
+   }
+  },
+  {
+   "id": "ID.RA-P2",
+   "parent": "ID.RA-P",
+   "kind": "subcategory",
+   "label": "ID.RA-P2",
+   "text": "This Subcategory has been WITHDRAWN to keep Privacy Framework 1.1 Core outcomes technology-neutral.",
+   "order": 20,
+   "props": {
+    "code": "ID.RA-P2",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "ID.RA-P3",
+   "parent": "ID.RA-P",
+   "kind": "subcategory",
+   "label": "ID.RA-P3",
+   "text": "Potential problematic data actions and associated problems are identified and monitored.",
+   "order": 21,
+   "props": {
+    "code": "ID.RA-P3"
+   }
+  },
+  {
+   "id": "ID.RA-P4",
+   "parent": "ID.RA-P",
+   "kind": "subcategory",
+   "label": "ID.RA-P4",
+   "text": "Problematic data actions, likelihoods, and impacts are used to determine and prioritize risk.",
+   "order": 22,
+   "props": {
+    "code": "ID.RA-P4"
+   }
+  },
+  {
+   "id": "ID.RA-P5",
+   "parent": "ID.RA-P",
+   "kind": "subcategory",
+   "label": "ID.RA-P5",
+   "text": "Risk responses are identified, prioritized, and implemented.",
+   "order": 23,
+   "props": {
+    "code": "ID.RA-P5"
+   }
+  },
+  {
+   "id": "ID.RA-P6",
+   "parent": "ID.RA-P",
+   "kind": "subcategory",
+   "label": "ID.RA-P6",
+   "text": "Data processing ecosystem parties (e.g., service providers, customers, partners, product manufacturers, application developers) are assessed using a privacy risk assessment process.",
+   "order": 24,
+   "props": {
+    "code": "ID.RA-P6"
+   }
+  },
+  {
+   "id": "ID.DE-P",
+   "parent": "ID-P",
+   "kind": "category",
+   "label": "ID.DE-P",
+   "title": "Data Processing Ecosystem Risk Management",
+   "text": "Category is moved to Govern-P and renamed GV.DE-P.",
+   "order": 25,
+   "props": {
+    "code": "ID.DE-P",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "ID.DE-P1",
+   "parent": "ID.DE-P",
+   "kind": "subcategory",
+   "label": "ID.DE-P1",
+   "text": "Moved to GV.DE-P1",
+   "order": 26,
+   "props": {
+    "code": "ID.DE-P1",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "ID.DE-P2",
+   "parent": "ID.DE-P",
+   "kind": "subcategory",
+   "label": "ID.DE-P2",
+   "text": "Moved to ID.BE-P4 and ID.RA-P6",
+   "order": 27,
+   "props": {
+    "code": "ID.DE-P2",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "ID.DE-P3",
+   "parent": "ID.DE-P",
+   "kind": "subcategory",
+   "label": "ID.DE-P3",
+   "text": "Moved to GV.DE-P2",
+   "order": 28,
+   "props": {
+    "code": "ID.DE-P3",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "ID.DE-P4",
+   "parent": "ID.DE-P",
+   "kind": "subcategory",
+   "label": "ID.DE-P4",
+   "text": "Moved to GV.DE-P3",
+   "order": 29,
+   "props": {
+    "code": "ID.DE-P4",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "ID.DE-P5",
+   "parent": "ID.DE-P",
+   "kind": "subcategory",
+   "label": "ID.DE-P5",
+   "text": "Moved to GV.DE-P4",
+   "order": 30,
+   "props": {
+    "code": "ID.DE-P5",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "GV-P",
+   "kind": "function",
+   "label": "GV-P",
+   "title": "Govern-P",
+   "text": "Develop and implement the organizational governance structure to enable an ongoing understanding of the organization’s risk management priorities that are informed by privacy risk.",
+   "order": 31,
+   "props": {
+    "code": "GV-P"
+   }
+  },
+  {
+   "id": "GV.PO-P",
+   "parent": "GV-P",
+   "kind": "category",
+   "label": "GV.PO-P",
+   "title": "Governance Policies, Processes, and Procedures",
+   "text": "The policies, processes, and procedures to manage and monitor the organization’s regulatory, legal, risk, environmental, and operational requirements are understood and inform the management of privacy risk.",
+   "order": 32,
+   "props": {
+    "code": "GV.PO-P"
+   }
+  },
+  {
+   "id": "GV.PO-P1",
+   "parent": "GV.PO-P",
+   "kind": "subcategory",
+   "label": "GV.PO-P1",
+   "text": "Organizational privacy priorities and policies (e.g., conditions on data processing such as data uses or retention periods, individuals’ prerogatives with respect to data processing) are established, communicated, and enforced.",
+   "order": 33,
+   "props": {
+    "code": "GV.PO-P1"
+   }
+  },
+  {
+   "id": "GV.PO-P2",
+   "parent": "GV.PO-P",
+   "kind": "subcategory",
+   "label": "GV.PO-P2",
+   "text": "Processes to instill organizational privacy priorities within system/product/service development and operations are established and in place.",
+   "order": 34,
+   "props": {
+    "code": "GV.PO-P2"
+   }
+  },
+  {
+   "id": "GV.PO-P3",
+   "parent": "GV.PO-P",
+   "kind": "subcategory",
+   "label": "GV.PO-P3",
+   "text": "Moved to GV.RR-P2",
+   "order": 35,
+   "props": {
+    "code": "GV.PO-P3",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "GV.PO-P4",
+   "parent": "GV.PO-P",
+   "kind": "subcategory",
+   "label": "GV.PO-P4",
+   "text": "Moved to GV.RR-P3",
+   "order": 36,
+   "props": {
+    "code": "GV.PO-P4",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "GV.PO-P5",
+   "parent": "GV.PO-P",
+   "kind": "subcategory",
+   "label": "GV.PO-P5",
+   "text": "Legal, regulatory, and contractual requirements regarding privacy are understood and managed.",
+   "order": 37,
+   "props": {
+    "code": "GV.PO-P5"
+   }
+  },
+  {
+   "id": "GV.PO-P6",
+   "parent": "GV.PO-P",
+   "kind": "subcategory",
+   "label": "GV.PO-P6",
+   "text": "Governance and enterprise risk management policies, processes, and procedures address privacy risks.",
+   "order": 38,
+   "props": {
+    "code": "GV.PO-P6"
+   }
+  },
+  {
+   "id": "GV.PO-P7",
+   "parent": "GV.PO-P",
+   "kind": "subcategory",
+   "label": "GV.PO-P7",
+   "text": "Privacy procedures are included in human resources practices (e.g., deprovisioning, personnel screening).",
+   "order": 39,
+   "props": {
+    "code": "GV.PO-P7"
+   }
+  },
+  {
+   "id": "GV.RM-P",
+   "parent": "GV-P",
+   "kind": "category",
+   "label": "GV.RM-P",
+   "title": "Risk Management Strategy",
+   "text": "The organization’s priorities, constraints, risk tolerance and appetite, and assumptions are established and used to support operational risk decisions.",
+   "order": 40,
+   "props": {
+    "code": "GV.RM-P"
+   }
+  },
+  {
+   "id": "GV.RM-P1",
+   "parent": "GV.RM-P",
+   "kind": "subcategory",
+   "label": "GV.RM-P1",
+   "text": "Risk management objectives and processes are established, managed, and agreed to by organizational stakeholders.",
+   "order": 41,
+   "props": {
+    "code": "GV.RM-P1"
+   }
+  },
+  {
+   "id": "GV.RM-P2",
+   "parent": "GV.RM-P",
+   "kind": "subcategory",
+   "label": "GV.RM-P2",
+   "text": "The organization’s risk appetite and risk tolerance are determined and communicated and are informed by the organization's role(s) in the data processing ecosystem.",
+   "order": 42,
+   "props": {
+    "code": "GV.RM-P2"
+   }
+  },
+  {
+   "id": "GV.RM-P3",
+   "parent": "GV.RM-P",
+   "kind": "subcategory",
+   "label": "GV.RM-P3",
+   "text": "Moved to GV.RM-P2",
+   "order": 43,
+   "props": {
+    "code": "GV.RM-P3",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "GV.RM-P4",
+   "parent": "GV.RM-P",
+   "kind": "subcategory",
+   "label": "GV.RM-P4",
+   "text": "Strategic direction that describes appropriate risk response options is established and communicated.",
+   "order": 44,
+   "props": {
+    "code": "GV.RM-P4"
+   }
+  },
+  {
+   "id": "GV.RM-P5",
+   "parent": "GV.RM-P",
+   "kind": "subcategory",
+   "label": "GV.RM-P5",
+   "text": "Lines of communication across the organization are established for privacy risks, including risks from data processing ecosystem parties.",
+   "order": 45,
+   "props": {
+    "code": "GV.RM-P5"
+   }
+  },
+  {
+   "id": "GV.RM-P6",
+   "parent": "GV.RM-P",
+   "kind": "subcategory",
+   "label": "GV.RM-P6",
+   "text": "A standardized method for calculating, documenting, categorizing, and prioritizing privacy risks is established and communicated.",
+   "order": 46,
+   "props": {
+    "code": "GV.RM-P6"
+   }
+  },
+  {
+   "id": "GV.RM-P7",
+   "parent": "GV.RM-P",
+   "kind": "subcategory",
+   "label": "GV.RM-P7",
+   "text": "Strategic opportunities (i.e., positive risks) are characterized and included in organizational privacy risk discussions.",
+   "order": 47,
+   "props": {
+    "code": "GV.RM-P7"
+   }
+  },
+  {
+   "id": "GV.OV-P",
+   "parent": "GV-P",
+   "kind": "category",
+   "label": "GV.OV-P",
+   "title": "Oversight",
+   "text": "Results of organization-wide privacy risk management activities and performance are used to inform, improve, and adjust the risk management strategy.",
+   "order": 48,
+   "props": {
+    "code": "GV.OV-P"
+   }
+  },
+  {
+   "id": "GV.OV-P1",
+   "parent": "GV.OV-P",
+   "kind": "subcategory",
+   "label": "GV.OV-P1",
+   "text": "Privacy risk management strategy outcomes are reviewed to inform and adjust strategy and direction.",
+   "order": 49,
+   "props": {
+    "code": "GV.OV-P1"
+   }
+  },
+  {
+   "id": "GV.OV-P2",
+   "parent": "GV.OV-P",
+   "kind": "subcategory",
+   "label": "GV.OV-P2",
+   "text": "The privacy risk management strategy is reviewed and adjusted to ensure coverage of organizational requirements and risks.",
+   "order": 50,
+   "props": {
+    "code": "GV.OV-P2"
+   }
+  },
+  {
+   "id": "GV.OV-P3",
+   "parent": "GV.OV-P",
+   "kind": "subcategory",
+   "label": "GV.OV-P3",
+   "text": "Organizational privacy risk management performance is measured and reviewed to confirm and adjust strategic direction.",
+   "order": 51,
+   "props": {
+    "code": "GV.OV-P3"
+   }
+  },
+  {
+   "id": "GV.RR-P",
+   "parent": "GV-P",
+   "kind": "category",
+   "label": "GV.RR-P",
+   "title": "Roles, Responsibilities, and Authorities",
+   "text": "Privacy roles, responsibilities, and authorities to foster accountability, performance assessment, and continuous improvement are established and communicated.",
+   "order": 52,
+   "props": {
+    "code": "GV.RR-P"
+   }
+  },
+  {
+   "id": "GV.RR-P1",
+   "parent": "GV.RR-P",
+   "kind": "subcategory",
+   "label": "GV.RR-P1",
+   "text": "Organizational leadership is responsible and accountable for privacy risk and fosters a culture that is risk-aware, ethical, and continually improving.",
+   "order": 53,
+   "props": {
+    "code": "GV.RR-P1"
+   }
+  },
+  {
+   "id": "GV.RR-P2",
+   "parent": "GV.RR-P",
+   "kind": "subcategory",
+   "label": "GV.RR-P2",
+   "text": "Roles and responsibilities for the workforce are established with respect to privacy.",
+   "order": 54,
+   "props": {
+    "code": "GV.RR-P2"
+   }
+  },
+  {
+   "id": "GV.RR-P3",
+   "parent": "GV.RR-P",
+   "kind": "subcategory",
+   "label": "GV.RR-P3",
+   "text": "Privacy roles and responsibilities are established, communicated, understood, and coordinated with external stakeholders (e.g., service providers, customers, partners).",
+   "order": 55,
+   "props": {
+    "code": "GV.RR-P3"
+   }
+  },
+  {
+   "id": "GV.RR-P4",
+   "parent": "GV.RR-P",
+   "kind": "subcategory",
+   "label": "GV.RR-P4",
+   "text": "Adequate resources are allocated commensurate with privacy risk strategy, roles and responsibilities, and policies.",
+   "order": 56,
+   "props": {
+    "code": "GV.RR-P4"
+   }
+  },
+  {
+   "id": "GV.DE-P",
+   "parent": "GV-P",
+   "kind": "category",
+   "label": "GV.DE-P",
+   "title": "Data Processing Ecosystem Risk Management",
+   "text": "The organization’s priorities, constraints, risk tolerance, and assumptions are established and used to support processes and risk decisions associated with data processing ecosystem risk management.",
+   "order": 57,
+   "props": {
+    "code": "GV.DE-P"
+   }
+  },
+  {
+   "id": "GV.DE-P1",
+   "parent": "GV.DE-P",
+   "kind": "subcategory",
+   "label": "GV.DE-P1",
+   "text": "Data processing ecosystem risk management strategy, objectives, policies, and processes are established and agreed to by organizational stakeholders.",
+   "order": 58,
+   "props": {
+    "code": "GV.DE-P1"
+   }
+  },
+  {
+   "id": "GV.DE-P2",
+   "parent": "GV.DE-P",
+   "kind": "subcategory",
+   "label": "GV.DE-P2",
+   "text": "Contracts with data processing ecosystem parties are used to implement appropriate measures designed to meet the objectives of an organization’s privacy program.",
+   "order": 59,
+   "props": {
+    "code": "GV.DE-P2"
+   }
+  },
+  {
+   "id": "GV.DE-P3",
+   "parent": "GV.DE-P",
+   "kind": "subcategory",
+   "label": "GV.DE-P3",
+   "text": "Interoperability frameworks or similar multi-party approaches are used to manage data processing ecosystem privacy risks.",
+   "order": 60,
+   "props": {
+    "code": "GV.DE-P3"
+   }
+  },
+  {
+   "id": "GV.DE-P4",
+   "parent": "GV.DE-P",
+   "kind": "subcategory",
+   "label": "GV.DE-P4",
+   "text": "Data processing ecosystem parties are routinely assessed using audits, test results, or other forms of evaluations to confirm they are meeting their contractual, interoperability framework, or other obligations.",
+   "order": 61,
+   "props": {
+    "code": "GV.DE-P4"
+   }
+  },
+  {
+   "id": "GV.DE-P5",
+   "parent": "GV.DE-P",
+   "kind": "subcategory",
+   "label": "GV.DE-P5",
+   "text": "Data processing ecosystem risk management is integrated into privacy and enterprise risk management, risk assessment, and improvement processes.",
+   "order": 62,
+   "props": {
+    "code": "GV.DE-P5"
+   }
+  },
+  {
+   "id": "GV.AT-P",
+   "parent": "GV-P",
+   "kind": "category",
+   "label": "GV.AT-P",
+   "title": "Awareness and Training",
+   "text": "The organization’s personnel are provided with privacy awareness and training so that they can perform their privacy-related tasks",
+   "order": 63,
+   "props": {
+    "code": "GV.AT-P"
+   }
+  },
+  {
+   "id": "GV.AT-P1",
+   "parent": "GV.AT-P",
+   "kind": "subcategory",
+   "label": "GV.AT-P1",
+   "text": "Personnel are provided with awareness and training so that they possess the knowledge and skills to perform privacy-related tasks.",
+   "order": 64,
+   "props": {
+    "code": "GV.AT-P1"
+   }
+  },
+  {
+   "id": "GV.AT-P2",
+   "parent": "GV.AT-P",
+   "kind": "subcategory",
+   "label": "GV.AT-P2",
+   "text": "Individuals in specialized roles are provided with awareness and training so that they possess the knowledge and skills to perform privacy-related tasks.",
+   "order": 65,
+   "props": {
+    "code": "GV.AT-P2"
+   }
+  },
+  {
+   "id": "GV.AT-P3",
+   "parent": "GV.AT-P",
+   "kind": "subcategory",
+   "label": "GV.AT-P3",
+   "text": "Moved to GV.AT-P2",
+   "order": 66,
+   "props": {
+    "code": "GV.AT-P3",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "GV.AT-P4",
+   "parent": "GV.AT-P",
+   "kind": "subcategory",
+   "label": "GV.AT-P4",
+   "text": "Moved to GV.AT-P2",
+   "order": 67,
+   "props": {
+    "code": "GV.AT-P4",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "GV.MT-P",
+   "parent": "GV-P",
+   "kind": "category",
+   "label": "GV.MT-P",
+   "title": "Monitoring and Review",
+   "text": "The policies, processes, and procedures for ongoing review of the organization’s privacy posture are understood and inform the management of privacy risk.",
+   "order": 68,
+   "props": {
+    "code": "GV.MT-P"
+   }
+  },
+  {
+   "id": "GV.MT-P1",
+   "parent": "GV.MT-P",
+   "kind": "subcategory",
+   "label": "GV.MT-P1",
+   "text": "Privacy risk is re-evaluated on an ongoing basis and as key factors, including the organization’s business environment (e.g., introduction of new technologies), governance (e.g., legal obligations, risk tolerance), data processing, and systems/products/services change.",
+   "order": 69,
+   "props": {
+    "code": "GV.MT-P1"
+   }
+  },
+  {
+   "id": "GV.MT-P2",
+   "parent": "GV.MT-P",
+   "kind": "subcategory",
+   "label": "GV.MT-P2",
+   "text": "Privacy priorities, policies, and training are reviewed, and any updates are communicated.",
+   "order": 70,
+   "props": {
+    "code": "GV.MT-P2"
+   }
+  },
+  {
+   "id": "GV.MT-P3",
+   "parent": "GV.MT-P",
+   "kind": "subcategory",
+   "label": "GV.MT-P3",
+   "text": "Policies, processes, and procedures for assessing compliance with legal requirements and privacy policies are established and in place.",
+   "order": 71,
+   "props": {
+    "code": "GV.MT-P3"
+   }
+  },
+  {
+   "id": "GV.MT-P4",
+   "parent": "GV.MT-P",
+   "kind": "subcategory",
+   "label": "GV.MT-P4",
+   "text": "Policies, processes, and procedures for communicating progress on managing privacy risks are established and in place.",
+   "order": 72,
+   "props": {
+    "code": "GV.MT-P4"
+   }
+  },
+  {
+   "id": "GV.MT-P5",
+   "parent": "GV.MT-P",
+   "kind": "subcategory",
+   "label": "GV.MT-P5",
+   "text": "Policies, processes, and procedures are established and in place to receive, analyze, and respond to problematic data actions disclosed to the organization from internal and external sources (e.g., internal discovery, privacy researchers, professional events).",
+   "order": 73,
+   "props": {
+    "code": "GV.MT-P5"
+   }
+  },
+  {
+   "id": "GV.MT-P6",
+   "parent": "GV.MT-P",
+   "kind": "subcategory",
+   "label": "GV.MT-P6",
+   "text": "Policies, processes, and procedures incorporate lessons learned from problematic data actions.",
+   "order": 74,
+   "props": {
+    "code": "GV.MT-P6"
+   }
+  },
+  {
+   "id": "GV.MT-P7",
+   "parent": "GV.MT-P",
+   "kind": "subcategory",
+   "label": "GV.MT-P7",
+   "text": "Policies, processes, and procedures for receiving, tracking, and responding to complaints, concerns, and questions from individuals about organizational privacy practices are established and in place.",
+   "order": 75,
+   "props": {
+    "code": "GV.MT-P7"
+   }
+  },
+  {
+   "id": "CT-P",
+   "kind": "function",
+   "label": "CT-P",
+   "title": "Control-P",
+   "text": "Develop and implement appropriate activities to enable organizations or individuals to manage data with sufficient granularity to manage privacy risks.",
+   "order": 76,
+   "props": {
+    "code": "CT-P"
+   }
+  },
+  {
+   "id": "CT.PO-P",
+   "parent": "CT-P",
+   "kind": "category",
+   "label": "CT.PO-P",
+   "title": "Data Processing Policies, Processes, and Procedures",
+   "text": "Policies, processes, and procedures are maintained and used to manage data processing (e.g., purpose, scope, roles and responsibilities in the data processing ecosystem, and management commitment) consistent with the organization’s risk strategy to protect individuals’ privacy.",
+   "order": 77,
+   "props": {
+    "code": "CT.PO-P"
+   }
+  },
+  {
+   "id": "CT.PO-P1",
+   "parent": "CT.PO-P",
+   "kind": "subcategory",
+   "label": "CT.PO-P1",
+   "text": "Policies, processes, and procedures for authorizing data processing (e.g., organizational decisions, individual consent), revoking authorizations, and maintaining authorizations are established and in place.",
+   "order": 78,
+   "props": {
+    "code": "CT.PO-P1"
+   }
+  },
+  {
+   "id": "CT.PO-P2",
+   "parent": "CT.PO-P",
+   "kind": "subcategory",
+   "label": "CT.PO-P2",
+   "text": "Policies, processes, and procedures for enabling data review, transfer, sharing or disclosure, alteration, and deletion are established and in place (e.g., to maintain data quality, manage data retention).",
+   "order": 79,
+   "props": {
+    "code": "CT.PO-P2"
+   }
+  },
+  {
+   "id": "CT.PO-P3",
+   "parent": "CT.PO-P",
+   "kind": "subcategory",
+   "label": "CT.PO-P3",
+   "text": "Policies, processes, and procedures for enabling individuals’ data processing preferences and requests are established and in place.",
+   "order": 80,
+   "props": {
+    "code": "CT.PO-P3"
+   }
+  },
+  {
+   "id": "CT.PO-P4",
+   "parent": "CT.PO-P",
+   "kind": "subcategory",
+   "label": "CT.PO-P4",
+   "text": "A data life cycle is aligned with the system development lifecycle to support data management.",
+   "order": 81,
+   "props": {
+    "code": "CT.PO-P4"
+   }
+  },
+  {
+   "id": "CT.DM-P",
+   "parent": "CT-P",
+   "kind": "category",
+   "label": "CT.DM-P",
+   "title": "Data Processing Management",
+   "text": "Data are managed consistent with the organization’s risk strategy to protect individuals’ privacy, increase manageability, and enable the implementation of privacy principles (e.g., individual participation, data quality, data minimization).",
+   "order": 82,
+   "props": {
+    "code": "CT.DM-P"
+   }
+  },
+  {
+   "id": "CT.DM-P1",
+   "parent": "CT.DM-P",
+   "kind": "subcategory",
+   "label": "CT.DM-P1",
+   "text": "Data elements can be accessed for review.",
+   "order": 83,
+   "props": {
+    "code": "CT.DM-P1"
+   }
+  },
+  {
+   "id": "CT.DM-P2",
+   "parent": "CT.DM-P",
+   "kind": "subcategory",
+   "label": "CT.DM-P2",
+   "text": "Data elements can be accessed for transmission or disclosure.",
+   "order": 84,
+   "props": {
+    "code": "CT.DM-P2"
+   }
+  },
+  {
+   "id": "CT.DM-P3",
+   "parent": "CT.DM-P",
+   "kind": "subcategory",
+   "label": "CT.DM-P3",
+   "text": "Data elements can be accessed for alteration.",
+   "order": 85,
+   "props": {
+    "code": "CT.DM-P3"
+   }
+  },
+  {
+   "id": "CT.DM-P4",
+   "parent": "CT.DM-P",
+   "kind": "subcategory",
+   "label": "CT.DM-P4",
+   "text": "Data elements can be accessed for deletion.",
+   "order": 86,
+   "props": {
+    "code": "CT.DM-P4"
+   }
+  },
+  {
+   "id": "CT.DM-P5",
+   "parent": "CT.DM-P",
+   "kind": "subcategory",
+   "label": "CT.DM-P5",
+   "text": "Data are destroyed according to policy.",
+   "order": 87,
+   "props": {
+    "code": "CT.DM-P5"
+   }
+  },
+  {
+   "id": "CT.DM-P6",
+   "parent": "CT.DM-P",
+   "kind": "subcategory",
+   "label": "CT.DM-P6",
+   "text": "Data are transmitted using standardized formats.",
+   "order": 88,
+   "props": {
+    "code": "CT.DM-P6"
+   }
+  },
+  {
+   "id": "CT.DM-P7",
+   "parent": "CT.DM-P",
+   "kind": "subcategory",
+   "label": "CT.DM-P7",
+   "text": "Mechanisms for transmitting processing permissions are established and in place.",
+   "order": 89,
+   "props": {
+    "code": "CT.DM-P7"
+   }
+  },
+  {
+   "id": "CT.DM-P8",
+   "parent": "CT.DM-P",
+   "kind": "subcategory",
+   "label": "CT.DM-P8",
+   "text": "Mechanisms for transmitting data elements in accordance with processing permissions are established and in place.",
+   "order": 90,
+   "props": {
+    "code": "CT.DM-P8"
+   }
+  },
+  {
+   "id": "CT.DM-P9",
+   "parent": "CT.DM-P",
+   "kind": "subcategory",
+   "label": "CT.DM-P9",
+   "text": "Log records are determined, documented, implemented, and reviewed in accordance with policy and incorporating the principle of data minimization.",
+   "order": 91,
+   "props": {
+    "code": "CT.DM-P9"
+   }
+  },
+  {
+   "id": "CT.DM-P10",
+   "parent": "CT.DM-P",
+   "kind": "subcategory",
+   "label": "CT.DM-P10",
+   "text": "Technical measures implemented to manage data processing are tested and assessed.",
+   "order": 92,
+   "props": {
+    "code": "CT.DM-P10"
+   }
+  },
+  {
+   "id": "CT.DM-P11",
+   "parent": "CT.DM-P",
+   "kind": "subcategory",
+   "label": "CT.DM-P11",
+   "text": "Stakeholder privacy preferences are included in algorithmic design objectives and outputs are evaluated against these preferences.",
+   "order": 93,
+   "props": {
+    "code": "CT.DM-P11"
+   }
+  },
+  {
+   "id": "CT.DP-P",
+   "parent": "CT-P",
+   "kind": "category",
+   "label": "CT.DP-P",
+   "title": "Disassociated Processing",
+   "text": "Data processing solutions increase disassociability consistent with the organization’s risk strategy to protect individuals’ privacy and enable implementation of privacy principles (e.g., data minimization).",
+   "order": 94,
+   "props": {
+    "code": "CT.DP-P"
+   }
+  },
+  {
+   "id": "CT.DP-P1",
+   "parent": "CT.DP-P",
+   "kind": "subcategory",
+   "label": "CT.DP-P1",
+   "text": "Data are processed to limit observability, linkability, and singling out (e.g., data actions take place on local devices, privacy-preserving cryptography).",
+   "order": 95,
+   "props": {
+    "code": "CT.DP-P1"
+   }
+  },
+  {
+   "id": "CT.DP-P2",
+   "parent": "CT.DP-P",
+   "kind": "subcategory",
+   "label": "CT.DP-P2",
+   "text": "Data are processed to limit the identification of individuals (e.g., de-identification privacy techniques, tokenization).",
+   "order": 96,
+   "props": {
+    "code": "CT.DP-P2"
+   }
+  },
+  {
+   "id": "CT.DP-P3",
+   "parent": "CT.DP-P",
+   "kind": "subcategory",
+   "label": "CT.DP-P3",
+   "text": "Data are processed to limit the formulation of inferences about individuals’ behavior or activities (e.g., data processing is decentralized, distributed architectures).",
+   "order": 97,
+   "props": {
+    "code": "CT.DP-P3"
+   }
+  },
+  {
+   "id": "CT.DP-P4",
+   "parent": "CT.DP-P",
+   "kind": "subcategory",
+   "label": "CT.DP-P4",
+   "text": "System or device configurations permit selective collection or disclosure of data elements.",
+   "order": 98,
+   "props": {
+    "code": "CT.DP-P4"
+   }
+  },
+  {
+   "id": "CT.DP-P5",
+   "parent": "CT.DP-P",
+   "kind": "subcategory",
+   "label": "CT.DP-P5",
+   "text": "Attribute values are substituted with derived attribute values (e.g., providing an \"age older than\" statement rather than the actual age).",
+   "order": 99,
+   "props": {
+    "code": "CT.DP-P5"
+   }
+  },
+  {
+   "id": "CM-P",
+   "kind": "function",
+   "label": "CM-P",
+   "title": "Communicate-P",
+   "text": "Develop and implement appropriate activities to enable organizations and individuals to have a reliable understanding and engage in a dialogue about how data are processed and associated privacy risks.",
+   "order": 100,
+   "props": {
+    "code": "CM-P"
+   }
+  },
+  {
+   "id": "CM.PO-P",
+   "parent": "CM-P",
+   "kind": "category",
+   "label": "CM.PO-P",
+   "title": "Communication Policies, Processes, and Procedures",
+   "text": "Policies, processes, and procedures are maintained and used to increase transparency of the organization’s data processing practices (e.g., purpose, scope, roles and responsibilities in the data processing ecosystem, and management commitment) and associated privacy risks.",
+   "order": 101,
+   "props": {
+    "code": "CM.PO-P"
+   }
+  },
+  {
+   "id": "CM.PO-P1",
+   "parent": "CM.PO-P",
+   "kind": "subcategory",
+   "label": "CM.PO-P1",
+   "text": "Transparency policies, processes, and procedures for communicating data processing purposes, practices, and associated privacy risks are established and in place.",
+   "order": 102,
+   "props": {
+    "code": "CM.PO-P1"
+   }
+  },
+  {
+   "id": "CM.PO-P2",
+   "parent": "CM.PO-P",
+   "kind": "subcategory",
+   "label": "CM.PO-P2",
+   "text": "Roles and responsibilities (e.g., public relations) for communicating data processing purposes, practices, and associated privacy risks are established.",
+   "order": 103,
+   "props": {
+    "code": "CM.PO-P2"
+   }
+  },
+  {
+   "id": "CM.AW-P",
+   "parent": "CM-P",
+   "kind": "category",
+   "label": "CM.AW-P",
+   "title": "Data Processing Awareness",
+   "text": "Individuals and organizations have reliable knowledge about data processing practices and associated privacy risks, and effective mechanisms are used and maintained to increase predictability consistent with the organization’s risk strategy to protect individuals’ privacy.",
+   "order": 104,
+   "props": {
+    "code": "CM.AW-P"
+   }
+  },
+  {
+   "id": "CM.AW-P1",
+   "parent": "CM.AW-P",
+   "kind": "subcategory",
+   "label": "CM.AW-P1",
+   "text": "Mechanisms (e.g., notices, internal or public reports) for communicating data processing purposes, practices, associated privacy risks, and options for enabling individuals’ data processing preferences and requests are established and in place.",
+   "order": 105,
+   "props": {
+    "code": "CM.AW-P1"
+   }
+  },
+  {
+   "id": "CM.AW-P2",
+   "parent": "CM.AW-P",
+   "kind": "subcategory",
+   "label": "CM.AW-P2",
+   "text": "Mechanisms for obtaining feedback from individuals (e.g., surveys or focus groups) about data processing and associated privacy risks are established and in place.",
+   "order": 106,
+   "props": {
+    "code": "CM.AW-P2"
+   }
+  },
+  {
+   "id": "CM.AW-P3",
+   "parent": "CM.AW-P",
+   "kind": "subcategory",
+   "label": "CM.AW-P3",
+   "text": "System/product/service design enables data processing visibility.",
+   "order": 107,
+   "props": {
+    "code": "CM.AW-P3"
+   }
+  },
+  {
+   "id": "CM.AW-P4",
+   "parent": "CM.AW-P",
+   "kind": "subcategory",
+   "label": "CM.AW-P4",
+   "text": "Records of data disclosures and sharing are maintained and can be accessed for review or transmission/disclosure.",
+   "order": 108,
+   "props": {
+    "code": "CM.AW-P4"
+   }
+  },
+  {
+   "id": "CM.AW-P5",
+   "parent": "CM.AW-P",
+   "kind": "subcategory",
+   "label": "CM.AW-P5",
+   "text": "Data corrections or deletions can be communicated to individuals or organizations (e.g., data sources) in the data processing ecosystem.",
+   "order": 109,
+   "props": {
+    "code": "CM.AW-P5"
+   }
+  },
+  {
+   "id": "CM.AW-P6",
+   "parent": "CM.AW-P",
+   "kind": "subcategory",
+   "label": "CM.AW-P6",
+   "text": "Data provenance and lineage are maintained and can be accessed for review or transmission/disclosure.",
+   "order": 110,
+   "props": {
+    "code": "CM.AW-P6"
+   }
+  },
+  {
+   "id": "CM.AW-P7",
+   "parent": "CM.AW-P",
+   "kind": "subcategory",
+   "label": "CM.AW-P7",
+   "text": "Impacted individuals and organizations are notified about a privacy breach or event.",
+   "order": 111,
+   "props": {
+    "code": "CM.AW-P7"
+   }
+  },
+  {
+   "id": "CM.AW-P8",
+   "parent": "CM.AW-P",
+   "kind": "subcategory",
+   "label": "CM.AW-P8",
+   "text": "Individuals are provided with mitigation mechanisms (e.g., credit monitoring, consent withdrawal, data alteration or deletion) to address impacts of problematic data actions.",
+   "order": 112,
+   "props": {
+    "code": "CM.AW-P8"
+   }
+  },
+  {
+   "id": "PR-P",
+   "kind": "function",
+   "label": "PR-P",
+   "title": "Protect-P",
+   "text": "Develop and implement appropriate data processing safeguards.",
+   "order": 113,
+   "props": {
+    "code": "PR-P"
+   }
+  },
+  {
+   "id": "PR.PO-P",
+   "parent": "PR-P",
+   "kind": "category",
+   "label": "PR.PO-P",
+   "title": "Data Protection Policies, Processes, and Procedures",
+   "text": "Security and privacy policies (e.g., purpose, scope, roles and responsibilities in the data processing ecosystem, and management commitment), processes, and procedures are maintained and used to manage the protection of data.",
+   "order": 114,
+   "props": {
+    "code": "PR.PO-P"
+   }
+  },
+  {
+   "id": "PR.PO-P1",
+   "parent": "PR.PO-P",
+   "kind": "subcategory",
+   "label": "PR.PO-P1",
+   "text": "Moved to PR.PS-P1",
+   "order": 115,
+   "props": {
+    "code": "PR.PO-P1",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "PR.PO-P2",
+   "parent": "PR.PO-P",
+   "kind": "subcategory",
+   "label": "PR.PO-P2",
+   "text": "Moved to PR.PS-P1",
+   "order": 116,
+   "props": {
+    "code": "PR.PO-P2",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "PR.PO-P3",
+   "parent": "PR.PO-P",
+   "kind": "subcategory",
+   "label": "PR.PO-P3",
+   "text": "Moved to PR.DS-P10",
+   "order": 117,
+   "props": {
+    "code": "PR.PO-P3",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "PR.PO-P4",
+   "parent": "PR.PO-P",
+   "kind": "subcategory",
+   "label": "PR.PO-P4",
+   "text": "Moved to PR.IR-P2",
+   "order": 118,
+   "props": {
+    "code": "PR.PO-P4",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "PR.PO-P5",
+   "parent": "PR.PO-P",
+   "kind": "subcategory",
+   "label": "PR.PO-P5",
+   "text": "Improvements to data protection policies, processes, and procedures are identified (e.g., from evaluations, security tests and exercises, execution of policies, processes, and procedures), communicated, and implemented.",
+   "order": 119,
+   "props": {
+    "code": "PR.PO-P5"
+   }
+  },
+  {
+   "id": "PR.PO-P6",
+   "parent": "PR.PO-P",
+   "kind": "subcategory",
+   "label": "PR.PO-P6",
+   "text": "Moved to PR.PO-P5",
+   "order": 120,
+   "props": {
+    "code": "PR.PO-P6",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "PR.PO-P7",
+   "parent": "PR.PO-P",
+   "kind": "subcategory",
+   "label": "PR.PO-P7",
+   "text": "Incident response and recovery plans are established, communicated, tested, maintained, and improved.",
+   "order": 121,
+   "props": {
+    "code": "PR.PO-P7"
+   }
+  },
+  {
+   "id": "PR.PO-P8",
+   "parent": "PR.PO-P",
+   "kind": "subcategory",
+   "label": "PR.PO-P8",
+   "text": "Moved to PR.PO-P7",
+   "order": 122,
+   "props": {
+    "code": "PR.PO-P8",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "PR.PO-P9",
+   "parent": "PR.PO-P",
+   "kind": "subcategory",
+   "label": "PR.PO-P9",
+   "text": "Moved to GV.PO-P7",
+   "order": 123,
+   "props": {
+    "code": "PR.PO-P9",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "PR.PO-P10",
+   "parent": "PR.PO-P",
+   "kind": "subcategory",
+   "label": "PR.PO-P10",
+   "text": "Moved to PR.PS-P2",
+   "order": 124,
+   "props": {
+    "code": "PR.PO-P10",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "PR.AA-P",
+   "parent": "PR-P",
+   "kind": "category",
+   "label": "PR.AA-P",
+   "title": "Identity Management, Authentication, and Access Control",
+   "text": "Access to data, devices, and systems is limited to authorized individuals, services, and hardware, and is managed commensurate with the assessed risk of unauthorized access.",
+   "order": 125,
+   "props": {
+    "code": "PR.AA-P"
+   }
+  },
+  {
+   "id": "PR.AA-P1",
+   "parent": "PR.AA-P",
+   "kind": "subcategory",
+   "label": "PR.AA-P1",
+   "text": "Identities and credentials for authorized individuals, services, and hardware are managed by the organization.",
+   "order": 126,
+   "props": {
+    "code": "PR.AA-P1"
+   }
+  },
+  {
+   "id": "PR.AA-P2",
+   "parent": "PR.AA-P",
+   "kind": "subcategory",
+   "label": "PR.AA-P2",
+   "text": "Identities are proofed and bound to credentials based on the context of interactions.",
+   "order": 127,
+   "props": {
+    "code": "PR.AA-P2"
+   }
+  },
+  {
+   "id": "PR.AA-P3",
+   "parent": "PR.AA-P",
+   "kind": "subcategory",
+   "label": "PR.AA-P3",
+   "text": "Individuals, services, and hardware are authenticated commensurate with risk.",
+   "order": 128,
+   "props": {
+    "code": "PR.AA-P3"
+   }
+  },
+  {
+   "id": "PR.AA-P4",
+   "parent": "PR.AA-P",
+   "kind": "subcategory",
+   "label": "PR.AA-P4",
+   "text": "Identity assertions are protected, conveyed, and verified.",
+   "order": 129,
+   "props": {
+    "code": "PR.AA-P4"
+   }
+  },
+  {
+   "id": "PR.AA-P5",
+   "parent": "PR.AA-P",
+   "kind": "subcategory",
+   "label": "PR.AA-P5",
+   "text": "Access permissions, entitlements, and authorizations are defined in a policy, managed, enforced, and reviewed, and incorporate the principles of least privilege and separation of duties.",
+   "order": 130,
+   "props": {
+    "code": "PR.AA-P5"
+   }
+  },
+  {
+   "id": "PR.AA-P6",
+   "parent": "PR.AA-P",
+   "kind": "subcategory",
+   "label": "PR.AA-P6",
+   "text": "Physical access to data and devices is managed, monitored, and enforced commensurate with risk.",
+   "order": 131,
+   "props": {
+    "code": "PR.AA-P6"
+   }
+  },
+  {
+   "id": "PR.AC-P",
+   "parent": "PR-P",
+   "kind": "category",
+   "label": "PR.AC-P",
+   "title": "Identity Management, Authentication, and Access Control",
+   "text": "Category is withdrawn; Subcategories moved to PR.AA-P and PR.IR-P",
+   "order": 132,
+   "props": {
+    "code": "PR.AC-P",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "PR.AC-P1",
+   "parent": "PR.AC-P",
+   "kind": "subcategory",
+   "label": "PR.AC-P1",
+   "text": "Moved to PR.AA-P1",
+   "order": 133,
+   "props": {
+    "code": "PR.AC-P1",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "PR.AC-P2",
+   "parent": "PR.AC-P",
+   "kind": "subcategory",
+   "label": "PR.AC-P2",
+   "text": "Moved to PR.AA-P6",
+   "order": 134,
+   "props": {
+    "code": "PR.AC-P2",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "PR.AC-P3",
+   "parent": "PR.AC-P",
+   "kind": "subcategory",
+   "label": "PR.AC-P3",
+   "text": "Moved to PR.AA-P3, PR.AA-P5, and PR.IR-P1",
+   "order": 135,
+   "props": {
+    "code": "PR.AC-P3",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "PR.AC-P4",
+   "parent": "PR.AC-P",
+   "kind": "subcategory",
+   "label": "PR.AC-P4",
+   "text": "Moved to PR.AA-P5",
+   "order": 136,
+   "props": {
+    "code": "PR.AC-P4",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "PR.AC-P5",
+   "parent": "PR.AC-P",
+   "kind": "subcategory",
+   "label": "PR.AC-P5",
+   "text": "Moved to PR.IR-P1",
+   "order": 137,
+   "props": {
+    "code": "PR.AC-P5",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "PR.AC-P6",
+   "parent": "PR.AC-P",
+   "kind": "subcategory",
+   "label": "PR.AC-P6",
+   "text": "Moved to PR.AA-P2",
+   "order": 138,
+   "props": {
+    "code": "PR.AC-P6",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "PR.DS-P",
+   "parent": "PR-P",
+   "kind": "category",
+   "label": "PR.DS-P",
+   "title": "Data Security",
+   "text": "Data are managed consistent with the organization’s risk strategy to protect individuals’ privacy and maintain data confidentiality, integrity, and availability.",
+   "order": 139,
+   "props": {
+    "code": "PR.DS-P"
+   }
+  },
+  {
+   "id": "PR.DS-P1",
+   "parent": "PR.DS-P",
+   "kind": "subcategory",
+   "label": "PR.DS-P1",
+   "text": "The confidentiality, integrity, and availability of data-at-rest are protected (e.g., encryption).",
+   "order": 140,
+   "props": {
+    "code": "PR.DS-P1"
+   }
+  },
+  {
+   "id": "PR.DS-P2",
+   "parent": "PR.DS-P",
+   "kind": "subcategory",
+   "label": "PR.DS-P2",
+   "text": "The confidentiality, integrity, and availability of data-in-transit are protected (e.g., encryption).",
+   "order": 141,
+   "props": {
+    "code": "PR.DS-P2"
+   }
+  },
+  {
+   "id": "PR.DS-P3",
+   "parent": "PR.DS-P",
+   "kind": "subcategory",
+   "label": "PR.DS-P3",
+   "text": "Systems/products/services and associated data are managed throughout their life cycle.",
+   "order": 142,
+   "props": {
+    "code": "PR.DS-P3"
+   }
+  },
+  {
+   "id": "PR.DS-P4",
+   "parent": "PR.DS-P",
+   "kind": "subcategory",
+   "label": "PR.DS-P4",
+   "text": "Moved to PR.IR-P4",
+   "order": 143,
+   "props": {
+    "code": "PR.DS-P4",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "PR.DS-P5",
+   "parent": "PR.DS-P",
+   "kind": "subcategory",
+   "label": "PR.DS-P5",
+   "text": "Moved to PR.DS-P1, P2, and P9",
+   "order": 144,
+   "props": {
+    "code": "PR.DS-P5",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "PR.DS-P6",
+   "parent": "PR.DS-P",
+   "kind": "subcategory",
+   "label": "PR.DS-P6",
+   "text": "Moved to PR.DS-P8",
+   "order": 145,
+   "props": {
+    "code": "PR.DS-P6",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "PR.DS-P7",
+   "parent": "PR.DS-P",
+   "kind": "subcategory",
+   "label": "PR.DS-P7",
+   "text": "Moved to PR.IR-P1",
+   "order": 146,
+   "props": {
+    "code": "PR.DS-P7",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "PR.DS-P8",
+   "parent": "PR.DS-P",
+   "kind": "subcategory",
+   "label": "PR.DS-P8",
+   "text": "The authenticity and integrity of hardware and software are assessed prior to acquisition and use.",
+   "order": 147,
+   "props": {
+    "code": "PR.DS-P8"
+   }
+  },
+  {
+   "id": "PR.DS-P9",
+   "parent": "PR.DS-P",
+   "kind": "subcategory",
+   "label": "PR.DS-P9",
+   "text": "The confidentiality, integrity, and availability of data-in-use are protected.",
+   "order": 148,
+   "props": {
+    "code": "PR.DS-P9"
+   }
+  },
+  {
+   "id": "PR.DS-P10",
+   "parent": "PR.DS-P",
+   "kind": "subcategory",
+   "label": "PR.DS-P10",
+   "text": "Backups of data are created, protected, maintained, and tested.",
+   "order": 149,
+   "props": {
+    "code": "PR.DS-P10"
+   }
+  },
+  {
+   "id": "PR.PS-P",
+   "parent": "PR-P",
+   "kind": "category",
+   "label": "PR.PS-P",
+   "title": "Platform Security",
+   "text": "The hardware, software (e.g., firmware, operating systems, applications), and services of physical and virtual platforms and associated data are managed consistent with the organization’s risk strategy to protect individuals' privacy and maintain data confidentiality, integrity, and availability.",
+   "order": 150,
+   "props": {
+    "code": "PR.PS-P"
+   }
+  },
+  {
+   "id": "PR.PS-P1",
+   "parent": "PR.PS-P",
+   "kind": "subcategory",
+   "label": "PR.PS-P1",
+   "text": "Configuration management practices are established and applied.",
+   "order": 151,
+   "props": {
+    "code": "PR.PS-P1"
+   }
+  },
+  {
+   "id": "PR.PS-P2",
+   "parent": "PR.PS-P",
+   "kind": "subcategory",
+   "label": "PR.PS-P2",
+   "text": "Software is maintained, replaced, and removed commensurate with risk.",
+   "order": 152,
+   "props": {
+    "code": "PR.PS-P2"
+   }
+  },
+  {
+   "id": "PR.PS-P3",
+   "parent": "PR.PS-P",
+   "kind": "subcategory",
+   "label": "PR.PS-P3",
+   "text": "Hardware is maintained, replaced, and removed commensurate with risk.",
+   "order": 153,
+   "props": {
+    "code": "PR.PS-P3"
+   }
+  },
+  {
+   "id": "PR.PS-P4",
+   "parent": "PR.PS-P",
+   "kind": "subcategory",
+   "label": "PR.PS-P4",
+   "text": "Installation and execution of unauthorized software are prevented.",
+   "order": 154,
+   "props": {
+    "code": "PR.PS-P4"
+   }
+  },
+  {
+   "id": "PR.IR-P",
+   "parent": "PR-P",
+   "kind": "category",
+   "label": "PR.IR-P",
+   "title": "Technology Infrastructure Resilience",
+   "text": "Security architectures are managed with the organization’s risk strategy to protect individuals' privacy and maintain data confidentiality, integrity, and availability.",
+   "order": 155,
+   "props": {
+    "code": "PR.IR-P"
+   }
+  },
+  {
+   "id": "PR.IR-P1",
+   "parent": "PR.IR-P",
+   "kind": "subcategory",
+   "label": "PR.IR-P1",
+   "text": "Networks and environments are protected from unauthorized logical access and usage.",
+   "order": 156,
+   "props": {
+    "code": "PR.IR-P1"
+   }
+  },
+  {
+   "id": "PR.IR-P2",
+   "parent": "PR.IR-P",
+   "kind": "subcategory",
+   "label": "PR.IR-P2",
+   "text": "The organization’s technology assets, including associated data, are protected from environmental threats.",
+   "order": 157,
+   "props": {
+    "code": "PR.IR-P2"
+   }
+  },
+  {
+   "id": "PR.IR-P3",
+   "parent": "PR.IR-P",
+   "kind": "subcategory",
+   "label": "PR.IR-P3",
+   "text": "Mechanisms are implemented to achieve resilience requirements in normal and adverse situations.",
+   "order": 158,
+   "props": {
+    "code": "PR.IR-P3"
+   }
+  },
+  {
+   "id": "PR.IR-P4",
+   "parent": "PR.IR-P",
+   "kind": "subcategory",
+   "label": "PR.IR-P4",
+   "text": "Adequate resource capacity to ensure availability is maintained.",
+   "order": 159,
+   "props": {
+    "code": "PR.IR-P4"
+   }
+  },
+  {
+   "id": "PR.MA-P",
+   "parent": "PR-P",
+   "kind": "category",
+   "label": "PR.MA-P",
+   "title": "Maintenance",
+   "text": "Category is withdrawn; Subcategories moved to PR.PS-P",
+   "order": 160,
+   "props": {
+    "code": "PR.MA-P",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "PR.MA-P1",
+   "parent": "PR.MA-P",
+   "kind": "subcategory",
+   "label": "PR.MA-P1",
+   "text": "Moved to PR.PS-P2 and P3",
+   "order": 161,
+   "props": {
+    "code": "PR.MA-P1",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "PR.MA-P2",
+   "parent": "PR.MA-P",
+   "kind": "subcategory",
+   "label": "PR.MA-P2",
+   "text": "Moved to PR.PS-P2 and P3",
+   "order": 162,
+   "props": {
+    "code": "PR.MA-P2",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "PR.PT-P",
+   "parent": "PR-P",
+   "kind": "category",
+   "label": "PR.PT-P",
+   "title": "Protective Technology",
+   "text": "Category is withdrawn; Subcategories moved to PR.AA-P, PR.PS-P, and PR.IR-P",
+   "order": 163,
+   "props": {
+    "code": "PR.PT-P",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "PR.PT-P1",
+   "parent": "PR.PT-P",
+   "kind": "subcategory",
+   "label": "PR.PT-P1",
+   "text": "Moved to PR.PS-P1",
+   "order": 164,
+   "props": {
+    "code": "PR.PT-P1",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "PR.PT-P2",
+   "parent": "PR.PT-P",
+   "kind": "subcategory",
+   "label": "PR.PT-P2",
+   "text": "Moved to PR.PS-P1",
+   "order": 165,
+   "props": {
+    "code": "PR.PT-P2",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "PR.PT-P3",
+   "parent": "PR.PT-P",
+   "kind": "subcategory",
+   "label": "PR.PT-P3",
+   "text": "Moved to PR.AA-P6 and PR.IR-P1",
+   "order": 166,
+   "props": {
+    "code": "PR.PT-P3",
+    "status": "withdrawn"
+   }
+  },
+  {
+   "id": "PR.PT-P4",
+   "parent": "PR.PT-P",
+   "kind": "subcategory",
+   "label": "PR.PT-P4",
+   "text": "Moved to PR.IR-P3",
+   "order": 167,
+   "props": {
+    "code": "PR.PT-P4",
+    "status": "withdrawn"
+   }
+  }
+ ]
+}

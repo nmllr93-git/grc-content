@@ -1,0 +1,15 @@
+id: cjis-security-policy
+name: "FBI CJIS Security Policy (CJISSECPOL) version 6.1"
+short-name: "CJIS Security Policy"
+owner: FBI Criminal Justice Information Services (CJIS) Division
+jurisdiction: US (criminal justice agencies, and contractors that handle criminal justice information)
+content-level: full
+status: active
+edition: "6.1"
+official-url: https://le.fbi.gov/cjis-division/cjis-security-policy-resource-center
+license: "US government work, public domain in the US; no FBI endorsement implied."
+notes: "Version 6.1 (25 June 2026): section 4, section 5 with every control and enhancement in the 18 policy areas, and the mobile device section 5.20. Requirement text is in the text field, the FBI's discussion in guidance, and the priority as a detail (requirement: Existing marks rules carried over from earlier versions). Long controls (IA-5, IA-12(3)) are split at their lettered items. Figures, tables, footnotes, sections 1 to 3 and the appendices are not included; check the official policy for those. Edit manual-citations.json to change entries; sync writes the version folder."
+loader:
+  type: manual
+mappable:
+  kinds: [control, enhancement, part]

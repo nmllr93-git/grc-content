@@ -3,10 +3,11 @@ name: "Interagency Guidance on Third-Party Relationships: Risk Management (June 
 short-name: "Interagency TPRM"
 owner: OCC, Federal Reserve, FDIC
 jurisdiction: US (banks)
-content-level: reference
+content-level: full
 status: active
 official-url: https://www.federalregister.gov/documents/2023/06/09/2023-12340/interagency-guidance-on-third-party-relationships-risk-management
-notes: "Manual index (Dec 2026): the guidance's parts (Overview, Risk Management, Third-Party Relationship Life Cycle, Governance, Supervisory Reviews), the five life-cycle stages (Planning, Due Diligence and Third-Party Selection, Contract Negotiation, Ongoing Monitoring, Termination), the lettered due-diligence considerations (a-n) and contract-negotiation factors (a-q), and the governance subsections, all taken from the agencies' SR 23-4 attachment text. Reference level: headings only, no publisher text. Edit manual-citations.json to change entries; sync writes the version folder."
+license: "US government work, public domain."
+notes: "The full text of the guidance (Federal Register, 9 June 2023), split into its parts, life-cycle stages and lettered considerations; footnotes are in the guidance field. Mapped at stage level. Edit manual-citations.json to change entries; sync writes the version folder."
 mappable:
   kinds: [stage]
 loader:
