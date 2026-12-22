@@ -1,0 +1,15 @@
+id: us-17cfr240-13a-15
+name: "Controls and procedures (17 CFR 240.13a-15)"
+short-name: "SEC Rule 13a-15 (SOX 404)"
+owner: Securities and Exchange Commission
+jurisdiction: US federal regulation (public companies)
+content-level: full
+status: active
+official-url: https://www.ecfr.gov/current/title-17/chapter-II/part-240/section-240.13a-15
+license: US federal regulation, public domain
+notes: "Disclosure controls and internal control over financial reporting: maintain them and evaluate them."
+loader:
+  type: ecfr
+  title: 17
+  part: "240"
+  section: "240.13a-15"

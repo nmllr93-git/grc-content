@@ -1,0 +1,14 @@
+id: us-34cfr99
+name: "Family Educational Rights and Privacy (FERPA, 34 CFR Part 99)"
+short-name: "FERPA"
+owner: Department of Education
+jurisdiction: US federal regulation (schools that receive federal education funds)
+content-level: full
+status: active
+official-url: https://www.ecfr.gov/current/title-34/subtitle-A/part-99
+license: US federal regulation, public domain
+notes: "Access, amendment and disclosure rules for student education records."
+loader:
+  type: ecfr
+  title: 34
+  part: "99"

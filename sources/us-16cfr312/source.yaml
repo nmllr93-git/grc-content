@@ -1,0 +1,14 @@
+id: us-16cfr312
+name: "Children's Online Privacy Protection Rule (COPPA, 16 CFR Part 312)"
+short-name: "COPPA"
+owner: Federal Trade Commission
+jurisdiction: US federal regulation (online services used by children under 13)
+content-level: full
+status: active
+official-url: https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-312
+license: US federal regulation, public domain
+notes: "Notice, parental consent, data security and retention rules for personal information collected online from children."
+loader:
+  type: ecfr
+  title: 16
+  part: "312"

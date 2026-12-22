@@ -1,0 +1,1699 @@
+{
+  "source": "us-47cfr64-1200",
+  "version": "2026-11-25",
+  "upstream": {
+    "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-18/title-47.xml?part=64&section=64.1200",
+    "sha256": "8d834db7311494d7a30d8d4978a0d96d89e92ff228c1d085c2b76bf188a09d2e",
+    "retrievedAt": "2026-12-22T21:34:51.9791249+00:00",
+    "publisherVersion": "eCFR up to date as of 2026-12-18"
+  },
+  "items": [
+    {
+      "id": "47 CFR 64.1200",
+      "kind": "section",
+      "label": "47 CFR 64.1200",
+      "title": "Delivery restrictions",
+      "order": 1,
+      "props": {
+        "source-note": "68 FR 44177, July 25, 2003, as amended at 68 FR 59131, Oct. 14, 2003; 69 FR 60316, Oct. 8, 2004; 70 FR 19337, Apr. 13, 2005; 71 FR 25977, May 3, 2006; 71 FR 56893, Sept. 28, 2006; 71 FR 75122, Dec. 14, 2006; 73 FR 40185, July 14, 2008; 77 FR 34246, June 11, 2012; 83 FR 1577, Jan. 12, 2018; 84 FR 10267, Mar. 20, 2019; 84 FR 11232, Mar. 26, 2019; 85 FR 56534, Sept. 14, 2020; 86 FR 2563, Jan. 13, 2021; 86 FR 11447, 11448, Feb. 25, 2021; 86 FR 17734,17735, Apr. 6, 2021; 86 FR 74375, Dec. 30, 2021; 87 FR 7044, Feb. 8, 2022; 87 FR 42944, July 18, 2022; 87 FR 51921, Aug. 24, 2022; 87 FR 69207, Nov. 18, 2022; 88 FR 3677, Jan. 20, 2023; 88 FR 21500, Apr. 11, 2023; 88 FR 43458, July 10, 2023; 89 FR 5104, Jan. 26, 2024; 89 FR 15062, Mar. 1, 2024; 89 FR 15762, Mar. 5, 2024; 89 FR 5104, Jan. 26, 2024; 89 FR 87983, Nov. 6, 2024; 89 FR 5105, Jan. 26, 2024; 89 FR 15762, Mar. 5, 2024; 89 FR 17762, Mar. 12, 2024; 90 FR 13425, Mar. 24, 2025; 90 FR 42138, Aug. 29, 2025; 91 FR 67219, Oct. 26, 2026"
+      }
+    },
+    {
+      "id": "47 CFR 64.1200(a)",
+      "parent": "47 CFR 64.1200",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)",
+      "text": "No person or entity may:",
+      "order": 2
+    },
+    {
+      "id": "47 CFR 64.1200(a)(1)",
+      "parent": "47 CFR 64.1200(a)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(1)",
+      "text": "Except as provided in paragraph (a)(2) of this section, initiate any telephone call (other than a call made for emergency purposes or is made with the prior express consent of the called party) using an automatic telephone dialing system or an artificial or prerecorded voice;",
+      "order": 3
+    },
+    {
+      "id": "47 CFR 64.1200(a)(1)(i)",
+      "parent": "47 CFR 64.1200(a)(1)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(1)(i)",
+      "text": "To any emergency telephone line, including any 911 line and any emergency line of a hospital, medical physician or service office, health care facility, poison control center, or fire protection or law enforcement agency;",
+      "order": 4
+    },
+    {
+      "id": "47 CFR 64.1200(a)(1)(ii)",
+      "parent": "47 CFR 64.1200(a)(1)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(1)(ii)",
+      "text": "To the telephone line of any guest room or patient room of a hospital, health care facility, elderly home, or similar establishment; or",
+      "order": 5
+    },
+    {
+      "id": "47 CFR 64.1200(a)(1)(iii)",
+      "parent": "47 CFR 64.1200(a)(1)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(1)(iii)",
+      "text": "To any telephone number assigned to a paging service, cellular telephone service, specialized mobile radio service, or other radio common carrier service, or any service for which the called party is charged for the call.",
+      "order": 6
+    },
+    {
+      "id": "47 CFR 64.1200(a)(1)(iv)",
+      "parent": "47 CFR 64.1200(a)(1)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(1)(iv)",
+      "text": "A person will not be liable for violating the prohibition in paragraph (a)(1)(iii) of this section when the call is placed to a wireless number that has been ported from wireline service and such call is a voice call; not knowingly made to a wireless number; and made within 15 days of the porting of the number from wireline to wireless service, provided the number is not already on the national do-not-call registry or caller's company-specific do-not-call list. A person will not be liable for violating the prohibition in paragraph (a)(1)(iii) of this section when making calls exempted by paragraph (a)(9) of this section.",
+      "order": 7
+    },
+    {
+      "id": "47 CFR 64.1200(a)(2)",
+      "parent": "47 CFR 64.1200(a)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(2)",
+      "text": "Initiate, or cause to be initiated, any telephone call that includes or introduces an advertisement or constitutes telemarketing, using an automatic telephone dialing system or an artificial or prerecorded voice, to any of the lines or telephone numbers described in paragraphs (a)(1)(i) through (iii) of this section, other than a call made with the prior express written consent of the called party or the prior express consent of the called party when the call is made by or on behalf of a tax-exempt nonprofit organization, or a call that delivers a “health care” message made by, or on behalf of, a “covered entity” or its “business associate,” as those terms are defined in the HIPAA Privacy Rule, 45 CFR 160.103.",
+      "order": 8
+    },
+    {
+      "id": "47 CFR 64.1200(a)(3)",
+      "parent": "47 CFR 64.1200(a)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(3)",
+      "text": "Initiate any telephone call to any residential line using an artificial or prerecorded voice to deliver a message that includes or introduces an advertisement or constitutes telemarketing without the prior express written consent of the called party, or that exceeds the applicable numerical limitation on calls identified in paragraphs (a)(3)(ii) through (v) of this section without the prior express consent of the called party. A telephone call to any residential line using an artificial or prerecorded voice to deliver a message requires no consent if the call:",
+      "order": 9
+    },
+    {
+      "id": "47 CFR 64.1200(a)(3)(i)",
+      "parent": "47 CFR 64.1200(a)(3)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(3)(i)",
+      "text": "Is made for emergency purposes;",
+      "order": 10
+    },
+    {
+      "id": "47 CFR 64.1200(a)(3)(ii)",
+      "parent": "47 CFR 64.1200(a)(3)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(3)(ii)",
+      "text": "Is not made for a commercial purpose and the caller makes no more than three calls within any consecutive 30-day period to the residential line and honors the called party's request to opt out of future calls as required in paragraphs (b) and (d) of this section;",
+      "order": 11
+    },
+    {
+      "id": "47 CFR 64.1200(a)(3)(iii)",
+      "parent": "47 CFR 64.1200(a)(3)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(3)(iii)",
+      "text": "Is made for a commercial purpose but does not include or introduce an advertisement or constitute telemarketing and the caller makes no more than three calls within any consecutive 30-day period to the residential line and honors the called party's request to opt out of future calls as required in paragraphs (b) and (d) of this section;",
+      "order": 12
+    },
+    {
+      "id": "47 CFR 64.1200(a)(3)(iv)",
+      "parent": "47 CFR 64.1200(a)(3)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(3)(iv)",
+      "text": "Is made by or on behalf of a tax-exempt nonprofit organization and the caller makes no more than three calls within any consecutive 30-day period to the residential line and honors the called party's request to opt out of future calls as required in paragraphs (b) and (d) of this section; or",
+      "order": 13
+    },
+    {
+      "id": "47 CFR 64.1200(a)(3)(v)",
+      "parent": "47 CFR 64.1200(a)(3)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(3)(v)",
+      "text": "Delivers a “health care” message made by, or on behalf of, a “covered entity” or its “business associate,” as those terms are defined in the HIPAA Privacy Rule, 45 CFR 160.103, and the caller makes no more than one call per day to each patient's residential line, up to a maximum of three calls combined per week to each patient's residential line and honors the called party's request to opt out of future calls as required in paragraphs (b) and (d) of this section.",
+      "order": 14
+    },
+    {
+      "id": "47 CFR 64.1200(a)(4)",
+      "parent": "47 CFR 64.1200(a)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(4)",
+      "text": "Use a telephone facsimile machine, computer, or other device to send an unsolicited advertisement to a telephone facsimile machine, unless—",
+      "order": 15
+    },
+    {
+      "id": "47 CFR 64.1200(a)(4)(i)",
+      "parent": "47 CFR 64.1200(a)(4)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(4)(i)",
+      "text": "The unsolicited advertisement is from a sender with an established business relationship, as defined in paragraph (f)(6) of this section, with the recipient; and",
+      "order": 16
+    },
+    {
+      "id": "47 CFR 64.1200(a)(4)(ii)",
+      "parent": "47 CFR 64.1200(a)(4)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(4)(ii)",
+      "text": "The sender obtained the number of the telephone facsimile machine through—",
+      "order": 17
+    },
+    {
+      "id": "47 CFR 64.1200(a)(4)(ii)(A)",
+      "parent": "47 CFR 64.1200(a)(4)(ii)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(4)(ii)(A)",
+      "text": "The voluntary communication of such number by the recipient directly to the sender, within the context of such established business relationship; or",
+      "order": 18
+    },
+    {
+      "id": "47 CFR 64.1200(a)(4)(ii)(B)",
+      "parent": "47 CFR 64.1200(a)(4)(ii)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(4)(ii)(B)",
+      "text": "A directory, advertisement, or site on the Internet to which the recipient voluntarily agreed to make available its facsimile number for public distribution. If a sender obtains the facsimile number from the recipient's own directory, advertisement, or Internet site, it will be presumed that the number was voluntarily made available for public distribution, unless such materials explicitly note that unsolicited advertisements are not accepted at the specified facsimile number. If a sender obtains the facsimile number from other sources, the sender must take reasonable steps to verify that the recipient agreed to make the number available for public distribution.",
+      "order": 19
+    },
+    {
+      "id": "47 CFR 64.1200(a)(4)(ii)(C)",
+      "parent": "47 CFR 64.1200(a)(4)(ii)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(4)(ii)(C)",
+      "text": "This clause shall not apply in the case of an unsolicited advertisement that is sent based on an established business relationship with the recipient that was in existence before July 9, 2005 if the sender also possessed the facsimile machine number of the recipient before July 9, 2005. There shall be a rebuttable presumption that if a valid established business relationship was formed prior to July 9, 2005, the sender possessed the facsimile number prior to such date as well; and",
+      "order": 20
+    },
+    {
+      "id": "47 CFR 64.1200(a)(4)(iii)",
+      "parent": "47 CFR 64.1200(a)(4)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(4)(iii)",
+      "text": "The advertisement contains a notice that informs the recipient of the ability and means to avoid future unsolicited advertisements. A notice contained in an advertisement complies with the requirements under this paragraph only if—",
+      "order": 21
+    },
+    {
+      "id": "47 CFR 64.1200(a)(4)(iii)(A)",
+      "parent": "47 CFR 64.1200(a)(4)(iii)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(4)(iii)(A)",
+      "text": "The notice is clear and conspicuous and on the first page of the advertisement;",
+      "order": 22
+    },
+    {
+      "id": "47 CFR 64.1200(a)(4)(iii)(B)",
+      "parent": "47 CFR 64.1200(a)(4)(iii)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(4)(iii)(B)",
+      "text": "The notice states that the recipient may make a request to the sender of the advertisement not to send any future advertisements to a telephone facsimile machine or machines and that failure to comply, within 30 days, with such a request meeting the requirements under paragraph (a)(4)(v) of this section is unlawful;",
+      "order": 23
+    },
+    {
+      "id": "47 CFR 64.1200(a)(4)(iii)(C)",
+      "parent": "47 CFR 64.1200(a)(4)(iii)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(4)(iii)(C)",
+      "text": "The notice sets forth the requirements for an opt-out request under paragraph (a)(4)(v) of this section;",
+      "order": 24
+    },
+    {
+      "id": "47 CFR 64.1200(a)(4)(iii)(D)",
+      "parent": "47 CFR 64.1200(a)(4)(iii)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(4)(iii)(D)",
+      "text": "The notice includes—",
+      "order": 25
+    },
+    {
+      "id": "47 CFR 64.1200(a)(4)(iii)(D)(1)",
+      "parent": "47 CFR 64.1200(a)(4)(iii)(D)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(4)(iii)(D)(1)",
+      "text": "A domestic contact telephone number and facsimile machine number for the recipient to transmit such a request to the sender; and",
+      "order": 26
+    },
+    {
+      "id": "47 CFR 64.1200(a)(4)(iii)(D)(2)",
+      "parent": "47 CFR 64.1200(a)(4)(iii)(D)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(4)(iii)(D)(2)",
+      "text": "If neither the required telephone number nor facsimile machine number is a toll-free number, a separate cost-free mechanism including a Web site address or email address, for a recipient to transmit a request pursuant to such notice to the sender of the advertisement. A local telephone number also shall constitute a cost-free mechanism so long as recipients are local and will not incur any long distance or other separate charges for calls made to such number; and",
+      "order": 27
+    },
+    {
+      "id": "47 CFR 64.1200(a)(4)(iii)(E)",
+      "parent": "47 CFR 64.1200(a)(4)(iii)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(4)(iii)(E)",
+      "text": "The telephone and facsimile numbers and cost-free mechanism identified in the notice must permit an individual or business to make an opt-out request 24 hours a day, 7 days a week.",
+      "order": 28
+    },
+    {
+      "id": "47 CFR 64.1200(a)(4)(iv)",
+      "parent": "47 CFR 64.1200(a)(4)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(4)(iv)",
+      "text": "A request not to send future unsolicited advertisements to a telephone facsimile machine complies with the requirements under this subparagraph only if—",
+      "order": 29
+    },
+    {
+      "id": "47 CFR 64.1200(a)(4)(iv)(A)",
+      "parent": "47 CFR 64.1200(a)(4)(iv)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(4)(iv)(A)",
+      "text": "The request identifies the telephone number or numbers of the telephone facsimile machine or machines to which the request relates;",
+      "order": 30
+    },
+    {
+      "id": "47 CFR 64.1200(a)(4)(iv)(B)",
+      "parent": "47 CFR 64.1200(a)(4)(iv)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(4)(iv)(B)",
+      "text": "The request is made to the telephone number, facsimile number, Web site address or email address identified in the sender's facsimile advertisement; and",
+      "order": 31
+    },
+    {
+      "id": "47 CFR 64.1200(a)(4)(iv)(C)",
+      "parent": "47 CFR 64.1200(a)(4)(iv)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(4)(iv)(C)",
+      "text": "The person making the request has not, subsequent to such request, provided express invitation or permission to the sender, in writing or otherwise, to send such advertisements to such person at such telephone facsimile machine.",
+      "order": 32
+    },
+    {
+      "id": "47 CFR 64.1200(a)(4)(v)",
+      "parent": "47 CFR 64.1200(a)(4)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(4)(v)",
+      "text": "A sender that receives a request not to send future unsolicited advertisements that complies with paragraph (a)(4)(v) of this section must honor that request within the shortest reasonable time from the date of such request, not to exceed 30 days, and is prohibited from sending unsolicited advertisements to the recipient unless the recipient subsequently provides prior express invitation or permission to the sender. The recipient's opt-out request terminates the established business relationship exemption for purposes of sending future unsolicited advertisements. If such requests are recorded or maintained by a party other than the sender on whose behalf the unsolicited advertisement is sent, the sender will be liable for any failures to honor the opt-out request.",
+      "order": 33
+    },
+    {
+      "id": "47 CFR 64.1200(a)(4)(vi)",
+      "parent": "47 CFR 64.1200(a)(4)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(4)(vi)",
+      "text": "A facsimile broadcaster will be liable for violations of paragraph (a)(4) of this section, including the inclusion of opt-out notices on unsolicited advertisements, if it demonstrates a high degree of involvement in, or actual notice of, the unlawful activity and fails to take steps to prevent such facsimile transmissions.",
+      "order": 34
+    },
+    {
+      "id": "47 CFR 64.1200(a)(5)",
+      "parent": "47 CFR 64.1200(a)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(5)",
+      "text": "Use an automatic telephone dialing system in such a way that two or more telephone lines of a multi-line business are engaged simultaneously.",
+      "order": 35
+    },
+    {
+      "id": "47 CFR 64.1200(a)(6)",
+      "parent": "47 CFR 64.1200(a)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(6)",
+      "text": "Disconnect an unanswered telemarketing call prior to at least 15 seconds or four (4) rings.",
+      "order": 36
+    },
+    {
+      "id": "47 CFR 64.1200(a)(7)",
+      "parent": "47 CFR 64.1200(a)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(7)",
+      "text": "Abandon more than three percent of all telemarketing calls that are answered live by a person, as measured over a 30-day period for a single calling campaign. If a single calling campaign exceeds a 30-day period, the abandonment rate shall be calculated separately for each successive 30-day period or portion thereof that such calling campaign continues. A call is “abandoned” if it is not connected to a live sales representative within two (2) seconds of the called person's completed greeting.",
+      "order": 37
+    },
+    {
+      "id": "47 CFR 64.1200(a)(7)(i)",
+      "parent": "47 CFR 64.1200(a)(7)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(7)(i)",
+      "text": "Whenever a live sales representative is not available to speak with the person answering the call, within two (2) seconds after the called person's completed greeting, the telemarketer or the seller must provide:",
+      "order": 38
+    },
+    {
+      "id": "47 CFR 64.1200(a)(7)(i)(A)",
+      "parent": "47 CFR 64.1200(a)(7)(i)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(7)(i)(A)",
+      "text": "A prerecorded identification and opt-out message that is limited to disclosing that the call was for “telemarketing purposes” and states the name of the business, entity, or individual on whose behalf the call was placed, and a telephone number for such business, entity, or individual that permits the called person to make a do-not-call request during regular business hours for the duration of the telemarketing campaign; provided, that, such telephone number may not be a 900 number or any other number for which charges exceed local or long distance transmission charges, and",
+      "order": 39
+    },
+    {
+      "id": "47 CFR 64.1200(a)(7)(i)(B)",
+      "parent": "47 CFR 64.1200(a)(7)(i)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(7)(i)(B)",
+      "text": "An automated, interactive voice- and/or key press-activated opt-out mechanism that enables the called person to make a do-not-call request prior to terminating the call, including brief explanatory instructions on how to use such mechanism. When the called person elects to opt-out using such mechanism, the mechanism must automatically record the called person's number to the seller's do-not-call list and immediately terminate the call.",
+      "order": 40
+    },
+    {
+      "id": "47 CFR 64.1200(a)(7)(ii)",
+      "parent": "47 CFR 64.1200(a)(7)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(7)(ii)",
+      "text": "A call for telemarketing purposes that delivers an artificial or prerecorded voice message to a residential telephone line or to any of the lines or telephone numbers described in paragraphs (a)(1)(i) through (iii) of this section after the subscriber to such line has granted prior express written consent for the call to be made shall not be considered an abandoned call if the message begins within two (2) seconds of the called person's completed greeting.",
+      "order": 41
+    },
+    {
+      "id": "47 CFR 64.1200(a)(7)(iii)",
+      "parent": "47 CFR 64.1200(a)(7)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(7)(iii)",
+      "text": "The seller or telemarketer must maintain records establishing compliance with paragraph (a)(7) of this section.",
+      "order": 42
+    },
+    {
+      "id": "47 CFR 64.1200(a)(7)(iv)",
+      "parent": "47 CFR 64.1200(a)(7)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(7)(iv)",
+      "text": "Calls made by or on behalf of tax-exempt nonprofit organizations are not covered by this paragraph (a)(7).",
+      "order": 43
+    },
+    {
+      "id": "47 CFR 64.1200(a)(8)",
+      "parent": "47 CFR 64.1200(a)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(8)",
+      "text": "Use any technology to dial any telephone number for the purpose of determining whether the line is a facsimile or voice line.",
+      "order": 44
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)",
+      "parent": "47 CFR 64.1200(a)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)",
+      "text": "A person will not be liable for violating the prohibition in paragraph (a)(1)(iii) of this section for making any call exempted in this paragraph (a)(9), provided that the call is not charged to the called person or counted against the called person's plan limits on minutes or texts. As used in this paragraph (a)(9), the term “call” includes a text message, including a short message service (SMS) call.",
+      "order": 45
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(i)",
+      "parent": "47 CFR 64.1200(a)(9)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(i)",
+      "text": "Calls made by a package delivery company to notify a consumer about a package delivery, provided that all of the following conditions are met:",
+      "order": 46
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(i)(A)",
+      "parent": "47 CFR 64.1200(a)(9)(i)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(i)(A)",
+      "text": "The notification must be sent only to the telephone number for the package recipient;",
+      "order": 47
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(i)(B)",
+      "parent": "47 CFR 64.1200(a)(9)(i)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(i)(B)",
+      "text": "The notification must identify the name of the package delivery company and include contact information for the package delivery company;",
+      "order": 48
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(i)(C)",
+      "parent": "47 CFR 64.1200(a)(9)(i)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(i)(C)",
+      "text": "The notification must not include any telemarketing, solicitation, or advertising content;",
+      "order": 49
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(i)(D)",
+      "parent": "47 CFR 64.1200(a)(9)(i)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(i)(D)",
+      "text": "The voice call or text message notification must be concise, generally one minute or less in length for voice calls or 160 characters or less in length for text messages;",
+      "order": 50
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(i)(E)",
+      "parent": "47 CFR 64.1200(a)(9)(i)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(i)(E)",
+      "text": "The package delivery company shall send only one notification (whether by voice call or text message) per package, except that one additional notification may be sent for each attempt to deliver the package, up to two attempts, if the recipient's signature is required for the package and the recipient was not available to sign for the package on the previous delivery attempt;",
+      "order": 51
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(i)(F)",
+      "parent": "47 CFR 64.1200(a)(9)(i)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(i)(F)",
+      "text": "The package delivery company must offer package recipients the ability to opt out of receiving future delivery notification calls and messages and must honor an opt-out request within a reasonable time from the date such request is made, not to exceed six business days; and,",
+      "order": 52
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(i)(G)",
+      "parent": "47 CFR 64.1200(a)(9)(i)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(i)(G)",
+      "text": "Each notification must include information on how to opt out of future delivery notifications; voice call notifications that could be answered by a live person must include an automated, interactive voice- and/or key press-activated opt-out mechanism that enables the called person to make an opt-out request prior to terminating the call; voice call notifications that could be answered by an answering machine or voice mail service must include a toll-free number that the consumer can call to opt out of future package delivery notifications; text notifications must include the ability for the recipient to opt out by replying “STOP.”",
+      "order": 53
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(ii)",
+      "parent": "47 CFR 64.1200(a)(9)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(ii)",
+      "text": "Calls made by an inmate collect call service provider following an unsuccessful collect call to establish a billing arrangement with the called party to enable future collect calls, provided that all of the following conditions are met:",
+      "order": 54
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(ii)(A)",
+      "parent": "47 CFR 64.1200(a)(9)(ii)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(ii)(A)",
+      "text": "Notifications must identify the name of the inmate collect call service provider and include contact information;",
+      "order": 55
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(ii)(B)",
+      "parent": "47 CFR 64.1200(a)(9)(ii)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(ii)(B)",
+      "text": "Notifications must not include any telemarketing, solicitation, debt collection, or advertising content;",
+      "order": 56
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(ii)(C)",
+      "parent": "47 CFR 64.1200(a)(9)(ii)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(ii)(C)",
+      "text": "Notifications must be clear and concise, generally one minute or less;",
+      "order": 57
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(ii)(D)",
+      "parent": "47 CFR 64.1200(a)(9)(ii)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(ii)(D)",
+      "text": "Inmate collect call service providers shall send no more than three notifications following each inmate collect call that is unsuccessful due to the lack of an established billing arrangement, and shall not retain the called party's number after call completion or, in the alternative, after the third notification attempt; and",
+      "order": 58
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(ii)(E)",
+      "parent": "47 CFR 64.1200(a)(9)(ii)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(ii)(E)",
+      "text": "Each notification call must include information on how to opt out of future calls; voice calls that could be answered by a live person must include an automated, interactive voice- and/or key press-activated opt-out mechanism that enables the called person to make an opt-out request prior to terminating the call; voice calls that could be answered by an answering machine or voice mail service must include a toll-free number that the consumer can call to opt out of future notification calls; and,",
+      "order": 59
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(ii)(F)",
+      "parent": "47 CFR 64.1200(a)(9)(ii)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(ii)(F)",
+      "text": "The inmate collect call service provider must honor opt-out requests immediately.",
+      "order": 60
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(iii)",
+      "parent": "47 CFR 64.1200(a)(9)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(iii)",
+      "text": "Calls made by any financial institution as defined in section 4(k) of the Bank Holding Company Act of 1956, 15 U.S.C. 6809(3)(A), provided that all of the following conditions are met:",
+      "order": 61
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(iii)(A)",
+      "parent": "47 CFR 64.1200(a)(9)(iii)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(iii)(A)",
+      "text": "Voice calls and text messages must be sent only to the wireless telephone number(s) provided by the customer of the financial institution or obtained from a reliable source. In this context, a wireless telephone number obtained from a reliable source means a wireless telephone number: supplied by a spouse or other family member who is authorized to be on the account; obtained when the customer calls the financial institution; or included in records obtained from another financial institution.",
+      "order": 62
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(iii)(B)",
+      "parent": "47 CFR 64.1200(a)(9)(iii)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(iii)(B)",
+      "text": "Voice calls and text messages must state the name and contact information of the financial institution (for voice calls, these disclosures must be made at the beginning of the call);",
+      "order": 63
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(iii)(C)",
+      "parent": "47 CFR 64.1200(a)(9)(iii)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(iii)(C)",
+      "text": "Voice calls and text messages are strictly limited to those for the following purposes: transactions and events that suggest a risk of fraud or identity theft; possible breaches of the security of customers' personal information; steps consumers can take to prevent or remedy harm caused by data security breaches; and actions needed to arrange for receipt of pending money transfers;",
+      "order": 64
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(iii)(D)",
+      "parent": "47 CFR 64.1200(a)(9)(iii)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(iii)(D)",
+      "text": "Voice calls and text messages must not include any telemarketing, cross-marketing, solicitation, debt collection, or advertising content;",
+      "order": 65
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(iii)(E)",
+      "parent": "47 CFR 64.1200(a)(9)(iii)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(iii)(E)",
+      "text": "Voice calls and text messages must be concise, generally one minute or less in length for voice calls (unless more time is needed to obtain customer responses or answer customer questions) or 160 characters or less in length for text messages;",
+      "order": 66
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(iii)(F)",
+      "parent": "47 CFR 64.1200(a)(9)(iii)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(iii)(F)",
+      "text": "A financial institution may initiate no more than three messages (whether by voice call or text message) per event over a three-day period for an affected account;",
+      "order": 67
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(iii)(G)",
+      "parent": "47 CFR 64.1200(a)(9)(iii)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(iii)(G)",
+      "text": "A financial institution must offer recipients within each message an easy means to opt out of future such messages; voice calls that could be answered by a live person must include an automated, interactive voice- and/or key press-activated opt-out mechanism that enables the call recipient to make an opt-out request prior to terminating the call; voice calls that could be answered by an answering machine or voice mail service must include a toll-free number that the consumer can call to opt out of future calls; text messages must inform recipients of the ability to opt out by replying “STOP,” which will be the exclusive means by which consumers may opt out of such messages; and,",
+      "order": 68
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(iii)(H)",
+      "parent": "47 CFR 64.1200(a)(9)(iii)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(iii)(H)",
+      "text": "A financial institution must honor opt-out requests immediately.",
+      "order": 69
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(iv)",
+      "parent": "47 CFR 64.1200(a)(9)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(iv)",
+      "text": "Calls made by, or on behalf of, healthcare providers, which include hospitals, emergency care centers, medical physician or service offices, poison control centers, and other healthcare professionals, provided that all of the following conditions are met:",
+      "order": 70
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(iv)(A)",
+      "parent": "47 CFR 64.1200(a)(9)(iv)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(iv)(A)",
+      "text": "Voice calls and text messages must be sent only to the wireless telephone number provided by the patient;",
+      "order": 71
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(iv)(B)",
+      "parent": "47 CFR 64.1200(a)(9)(iv)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(iv)(B)",
+      "text": "Voice calls and text messages must state the name and contact information of the healthcare provider (for voice calls, these disclosures would need to be made at the beginning of the call);",
+      "order": 72
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(iv)(C)",
+      "parent": "47 CFR 64.1200(a)(9)(iv)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(iv)(C)",
+      "text": "Voice calls and text messages are strictly limited to those for the following purposes: appointment and exam confirmations and reminders, wellness checkups, hospital pre-registration instructions, pre-operative instructions, lab results, post-discharge follow-up intended to prevent readmission, prescription notifications, and home healthcare instructions;",
+      "order": 73
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(iv)(D)",
+      "parent": "47 CFR 64.1200(a)(9)(iv)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(iv)(D)",
+      "text": "Voice calls and text messages must not include any telemarketing, solicitation, or advertising; may not include accounting, billing, debt-collection, or other financial content; and must comply with HIPAA privacy rules, 45 CFR 160.103;",
+      "order": 74
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(iv)(E)",
+      "parent": "47 CFR 64.1200(a)(9)(iv)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(iv)(E)",
+      "text": "Voice calls and text messages must be concise, generally one minute or less in length for voice calls or 160 characters or less in length for text messages;",
+      "order": 75
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(iv)(F)",
+      "parent": "47 CFR 64.1200(a)(9)(iv)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(iv)(F)",
+      "text": "A healthcare provider may initiate only one message (whether by voice call or text message) per day to each patient, up to a maximum of three voice calls or text messages combined per week to each patient;",
+      "order": 76
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(iv)(G)",
+      "parent": "47 CFR 64.1200(a)(9)(iv)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(iv)(G)",
+      "text": "A healthcare provider must offer recipients within each message an easy means to opt out of future such messages; voice calls that could be answered by a live person must include an automated, interactive voice- and/or key press-activated opt-out mechanism that enables the call recipient to make an opt-out request prior to terminating the call; voice calls that could be answered by an answering machine or voice mail service must include a toll-free number that the consumer can call to opt out of future healthcare calls; text messages must inform recipients of the ability to opt out by replying “STOP,” which will be the exclusive means by which consumers may opt out of such messages; and,",
+      "order": 77
+    },
+    {
+      "id": "47 CFR 64.1200(a)(9)(iv)(H)",
+      "parent": "47 CFR 64.1200(a)(9)(iv)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(9)(iv)(H)",
+      "text": "A healthcare provider must honor opt-out requests immediately.",
+      "order": 78
+    },
+    {
+      "id": "47 CFR 64.1200(a)(10)",
+      "parent": "47 CFR 64.1200(a)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(10)",
+      "text": "A called party may revoke prior express consent, including prior express written consent, to receive calls or text messages made pursuant to paragraphs (a)(1) through (3) and (c)(2) of this section. Callers may designate any of the following methods as the exclusive means to revoke consent:",
+      "order": 79
+    },
+    {
+      "id": "47 CFR 64.1200(a)(10)(i)",
+      "parent": "47 CFR 64.1200(a)(10)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(10)(i)",
+      "text": "an automated, interactive voice or key press-activated opt-out mechanism on a call;",
+      "order": 80
+    },
+    {
+      "id": "47 CFR 64.1200(a)(10)(ii)",
+      "parent": "47 CFR 64.1200(a)(10)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(10)(ii)",
+      "text": "replying to an incoming text message with any one of the following standardized words: “stop,” “quit,” “end,” “revoke,” “opt out,” “cancel,” or “unsubscribe”; and/or",
+      "order": 81
+    },
+    {
+      "id": "47 CFR 64.1200(a)(10)(iii)",
+      "parent": "47 CFR 64.1200(a)(10)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(10)(iii)",
+      "text": "pursuant to a website or telephone number designated by the caller to process opt-out requests. The caller must clearly and conspicuously disclose the designated method to revoke consent on the call or in the text. Text senders that designate a reply text message as the exclusive means to revoke consent can satisfy the disclosure obligation by including at least one of the standardized words contained in paragraph (a)(10)(ii) of this section in each text message so long as the text sender recognizes the use of any of the standardized words as a valid revocation request. Any caller that designates any of the methods identified above as the exclusive means to revoke consent is not required to process revocation requests made by any other means. Callers may interpret a revocation request made in response to an informational call or text message (i.e., a call or text message that does not contain any advertising or telemarketing) as applying only to the specific category of informational robocalls and text messages to which the revocation was directed and not to all communications. Revocation requests made in response to calls or text messages that contain an advertisement or constitute telemarketing revoke consent to all future calls or text messages containing an advertisement or constitute telemarketing from that caller. Should the text initiator choose to use a texting protocol that does not allow reply texts, it must provide a clear and conspicuous disclosure in each text to the consumer that two-way texting is not available due to technical limitations of the texting protocol, and clearly and conspicuously provide in each text reasonable alternative ways to revoke consent. All requests to revoke prior express consent or prior express written consent made in the manner described above must be honored within a reasonable time not to exceed ten business days from receipt of such request.",
+      "order": 82
+    },
+    {
+      "id": "47 CFR 64.1200(a)(11)",
+      "parent": "47 CFR 64.1200(a)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(11)",
+      "text": "Callers that do not designate an exclusive means to revoke consent pursuant to paragraph (a)(10) of this section must process revocation requests made by any reasonable means. The use of any means to revoke consent not listed in paragraph (a)(10) of this section creates a rebuttable presumption that the consumer has revoked consent when the called party satisfies their obligation to produce evidence that such a request has been made, absent evidence to the contrary. In those circumstances, a totality of circumstances analysis will determine whether the caller can demonstrate that a request to revoke consent has not been conveyed in a reasonable manner. All requests to revoke prior express consent or prior express written consent made in the manner described in this paragraph must be honored within a reasonable time not to exceed ten business days from receipt of such request.",
+      "order": 83
+    },
+    {
+      "id": "47 CFR 64.1200(a)(12)",
+      "parent": "47 CFR 64.1200(a)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(a)(12)",
+      "text": "A text message confirming a request to revoke consent from receiving any further calls or text messages does not violate paragraphs (a)(1) and (2) of this section as long as the confirmation text merely confirms the text recipient's revocation request and does not include any marketing or promotional information. If the confirmation text is sent within five minutes of receipt, it will be presumed to fall within the consumer's prior express consent. If it takes longer, however, the sender will have to make a showing that such delay was reasonable.",
+      "order": 84
+    },
+    {
+      "id": "47 CFR 64.1200(b)",
+      "parent": "47 CFR 64.1200",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(b)",
+      "text": "All artificial or prerecorded voice telephone messages shall:",
+      "order": 85
+    },
+    {
+      "id": "47 CFR 64.1200(b)(1)",
+      "parent": "47 CFR 64.1200(b)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(b)(1)",
+      "text": "At the beginning of the message, state clearly the identity of the business, individual, or other entity that is responsible for initiating the call. If a business is responsible for initiating the call, the name under which the entity is registered to conduct business with the State Corporation Commission (or comparable regulatory authority) must be stated;",
+      "order": 86
+    },
+    {
+      "id": "47 CFR 64.1200(b)(2)",
+      "parent": "47 CFR 64.1200(b)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(b)(2)",
+      "text": "During or after the message, state clearly the telephone number (other than that of the autodialer or prerecorded message player that placed the call) of such business, other entity, or individual. The telephone number provided may not be a 900 number or any other number for which charges exceed local or long distance transmission charges. For telemarketing messages and messages made pursuant to an exemption under paragraphs (a)(3)(ii) through (v) of this section to residential telephone subscribers, such telephone number must permit any individual to make a do-not-call request during regular business hours; and",
+      "order": 87
+    },
+    {
+      "id": "47 CFR 64.1200(b)(3)",
+      "parent": "47 CFR 64.1200(b)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(b)(3)",
+      "text": "In every case where the artificial or prerecorded-voice telephone message is made pursuant to an exemption under paragraphs (a)(3)(ii) through (v) of this section or includes or introduces an advertisement or constitutes telemarketing and is delivered to a residential telephone line or any of the lines or telephone numbers described in paragraphs (a)(1)(i) through (iii) of this section, provide an automated, interactive voice- and/or key press-activated opt-out mechanism for the called person to make a do-not-call request, including brief explanatory instructions on how to use such mechanism, within two (2) seconds of providing the identification information required in paragraph (b)(1) of this section. When the called person elects to opt out using such mechanism, the mechanism must automatically record the called person's number to the caller's do-not-call list and immediately terminate the call. When the artificial or prerecorded-voice telephone message is left on an answering machine or a voice mail service, such message must also provide a toll free number that enables the called person to call back at a later time and connect directly to the automated, interactive voice- and/or key press-activated opt-out mechanism and automatically record the called person's number to the caller's do-not-call list.",
+      "order": 88
+    },
+    {
+      "id": "47 CFR 64.1200(c)",
+      "parent": "47 CFR 64.1200",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(c)",
+      "text": "No person or entity shall initiate any telephone solicitation to:",
+      "order": 89
+    },
+    {
+      "id": "47 CFR 64.1200(c)(1)",
+      "parent": "47 CFR 64.1200(c)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(c)(1)",
+      "text": "Any residential telephone subscriber before the hour of 8 a.m. or after 9 p.m. (local time at the called party's location), or",
+      "order": 90
+    },
+    {
+      "id": "47 CFR 64.1200(c)(2)",
+      "parent": "47 CFR 64.1200(c)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(c)(2)",
+      "text": "A residential telephone subscriber who has registered his or her telephone number on the national do-not-call registry of persons who do not wish to receive telephone solicitations that is maintained by the Federal Government. Such do-not-call registrations must be honored indefinitely, or until the registration is cancelled by the consumer or the telephone number is removed by the database administrator. Any person or entity making telephone solicitations (or on whose behalf telephone solicitations are made) will not be liable for violating this requirement if:",
+      "order": 91
+    },
+    {
+      "id": "47 CFR 64.1200(c)(2)(i)",
+      "parent": "47 CFR 64.1200(c)(2)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(c)(2)(i)",
+      "text": "It can demonstrate that the violation is the result of error and that as part of its routine business practice, it meets the following standards:",
+      "order": 92
+    },
+    {
+      "id": "47 CFR 64.1200(c)(2)(i)(A)",
+      "parent": "47 CFR 64.1200(c)(2)(i)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(c)(2)(i)(A)",
+      "text": "Written procedures. It has established and implemented written procedures to comply with the national do-not-call rules;",
+      "order": 93
+    },
+    {
+      "id": "47 CFR 64.1200(c)(2)(i)(B)",
+      "parent": "47 CFR 64.1200(c)(2)(i)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(c)(2)(i)(B)",
+      "text": "Training of personnel. It has trained its personnel, and any entity assisting in its compliance, in procedures established pursuant to the national do-not-call rules;",
+      "order": 94
+    },
+    {
+      "id": "47 CFR 64.1200(c)(2)(i)(C)",
+      "parent": "47 CFR 64.1200(c)(2)(i)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(c)(2)(i)(C)",
+      "text": "Recording. It has maintained and recorded a list of telephone numbers that the seller may not contact;",
+      "order": 95
+    },
+    {
+      "id": "47 CFR 64.1200(c)(2)(i)(D)",
+      "parent": "47 CFR 64.1200(c)(2)(i)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(c)(2)(i)(D)",
+      "text": "Accessing the national do-not-call database. It uses a process to prevent telephone solicitations to any telephone number on any list established pursuant to the do-not-call rules, employing a version of the national do-not-call registry obtained from the administrator of the registry no more than 31 days prior to the date any call is made, and maintains records documenting this process.\nNote to paragraph (c)(2)(i)(D):\nThe requirement in paragraph 64.1200(c)(2)(i)(D) for persons or entities to employ a version of the national do-not-call registry obtained from the administrator no more than 31 days prior to the date any call is made is effective January 1, 2005. Until January 1, 2005, persons or entities must continue to employ a version of the registry obtained from the administrator of the registry no more than three months prior to the date any call is made.",
+      "order": 96
+    },
+    {
+      "id": "47 CFR 64.1200(c)(2)(i)(E)",
+      "parent": "47 CFR 64.1200(c)(2)(i)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(c)(2)(i)(E)",
+      "text": "Purchasing the national do-not-call database. It uses a process to ensure that it does not sell, rent, lease, purchase or use the national do-not-call database, or any part thereof, for any purpose except compliance with this section and any such state or federal law to prevent telephone solicitations to telephone numbers registered on the national database. It purchases access to the relevant do-not-call data from the administrator of the national database and does not participate in any arrangement to share the cost of accessing the national database, including any arrangement with telemarketers who may not divide the costs to access the national database among various client sellers; or",
+      "order": 97
+    },
+    {
+      "id": "47 CFR 64.1200(c)(2)(ii)",
+      "parent": "47 CFR 64.1200(c)(2)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(c)(2)(ii)",
+      "text": "It has obtained the subscriber's prior express invitation or permission. Such permission must be evidenced by a signed, written agreement between the consumer and seller which states that the consumer agrees to be contacted by this seller and includes the telephone number to which the calls may be placed; or",
+      "order": 98
+    },
+    {
+      "id": "47 CFR 64.1200(c)(2)(iii)",
+      "parent": "47 CFR 64.1200(c)(2)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(c)(2)(iii)",
+      "text": "The telemarketer making the call has a personal relationship with the recipient of the call.",
+      "order": 99
+    },
+    {
+      "id": "47 CFR 64.1200(d)",
+      "parent": "47 CFR 64.1200",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(d)",
+      "text": "No person or entity shall initiate any artificial or prerecorded-voice telephone call pursuant to an exemption under paragraphs (a)(3)(ii) through (v) of this section or any call for telemarketing purposes to a residential telephone subscriber unless such person or entity has instituted procedures for maintaining a list of persons who request not to receive such calls made by or on behalf of that person or entity. The procedures instituted must meet the following minimum standards:",
+      "order": 100
+    },
+    {
+      "id": "47 CFR 64.1200(d)(1)",
+      "parent": "47 CFR 64.1200(d)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(d)(1)",
+      "title": "Written policy",
+      "text": "Persons or entities making artificial or prerecorded-voice telephone calls pursuant to an exemption under paragraphs (a)(3)(ii) through (v) of this section or calls for telemarketing purposes must have a written policy, available upon demand, for maintaining a do-not-call list.",
+      "order": 101
+    },
+    {
+      "id": "47 CFR 64.1200(d)(2)",
+      "parent": "47 CFR 64.1200(d)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(d)(2)",
+      "title": "Training of personnel",
+      "text": "Personnel engaged in making artificial or prerecorded-voice telephone calls pursuant to an exemption under paragraphs (a)(3)(ii) through (v) of this section or who are engaged in any aspect of telemarketing must be informed and trained in the existence and use of the do-not-call list.",
+      "order": 102
+    },
+    {
+      "id": "47 CFR 64.1200(d)(3)",
+      "parent": "47 CFR 64.1200(d)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(d)(3)",
+      "title": "Recording, disclosure of do-not-call requests",
+      "text": "If a person or entity making an artificial or prerecorded-voice telephone call pursuant to an exemption under paragraphs (a)(3)(ii) through (v) of this section or any call for telemarketing purposes (or on whose behalf such a call is made) receives a request from a residential telephone subscriber not to receive calls from that person or entity, the person or entity must record the request and place the subscriber's name, if provided, and telephone number on the do-not-call list at the time the request is made. Persons or entities making such calls (or on whose behalf such calls are made) must honor a residential subscriber's do-not-call request within a reasonable time from the date such request is made. This period may not exceed ten (10) business days from the receipt of such request. If such requests are recorded or maintained by a party other than the person or entity on whose behalf the call is made, the person or entity on whose behalf the call is made will be liable for any failures to honor the do-not-call request. A person or entity making an artificial or prerecorded-voice telephone call pursuant to an exemption under paragraphs (a)(3)(ii) through (v) or any call for telemarketing purposes must obtain a consumer's prior express permission to share or forward the consumer's request not to be called to a party other than the person or entity on whose behalf a call is made or an affiliated entity.",
+      "order": 103
+    },
+    {
+      "id": "47 CFR 64.1200(d)(4)",
+      "parent": "47 CFR 64.1200(d)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(d)(4)",
+      "title": "Identification of callers and telemarketers",
+      "text": "A person or entity making an artificial or prerecorded-voice telephone call pursuant to an exemption under paragraphs (a)(3)(ii) through (v) of this section or any call for telemarketing purposes must provide the called party with the name of the individual caller, the name of the person or entity on whose behalf the call is being made, and a telephone number or address at which the person or entity may be contacted. The telephone number provided may not be a 900 number or any other number for which charges exceed local or long distance transmission charges.",
+      "order": 104
+    },
+    {
+      "id": "47 CFR 64.1200(d)(5)",
+      "parent": "47 CFR 64.1200(d)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(d)(5)",
+      "title": "Affiliated persons or entities",
+      "text": "In the absence of a specific request by the subscriber to the contrary, a residential subscriber's do-not-call request shall apply to the particular entity making the call (or on whose behalf a call is made), and will not apply to affiliated entities unless the consumer reasonably would expect them to be included given the identification of the caller and (for telemarketing calls) the product being advertised.",
+      "order": 105
+    },
+    {
+      "id": "47 CFR 64.1200(d)(6)",
+      "parent": "47 CFR 64.1200(d)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(d)(6)",
+      "title": "Maintenance of do-not-call lists",
+      "text": "A person or entity making artificial or prerecorded-voice telephone calls pursuant to an exemption under paragraphs (a)(3)(ii) through (v) of this section or any call for telemarketing purposes must maintain a record of a consumer's request not to receive further calls. A do-not-call request must be honored for 5 years from the time the request is made.",
+      "order": 106
+    },
+    {
+      "id": "47 CFR 64.1200(e)",
+      "parent": "47 CFR 64.1200",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(e)",
+      "text": "The rules set forth in paragraph (c) and (d) of this section are applicable to any person or entity making telephone solicitations or telemarketing calls or text messages to wireless telephone numbers to the extent described in the Commission's Report and Order, CG Docket No. 02-278, FCC 03-153, “Rules and Regulations Implementing the Telephone Consumer Protection Act of 1991.”",
+      "order": 107
+    },
+    {
+      "id": "47 CFR 64.1200(f)",
+      "parent": "47 CFR 64.1200",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)",
+      "text": "As used in this section:",
+      "order": 108
+    },
+    {
+      "id": "47 CFR 64.1200(f)(1)",
+      "parent": "47 CFR 64.1200(f)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(1)",
+      "text": "The term advertisement means any material advertising the commercial availability or quality of any property, goods, or services.",
+      "order": 109
+    },
+    {
+      "id": "47 CFR 64.1200(f)(2)",
+      "parent": "47 CFR 64.1200(f)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(2)",
+      "text": "The terms automatic telephone dialing system and autodialer mean equipment which has the capacity to store or produce telephone numbers to be called using a random or sequential number generator and to dial such numbers.",
+      "order": 110
+    },
+    {
+      "id": "47 CFR 64.1200(f)(3)",
+      "parent": "47 CFR 64.1200(f)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(3)",
+      "text": "The term clear and conspicuous means a notice that would be apparent to the reasonable consumer, separate and distinguishable from the advertising copy or other disclosures. With respect to facsimiles and for purposes of paragraph (a)(4)(iii)(A) of this section, the notice must be placed at either the top or bottom of the facsimile.",
+      "order": 111
+    },
+    {
+      "id": "47 CFR 64.1200(f)(4)",
+      "parent": "47 CFR 64.1200(f)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(4)",
+      "text": "The term emergency purposes means calls made necessary in any situation affecting the health and safety of consumers.",
+      "order": 112
+    },
+    {
+      "id": "47 CFR 64.1200(f)(5)",
+      "parent": "47 CFR 64.1200(f)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(5)",
+      "text": "The term established business relationship for purposes of telephone solicitations means a prior or existing relationship formed by a voluntary two-way communication between a person or entity and a residential subscriber with or without an exchange of consideration, on the basis of the subscriber's purchase or transaction with the entity within the eighteen (18) months immediately preceding the date of the telephone call or on the basis of the subscriber's inquiry or application regarding products or services offered by the entity within the three months immediately preceding the date of the call, which relationship has not been previously terminated by either party.",
+      "order": 113
+    },
+    {
+      "id": "47 CFR 64.1200(f)(5)(i)",
+      "parent": "47 CFR 64.1200(f)(5)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(5)(i)",
+      "text": "The subscriber's seller-specific do-not-call request, as set forth in paragraph (d)(3) of this section, terminates an established business relationship for purposes of telemarketing and telephone solicitation even if the subscriber continues to do business with the seller.",
+      "order": 114
+    },
+    {
+      "id": "47 CFR 64.1200(f)(5)(ii)",
+      "parent": "47 CFR 64.1200(f)(5)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(5)(ii)",
+      "text": "The subscriber's established business relationship with a particular business entity does not extend to affiliated entities unless the subscriber would reasonably expect them to be included given the nature and type of goods or services offered by the affiliate and the identity of the affiliate.",
+      "order": 115
+    },
+    {
+      "id": "47 CFR 64.1200(f)(6)",
+      "parent": "47 CFR 64.1200(f)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(6)",
+      "text": "The term established business relationship for purposes of paragraph (a)(4) of this section on the sending of facsimile advertisements means a prior or existing relationship formed by a voluntary two-way communication between a person or entity and a business or residential subscriber with or without an exchange of consideration, on the basis of an inquiry, application, purchase or transaction by the business or residential subscriber regarding products or services offered by such person or entity, which relationship has not been previously terminated by either party.",
+      "order": 116
+    },
+    {
+      "id": "47 CFR 64.1200(f)(7)",
+      "parent": "47 CFR 64.1200(f)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(7)",
+      "text": "The term facsimile broadcaster means a person or entity that transmits messages to telephone facsimile machines on behalf of another person or entity for a fee.",
+      "order": 117
+    },
+    {
+      "id": "47 CFR 64.1200(f)(8)",
+      "parent": "47 CFR 64.1200(f)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(8)",
+      "text": "The term one-ring scam means a scam in which a caller makes a call and allows the call to ring the called party for a short duration, in order to prompt the called party to return the call, thereby subjecting the called party to charges.",
+      "order": 118
+    },
+    {
+      "id": "47 CFR 64.1200(f)(9)",
+      "parent": "47 CFR 64.1200(f)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(9)",
+      "text": "The term prior express written consent means an agreement, in writing, bearing the signature of the person called that clearly authorizes the seller to deliver or cause to be delivered to the person called advertisements or telemarketing messages using an automatic telephone dialing system or an artificial or prerecorded voice, and the telephone number to which the signatory authorizes such advertisements or telemarketing messages to be delivered.",
+      "order": 119
+    },
+    {
+      "id": "47 CFR 64.1200(f)(9)(i)",
+      "parent": "47 CFR 64.1200(f)(9)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(9)(i)",
+      "text": "The written agreement shall include a clear and conspicuous disclosure informing the person signing that:",
+      "order": 120
+    },
+    {
+      "id": "47 CFR 64.1200(f)(9)(i)(A)",
+      "parent": "47 CFR 64.1200(f)(9)(i)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(9)(i)(A)",
+      "text": "By executing the agreement, such person authorizes the seller to deliver or cause to be delivered to the signatory telemarketing calls using an automatic telephone dialing system or an artificial or prerecorded voice; and",
+      "order": 121
+    },
+    {
+      "id": "47 CFR 64.1200(f)(9)(i)(B)",
+      "parent": "47 CFR 64.1200(f)(9)(i)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(9)(i)(B)",
+      "text": "The person is not required to sign the agreement (directly or indirectly), or agree to enter into such an agreement as a condition of purchasing any property, goods, or services.",
+      "order": 122
+    },
+    {
+      "id": "47 CFR 64.1200(f)(9)(ii)",
+      "parent": "47 CFR 64.1200(f)(9)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(9)(ii)",
+      "text": "The term “signature” shall include an electronic or digital form of signature, to the extent that such form of signature is recognized as a valid signature under applicable federal law or state contract law.",
+      "order": 123
+    },
+    {
+      "id": "47 CFR 64.1200(f)(10)",
+      "parent": "47 CFR 64.1200(f)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(10)",
+      "text": "The term seller means the person or entity on whose behalf a telephone call or message is initiated for the purpose of encouraging the purchase or rental of, or investment in, property, goods, or services, which is transmitted to any person.",
+      "order": 124
+    },
+    {
+      "id": "47 CFR 64.1200(f)(11)",
+      "parent": "47 CFR 64.1200(f)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(11)",
+      "text": "The term sender for purposes of paragraph (a)(4) of this section means the person or entity on whose behalf a facsimile unsolicited advertisement is sent or whose goods or services are advertised or promoted in the unsolicited advertisement.",
+      "order": 125
+    },
+    {
+      "id": "47 CFR 64.1200(f)(12)",
+      "parent": "47 CFR 64.1200(f)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(12)",
+      "text": "The term telemarketer means the person or entity that initiates a telephone call or message for the purpose of encouraging the purchase or rental of, or investment in, property, goods, or services, which is transmitted to any person.",
+      "order": 126
+    },
+    {
+      "id": "47 CFR 64.1200(f)(13)",
+      "parent": "47 CFR 64.1200(f)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(13)",
+      "text": "The term telemarketing means the initiation of a telephone call or message for the purpose of encouraging the purchase or rental of, or investment in, property, goods, or services, which is transmitted to any person.",
+      "order": 127
+    },
+    {
+      "id": "47 CFR 64.1200(f)(14)",
+      "parent": "47 CFR 64.1200(f)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(14)",
+      "text": "The term telephone facsimile machine means equipment which has the capacity to transcribe text or images, or both, from paper into an electronic signal and to transmit that signal over a regular telephone line, or to transcribe text or images (or both) from an electronic signal received over a regular telephone line onto paper.",
+      "order": 128
+    },
+    {
+      "id": "47 CFR 64.1200(f)(15)",
+      "parent": "47 CFR 64.1200(f)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(15)",
+      "text": "The term telephone solicitation means the initiation of a telephone call or message for the purpose of encouraging the purchase or rental of, or investment in, property, goods, or services, which is transmitted to any person, but such term does not include a call or message:",
+      "order": 129
+    },
+    {
+      "id": "47 CFR 64.1200(f)(15)(i)",
+      "parent": "47 CFR 64.1200(f)(15)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(15)(i)",
+      "text": "To any person with that person's prior express invitation or permission;",
+      "order": 130
+    },
+    {
+      "id": "47 CFR 64.1200(f)(15)(ii)",
+      "parent": "47 CFR 64.1200(f)(15)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(15)(ii)",
+      "text": "To any person with whom the caller has an established business relationship; or",
+      "order": 131
+    },
+    {
+      "id": "47 CFR 64.1200(f)(15)(iii)",
+      "parent": "47 CFR 64.1200(f)(15)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(15)(iii)",
+      "text": "By or on behalf of a tax-exempt nonprofit organization.",
+      "order": 132
+    },
+    {
+      "id": "47 CFR 64.1200(f)(16)",
+      "parent": "47 CFR 64.1200(f)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(16)",
+      "text": "The term unsolicited advertisement means any material advertising the commercial availability or quality of any property, goods, or services which is transmitted to any person without that person's prior express invitation or permission, in writing or otherwise.",
+      "order": 133
+    },
+    {
+      "id": "47 CFR 64.1200(f)(17)",
+      "parent": "47 CFR 64.1200(f)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(17)",
+      "text": "The term personal relationship means any family member, friend, or acquaintance of the telemarketer making the call.",
+      "order": 134
+    },
+    {
+      "id": "47 CFR 64.1200(f)(18)",
+      "parent": "47 CFR 64.1200(f)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(18)",
+      "text": "The term effectively mitigate means identifying the source of the traffic and preventing that source from continuing to originate traffic of the same or similar nature.",
+      "order": 135
+    },
+    {
+      "id": "47 CFR 64.1200(f)(19)",
+      "parent": "47 CFR 64.1200(f)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(19)",
+      "text": "The term gateway provider means a U.S.-based intermediate provider that receives a call directly from a foreign originating provider or foreign intermediate provider at its U.S.-based facilities before transmitting the call downstream to another U.S.-based provider. For purposes of this paragraph (f)(19):",
+      "order": 136
+    },
+    {
+      "id": "47 CFR 64.1200(f)(19)(i)",
+      "parent": "47 CFR 64.1200(f)(19)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(19)(i)",
+      "text": "U.S.-based means that the provider has facilities located in the United States, including a point of presence capable of processing the call; and",
+      "order": 137
+    },
+    {
+      "id": "47 CFR 64.1200(f)(19)(ii)",
+      "parent": "47 CFR 64.1200(f)(19)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(f)(19)(ii)",
+      "text": "Receives a call directly from a provider means the foreign provider directly upstream of the gateway provider in the call path sent the call to the gateway provider, with no providers in-between.",
+      "order": 138
+    },
+    {
+      "id": "47 CFR 64.1200(g)",
+      "parent": "47 CFR 64.1200",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(g)",
+      "text": "Beginning January 1, 2004, common carriers shall:",
+      "order": 139
+    },
+    {
+      "id": "47 CFR 64.1200(g)(1)",
+      "parent": "47 CFR 64.1200(g)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(g)(1)",
+      "text": "When providing local exchange service, provide an annual notice, via an insert in the subscriber's bill, of the right to give or revoke a notification of an objection to receiving telephone solicitations pursuant to the national do-not-call database maintained by the federal government and the methods by which such rights may be exercised by the subscriber. The notice must be clear and conspicuous and include, at a minimum, the Internet address and toll-free number that residential telephone subscribers may use to register on the national database.",
+      "order": 140
+    },
+    {
+      "id": "47 CFR 64.1200(g)(2)",
+      "parent": "47 CFR 64.1200(g)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(g)(2)",
+      "text": "When providing service to any person or entity for the purpose of making telephone solicitations, make a one-time notification to such person or entity of the national do-not-call requirements, including, at a minimum, citation to 47 CFR 64.1200 and 16 CFR 310. Failure to receive such notification will not serve as a defense to any person or entity making telephone solicitations from violations of this section.",
+      "order": 141
+    },
+    {
+      "id": "47 CFR 64.1200(h)",
+      "parent": "47 CFR 64.1200",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(h)",
+      "text": "The administrator of the national do-not-call registry that is maintained by the federal government shall make the telephone numbers in the database available to the States so that a State may use the telephone numbers that relate to such State as part of any database, list or listing system maintained by such State for the regulation of telephone solicitations.",
+      "order": 142
+    },
+    {
+      "id": "47 CFR 64.1200(i)",
+      "parent": "47 CFR 64.1200",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(i)",
+      "text": "-(j) [Reserved]",
+      "order": 143
+    },
+    {
+      "id": "47 CFR 64.1200(k)",
+      "parent": "47 CFR 64.1200",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)",
+      "text": "Voice service providers may block calls so that they do not reach a called party as follows:",
+      "order": 144
+    },
+    {
+      "id": "47 CFR 64.1200(k)(1)",
+      "parent": "47 CFR 64.1200(k)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(1)",
+      "text": "A provider may block a voice call when the subscriber to which the originating number is assigned has requested that calls purporting to originate from that number be blocked because the number is used for inbound calls only.",
+      "order": 145
+    },
+    {
+      "id": "47 CFR 64.1200(k)(2)",
+      "parent": "47 CFR 64.1200(k)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(2)",
+      "text": "A provider may block a voice call purporting to originate from any of the following:",
+      "order": 146
+    },
+    {
+      "id": "47 CFR 64.1200(k)(2)(i)",
+      "parent": "47 CFR 64.1200(k)(2)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(2)(i)",
+      "text": "A North American Numbering Plan number that is not valid;",
+      "order": 147
+    },
+    {
+      "id": "47 CFR 64.1200(k)(2)(ii)",
+      "parent": "47 CFR 64.1200(k)(2)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(2)(ii)",
+      "text": "A valid North American Numbering Plan number that is not allocated to a provider by the North American Numbering Plan Administrator or the Pooling Administrator; and",
+      "order": 148
+    },
+    {
+      "id": "47 CFR 64.1200(k)(2)(iii)",
+      "parent": "47 CFR 64.1200(k)(2)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(2)(iii)",
+      "text": "A valid North American Numbering Plan number that is allocated to a provider by the North American Numbering Plan Administrator or Pooling Administrator, but is unused, so long as the provider blocking the calls is the allocatee of the number and confirms that the number is unused or has obtained verification from the allocatee that the number is unused at the time of the blocking.",
+      "order": 149
+    },
+    {
+      "id": "47 CFR 64.1200(k)(2)(iv)",
+      "parent": "47 CFR 64.1200(k)(2)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(2)(iv)",
+      "text": "A telephone number that the provider identifies, based on reasonable analytics, as highly likely to be associated with a one-ring scam.",
+      "order": 150
+    },
+    {
+      "id": "47 CFR 64.1200(k)(3)",
+      "parent": "47 CFR 64.1200(k)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(3)",
+      "text": "A terminating provider may block a voice call without liability under the Communications Act or the Commission's rules where:",
+      "order": 151
+    },
+    {
+      "id": "47 CFR 64.1200(k)(3)(i)",
+      "parent": "47 CFR 64.1200(k)(3)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(3)(i)",
+      "text": "Calls are blocked based on the use of reasonable analytics designed to identify unwanted calls;",
+      "order": 152
+    },
+    {
+      "id": "47 CFR 64.1200(k)(3)(ii)",
+      "parent": "47 CFR 64.1200(k)(3)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(3)(ii)",
+      "text": "Those analytics include consideration of caller ID authentication information where available;",
+      "order": 153
+    },
+    {
+      "id": "47 CFR 64.1200(k)(3)(iii)",
+      "parent": "47 CFR 64.1200(k)(3)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(3)(iii)",
+      "text": "A consumer may opt out of blocking and is provided with sufficient information to make an informed decision;",
+      "order": 154
+    },
+    {
+      "id": "47 CFR 64.1200(k)(3)(iv)",
+      "parent": "47 CFR 64.1200(k)(3)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(3)(iv)",
+      "text": "All analytics are applied in a non-discriminatory, competitively neutral manner;",
+      "order": 155
+    },
+    {
+      "id": "47 CFR 64.1200(k)(3)(v)",
+      "parent": "47 CFR 64.1200(k)(3)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(3)(v)",
+      "text": "Blocking services are provided with no additional line-item charge to consumers; and",
+      "order": 156
+    },
+    {
+      "id": "47 CFR 64.1200(k)(3)(vi)",
+      "parent": "47 CFR 64.1200(k)(3)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(3)(vi)",
+      "text": "The terminating provider provides, without charge to the caller, the redress requirements set forth in paragraph (k)(8) of this section.",
+      "order": 157
+    },
+    {
+      "id": "47 CFR 64.1200(k)(4)",
+      "parent": "47 CFR 64.1200(k)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(4)",
+      "text": "A provider may block voice calls or cease to accept traffic from an originating or intermediate provider without liability under the Communications Act or the Commission's rules where the originating or intermediate provider, when notified by the Commission, fails to effectively mitigate illegal traffic within 48 hours or fails to implement effective measures to prevent new and renewing customers from using its network to originate illegal calls. Prior to initiating blocking, the provider shall provide the Commission with notice and a brief summary of the basis for its determination that the originating or intermediate provider meets one or more of these two conditions for blocking.",
+      "order": 158
+    },
+    {
+      "id": "47 CFR 64.1200(k)(5)",
+      "parent": "47 CFR 64.1200(k)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(5)",
+      "text": "A provider may not block a voice call under paragraphs (k)(1) through (4), paragraph (k)(11), paragraphs (n)(2) and (3), paragraph (n)(5), or paragraph (o) of this section if the call is an emergency call placed to 911.",
+      "order": 159
+    },
+    {
+      "id": "47 CFR 64.1200(k)(6)",
+      "parent": "47 CFR 64.1200(k)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(6)",
+      "text": "When blocking consistent with paragraphs (k)(1) through (4), paragraph (k)(11), paragraphs (n)(2) and (3), paragraph (n)(5), or paragraph (o) of this section, a provider must make all reasonable efforts to ensure that calls from public safety answering points and government emergency numbers are not blocked.",
+      "order": 160
+    },
+    {
+      "id": "47 CFR 64.1200(k)(7)",
+      "parent": "47 CFR 64.1200(k)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(7)",
+      "text": "For purposes of this section, a provider may rely on Caller ID information to determine the purported originating number without regard to whether the call, in fact originated from that number.",
+      "order": 161
+    },
+    {
+      "id": "47 CFR 64.1200(k)(8)",
+      "parent": "47 CFR 64.1200(k)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(8)",
+      "text": "Each terminating provider that blocks calls pursuant to this section or utilizes caller ID authentication information in determining how to deliver calls must provide a single point of contact, readily available on the terminating provider's public-facing website, for receiving call blocking error complaints and verifying the authenticity of the calls of a calling party that is adversely affected by information provided by caller ID authentication. The terminating provider must resolve disputes pertaining to caller ID authentication information within a reasonable time and, at a minimum, provide a status update within 24 hours. When a caller makes a credible claim of erroneous blocking and the terminating provider determines that the calls should not have been blocked, or the call delivery decision is not appropriate, the terminating provider must promptly cease the call treatment for that number unless circumstances change. The terminating provider may not impose any charge on callers for reporting, investigating, or resolving either category of complaints, so long as the complaint is made in good faith.",
+      "order": 162
+    },
+    {
+      "id": "47 CFR 64.1200(k)(9)",
+      "parent": "47 CFR 64.1200(k)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(9)",
+      "text": "Any terminating provider that blocks calls based on any analytics program, either itself or through a third-party blocking service, must immediately return, and all voice service providers in the call path must transmit, an appropriate response code to the origination point of the call. For purposes of this rule, an appropriate response code is:",
+      "order": 163
+    },
+    {
+      "id": "47 CFR 64.1200(k)(9)(i)",
+      "parent": "47 CFR 64.1200(k)(9)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(9)(i)",
+      "text": "In the case of a call terminating on an IP network, the use of Session Initiation Protocol (SIP) code 603+, as defined in ATIS-1000099, adopted August 16, 2022;",
+      "order": 164
+    },
+    {
+      "id": "47 CFR 64.1200(k)(9)(ii)",
+      "parent": "47 CFR 64.1200(k)(9)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(9)(ii)",
+      "text": "In the case of a call terminating on a non-IP network, the use of ISDN User Part (ISUP) code 21 with the cause location “user”;",
+      "order": 165
+    },
+    {
+      "id": "47 CFR 64.1200(k)(9)(iii)",
+      "parent": "47 CFR 64.1200(k)(9)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(9)(iii)",
+      "text": "In the case of a code transmitting from an IP network to a non-IP network, SIP code 603+ must map to ISUP code 21; and",
+      "order": 166
+    },
+    {
+      "id": "47 CFR 64.1200(k)(9)(iv)",
+      "parent": "47 CFR 64.1200(k)(9)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(9)(iv)",
+      "text": "In the case of a code transmitting from a non-IP network to an IP network, ISUP code 21 must map to SIP code 603 or 603+ where the cause location is “user.”",
+      "order": 167
+    },
+    {
+      "id": "47 CFR 64.1200(k)(10)",
+      "parent": "47 CFR 64.1200(k)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(10)",
+      "text": "Any terminating provider that blocks calls pursuant to an opt-out or opt-in analytics program, either itself or through a third-party blocking service, must provide, at the request of the subscriber to a number, at no additional charge and within 3 business days of such a request, a list of calls to that number, including the date and time of the call and the calling number, that the terminating provider or its designee blocked pursuant to such analytics program within the 28 days prior to the request.",
+      "order": 168
+    },
+    {
+      "id": "47 CFR 64.1200(k)(11)",
+      "parent": "47 CFR 64.1200(k)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(11)",
+      "text": "A terminating provider may block calls without liability under the Communications Act and the Commission's rules, without giving consumers the opportunity to opt out of such blocking, so long as:",
+      "order": 169
+    },
+    {
+      "id": "47 CFR 64.1200(k)(11)(i)",
+      "parent": "47 CFR 64.1200(k)(11)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(11)(i)",
+      "text": "The provider reasonably determines, based on reasonable analytics that include consideration of caller ID authentication information where available, that calls are part of a particular call pattern that is highly likely to be illegal;",
+      "order": 170
+    },
+    {
+      "id": "47 CFR 64.1200(k)(11)(ii)",
+      "parent": "47 CFR 64.1200(k)(11)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(11)(ii)",
+      "text": "The provider manages its network-based blocking with human oversight and network monitoring sufficient to ensure that it blocks only calls that are highly likely to be illegal, which must include a process that reasonably determines that the particular call pattern is highly likely to be illegal before initiating blocking of calls that are part of that pattern;",
+      "order": 171
+    },
+    {
+      "id": "47 CFR 64.1200(k)(11)(iii)",
+      "parent": "47 CFR 64.1200(k)(11)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(11)(iii)",
+      "text": "The provider ceases blocking calls that are part of the call pattern as soon as the provider has actual knowledge that the blocked calls are likely lawful;",
+      "order": 172
+    },
+    {
+      "id": "47 CFR 64.1200(k)(11)(iv)",
+      "parent": "47 CFR 64.1200(k)(11)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(11)(iv)",
+      "text": "The provider discloses to consumers that it is engaging in such blocking;",
+      "order": 173
+    },
+    {
+      "id": "47 CFR 64.1200(k)(11)(v)",
+      "parent": "47 CFR 64.1200(k)(11)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(11)(v)",
+      "text": "All analytics are applied in a non-discriminatory, competitively neutral manner;",
+      "order": 174
+    },
+    {
+      "id": "47 CFR 64.1200(k)(11)(vi)",
+      "parent": "47 CFR 64.1200(k)(11)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(11)(vi)",
+      "text": "Blocking services are provided with no additional line-item charge to consumers; and",
+      "order": 175
+    },
+    {
+      "id": "47 CFR 64.1200(k)(11)(vii)",
+      "parent": "47 CFR 64.1200(k)(11)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(k)(11)(vii)",
+      "text": "The terminating provider provides, without line item charge to the caller, the redress requirements set forth in subparagraphs 8 and 9.",
+      "order": 176
+    },
+    {
+      "id": "47 CFR 64.1200(l)",
+      "parent": "47 CFR 64.1200",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(l)",
+      "text": "A reporting carrier subject to § 52.15(f) of this title shall:",
+      "order": 177
+    },
+    {
+      "id": "47 CFR 64.1200(l)(1)",
+      "parent": "47 CFR 64.1200(l)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(l)(1)",
+      "text": "Maintain records of the most recent date each North American Numbering Plan (NANP) telephone number allocated or ported to the reporting carrier was permanently disconnected.",
+      "order": 178
+    },
+    {
+      "id": "47 CFR 64.1200(l)(2)",
+      "parent": "47 CFR 64.1200(l)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(l)(2)",
+      "text": "Beginning on the 15th day of the month after the Consumer and Governmental Affairs Bureau announces that the Administrator is ready to begin accepting these reports and on the 15th day of each month thereafter, report to the Administrator the most recent date each NANP telephone number allocated to or ported to it was permanently disconnected.",
+      "order": 179
+    },
+    {
+      "id": "47 CFR 64.1200(l)(3)",
+      "parent": "47 CFR 64.1200(l)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(l)(3)",
+      "text": "For purposes of this paragraph (l), a NANP telephone number has been permanently disconnected when a subscriber permanently has relinquished the number, or the provider permanently has reversed its assignment of the number to the subscriber such that the number has been disassociated with the subscriber. A NANP telephone number that is ported to another provider is not permanently disconnected.",
+      "order": 180
+    },
+    {
+      "id": "47 CFR 64.1200(l)(4)",
+      "parent": "47 CFR 64.1200(l)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(l)(4)",
+      "text": "Reporting carriers serving 100,000 or fewer domestic retail subscriber lines as reported on their most recent Forms 477, aggregated over all the providers' affiliates, must begin keeping the records required by paragraph (l)(1) of this section six months after the effective date for large providers and must begin filing the reports required by paragraph (l)(2) of this section no later than the 15th day of the month that is six months after the date announced by the Consumer and Governmental Affairs Bureau pursuant to paragraph (l)(2).",
+      "order": 181
+    },
+    {
+      "id": "47 CFR 64.1200(m)",
+      "parent": "47 CFR 64.1200",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(m)",
+      "text": "A person will not be liable for violating the prohibitions in paragraph (a)(1), (2), or (3) of this section by making a call to a number for which the person previously had obtained prior express consent of the called party as required in paragraph (a)(1), (2), or (3) but at the time of the call, the number is not assigned to the subscriber to whom it was assigned at the time such prior express consent was obtained if the person, bearing the burden of proof and persuasion, demonstrates that:",
+      "order": 182
+    },
+    {
+      "id": "47 CFR 64.1200(m)(1)",
+      "parent": "47 CFR 64.1200(m)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(m)(1)",
+      "text": "The person, based upon the most recent numbering information reported to the Administrator pursuant to paragraph (l) of this section, by querying the database operated by the Administrator and receiving a response of “no”, has verified that the number has not been permanently disconnected since the date prior express consent was obtained as required in paragraph (a)(1), (2), or (3) of this section; and",
+      "order": 183
+    },
+    {
+      "id": "47 CFR 64.1200(m)(2)",
+      "parent": "47 CFR 64.1200(m)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(m)(2)",
+      "text": "The person's call to the number was the result of the database erroneously returning a response of “no” to the person's query consisting of the number for which prior express consent was obtained as required in paragraph (a)(1), (2), or (3) of this section and the date on which such prior express consent was obtained.",
+      "order": 184
+    },
+    {
+      "id": "47 CFR 64.1200(n)",
+      "parent": "47 CFR 64.1200",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(n)",
+      "text": "A voice service provider must:",
+      "order": 185
+    },
+    {
+      "id": "47 CFR 64.1200(n)(1)",
+      "parent": "47 CFR 64.1200(n)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(n)(1)",
+      "text": "Upon receipt of a traceback request from the Commission, civil law enforcement, criminal law enforcement, or the industry traceback consortium, the provider must fully respond to the traceback request within 24 hours of receipt of the request. The 24-hour clock does not start outside of business hours, and requests received during that time are deemed received at 8 a.m. on the next business day. If the 24-hour response period would end on a non-business day, either a weekend or a Federal legal holiday, the 24-hour clock does not run for the weekend or holiday in question, and restarts at 12:01 a.m. on the next business day following when the request would otherwise be due. For example, a request received at 3 p.m. on a Friday will be due at 3 p.m. on the following Monday, assuming that Monday is not a Federal legal holiday. For purposes of this paragraph (n)(1), business day is defined as Monday through Friday, excluding Federal legal holidays, and business hours is defined as 8 a.m. to 5:30 p.m. on a business day. For purposes of this paragraph (n)(1), all times are local time for the office that is required to respond to the request.",
+      "order": 186
+    },
+    {
+      "id": "47 CFR 64.1200(n)(2)",
+      "parent": "47 CFR 64.1200(n)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(n)(2)",
+      "text": "Upon receipt of a Notice of Suspected Illegal Traffic from the Commission through its Enforcement Bureau, take the applicable actions with respect to the identified traffic described in paragraphs (n)(2)(i) through (iii) of this section. The provider will not be held liable under the Communications Act or the Commission's rules in this chapter for providers that inadvertently block lawful traffic as part of the requirement to block substantially similar traffic so long as it is blocking consistent with the requirements of paragraphs (n)(2)(i) through (iii). For purposes of this paragraph (n)(2), identified traffic means the illegal traffic identified in the Notification of Suspected Illegal Traffic issued by the Enforcement Bureau. The following procedures shall apply:",
+      "order": 187
+    },
+    {
+      "id": "47 CFR 64.1200(n)(2)(i)",
+      "parent": "47 CFR 64.1200(n)(2)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(n)(2)(i)",
+      "order": 188
+    },
+    {
+      "id": "47 CFR 64.1200(n)(2)(i)(A)",
+      "parent": "47 CFR 64.1200(n)(2)(i)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(n)(2)(i)(A)",
+      "text": "The Enforcement Bureau will issue a Notification of Suspected Illegal Traffic that identifies with as much particularity as possible the suspected illegal traffic; provides the basis for the Enforcement Bureau's reasonable belief that the identified traffic is unlawful; cites the statutory or regulatory provisions the identified traffic appears to violate; and directs the provider receiving the notice that it must comply with this section. The Enforcement Bureau's Notification of Suspected Illegal Traffic shall give the identified provider a minimum of 14 days to comply with the notice. Each notified provider must promptly investigate the identified traffic and report the results of that investigation to the Enforcement Bureau within the timeframe specified in the Notification of Suspected Illegal Traffic. If the provider's investigation determines that it served as the gateway or originating provider for the identified traffic, it must block or cease accepting the identified traffic and substantially similar traffic on an ongoing basis within the timeframe specified in the Notification of Suspected Illegal Traffic. The provider must include in its report to the Enforcement Bureau:",
+      "order": 189
+    },
+    {
+      "id": "47 CFR 64.1200(n)(2)(i)(A)(1)",
+      "parent": "47 CFR 64.1200(n)(2)(i)(A)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(n)(2)(i)(A)(1)",
+      "text": "A certification that it is blocking the identified traffic and will continue to do so; and",
+      "order": 190
+    },
+    {
+      "id": "47 CFR 64.1200(n)(2)(i)(A)(2)",
+      "parent": "47 CFR 64.1200(n)(2)(i)(A)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(n)(2)(i)(A)(2)",
+      "text": "A description of its plan to identify and block or cease accepting substantially similar traffic on an ongoing basis.",
+      "order": 191
+    },
+    {
+      "id": "47 CFR 64.1200(n)(2)(i)(B)",
+      "parent": "47 CFR 64.1200(n)(2)(i)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(n)(2)(i)(B)",
+      "text": "If the provider's investigation determines that the identified traffic is not illegal, it shall provide an explanation as to why the provider reasonably concluded that the identified traffic is not illegal and what steps it took to reach that conclusion. Absent such a showing, or if the Enforcement Bureau determines based on the evidence that the traffic is illegal despite the provider's assertions, the identified traffic will be deemed illegal. If the notified provider determines during this investigation that it did not serve as the gateway provider or originating provider for any of the identified traffic, it shall provide an explanation as to how it reached that conclusion and, if it is a non-gateway intermediate or terminating provider for the identified traffic, it must identify the upstream provider(s) from which it received the identified traffic and, if possible, take lawful steps to mitigate this traffic. If the Enforcement Bureau finds that an approved plan is not blocking substantially similar traffic, the identified provider shall modify its plan to block such traffic. If the Enforcement Bureau finds that the identified provider continues to allow suspected illegal traffic onto the U.S. network, it may proceed under paragraph (n)(2)(ii) or (iii) of this section, as appropriate.",
+      "order": 192
+    },
+    {
+      "id": "47 CFR 64.1200(n)(2)(ii)",
+      "parent": "47 CFR 64.1200(n)(2)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(n)(2)(ii)",
+      "text": "If the provider fails to respond to the Notification of Suspected Illegal Traffic, the Enforcement Bureau determines that the response is insufficient, the Enforcement Bureau determines that the provider is continuing to originate substantially similar traffic or allow substantially similar traffic onto the U.S. network after the timeframe specified in the Notification of Suspected Illegal Traffic, or the Enforcement Bureau determines based on the evidence that the traffic is illegal despite the provider's assertions, the Enforcement Bureau shall issue an Initial Determination Order to the provider stating the Bureau's initial determination that the provider is not in compliance with this section. The Initial Determination Order shall include the Enforcement Bureau's reasoning for its determination and give the provider a minimum of 14 days to provide a final response prior to the Enforcement Bureau making a final determination on whether the provider is in compliance with this section.",
+      "order": 193
+    },
+    {
+      "id": "47 CFR 64.1200(n)(2)(iii)",
+      "parent": "47 CFR 64.1200(n)(2)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(n)(2)(iii)",
+      "text": "If the provider does not provide an adequate response to the Initial Determination Order within the timeframe permitted in that Order or continues to originate substantially similar traffic onto the U.S. network, the Enforcement Bureau shall issue a Final Determination Order finding that the provider is not in compliance with this section. The Final Determination Orders shall be published in EB Docket No. 22-174 at https://www.fcc.gov/ecfs/search/search-filings. A Final Determination Order may be issued up to one year after the release date of the Initial Determination Order, and may be based on either an immediate failure to comply with this section or a determination that the provider has failed to meet its ongoing obligation under this section to block substantially similar traffic.",
+      "order": 194
+    },
+    {
+      "id": "47 CFR 64.1200(n)(3)",
+      "parent": "47 CFR 64.1200(n)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(n)(3)",
+      "text": "When notified by the Commission through its Enforcement Bureau that a Final Determination Order has been issued finding that an upstream provider has failed to comply with paragraph (n)(2) of this section, block and cease accepting all traffic received directly from the upstream provider beginning 30 days after the release date of the Final Determination Order. This paragraph (n)(3) applies to any provider immediately downstream from the upstream provider. The Enforcement Bureau shall provide notification by publishing the Final Determination Order in EB Docket No. 22-174 at https://www.fcc.gov/ecfs/search/search-filings. Providers must monitor EB Docket No. 22-174 and initiate blocking no later than 30 days from the release date of the Final Determination Order. A provider that chooses to initiate blocking sooner than 30 days from the release date may do so consistent with paragraph (k)(4) of this section.",
+      "order": 195
+    },
+    {
+      "id": "47 CFR 64.1200(n)(4)",
+      "parent": "47 CFR 64.1200(n)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(n)(4)",
+      "text": "Take affirmative, effective measures to prevent new and renewing customers from using its network to originate illegal calls, including knowing its customers and exercising due diligence in ensuring that its services are not used to originate illegal traffic.",
+      "order": 196
+    },
+    {
+      "id": "47 CFR 64.1200(n)(5)",
+      "parent": "47 CFR 64.1200(n)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(n)(5)",
+      "text": "Take reasonable and effective steps to ensure that any originating provider or intermediate provider, foreign or domestic, from which it directly receives traffic is not using the provider to carry or process a high volume of illegal traffic onto the U.S. network.",
+      "order": 197
+    },
+    {
+      "id": "47 CFR 64.1200(o)",
+      "parent": "47 CFR 64.1200",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(o)",
+      "text": "A voice service provider must block any calls purporting to originate from a number on a reasonable do-not-originate list. A list so limited in scope that it leaves out obvious numbers that could be included with little effort may be deemed unreasonable. The do-not-originate list may include only:",
+      "order": 198
+    },
+    {
+      "id": "47 CFR 64.1200(o)(1)",
+      "parent": "47 CFR 64.1200(o)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(o)(1)",
+      "text": "Numbers for which the subscriber to the number has requested that calls purporting to originate from that number be blocked because the number is used for inbound calls only;",
+      "order": 199
+    },
+    {
+      "id": "47 CFR 64.1200(o)(2)",
+      "parent": "47 CFR 64.1200(o)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(o)(2)",
+      "text": "North American Numbering Plan numbers that are not valid;",
+      "order": 200
+    },
+    {
+      "id": "47 CFR 64.1200(o)(3)",
+      "parent": "47 CFR 64.1200(o)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(o)(3)",
+      "text": "Valid North American Numbering Plan Numbers that are not allocated to a provider by the North American Numbering Plan Administrator; and",
+      "order": 201
+    },
+    {
+      "id": "47 CFR 64.1200(o)(4)",
+      "parent": "47 CFR 64.1200(o)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(o)(4)",
+      "text": "Valid North American Numbering Plan numbers that are allocated to a provider by the North American Numbering Plan Administrator, but are unused, so long as the provider blocking the calls is the allocatee of the number and confirms that the number is unused or has obtained verification from the allocatee that the number is unused at the time of blocking.",
+      "order": 202
+    },
+    {
+      "id": "47 CFR 64.1200(p)",
+      "parent": "47 CFR 64.1200",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(p)",
+      "text": "A mobile wireless provider must block a text message purporting to originate from a North American Numbering Plan number on a reasonable do-not-originate list. A list so limited in scope that it leaves out obvious North American Numbering Plan numbers that could be included with little effort may be deemed unreasonable. The do-not-originate list may include only:",
+      "order": 203
+    },
+    {
+      "id": "47 CFR 64.1200(p)(1)",
+      "parent": "47 CFR 64.1200(p)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(p)(1)",
+      "text": "North American Numbering Plan Numbers for which the subscriber to the number has requested that texts purporting to originate from that number be blocked;",
+      "order": 204
+    },
+    {
+      "id": "47 CFR 64.1200(p)(2)",
+      "parent": "47 CFR 64.1200(p)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(p)(2)",
+      "text": "North American Numbering Plan numbers that are not valid;",
+      "order": 205
+    },
+    {
+      "id": "47 CFR 64.1200(p)(3)",
+      "parent": "47 CFR 64.1200(p)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(p)(3)",
+      "text": "Valid North American Numbering Plan numbers that are not allocated to a provider by the North American Numbering Plan Administrator; and",
+      "order": 206
+    },
+    {
+      "id": "47 CFR 64.1200(p)(4)",
+      "parent": "47 CFR 64.1200(p)",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(p)(4)",
+      "text": "Valid North American Numbering Plan numbers that are allocated to a provider by the North American Numbering Plan Administrator, but are unused, so long as the provider blocking the message is the allocatee of the number and confirms that the number is unused or has obtained verification from the allocatee that the number is unused at the time of blocking.",
+      "order": 207
+    },
+    {
+      "id": "47 CFR 64.1200(q)",
+      "parent": "47 CFR 64.1200",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(q)",
+      "text": "[Reserved]",
+      "order": 208
+    },
+    {
+      "id": "47 CFR 64.1200(r)",
+      "parent": "47 CFR 64.1200",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(r)",
+      "text": "A mobile wireless provider must provide a point of contact or ensure its aggregator partners or blocking contractors that block text messages on its network provide a point of contact to resolve complaints about erroneous blocking from message senders that can document that their messages have been blocked. Such point of contact may be the same point of contact for voice call blocking error complaints.",
+      "order": 209
+    },
+    {
+      "id": "47 CFR 64.1200(s)",
+      "parent": "47 CFR 64.1200",
+      "kind": "paragraph",
+      "label": "47 CFR 64.1200(s)",
+      "text": "A terminating mobile wireless provider must, upon receipt of a Notification of Illegal Texts from the Commission through its Enforcement Bureau, take the actions described in this paragraph (s), including, when required, blocking all texts from the identified number or numbers. The Enforcement Bureau will issue a Notification of Illegal Texts that identifies the number(s) used and the date(s) the texts were sent or received; provides the basis for the Enforcement Bureau's determination that the identified texts are unlawful; cites the statutory or regulatory provisions the identified texts violate; directs the provider receiving the notice that it must comply with this section; and provide a point of contact to be used by a subscriber to a listed number to dispute blocking. The Enforcement Bureau's Notification of Illegal Texts shall give the identified provider a reasonable amount of time to comply with the notice. The Enforcement Bureau shall make the Notification of Illegal Texts available in EB Docket No. 23-418 at https://www.fcc.gov/ecfs/search/search-filings. The provider must include a certification that it is blocking all texts from the number or numbers and will continue to do so unless the provider learns that the number has been reassigned, in which case the provider shall promptly notify the Enforcement Bureau of this fact and include any information it has obtained that demonstrates that the number has been reassigned. If, at any time in the future, the provider determines that the number has been reassigned, it shall notify the Enforcement Bureau and cease blocking. The provider is not required to monitor for number reassignments.",
+      "order": 210
+    }
+  ]
+}

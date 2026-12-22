@@ -1,0 +1,15 @@
+id: us-48cfr52-204-21
+name: "FAR 52.204-21 Basic Safeguarding of Covered Contractor Information Systems"
+short-name: "FAR 52.204-21"
+owner: Department of Defense, General Services Administration and NASA (Federal Acquisition Regulation)
+jurisdiction: US federal regulation (federal contracts)
+content-level: full
+status: active
+official-url: https://www.ecfr.gov/current/title-48/chapter-1/subchapter-H/part-52/subpart-52.2/section-52.204-21
+license: US federal regulation, public domain
+notes: "The 15 basic safeguards for federal contract information, and the basis of CMMC Level 1. Loaded on its own so contractors can map to it."
+loader:
+  type: ecfr
+  title: 48
+  part: "52"
+  section: "52.204-21"

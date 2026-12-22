@@ -1,0 +1,16 @@
+id: us-sox
+name: "Sarbanes-Oxley Act of 2002 (15 U.S.C. chapter 98)"
+short-name: "SOX"
+owner: US Congress (US Code, Office of the Law Revision Counsel)
+jurisdiction: US federal law (public companies and their auditors)
+content-level: full
+status: active
+edition: "US Code 2024 edition"
+official-url: https://www.govinfo.gov/app/details/USCODE-2024-title15/USCODE-2024-title15-chap98
+license: "US Code, published by the US Government Publishing Office (govinfo); public domain"
+notes: "Section 302 of the Act is 15 U.S.C. 7241 and section 404 is 15 U.S.C. 7262. Parts of the Act that changed other laws are not in this chapter. Read from the 2024 edition of the US Code; change loader.url each year when govinfo publishes the next edition. Laws passed after that edition are not shown."
+loader:
+  type: uscode
+  url: https://www.govinfo.gov/content/pkg/USCODE-2024-title15/html/USCODE-2024-title15-chap98.htm
+mappable:
+  rule: requirement-text

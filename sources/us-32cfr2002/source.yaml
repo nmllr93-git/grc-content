@@ -1,0 +1,14 @@
+id: us-32cfr2002
+name: "Controlled Unclassified Information (32 CFR Part 2002)"
+short-name: "CUI rule (32 CFR 2002)"
+owner: National Archives and Records Administration, Information Security Oversight Office (ISOO)
+jurisdiction: US federal regulation (agencies, and contractors through their agreements)
+content-level: full
+status: active
+official-url: https://www.ecfr.gov/current/title-32/subtitle-B/chapter-XX/part-2002
+license: US federal regulation, public domain
+notes: "How CUI is designated, marked, safeguarded, shared, decontrolled and destroyed."
+loader:
+  type: ecfr
+  title: 32
+  part: "2002"

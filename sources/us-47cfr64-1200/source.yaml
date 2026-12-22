@@ -1,0 +1,15 @@
+id: us-47cfr64-1200
+name: "Telephone Consumer Protection Act rule: delivery restrictions (47 CFR 64.1200)"
+short-name: "TCPA rule (47 CFR 64.1200)"
+owner: Federal Communications Commission (FCC)
+jurisdiction: US federal regulation (calls and texts to consumers)
+content-level: full
+status: active
+official-url: https://www.ecfr.gov/current/title-47/chapter-I/subchapter-B/part-64/subpart-L/section-64.1200
+license: US federal regulation, public domain
+notes: "The FCC rule under the TCPA (47 U.S.C. 227): autodialed and prerecorded calls, texts, consent, revocation and do-not-call lists."
+loader:
+  type: ecfr
+  title: 47
+  part: "64"
+  section: "64.1200"
