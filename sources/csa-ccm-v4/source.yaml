@@ -1,0 +1,15 @@
+id: csa-ccm-v4
+name: "CSA Cloud Controls Matrix v4.1"
+short-name: "CSA CCM v4.1"
+owner: "Cloud Security Alliance (CSA)"
+jurisdiction: "Global (voluntary)"
+content-level: reference
+status: active
+edition: "4.1"
+official-url: https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4-1
+license: "Cloud Security Alliance copyright. Commercial use needs a CSA license, so only domain codes and names are listed."
+notes: "Manual index (Dec 2026): the 17 control domains, codes and names only. The 207 controls are not indexed: CSA's terms forbid commercial use without a license. When a license is signed, switch this source to licensed and load the controls. Reference level: no publisher text ships here; customers who own the standard import the text from their own copy. Edit manual-citations.json to change entries; sync writes the version folder."
+mappable:
+  kinds: [domain]
+loader:
+  type: manual

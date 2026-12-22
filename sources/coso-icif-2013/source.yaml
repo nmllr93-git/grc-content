@@ -1,0 +1,15 @@
+id: coso-icif-2013
+name: "COSO Internal Control - Integrated Framework (2013)"
+short-name: "COSO 2013"
+owner: "Committee of Sponsoring Organizations of the Treadway Commission (COSO)"
+jurisdiction: "US and global (used for SOX 404 reporting)"
+content-level: reference
+status: active
+edition: "2013"
+official-url: https://www.coso.org/guidance-on-ic
+license: "COSO copyright. Principle numbers and our own short titles only."
+notes: "Manual index (Dec 2026): the 5 components and 17 principles, with short titles in our own words. Points of focus are not indexed. Reference level: no publisher text ships here; customers who own the standard import the text from their own copy. Edit manual-citations.json to change entries; sync writes the version folder."
+mappable:
+  kinds: [principle]
+loader:
+  type: manual

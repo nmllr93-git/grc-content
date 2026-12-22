@@ -1,0 +1,27 @@
+{
+  "version": "2026-12-22",
+  "items": [
+    {"id": "control-environment", "kind": "component", "label": "Control environment", "title": "Control environment", "order": 1, "props": {"url": "https://www.coso.org/guidance-on-ic"}},
+    {"id": "principle-1", "parent": "control-environment", "kind": "principle", "label": "Principle 1", "title": "Integrity and ethical values", "order": 2, "props": {"code": "1", "url": "https://www.coso.org/guidance-on-ic"}},
+    {"id": "principle-2", "parent": "control-environment", "kind": "principle", "label": "Principle 2", "title": "Independent board oversight", "order": 3, "props": {"code": "2", "url": "https://www.coso.org/guidance-on-ic"}},
+    {"id": "principle-3", "parent": "control-environment", "kind": "principle", "label": "Principle 3", "title": "Structure, reporting lines and authority", "order": 4, "props": {"code": "3", "url": "https://www.coso.org/guidance-on-ic"}},
+    {"id": "principle-4", "parent": "control-environment", "kind": "principle", "label": "Principle 4", "title": "Competent people", "order": 5, "props": {"code": "4", "url": "https://www.coso.org/guidance-on-ic"}},
+    {"id": "principle-5", "parent": "control-environment", "kind": "principle", "label": "Principle 5", "title": "Accountability for internal control", "order": 6, "props": {"code": "5", "url": "https://www.coso.org/guidance-on-ic"}},
+    {"id": "risk-assessment", "kind": "component", "label": "Risk assessment", "title": "Risk assessment", "order": 7, "props": {"url": "https://www.coso.org/guidance-on-ic"}},
+    {"id": "principle-6", "parent": "risk-assessment", "kind": "principle", "label": "Principle 6", "title": "Clear objectives", "order": 8, "props": {"code": "6", "url": "https://www.coso.org/guidance-on-ic"}},
+    {"id": "principle-7", "parent": "risk-assessment", "kind": "principle", "label": "Principle 7", "title": "Identify and analyze risks", "order": 9, "props": {"code": "7", "url": "https://www.coso.org/guidance-on-ic"}},
+    {"id": "principle-8", "parent": "risk-assessment", "kind": "principle", "label": "Principle 8", "title": "Consider fraud risk", "order": 10, "props": {"code": "8", "url": "https://www.coso.org/guidance-on-ic"}},
+    {"id": "principle-9", "parent": "risk-assessment", "kind": "principle", "label": "Principle 9", "title": "Spot significant changes", "order": 11, "props": {"code": "9", "url": "https://www.coso.org/guidance-on-ic"}},
+    {"id": "control-activities", "kind": "component", "label": "Control activities", "title": "Control activities", "order": 12, "props": {"url": "https://www.coso.org/guidance-on-ic"}},
+    {"id": "principle-10", "parent": "control-activities", "kind": "principle", "label": "Principle 10", "title": "Choose and develop control activities", "order": 13, "props": {"code": "10", "url": "https://www.coso.org/guidance-on-ic"}},
+    {"id": "principle-11", "parent": "control-activities", "kind": "principle", "label": "Principle 11", "title": "General controls over technology", "order": 14, "props": {"code": "11", "url": "https://www.coso.org/guidance-on-ic"}},
+    {"id": "principle-12", "parent": "control-activities", "kind": "principle", "label": "Principle 12", "title": "Policies and procedures", "order": 15, "props": {"code": "12", "url": "https://www.coso.org/guidance-on-ic"}},
+    {"id": "information-and-communication", "kind": "component", "label": "Information and communication", "title": "Information and communication", "order": 16, "props": {"url": "https://www.coso.org/guidance-on-ic"}},
+    {"id": "principle-13", "parent": "information-and-communication", "kind": "principle", "label": "Principle 13", "title": "Use relevant, quality information", "order": 17, "props": {"code": "13", "url": "https://www.coso.org/guidance-on-ic"}},
+    {"id": "principle-14", "parent": "information-and-communication", "kind": "principle", "label": "Principle 14", "title": "Communicate internally", "order": 18, "props": {"code": "14", "url": "https://www.coso.org/guidance-on-ic"}},
+    {"id": "principle-15", "parent": "information-and-communication", "kind": "principle", "label": "Principle 15", "title": "Communicate externally", "order": 19, "props": {"code": "15", "url": "https://www.coso.org/guidance-on-ic"}},
+    {"id": "monitoring-activities", "kind": "component", "label": "Monitoring activities", "title": "Monitoring activities", "order": 20, "props": {"url": "https://www.coso.org/guidance-on-ic"}},
+    {"id": "principle-16", "parent": "monitoring-activities", "kind": "principle", "label": "Principle 16", "title": "Ongoing and separate evaluations", "order": 21, "props": {"code": "16", "url": "https://www.coso.org/guidance-on-ic"}},
+    {"id": "principle-17", "parent": "monitoring-activities", "kind": "principle", "label": "Principle 17", "title": "Report and fix deficiencies", "order": 22, "props": {"code": "17", "url": "https://www.coso.org/guidance-on-ic"}}
+  ]
+}

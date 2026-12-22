@@ -1,0 +1,15 @@
+id: iso-27701-2025
+name: "ISO/IEC 27701:2025 Privacy information management, Annex A"
+short-name: "ISO 27701:2025"
+owner: "ISO / IEC"
+jurisdiction: "Global (certification)"
+content-level: reference
+status: active
+edition: "2025"
+official-url: https://www.iso.org/standard/27701
+license: "ISO/IEC copyright. Control numbers and our own short titles only."
+notes: "Manual index (Dec 2026): the 78 Annex A controls of the 2025 edition (31 for PII controllers, 18 for PII processors, 29 shared security controls), control numbers and short titles in our own words. Numbers come from one published Annex A listing whose counts match a second one; check against a purchased copy. Reference level: no publisher text ships here; customers who own the standard import the text from their own copy. Edit manual-citations.json to change entries; sync writes the version folder."
+mappable:
+  kinds: [control]
+loader:
+  type: manual

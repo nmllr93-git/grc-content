@@ -1,0 +1,22 @@
+{
+  "version": "2026-12-22",
+  "items": [
+    {"id": "a-a", "kind": "domain", "label": "A&A", "title": "Audit and assurance", "order": 1, "props": {"code": "A&A", "url": "https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4-1"}},
+    {"id": "ais", "kind": "domain", "label": "AIS", "title": "Application and interface security", "order": 2, "props": {"code": "AIS", "url": "https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4-1"}},
+    {"id": "bcr", "kind": "domain", "label": "BCR", "title": "Business continuity and operational resilience", "order": 3, "props": {"code": "BCR", "url": "https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4-1"}},
+    {"id": "ccc", "kind": "domain", "label": "CCC", "title": "Change control and configuration management", "order": 4, "props": {"code": "CCC", "url": "https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4-1"}},
+    {"id": "cek", "kind": "domain", "label": "CEK", "title": "Cryptography, encryption and key management", "order": 5, "props": {"code": "CEK", "url": "https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4-1"}},
+    {"id": "dcs", "kind": "domain", "label": "DCS", "title": "Datacenter security", "order": 6, "props": {"code": "DCS", "url": "https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4-1"}},
+    {"id": "dsp", "kind": "domain", "label": "DSP", "title": "Data security and privacy lifecycle", "order": 7, "props": {"code": "DSP", "url": "https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4-1"}},
+    {"id": "grc", "kind": "domain", "label": "GRC", "title": "Governance, risk and compliance", "order": 8, "props": {"code": "GRC", "url": "https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4-1"}},
+    {"id": "hrs", "kind": "domain", "label": "HRS", "title": "Human resources", "order": 9, "props": {"code": "HRS", "url": "https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4-1"}},
+    {"id": "iam", "kind": "domain", "label": "IAM", "title": "Identity and access management", "order": 10, "props": {"code": "IAM", "url": "https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4-1"}},
+    {"id": "ipy", "kind": "domain", "label": "IPY", "title": "Interoperability and portability", "order": 11, "props": {"code": "IPY", "url": "https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4-1"}},
+    {"id": "i-s", "kind": "domain", "label": "I&S", "title": "Infrastructure security", "order": 12, "props": {"code": "I&S", "url": "https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4-1"}},
+    {"id": "log", "kind": "domain", "label": "LOG", "title": "Logging and monitoring", "order": 13, "props": {"code": "LOG", "url": "https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4-1"}},
+    {"id": "sef", "kind": "domain", "label": "SEF", "title": "Security incidents, e-discovery and cloud forensics", "order": 14, "props": {"code": "SEF", "url": "https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4-1"}},
+    {"id": "sta", "kind": "domain", "label": "STA", "title": "Supply chain, transparency and accountability", "order": 15, "props": {"code": "STA", "url": "https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4-1"}},
+    {"id": "tvm", "kind": "domain", "label": "TVM", "title": "Threat and vulnerability management", "order": 16, "props": {"code": "TVM", "url": "https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4-1"}},
+    {"id": "uem", "kind": "domain", "label": "UEM", "title": "Universal endpoint management", "order": 17, "props": {"code": "UEM", "url": "https://cloudsecurityalliance.org/artifacts/cloud-controls-matrix-v4-1"}}
+  ]
+}

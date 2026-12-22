@@ -1,0 +1,642 @@
+{
+  "source": "iso-22301-2019",
+  "version": "2026-12-22",
+  "edition": "2019 with Amendment 1:2024",
+  "upstream": {
+    "url": "https://www.iso.org/standard/75106.html",
+    "sha256": "eec72a4cae0d3589b2be3370a6ce4123cfc55e59420ff1b97a762bbdc3bd48c3",
+    "retrievedAt": "2026-12-22T21:42:16.6058004+00:00",
+    "publisherVersion": "Curated in manual-citations.json, version 2026-12-22."
+  },
+  "items": [
+    {
+      "id": "clause-4",
+      "kind": "clause",
+      "label": "4",
+      "title": "Context of the organization",
+      "order": 1,
+      "props": {
+        "code": "4",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-4-1",
+      "parent": "clause-4",
+      "kind": "requirement",
+      "label": "4.1",
+      "title": "Organization and its context",
+      "order": 2,
+      "props": {
+        "code": "4.1",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-4-2-1",
+      "parent": "clause-4",
+      "kind": "requirement",
+      "label": "4.2.1",
+      "title": "Interested parties: needs and expectations",
+      "order": 3,
+      "props": {
+        "code": "4.2.1",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-4-2-2",
+      "parent": "clause-4",
+      "kind": "requirement",
+      "label": "4.2.2",
+      "title": "Interested parties: legal and regulatory requirements",
+      "order": 4,
+      "props": {
+        "code": "4.2.2",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-4-3-1",
+      "parent": "clause-4",
+      "kind": "requirement",
+      "label": "4.3.1",
+      "title": "Scope: deciding boundaries",
+      "order": 5,
+      "props": {
+        "code": "4.3.1",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-4-3-2",
+      "parent": "clause-4",
+      "kind": "requirement",
+      "label": "4.3.2",
+      "title": "Scope: products, services and exclusions",
+      "order": 6,
+      "props": {
+        "code": "4.3.2",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-4-4",
+      "parent": "clause-4",
+      "kind": "requirement",
+      "label": "4.4",
+      "title": "Business continuity management system",
+      "order": 7,
+      "props": {
+        "code": "4.4",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-5",
+      "kind": "clause",
+      "label": "5",
+      "title": "Leadership",
+      "order": 8,
+      "props": {
+        "code": "5",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-5-1",
+      "parent": "clause-5",
+      "kind": "requirement",
+      "label": "5.1",
+      "title": "Leadership and commitment",
+      "order": 9,
+      "props": {
+        "code": "5.1",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-5-2-1",
+      "parent": "clause-5",
+      "kind": "requirement",
+      "label": "5.2.1",
+      "title": "Policy: establishing it",
+      "order": 10,
+      "props": {
+        "code": "5.2.1",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-5-2-2",
+      "parent": "clause-5",
+      "kind": "requirement",
+      "label": "5.2.2",
+      "title": "Policy: communicating it",
+      "order": 11,
+      "props": {
+        "code": "5.2.2",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-5-3",
+      "parent": "clause-5",
+      "kind": "requirement",
+      "label": "5.3",
+      "title": "Roles, responsibilities and authorities",
+      "order": 12,
+      "props": {
+        "code": "5.3",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-6",
+      "kind": "clause",
+      "label": "6",
+      "title": "Planning",
+      "order": 13,
+      "props": {
+        "code": "6",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-6-1-1",
+      "parent": "clause-6",
+      "kind": "requirement",
+      "label": "6.1.1",
+      "title": "Risks and opportunities: determining them",
+      "order": 14,
+      "props": {
+        "code": "6.1.1",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-6-1-2",
+      "parent": "clause-6",
+      "kind": "requirement",
+      "label": "6.1.2",
+      "title": "Risks and opportunities: addressing them",
+      "order": 15,
+      "props": {
+        "code": "6.1.2",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-6-2-1",
+      "parent": "clause-6",
+      "kind": "requirement",
+      "label": "6.2.1",
+      "title": "Continuity objectives: setting them",
+      "order": 16,
+      "props": {
+        "code": "6.2.1",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-6-2-2",
+      "parent": "clause-6",
+      "kind": "requirement",
+      "label": "6.2.2",
+      "title": "Continuity objectives: planning to meet them",
+      "order": 17,
+      "props": {
+        "code": "6.2.2",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-6-3",
+      "parent": "clause-6",
+      "kind": "requirement",
+      "label": "6.3",
+      "title": "Planned changes to the system",
+      "order": 18,
+      "props": {
+        "code": "6.3",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-7",
+      "kind": "clause",
+      "label": "7",
+      "title": "Support",
+      "order": 19,
+      "props": {
+        "code": "7",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-7-1",
+      "parent": "clause-7",
+      "kind": "requirement",
+      "label": "7.1",
+      "title": "Resources",
+      "order": 20,
+      "props": {
+        "code": "7.1",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-7-2",
+      "parent": "clause-7",
+      "kind": "requirement",
+      "label": "7.2",
+      "title": "Competence",
+      "order": 21,
+      "props": {
+        "code": "7.2",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-7-3",
+      "parent": "clause-7",
+      "kind": "requirement",
+      "label": "7.3",
+      "title": "Awareness",
+      "order": 22,
+      "props": {
+        "code": "7.3",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-7-4",
+      "parent": "clause-7",
+      "kind": "requirement",
+      "label": "7.4",
+      "title": "Communication",
+      "order": 23,
+      "props": {
+        "code": "7.4",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-7-5-1",
+      "parent": "clause-7",
+      "kind": "requirement",
+      "label": "7.5.1",
+      "title": "Documented information: what is needed",
+      "order": 24,
+      "props": {
+        "code": "7.5.1",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-7-5-2",
+      "parent": "clause-7",
+      "kind": "requirement",
+      "label": "7.5.2",
+      "title": "Documented information: creating and updating",
+      "order": 25,
+      "props": {
+        "code": "7.5.2",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-7-5-3",
+      "parent": "clause-7",
+      "kind": "requirement",
+      "label": "7.5.3",
+      "title": "Documented information: control",
+      "order": 26,
+      "props": {
+        "code": "7.5.3",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-8",
+      "kind": "clause",
+      "label": "8",
+      "title": "Operation",
+      "order": 27,
+      "props": {
+        "code": "8",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-8-1",
+      "parent": "clause-8",
+      "kind": "requirement",
+      "label": "8.1",
+      "title": "Operational planning and control",
+      "order": 28,
+      "props": {
+        "code": "8.1",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-8-2-1",
+      "parent": "clause-8",
+      "kind": "requirement",
+      "label": "8.2.1",
+      "title": "Impact analysis and risk assessment: process",
+      "order": 29,
+      "props": {
+        "code": "8.2.1",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-8-2-2",
+      "parent": "clause-8",
+      "kind": "requirement",
+      "label": "8.2.2",
+      "title": "Business impact analysis",
+      "order": 30,
+      "props": {
+        "code": "8.2.2",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-8-2-3",
+      "parent": "clause-8",
+      "kind": "requirement",
+      "label": "8.2.3",
+      "title": "Risk assessment",
+      "order": 31,
+      "props": {
+        "code": "8.2.3",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-8-3-1",
+      "parent": "clause-8",
+      "kind": "requirement",
+      "label": "8.3.1",
+      "title": "Strategies and solutions: overview",
+      "order": 32,
+      "props": {
+        "code": "8.3.1",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-8-3-2",
+      "parent": "clause-8",
+      "kind": "requirement",
+      "label": "8.3.2",
+      "title": "Strategies and solutions: identifying options",
+      "order": 33,
+      "props": {
+        "code": "8.3.2",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-8-3-3",
+      "parent": "clause-8",
+      "kind": "requirement",
+      "label": "8.3.3",
+      "title": "Strategies and solutions: selecting",
+      "order": 34,
+      "props": {
+        "code": "8.3.3",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-8-3-4",
+      "parent": "clause-8",
+      "kind": "requirement",
+      "label": "8.3.4",
+      "title": "Strategies and solutions: resource needs",
+      "order": 35,
+      "props": {
+        "code": "8.3.4",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-8-3-5",
+      "parent": "clause-8",
+      "kind": "requirement",
+      "label": "8.3.5",
+      "title": "Strategies and solutions: putting in place",
+      "order": 36,
+      "props": {
+        "code": "8.3.5",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-8-4-1",
+      "parent": "clause-8",
+      "kind": "requirement",
+      "label": "8.4.1",
+      "title": "Plans and procedures: overview",
+      "order": 37,
+      "props": {
+        "code": "8.4.1",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-8-4-2",
+      "parent": "clause-8",
+      "kind": "requirement",
+      "label": "8.4.2",
+      "title": "Response structure and teams",
+      "order": 38,
+      "props": {
+        "code": "8.4.2",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-8-4-3",
+      "parent": "clause-8",
+      "kind": "requirement",
+      "label": "8.4.3",
+      "title": "Warning and communication",
+      "order": 39,
+      "props": {
+        "code": "8.4.3",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-8-4-4",
+      "parent": "clause-8",
+      "kind": "requirement",
+      "label": "8.4.4",
+      "title": "Business continuity plans",
+      "order": 40,
+      "props": {
+        "code": "8.4.4",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-8-4-5",
+      "parent": "clause-8",
+      "kind": "requirement",
+      "label": "8.4.5",
+      "title": "Recovery",
+      "order": 41,
+      "props": {
+        "code": "8.4.5",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-8-5",
+      "parent": "clause-8",
+      "kind": "requirement",
+      "label": "8.5",
+      "title": "Exercise programme",
+      "order": 42,
+      "props": {
+        "code": "8.5",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-8-6",
+      "parent": "clause-8",
+      "kind": "requirement",
+      "label": "8.6",
+      "title": "Evaluating continuity documents and capabilities",
+      "order": 43,
+      "props": {
+        "code": "8.6",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-9",
+      "kind": "clause",
+      "label": "9",
+      "title": "Performance evaluation",
+      "order": 44,
+      "props": {
+        "code": "9",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-9-1",
+      "parent": "clause-9",
+      "kind": "requirement",
+      "label": "9.1",
+      "title": "Monitoring, measurement, analysis and evaluation",
+      "order": 45,
+      "props": {
+        "code": "9.1",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-9-2-1",
+      "parent": "clause-9",
+      "kind": "requirement",
+      "label": "9.2.1",
+      "title": "Internal audit: requirement",
+      "order": 46,
+      "props": {
+        "code": "9.2.1",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-9-2-2",
+      "parent": "clause-9",
+      "kind": "requirement",
+      "label": "9.2.2",
+      "title": "Internal audit: programme",
+      "order": 47,
+      "props": {
+        "code": "9.2.2",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-9-3-1",
+      "parent": "clause-9",
+      "kind": "requirement",
+      "label": "9.3.1",
+      "title": "Management review: requirement",
+      "order": 48,
+      "props": {
+        "code": "9.3.1",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-9-3-2",
+      "parent": "clause-9",
+      "kind": "requirement",
+      "label": "9.3.2",
+      "title": "Management review: inputs",
+      "order": 49,
+      "props": {
+        "code": "9.3.2",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-9-3-3",
+      "parent": "clause-9",
+      "kind": "requirement",
+      "label": "9.3.3",
+      "title": "Management review: outputs",
+      "order": 50,
+      "props": {
+        "code": "9.3.3",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-10",
+      "kind": "clause",
+      "label": "10",
+      "title": "Improvement",
+      "order": 51,
+      "props": {
+        "code": "10",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-10-1",
+      "parent": "clause-10",
+      "kind": "requirement",
+      "label": "10.1",
+      "title": "Nonconformity and corrective action",
+      "order": 52,
+      "props": {
+        "code": "10.1",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    },
+    {
+      "id": "clause-10-2",
+      "parent": "clause-10",
+      "kind": "requirement",
+      "label": "10.2",
+      "title": "Continual improvement",
+      "order": 53,
+      "props": {
+        "code": "10.2",
+        "url": "https://www.iso.org/standard/75106.html"
+      }
+    }
+  ]
+}
