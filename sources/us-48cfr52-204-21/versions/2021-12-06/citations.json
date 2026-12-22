@@ -1,0 +1,231 @@
+{
+  "source": "us-48cfr52-204-21",
+  "version": "2021-12-06",
+  "upstream": {
+    "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-18/title-48.xml?part=52&section=52.204-21",
+    "sha256": "6797a48c927c6452104c9352e258e4f3faec87c8d041fe0f45d93db57b8cea9c",
+    "retrievedAt": "2026-12-22T21:38:01.7418589+00:00",
+    "publisherVersion": "eCFR up to date as of 2026-12-18"
+  },
+  "items": [
+    {
+      "id": "48 CFR 52.204-21",
+      "kind": "section",
+      "label": "48 CFR 52.204-21",
+      "title": "52.204-21 Basic Safeguarding of Covered Contractor Information Systems",
+      "text": "As prescribed in 4.1903, insert the following clause:\nBasic Safeguarding of Covered Contractor Information Systems (NOV 2021)",
+      "order": 1,
+      "props": {
+        "source-note": "81 FR 30446, May 16, 2016, as amended at 86 FR 61032, Nov. 4, 2021"
+      }
+    },
+    {
+      "id": "48 CFR 52.204-21(a)",
+      "parent": "48 CFR 52.204-21",
+      "kind": "paragraph",
+      "label": "48 CFR 52.204-21(a)",
+      "title": "Definitions",
+      "text": "As used in this clause—",
+      "order": 2
+    },
+    {
+      "id": "48 CFR 52.204-21(a) \"Covered contractor information system\"",
+      "parent": "48 CFR 52.204-21(a)",
+      "kind": "definition",
+      "label": "48 CFR 52.204-21(a) \"Covered contractor information system\"",
+      "title": "Covered contractor information system",
+      "text": "Covered contractor information system means an information system that is owned or operated by a contractor that processes, stores, or transmits Federal contract information.",
+      "order": 3
+    },
+    {
+      "id": "48 CFR 52.204-21(a) \"Federal contract information\"",
+      "parent": "48 CFR 52.204-21(a)",
+      "kind": "definition",
+      "label": "48 CFR 52.204-21(a) \"Federal contract information\"",
+      "title": "Federal contract information",
+      "text": "Federal contract information means information, not intended for public release, that is provided by or generated for the Government under a contract to develop or deliver a product or service to the Government, but not including information provided by the Government to the public (such as on public Web sites) or simple transactional information, such as necessary to process payments.",
+      "order": 4
+    },
+    {
+      "id": "48 CFR 52.204-21(a) \"Information\"",
+      "parent": "48 CFR 52.204-21(a)",
+      "kind": "definition",
+      "label": "48 CFR 52.204-21(a) \"Information\"",
+      "title": "Information",
+      "text": "Information means any communication or representation of knowledge such as facts, data, or opinions, in any medium or form, including textual, numerical, graphic, cartographic, narrative, or audiovisual (Committee on National Security Systems Instruction (CNSSI) 4009).",
+      "order": 5
+    },
+    {
+      "id": "48 CFR 52.204-21(a) \"Information system\"",
+      "parent": "48 CFR 52.204-21(a)",
+      "kind": "definition",
+      "label": "48 CFR 52.204-21(a) \"Information system\"",
+      "title": "Information system",
+      "text": "Information system means a discrete set of information resources organized for the collection, processing, maintenance, use, sharing, dissemination, or disposition of information (44 U.S.C. 3502).",
+      "order": 6
+    },
+    {
+      "id": "48 CFR 52.204-21(a) \"Safeguarding\"",
+      "parent": "48 CFR 52.204-21(a)",
+      "kind": "definition",
+      "label": "48 CFR 52.204-21(a) \"Safeguarding\"",
+      "title": "Safeguarding",
+      "text": "Safeguarding means measures or controls that are prescribed to protect information systems.",
+      "order": 7
+    },
+    {
+      "id": "48 CFR 52.204-21(b)",
+      "parent": "48 CFR 52.204-21",
+      "kind": "paragraph",
+      "label": "48 CFR 52.204-21(b)",
+      "title": "Safeguarding requirements and procedures",
+      "order": 8
+    },
+    {
+      "id": "48 CFR 52.204-21(b)(1)",
+      "parent": "48 CFR 52.204-21(b)",
+      "kind": "paragraph",
+      "label": "48 CFR 52.204-21(b)(1)",
+      "text": "The Contractor shall apply the following basic safeguarding requirements and procedures to protect covered contractor information systems. Requirements and procedures for basic safeguarding of covered contractor information systems shall include, at a minimum, the following security controls:",
+      "order": 9
+    },
+    {
+      "id": "48 CFR 52.204-21(b)(1)(i)",
+      "parent": "48 CFR 52.204-21(b)(1)",
+      "kind": "paragraph",
+      "label": "48 CFR 52.204-21(b)(1)(i)",
+      "text": "Limit information system access to authorized users, processes acting on behalf of authorized users, or devices (including other information systems).",
+      "order": 10
+    },
+    {
+      "id": "48 CFR 52.204-21(b)(1)(ii)",
+      "parent": "48 CFR 52.204-21(b)(1)",
+      "kind": "paragraph",
+      "label": "48 CFR 52.204-21(b)(1)(ii)",
+      "text": "Limit information system access to the types of transactions and functions that authorized users are permitted to execute.",
+      "order": 11
+    },
+    {
+      "id": "48 CFR 52.204-21(b)(1)(iii)",
+      "parent": "48 CFR 52.204-21(b)(1)",
+      "kind": "paragraph",
+      "label": "48 CFR 52.204-21(b)(1)(iii)",
+      "text": "Verify and control/limit connections to and use of external information systems.",
+      "order": 12
+    },
+    {
+      "id": "48 CFR 52.204-21(b)(1)(iv)",
+      "parent": "48 CFR 52.204-21(b)(1)",
+      "kind": "paragraph",
+      "label": "48 CFR 52.204-21(b)(1)(iv)",
+      "text": "Control information posted or processed on publicly accessible information systems.",
+      "order": 13
+    },
+    {
+      "id": "48 CFR 52.204-21(b)(1)(v)",
+      "parent": "48 CFR 52.204-21(b)(1)",
+      "kind": "paragraph",
+      "label": "48 CFR 52.204-21(b)(1)(v)",
+      "text": "Identify information system users, processes acting on behalf of users, or devices.",
+      "order": 14
+    },
+    {
+      "id": "48 CFR 52.204-21(b)(1)(vi)",
+      "parent": "48 CFR 52.204-21(b)(1)",
+      "kind": "paragraph",
+      "label": "48 CFR 52.204-21(b)(1)(vi)",
+      "text": "Authenticate (or verify) the identities of those users, processes, or devices, as a prerequisite to allowing access to organizational information systems.",
+      "order": 15
+    },
+    {
+      "id": "48 CFR 52.204-21(b)(1)(vii)",
+      "parent": "48 CFR 52.204-21(b)(1)",
+      "kind": "paragraph",
+      "label": "48 CFR 52.204-21(b)(1)(vii)",
+      "text": "Sanitize or destroy information system media containing Federal Contract Information before disposal or release for reuse.",
+      "order": 16
+    },
+    {
+      "id": "48 CFR 52.204-21(b)(1)(viii)",
+      "parent": "48 CFR 52.204-21(b)(1)",
+      "kind": "paragraph",
+      "label": "48 CFR 52.204-21(b)(1)(viii)",
+      "text": "Limit physical access to organizational information systems, equipment, and the respective operating environments to authorized individuals.",
+      "order": 17
+    },
+    {
+      "id": "48 CFR 52.204-21(b)(1)(ix)",
+      "parent": "48 CFR 52.204-21(b)(1)",
+      "kind": "paragraph",
+      "label": "48 CFR 52.204-21(b)(1)(ix)",
+      "text": "Escort visitors and monitor visitor activity; maintain audit logs of physical access; and control and manage physical access devices.",
+      "order": 18
+    },
+    {
+      "id": "48 CFR 52.204-21(b)(1)(x)",
+      "parent": "48 CFR 52.204-21(b)(1)",
+      "kind": "paragraph",
+      "label": "48 CFR 52.204-21(b)(1)(x)",
+      "text": "Monitor, control, and protect organizational communications (i.e., information transmitted or received by organizational information systems) at the external boundaries and key internal boundaries of the information systems.",
+      "order": 19
+    },
+    {
+      "id": "48 CFR 52.204-21(b)(1)(xi)",
+      "parent": "48 CFR 52.204-21(b)(1)",
+      "kind": "paragraph",
+      "label": "48 CFR 52.204-21(b)(1)(xi)",
+      "text": "Implement subnetworks for publicly accessible system components that are physically or logically separated from internal networks.",
+      "order": 20
+    },
+    {
+      "id": "48 CFR 52.204-21(b)(1)(xii)",
+      "parent": "48 CFR 52.204-21(b)(1)",
+      "kind": "paragraph",
+      "label": "48 CFR 52.204-21(b)(1)(xii)",
+      "text": "Identify, report, and correct information and information system flaws in a timely manner.",
+      "order": 21
+    },
+    {
+      "id": "48 CFR 52.204-21(b)(1)(xiii)",
+      "parent": "48 CFR 52.204-21(b)(1)",
+      "kind": "paragraph",
+      "label": "48 CFR 52.204-21(b)(1)(xiii)",
+      "text": "Provide protection from malicious code at appropriate locations within organizational information systems.",
+      "order": 22
+    },
+    {
+      "id": "48 CFR 52.204-21(b)(1)(xiv)",
+      "parent": "48 CFR 52.204-21(b)(1)",
+      "kind": "paragraph",
+      "label": "48 CFR 52.204-21(b)(1)(xiv)",
+      "text": "Update malicious code protection mechanisms when new releases are available.",
+      "order": 23
+    },
+    {
+      "id": "48 CFR 52.204-21(b)(1)(xv)",
+      "parent": "48 CFR 52.204-21(b)(1)",
+      "kind": "paragraph",
+      "label": "48 CFR 52.204-21(b)(1)(xv)",
+      "text": "Perform periodic scans of the information system and real-time scans of files from external sources as files are downloaded, opened, or executed.",
+      "order": 24
+    },
+    {
+      "id": "48 CFR 52.204-21(b)(2)",
+      "parent": "48 CFR 52.204-21(b)",
+      "kind": "paragraph",
+      "label": "48 CFR 52.204-21(b)(2)",
+      "title": "Other requirements",
+      "text": "This clause does not relieve the Contractor of any other specific safeguarding requirements specified by Federal agencies and departments relating to covered contractor information systems generally or other Federal safeguarding requirements for controlled unclassified information (CUI) as established by Executive Order 13556.",
+      "order": 25
+    },
+    {
+      "id": "48 CFR 52.204-21(c)",
+      "parent": "48 CFR 52.204-21",
+      "kind": "paragraph",
+      "label": "48 CFR 52.204-21(c)",
+      "title": "Subcontracts",
+      "text": "The Contractor shall include the substance of this clause, including this paragraph (c), in subcontracts under this contract (including subcontracts for the acquisition of commercial products or commercial services, other than commercially available off-the-shelf items), in which the subcontractor may have Federal contract information residing in or transiting through its information system.",
+      "order": 26
+    }
+  ]
+}

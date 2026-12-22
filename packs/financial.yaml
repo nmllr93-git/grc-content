@@ -1,6 +1,6 @@
 id: financial
 name: Financial institutions
-description: Banks and credit unions. GLBA safeguards and privacy, incident notification, BSA/AML, consumer compliance (Regs B, C, E, Z and more, flood, CRA, MLA), FFIEC and NCUA guidance. Customers turn on only the sources that apply to them.
+description: Banks and credit unions. GLBA safeguards and privacy, incident notification, BSA/AML and OFAC, consumer compliance (Regs B, C, E, Z and more, flood, CRA, MLA, SCRA, TCPA), affiliate transactions (Reg W), state banking law citations, FFIEC and NCUA guidance. Customers turn on only the sources that apply to them.
 sources:
   - us-12cfr30-appb
   - us-12cfr208-appd2
@@ -39,3 +39,8 @@ sources:
   - nydfs-23nycrr500
   - cri-profile
   - nacha-rules
+  - us-31cfr501
+  - us-12cfr223
+  - us-scra
+  - us-47cfr64-1200
+  - us-state-banking-laws

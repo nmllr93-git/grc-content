@@ -1,0 +1,15 @@
+id: iso-42001-2023
+name: "ISO/IEC 42001:2023 AI management system, Annex A"
+short-name: "ISO 42001:2023"
+owner: "ISO / IEC"
+jurisdiction: "Global (certification)"
+content-level: reference
+status: active
+edition: "2023"
+official-url: https://www.iso.org/standard/42001
+license: "ISO/IEC copyright. Control numbers and our own short titles only."
+notes: "Manual index (Dec 2026): the 38 Annex A controls in nine areas, control numbers and short titles in our own words, checked against two published Annex A listings. Reference level: no publisher text ships here; customers who own the standard import the text from their own copy. Edit manual-citations.json to change entries; sync writes the version folder."
+mappable:
+  kinds: [control]
+loader:
+  type: manual

@@ -1,0 +1,15 @@
+id: nist-privacy-framework
+name: "NIST Privacy Framework 1.1"
+short-name: "NIST Privacy Framework"
+owner: National Institute of Standards and Technology (NIST)
+jurisdiction: US (voluntary)
+content-level: full
+status: active
+edition: "1.1"
+official-url: https://www.nist.gov/privacy-framework
+license: "US government work, public domain in the US; NIST asks to be credited."
+notes: "Functions, categories and subcategories of Privacy Framework 1.1 (NIST CSWP 40, 8 December 2026) from NIST's published Core spreadsheet. Entries NIST moved or withdrew since version 1.0 are kept and marked withdrawn. Edit manual-citations.json to change entries; sync writes the version folder."
+loader:
+  type: manual
+mappable:
+  kinds: [subcategory]

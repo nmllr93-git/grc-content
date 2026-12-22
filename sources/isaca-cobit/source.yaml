@@ -1,0 +1,15 @@
+id: isaca-cobit
+name: "COBIT governance and management objectives"
+short-name: "COBIT"
+owner: "ISACA"
+jurisdiction: "Global (voluntary)"
+content-level: reference
+status: active
+edition: "COBIT 7"
+official-url: https://www.isaca.org/resources/cobit
+license: "ISACA copyright. Objective codes and our own short titles only; ISACA licenses COBIT content for use in products."
+notes: "Manual index (Dec 2026): the 40 governance and management objectives, codes and short titles in our own words, checked against a published COBIT 7 listing. COBIT 7 was launched in November 2026. Practices, activities and purpose statements are not indexed: ISACA sells a commercial license for putting COBIT content in products. Reference level: no publisher text ships here; customers who own the standard import the text from their own copy. Edit manual-citations.json to change entries; sync writes the version folder."
+mappable:
+  kinds: [objective]
+loader:
+  type: manual

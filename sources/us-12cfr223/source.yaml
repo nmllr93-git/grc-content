@@ -1,0 +1,14 @@
+id: us-12cfr223
+name: "Transactions Between Member Banks and Their Affiliates (Regulation W, 12 CFR Part 223)"
+short-name: "Reg W"
+owner: Board of Governors of the Federal Reserve System
+jurisdiction: US federal regulation (banks and their affiliates)
+content-level: full
+status: active
+official-url: https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-223
+license: US federal regulation, public domain
+notes: "Implements sections 23A and 23B of the Federal Reserve Act."
+loader:
+  type: ecfr
+  title: 12
+  part: "223"

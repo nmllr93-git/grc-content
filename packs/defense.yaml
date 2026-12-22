@@ -1,6 +1,6 @@
 id: defense
 name: Defense contractors
-description: Controlled Unclassified Information and CMMC. CMMC 2.0 levels 1-3 and the CMMC Program rule (32 CFR 170), SP 800-171 Rev. 2 (the CMMC Level 2 basis) and Rev. 3, and the DFARS cyber clauses (252.204-7012, -7019, -7020, -7021, -7025).
+description: Controlled Unclassified Information and CMMC. CMMC 2.0 levels 1-3 and the CMMC Program rule (32 CFR 170), SP 800-171 Rev. 2 (the CMMC Level 2 basis) and Rev. 3, the DFARS cyber clauses (252.204-7012, -7019, -7020, -7021, -7025), the FAR basic safeguarding clause (52.204-21) and the CUI rule (32 CFR 2002).
 sources:
   - cmmc-2.0
   - us-32cfr170
@@ -11,3 +11,5 @@ sources:
   - us-48cfr252-204-7020
   - us-48cfr252-204-7021
   - us-48cfr252-204-7025
+  - us-48cfr52-204-21
+  - us-32cfr2002

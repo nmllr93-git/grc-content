@@ -1,0 +1,18 @@
+id: eu-nis2
+name: "NIS2 Directive (Directive (EU) 2022/2555)"
+short-name: "NIS2"
+owner: European Parliament and Council of the European Union
+jurisdiction: EU (essential and important entities, through each member state's law)
+content-level: full
+status: active
+edition: "2022/2555 (consolidated 27 December 2022)"
+official-url: https://eur-lex.europa.eu/eli/dir/2022/2555/oj
+license: "EU legal text, reuse allowed with acknowledgement of the source (Commission Decision 2011/833/EU; EUR-Lex legal notice). Source: EUR-Lex, (c) European Union, https://eur-lex.europa.eu. Only the Official Journal text is authentic; no EU endorsement implied."
+notes: "A directive: binding duties come from each member state's own law, so check the national version. Annex points and article paragraphs and points are the mapping level; recitals and definitions are context only. When EUR-Lex refuses the automated request, sync reads the same document from the EU Publications Office (Cellar). Sync runs on the self-hosted runner."
+loader:
+  type: eurlex
+  url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02022L2555-20221227
+  recitals-url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2555
+  cite-prefix: NIS2
+mappable:
+  rule: requirement-text

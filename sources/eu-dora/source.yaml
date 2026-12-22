@@ -1,0 +1,19 @@
+id: eu-dora
+name: "Digital Operational Resilience Act (Regulation (EU) 2022/2554)"
+short-name: "DORA"
+owner: European Parliament and Council of the European Union
+jurisdiction: EU (financial entities and their critical ICT providers)
+content-level: full
+status: active
+edition: "2022/2554 (Official Journal text)"
+official-url: https://eur-lex.europa.eu/eli/reg/2022/2554/oj
+license: "EU legal text, reuse allowed with acknowledgement of the source (Commission Decision 2011/833/EU; EUR-Lex legal notice). Source: EUR-Lex, (c) European Union, https://eur-lex.europa.eu. Only the Official Journal text is authentic; no EU endorsement implied."
+notes: "Official Journal text; no English consolidated text was available in December 2026. The technical standards (RTS and ITS) under DORA are separate acts and not included. Annex points and article paragraphs and points are the mapping level; recitals and definitions are context only. When EUR-Lex refuses the automated request, sync reads the same document from the EU Publications Office (Cellar). Sync runs on the self-hosted runner."
+loader:
+  type: eurlex
+  url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2554
+  recitals-url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2554
+  cite-prefix: DORA
+  published: "2022-12-27"
+mappable:
+  rule: requirement-text

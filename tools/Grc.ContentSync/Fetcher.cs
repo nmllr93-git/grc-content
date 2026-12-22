@@ -26,7 +26,7 @@ public sealed class HttpFetcher : IFetcher, IDisposable
         {
             try
             {
-                using var resp = await _http.GetAsync(url, ct);
+                using var resp = await SendAsync(url, ct);
                 var body = await resp.Content.ReadAsByteArrayAsync(ct);
                 if (!resp.IsSuccessStatusCode)
                 {
@@ -42,6 +42,28 @@ public sealed class HttpFetcher : IFetcher, IDisposable
             {
                 await Task.Delay(TimeSpan.FromSeconds(2 << attempt), ct);
             }
+        }
+    }
+
+    /// <summary>
+    /// Most publishers answer a plain GET. The EU Publications Office (Cellar) picks the language and format from
+    /// headers, and redirects to an http:// address that .NET won't follow from https, so those hops are made here over https.
+    /// </summary>
+    private async Task<HttpResponseMessage> SendAsync(string url, CancellationToken ct)
+    {
+        var uri = new Uri(url);
+        if (uri.Host != "publications.europa.eu") return await _http.GetAsync(uri, ct);
+        for (var hop = 0; ; hop++)
+        {
+            using var req = new HttpRequestMessage(HttpMethod.Get, uri);
+            req.Headers.Accept.ParseAdd("application/xhtml+xml");
+            req.Headers.AcceptLanguage.ParseAdd("eng");
+            var resp = await _http.SendAsync(req, ct);
+            if ((int)resp.StatusCode is not (>= 301 and <= 308) || resp.Headers.Location is not { } next || hop == 5) return resp;
+            resp.Dispose();
+            next = new Uri(uri, next);
+            if (next.Host != uri.Host) throw new HttpRequestException($"{url} redirected to another site ({next.Host}).");
+            uri = new UriBuilder(next) { Scheme = "https", Port = 443 }.Uri;
         }
     }
 

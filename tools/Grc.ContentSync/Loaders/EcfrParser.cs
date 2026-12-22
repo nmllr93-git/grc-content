@@ -546,7 +546,7 @@ public static partial class EcfrParser
         && e.ElementsBeforeSelf().LastOrDefault(x => x.Name.LocalName is "P" or "FP") is { } lead
         && ClauseLeadInRegex().IsMatch(lead.Value);
 
-    [GeneratedRegex(@"use the following (clause|provision)", RegexOptions.IgnoreCase)]
+    [GeneratedRegex(@"(use|insert) the following (clause|provision)", RegexOptions.IgnoreCase)]
     private static partial Regex ClauseLeadInRegex();
 
     [GeneratedRegex(@"^\(End of (clause|provision)\)$")]

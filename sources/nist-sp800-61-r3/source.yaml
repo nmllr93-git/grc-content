@@ -1,0 +1,15 @@
+id: nist-sp800-61-r3
+name: "NIST SP 800-61 Rev. 3, Incident Response Recommendations and Considerations (CSF 2.0 Community Profile)"
+short-name: "NIST SP 800-61 R3"
+owner: National Institute of Standards and Technology (NIST)
+jurisdiction: US (voluntary; federal agencies)
+content-level: full
+status: active
+edition: "Rev. 3 (April 2025)"
+official-url: https://csrc.nist.gov/pubs/sp/800/61/r3/final
+license: "US government work, public domain in the US; NIST asks to be credited."
+notes: "The full community profile (Tables 2 and 3): each CSF 2.0 element with its incident-response priority, and the recommendations (R), considerations (C) and notes (N) under it. The publication's introductory chapters are not included. PR.DS-11 has two notes both numbered N1 in the publication; the second is N1 (2) here. Edit manual-citations.json to change entries; sync writes the version folder."
+loader:
+  type: manual
+mappable:
+  kinds: [subcategory, recommendation, consideration]

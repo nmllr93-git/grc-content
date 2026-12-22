@@ -1,0 +1,15 @@
+id: us-17cfr229-308
+name: "Regulation S-K Item 308: Internal control over financial reporting (17 CFR 229.308)"
+short-name: "S-K Item 308 (SOX 404)"
+owner: Securities and Exchange Commission
+jurisdiction: US federal regulation (public companies)
+content-level: full
+status: active
+official-url: https://www.ecfr.gov/current/title-17/chapter-II/part-229/subpart-229.300/section-229.308
+license: US federal regulation, public domain
+notes: "Management's annual report and the auditor's attestation report that Sarbanes-Oxley section 404 calls for."
+loader:
+  type: ecfr
+  title: 17
+  part: "229"
+  section: "229.308"

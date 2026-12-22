@@ -1,0 +1,5 @@
+id: public-safety
+name: Public safety and criminal justice
+description: Police, courts and vendors that handle criminal justice information. The FBI CJIS Security Policy (version 6.1) with every control and enhancement in full text.
+sources:
+  - cjis-security-policy

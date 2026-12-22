@@ -28,12 +28,16 @@ public static class Validator
                     errors.Add($"{at}: oscal loader needs catalog-url."); break;
                 case "ecfr" when s.Loader.Title is null || string.IsNullOrWhiteSpace(s.Loader.Part):
                     errors.Add($"{at}: ecfr loader needs title and part."); break;
-                case "fedramp-rules" or "eurlex" when string.IsNullOrWhiteSpace(s.Loader.Url):
+                case "fedramp-rules" or "eurlex" or "cprt" or "uk-legislation" or "uscode" when string.IsNullOrWhiteSpace(s.Loader.Url):
                     errors.Add($"{at}: {s.Loader.Type} loader needs url."); break;
-                case "oscal" or "ecfr" or "manual" or "fedramp-rules" or "eurlex" or null: break;
+                case "cprt" when string.IsNullOrWhiteSpace(s.Loader.Published):
+                    errors.Add($"{at}: {s.Loader.Type} loader needs published (yyyy-MM-dd)."); break;
+                case "cprt" when s.Loader.Levels is null or { Count: 0 }:
+                    errors.Add($"{at}: cprt loader needs levels."); break;
+                case "oscal" or "ecfr" or "manual" or "fedramp-rules" or "eurlex" or "cprt" or "uk-legislation" or "uscode" or null: break;
                 default: errors.Add($"{at}: unknown loader type '{s.Loader.Type}'."); break;
             }
-            if (s.Loader?.Type is "oscal" or "ecfr" or "fedramp-rules" or "eurlex" && s.ContentLevel != "full")
+            if (s.Loader?.Type is "oscal" or "ecfr" or "fedramp-rules" or "eurlex" or "cprt" or "uk-legislation" or "uscode" && s.ContentLevel != "full")
                 errors.Add($"{at}: automated loaders copy official text, so content-level must be 'full'.");
 
             var spec = Mappability.Effective(s);

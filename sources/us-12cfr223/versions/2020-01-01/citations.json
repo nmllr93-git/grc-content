@@ -1,0 +1,4060 @@
+{
+  "source": "us-12cfr223",
+  "version": "2020-01-01",
+  "upstream": {
+    "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-18/title-12.xml?part=223",
+    "sha256": "fee7b8e21ed4272156e321e2e5c3842f88491ee8b8d075a9e5c376f267fd6b0b",
+    "retrievedAt": "2026-12-22T21:34:16.1646651+00:00",
+    "publisherVersion": "eCFR up to date as of 2026-12-18"
+  },
+  "items": [
+    {
+      "id": "12 CFR Part 223",
+      "kind": "part",
+      "label": "12 CFR Part 223",
+      "title": "TRANSACTIONS BETWEEN MEMBER BANKS AND THEIR AFFILIATES (REGULATION W)",
+      "order": 1,
+      "props": {
+        "authority": "12 U.S.C. 371c(b)(1)(E), (b)(2)(A), and (f), 371c-1(e), 1828(j), 1468(a), and section 312(b)(2)(A) of the Dodd-Frank Wall Street Reform and Consumer Protection Act (12 U.S.C. 5412).",
+        "source-note": "67 FR 76604, Dec. 12, 2002, unless otherwise noted."
+      }
+    },
+    {
+      "id": "12 CFR Part 223 Subpart A",
+      "parent": "12 CFR Part 223",
+      "kind": "subpart",
+      "label": "12 CFR Part 223 Subpart A",
+      "title": "Introduction and Definitions",
+      "order": 2
+    },
+    {
+      "id": "12 CFR 223.1",
+      "parent": "12 CFR Part 223 Subpart A",
+      "kind": "section",
+      "label": "12 CFR 223.1",
+      "title": "Authority, purpose, and scope",
+      "order": 3,
+      "props": {
+        "source-note": "67 FR 76604, Dec. 12, 2002, as amended at 76 FR 56531, Sept. 13, 2011"
+      }
+    },
+    {
+      "id": "12 CFR 223.1(a)",
+      "parent": "12 CFR 223.1",
+      "kind": "paragraph",
+      "label": "12 CFR 223.1(a)",
+      "title": "Authority",
+      "text": "The Board of Governors of the Federal Reserve System (Board) has issued this part (Regulation W) under the authority of sections 23A(f) and 23B(e) of the Federal Reserve Act (FRA) (12 U.S.C. 371c(f), 371c-1(e)) section 11 of the Home Owners' Loan Act (12 U.S.C. 1468), and section 312(b)(2)(A) of the Dodd-Frank Wall Street Reform and Consumer Protection Act (12 U.S.C. 5412).",
+      "order": 4
+    },
+    {
+      "id": "12 CFR 223.1(b)",
+      "parent": "12 CFR 223.1",
+      "kind": "paragraph",
+      "label": "12 CFR 223.1(b)",
+      "title": "Purpose",
+      "text": "Sections 23A and 23B of the Federal Reserve Act (12 U.S.C. 371c, 371c-1) establish certain quantitative limits and other prudential requirements for loans, purchases of assets, and certain other transactions between a member bank and its affiliates. This regulation implements sections 23A and 23B by defining terms used in the statute, explaining the statute's requirements, and exempting certain transactions.",
+      "order": 5
+    },
+    {
+      "id": "12 CFR 223.1(c)",
+      "parent": "12 CFR 223.1",
+      "kind": "paragraph",
+      "label": "12 CFR 223.1(c)",
+      "title": "Scope",
+      "text": "Sections 23A and 23B and this regulation apply by their terms to “member banks”—that is, any national bank, State bank, trust company, or other institution that is a member of the Federal Reserve System. In addition, the Federal Deposit Insurance Act (12 U.S.C. 1828(j)) applies sections 23A and 23B to insured State nonmember banks in the same manner and to the same extent as if they were member banks. The Home Owners' Loan Act (12 U.S.C. 1468(a)) also applies sections 23A and 23B to insured savings associations in the same manner and to the same extent as if they were member banks (and imposes two additional restrictions).",
+      "order": 6
+    },
+    {
+      "id": "12 CFR 223.2",
+      "parent": "12 CFR Part 223 Subpart A",
+      "kind": "section",
+      "label": "12 CFR 223.2",
+      "title": "What is an “affiliate” for purposes of sections 23A and 23B and this part?",
+      "order": 7
+    },
+    {
+      "id": "12 CFR 223.2(a)",
+      "parent": "12 CFR 223.2",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(a)",
+      "text": "For purposes of this part and except as provided in paragraphs (b) and (c) of this section, “affiliate” with respect to a member bank means:",
+      "order": 8
+    },
+    {
+      "id": "12 CFR 223.2(a)(1)",
+      "parent": "12 CFR 223.2(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(a)(1)",
+      "title": "Parent companies",
+      "text": "Any company that controls the member bank;",
+      "order": 9
+    },
+    {
+      "id": "12 CFR 223.2(a)(2)",
+      "parent": "12 CFR 223.2(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(a)(2)",
+      "title": "Companies under common control by a parent company",
+      "text": "Any company, including any subsidiary of the member bank, that is controlled by a company that controls the member bank;",
+      "order": 10
+    },
+    {
+      "id": "12 CFR 223.2(a)(3)",
+      "parent": "12 CFR 223.2(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(a)(3)",
+      "title": "Companies under other common control",
+      "text": "Any company, including any subsidiary of the member bank, that is controlled, directly or indirectly, by trust or otherwise, by or for the benefit of shareholders who beneficially or otherwise control, directly or indirectly, by trust or otherwise, the member bank or any company that controls the member bank;",
+      "order": 11
+    },
+    {
+      "id": "12 CFR 223.2(a)(4)",
+      "parent": "12 CFR 223.2(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(a)(4)",
+      "title": "Companies with interlocking directorates",
+      "text": "Any company in which a majority of its directors, trustees, or general partners (or individuals exercising similar functions) constitute a majority of the persons holding any such office with the member bank or any company that controls the member bank;",
+      "order": 12
+    },
+    {
+      "id": "12 CFR 223.2(a)(5)",
+      "parent": "12 CFR 223.2(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(a)(5)",
+      "title": "Sponsored and advised companies",
+      "text": "Any company, including a real estate investment trust, that is sponsored and advised on a contractual basis by the member bank or an affiliate of the member bank;",
+      "order": 13
+    },
+    {
+      "id": "12 CFR 223.2(a)(6)",
+      "parent": "12 CFR 223.2(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(a)(6)",
+      "title": "Investment companies",
+      "order": 14
+    },
+    {
+      "id": "12 CFR 223.2(a)(6)(i)",
+      "parent": "12 CFR 223.2(a)(6)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(a)(6)(i)",
+      "text": "Any investment company for which the member bank or any affiliate of the member bank serves as an investment adviser, as defined in section 2(a)(20) of the Investment Company Act of 1940 (15 U.S.C. 80a-2(a)(20)); and",
+      "order": 15
+    },
+    {
+      "id": "12 CFR 223.2(a)(6)(ii)",
+      "parent": "12 CFR 223.2(a)(6)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(a)(6)(ii)",
+      "text": "Any other investment fund for which the member bank or any affiliate of the member bank serves as an investment advisor, if the member bank and its affiliates own or control in the aggregate more than 5 percent of any class of voting securities or of the equity capital of the fund;",
+      "order": 16
+    },
+    {
+      "id": "12 CFR 223.2(a)(7)",
+      "parent": "12 CFR 223.2(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(a)(7)",
+      "title": "Depository institution subsidiaries",
+      "text": "A depository institution that is a subsidiary of the member bank;",
+      "order": 17
+    },
+    {
+      "id": "12 CFR 223.2(a)(8)",
+      "parent": "12 CFR 223.2(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(a)(8)",
+      "title": "Financial subsidiaries",
+      "text": "A financial subsidiary of the member bank;",
+      "order": 18
+    },
+    {
+      "id": "12 CFR 223.2(a)(9)",
+      "parent": "12 CFR 223.2(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(a)(9)",
+      "title": "Companies held under merchant banking or insurance company investment authority",
+      "order": 19
+    },
+    {
+      "id": "12 CFR 223.2(a)(9)(i)",
+      "parent": "12 CFR 223.2(a)(9)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(a)(9)(i)",
+      "title": "In general",
+      "text": "Any company in which a holding company of the member bank owns or controls, directly or indirectly, or acting through one or more other persons, 15 percent or more of the equity capital pursuant to section 4(k)(4)(H) or (I) of the Bank Holding Company Act (12 U.S.C. 1843(k)(4)(H) or (I)).",
+      "order": 20
+    },
+    {
+      "id": "12 CFR 223.2(a)(9)(ii)",
+      "parent": "12 CFR 223.2(a)(9)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(a)(9)(ii)",
+      "title": "General exemption",
+      "text": "A company will not be an affiliate under paragraph (a)(9)(i) of this section if the holding company presents information to the Board that demonstrates, to the Board's satisfaction, that the holding company does not control the company.",
+      "order": 21
+    },
+    {
+      "id": "12 CFR 223.2(a)(9)(iii)",
+      "parent": "12 CFR 223.2(a)(9)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(a)(9)(iii)",
+      "title": "Specific exemptions",
+      "text": "A company also will not be an affiliate under paragraph (a)(9)(i) of this section if:",
+      "order": 22
+    },
+    {
+      "id": "12 CFR 223.2(a)(9)(iii)(A)",
+      "parent": "12 CFR 223.2(a)(9)(iii)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(a)(9)(iii)(A)",
+      "text": "No director, officer, or employee of the holding company serves as a director, trustee, or general partner (or individual exercising similar functions) of the company;",
+      "order": 23
+    },
+    {
+      "id": "12 CFR 223.2(a)(9)(iii)(B)",
+      "parent": "12 CFR 223.2(a)(9)(iii)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(a)(9)(iii)(B)",
+      "text": "A person that is not affiliated or associated with the holding company owns or controls a greater percentage of the equity capital of the company than is owned or controlled by the holding company, and no more than one officer or employee of the holding company serves as a director or trustee (or individual exercising similar functions) of the company; or",
+      "order": 24
+    },
+    {
+      "id": "12 CFR 223.2(a)(9)(iii)(C)",
+      "parent": "12 CFR 223.2(a)(9)(iii)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(a)(9)(iii)(C)",
+      "text": "A person that is not affiliated or associated with the holding company owns or controls more than 50 percent of the voting shares of the company, and officers and employees of the holding company do not constitute a majority of the directors or trustees (or individuals exercising similar functions) of the company.",
+      "order": 25
+    },
+    {
+      "id": "12 CFR 223.2(a)(9)(iv)",
+      "parent": "12 CFR 223.2(a)(9)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(a)(9)(iv)",
+      "title": "Application of rule to private equity funds",
+      "text": "A holding company will not be deemed to own or control the equity capital of a company for purposes of paragraph (a)(9)(i) of this section solely by virtue of an investment made by the holding company in a private equity fund (as defined in the merchant banking subpart of the Board's Regulation Y (12 CFR 225.173(a))) that owns or controls the equity capital of the company unless the holding company controls the private equity fund under 12 CFR 225.173(d)(4).",
+      "order": 26
+    },
+    {
+      "id": "12 CFR 223.2(a)(9)(v)",
+      "parent": "12 CFR 223.2(a)(9)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(a)(9)(v)",
+      "title": "Definition",
+      "text": "For purposes of this paragraph (a)(9), “holding company” with respect to a member bank means a company that controls the member bank, or a company that is controlled by shareholders that control the member bank, and all subsidiaries of the company (including any depository institution that is a subsidiary of the company).",
+      "order": 27
+    },
+    {
+      "id": "12 CFR 223.2(a)(10)",
+      "parent": "12 CFR 223.2(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(a)(10)",
+      "title": "Partnerships associated with the member bank or an affiliate",
+      "text": "Any partnership for which the member bank or any affiliate of the member bank serves as a general partner or for which the member bank or any affiliate of the member bank causes any director, officer, or employee of the member bank or affiliate to serve as a general partner;",
+      "order": 28
+    },
+    {
+      "id": "12 CFR 223.2(a)(11)",
+      "parent": "12 CFR 223.2(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(a)(11)",
+      "title": "Subsidiaries of affiliates",
+      "text": "Any subsidiary of a company described in paragraphs (a)(1) through (10) of this section; and",
+      "order": 29
+    },
+    {
+      "id": "12 CFR 223.2(a)(12)",
+      "parent": "12 CFR 223.2(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(a)(12)",
+      "title": "Other companies",
+      "text": "Any company that the Board determines by regulation or order, or that the appropriate Federal banking agency for the member bank determines by order, to have a relationship with the member bank, or any affiliate of the member bank, such that covered transactions by the member bank with that company may be affected by the relationship to the detriment of the member bank.",
+      "order": 30
+    },
+    {
+      "id": "12 CFR 223.2(b)",
+      "parent": "12 CFR 223.2",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(b)",
+      "text": "“Affiliate” with respect to a member bank does not include:",
+      "order": 31
+    },
+    {
+      "id": "12 CFR 223.2(b)(1)",
+      "parent": "12 CFR 223.2(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(b)(1)",
+      "title": "Subsidiaries",
+      "text": "Any company that is a subsidiary of the member bank, unless the company is:",
+      "order": 32
+    },
+    {
+      "id": "12 CFR 223.2(b)(1)(i)",
+      "parent": "12 CFR 223.2(b)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(b)(1)(i)",
+      "text": "A depository institution;",
+      "order": 33
+    },
+    {
+      "id": "12 CFR 223.2(b)(1)(ii)",
+      "parent": "12 CFR 223.2(b)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(b)(1)(ii)",
+      "text": "A financial subsidiary;",
+      "order": 34
+    },
+    {
+      "id": "12 CFR 223.2(b)(1)(iii)",
+      "parent": "12 CFR 223.2(b)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(b)(1)(iii)",
+      "text": "Directly controlled by:",
+      "order": 35
+    },
+    {
+      "id": "12 CFR 223.2(b)(1)(iii)(A)",
+      "parent": "12 CFR 223.2(b)(1)(iii)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(b)(1)(iii)(A)",
+      "text": "One or more affiliates (other than depository institution affiliates) of the member bank; or",
+      "order": 36
+    },
+    {
+      "id": "12 CFR 223.2(b)(1)(iii)(B)",
+      "parent": "12 CFR 223.2(b)(1)(iii)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(b)(1)(iii)(B)",
+      "text": "A shareholder that controls the member bank or a group of shareholders that together control the member bank;",
+      "order": 37
+    },
+    {
+      "id": "12 CFR 223.2(b)(1)(iv)",
+      "parent": "12 CFR 223.2(b)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(b)(1)(iv)",
+      "text": "An employee stock option plan, trust, or similar organization that exists for the benefit of the shareholders, partners, members, or employees of the member bank or any of its affiliates; or",
+      "order": 38
+    },
+    {
+      "id": "12 CFR 223.2(b)(1)(v)",
+      "parent": "12 CFR 223.2(b)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(b)(1)(v)",
+      "text": "Any other company determined to be an affiliate under paragraph (a)(12) of this section;",
+      "order": 39
+    },
+    {
+      "id": "12 CFR 223.2(b)(2)",
+      "parent": "12 CFR 223.2(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(b)(2)",
+      "title": "Bank premises",
+      "text": "Any company engaged solely in holding the premises of the member bank;",
+      "order": 40
+    },
+    {
+      "id": "12 CFR 223.2(b)(3)",
+      "parent": "12 CFR 223.2(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(b)(3)",
+      "title": "Safe deposit",
+      "text": "Any company engaged solely in conducting a safe deposit business;",
+      "order": 41
+    },
+    {
+      "id": "12 CFR 223.2(b)(4)",
+      "parent": "12 CFR 223.2(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(b)(4)",
+      "title": "Government securities",
+      "text": "Any company engaged solely in holding obligations of the United States or its agencies or obligations fully guaranteed by the United States or its agencies as to principal and interest; and",
+      "order": 42
+    },
+    {
+      "id": "12 CFR 223.2(b)(5)",
+      "parent": "12 CFR 223.2(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(b)(5)",
+      "title": "Companies held DPC",
+      "text": "Any company where control results from the exercise of rights arising out of a bona fide debt previously contracted. This exclusion from the definition of “affiliate” applies only for the period of time specifically authorized under applicable State or Federal law or regulation or, in the absence of such law or regulation, for a period of two years from the date of the exercise of such rights. The Board may authorize, upon application and for good cause shown, extensions of time for not more than one year at a time, but such extensions in the aggregate will not exceed three years.",
+      "order": 43
+    },
+    {
+      "id": "12 CFR 223.2(c)",
+      "parent": "12 CFR 223.2",
+      "kind": "paragraph",
+      "label": "12 CFR 223.2(c)",
+      "text": "For purposes of subpart F (implementing section 23B), “affiliate” with respect to a member bank also does not include any depository institution.",
+      "order": 44
+    },
+    {
+      "id": "12 CFR 223.3",
+      "parent": "12 CFR Part 223 Subpart A",
+      "kind": "section",
+      "label": "12 CFR 223.3",
+      "title": "What are the meanings of the other terms used in sections 23A and 23B and this part?",
+      "text": "For purposes of this part:",
+      "order": 45,
+      "props": {
+        "source-note": "67 FR 76604, Dec. 12, 2002, as amended at 84 FR 4244, Feb. 14, 2019; 84 FR 61798, Nov. 13, 2019"
+      }
+    },
+    {
+      "id": "12 CFR 223.3(a)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(a)",
+      "text": "Aggregate amount of covered transactions means the amount of the covered transaction about to be engaged in added to the current amount of all outstanding covered transactions.",
+      "order": 46
+    },
+    {
+      "id": "12 CFR 223.3(b)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(b)",
+      "text": "Appropriate Federal banking agency with respect to a member bank or other depository institution has the same meaning as in section 3 of the Federal Deposit Insurance Act (12 U.S.C. 1813).",
+      "order": 47
+    },
+    {
+      "id": "12 CFR 223.3(c)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(c)",
+      "text": "“Bank holding company” has the same meaning as in 12 CFR 225.2.",
+      "order": 48
+    },
+    {
+      "id": "12 CFR 223.3(d)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(d)",
+      "text": "Capital stock and surplus means the sum of:",
+      "order": 49
+    },
+    {
+      "id": "12 CFR 223.3(d)(1)",
+      "parent": "12 CFR 223.3(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(d)(1)",
+      "text": "A member bank's tier 1 and tier 2 capital under the capital rule of the appropriate Federal banking agency, based on the member bank's most recent consolidated Report of Condition and Income filed under 12 U.S.C. 1817(a)(3);",
+      "order": 50
+    },
+    {
+      "id": "12 CFR 223.3(d)(2)",
+      "parent": "12 CFR 223.3(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(d)(2)",
+      "text": "The balance of a member bank's allowance for loan and lease losses or adjusted allowance for credit losses, as applicable, not included in its tier 2 capital under the capital rule of the appropriate Federal banking agency, based on the member bank's most recent consolidated Report of Condition and Income filed under 12 U.S.C. 1817(a)(3); and",
+      "order": 51
+    },
+    {
+      "id": "12 CFR 223.3(d)(3)",
+      "parent": "12 CFR 223.3(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(d)(3)",
+      "text": "The amount of any investment by a member bank in a financial subsidiary that counts as a covered transaction and is required to be deducted from the member bank's capital for regulatory capital purposes.",
+      "order": 52
+    },
+    {
+      "id": "12 CFR 223.3(d)(4)",
+      "parent": "12 CFR 223.3(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(d)(4)",
+      "text": "Notwithstanding paragraphs (d)(1) through (3) of this section, for a qualifying community banking organization (as defined in § 217.12 of this chapter) that is subject to the community bank leverage ratio framework (as defined in § 217.12 of this chapter), capital stock and surplus equals tier 1 capital (as defined in § 217.12 of this chapter and calculated in accordance with § 217.12(b) of this chapter) plus allowances for loan and lease losses or adjusted allowance for credit losses, as applicable.",
+      "order": 53
+    },
+    {
+      "id": "12 CFR 223.3(e)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(e)",
+      "text": "Carrying value with respect to a security means (unless otherwise provided) the value of the security on the financial statements of the member bank, determined in accordance with GAAP.",
+      "order": 54
+    },
+    {
+      "id": "12 CFR 223.3(f)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(f)",
+      "text": "Company means a corporation, partnership, limited liability company, business trust, association, or similar organization and, unless specifically excluded, includes a member bank and a depository institution.",
+      "order": 55
+    },
+    {
+      "id": "12 CFR 223.3(g)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(g)",
+      "title": "Control",
+      "order": 56
+    },
+    {
+      "id": "12 CFR 223.3(g)(1)",
+      "parent": "12 CFR 223.3(g)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(g)(1)",
+      "title": "In general",
+      "text": "“Control” by a company or shareholder over another company means that:",
+      "order": 57
+    },
+    {
+      "id": "12 CFR 223.3(g)(1)(i)",
+      "parent": "12 CFR 223.3(g)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(g)(1)(i)",
+      "text": "The company or shareholder, directly or indirectly, or acting through one or more other persons, owns, controls, or has power to vote 25 percent or more of any class of voting securities of the other company;",
+      "order": 58
+    },
+    {
+      "id": "12 CFR 223.3(g)(1)(ii)",
+      "parent": "12 CFR 223.3(g)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(g)(1)(ii)",
+      "text": "The company or shareholder controls in any manner the election of a majority of the directors, trustees, or general partners (or individuals exercising similar functions) of the other company; or",
+      "order": 59
+    },
+    {
+      "id": "12 CFR 223.3(g)(1)(iii)",
+      "parent": "12 CFR 223.3(g)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(g)(1)(iii)",
+      "text": "The Board determines, after notice and opportunity for hearing, that the company or shareholder, directly or indirectly, exercises a controlling influence over the management or policies of the other company.",
+      "order": 60
+    },
+    {
+      "id": "12 CFR 223.3(g)(2)",
+      "parent": "12 CFR 223.3(g)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(g)(2)",
+      "title": "Ownership or control of shares as fiduciary",
+      "text": "Notwithstanding any other provision of this regulation, no company will be deemed to control another company by virtue of its ownership or control of shares in a fiduciary capacity, except as provided in paragraph (a)(3) of § 223.2 or if the company owning or controlling the shares is a business trust.",
+      "order": 61
+    },
+    {
+      "id": "12 CFR 223.3(g)(3)",
+      "parent": "12 CFR 223.3(g)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(g)(3)",
+      "title": "Ownership or control of securities by subsidiary",
+      "text": "A company controls securities, assets, or other ownership interests owned or controlled, directly or indirectly, by any subsidiary (including a subsidiary depository institution) of the company.",
+      "order": 62
+    },
+    {
+      "id": "12 CFR 223.3(g)(4)",
+      "parent": "12 CFR 223.3(g)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(g)(4)",
+      "title": "Ownership or control of convertible instruments",
+      "text": "A company or shareholder that owns or controls instruments (including options or warrants) that are convertible or exercisable, at the option of the holder or owner, into securities, controls the securities, unless the company or shareholder presents information to the Board that demonstrates, to the Board's satisfaction, that the company or shareholder should not be deemed to control the securities.",
+      "order": 63
+    },
+    {
+      "id": "12 CFR 223.3(g)(5)",
+      "parent": "12 CFR 223.3(g)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(g)(5)",
+      "title": "Ownership or control of nonvoting securities",
+      "text": "A company or shareholder that owns or controls 25 percent or more of the equity capital of another company controls the other company, unless the company or shareholder presents information to the Board that demonstrates, to the Board's satisfaction, that the company or shareholder does not control the other company.",
+      "order": 64
+    },
+    {
+      "id": "12 CFR 223.3(h)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(h)",
+      "text": "Covered transaction with respect to an affiliate means:",
+      "order": 65
+    },
+    {
+      "id": "12 CFR 223.3(h)(1)",
+      "parent": "12 CFR 223.3(h)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(h)(1)",
+      "text": "An extension of credit to the affiliate;",
+      "order": 66
+    },
+    {
+      "id": "12 CFR 223.3(h)(2)",
+      "parent": "12 CFR 223.3(h)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(h)(2)",
+      "text": "A purchase of, or an investment in, a security issued by the affiliate;",
+      "order": 67
+    },
+    {
+      "id": "12 CFR 223.3(h)(3)",
+      "parent": "12 CFR 223.3(h)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(h)(3)",
+      "text": "A purchase of an asset from the affiliate, including an asset subject to recourse or an agreement to repurchase, except such purchases of real and personal property as may be specifically exempted by the Board by order or regulation;",
+      "order": 68
+    },
+    {
+      "id": "12 CFR 223.3(h)(4)",
+      "parent": "12 CFR 223.3(h)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(h)(4)",
+      "text": "The acceptance of a security issued by the affiliate as collateral for an extension of credit to any person or company; and",
+      "order": 69
+    },
+    {
+      "id": "12 CFR 223.3(h)(5)",
+      "parent": "12 CFR 223.3(h)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(h)(5)",
+      "text": "The issuance of a guarantee, acceptance, or letter of credit, including an endorsement or standby letter of credit, on behalf of the affiliate, a confirmation of a letter of credit issued by the affiliate, and a cross-affiliate netting arrangement.",
+      "order": 70
+    },
+    {
+      "id": "12 CFR 223.3(i)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(i)",
+      "text": "Credit transaction with an affiliate means:",
+      "order": 71
+    },
+    {
+      "id": "12 CFR 223.3(i)(1)",
+      "parent": "12 CFR 223.3(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(i)(1)",
+      "text": "An extension of credit to the affiliate;",
+      "order": 72
+    },
+    {
+      "id": "12 CFR 223.3(i)(2)",
+      "parent": "12 CFR 223.3(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(i)(2)",
+      "text": "An issuance of a guarantee, acceptance, or letter of credit, including an endorsement or standby letter of credit, on behalf of the affiliate and a confirmation of a letter of credit issued by the affiliate; and",
+      "order": 73
+    },
+    {
+      "id": "12 CFR 223.3(i)(3)",
+      "parent": "12 CFR 223.3(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(i)(3)",
+      "text": "A cross-affiliate netting arrangement.",
+      "order": 74
+    },
+    {
+      "id": "12 CFR 223.3(j)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(j)",
+      "text": "Cross-affiliate netting arrangement means an arrangement among a member bank, one or more affiliates of the member bank, and one or more nonaffiliates of the member bank in which:",
+      "order": 75
+    },
+    {
+      "id": "12 CFR 223.3(j)(1)",
+      "parent": "12 CFR 223.3(j)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(j)(1)",
+      "text": "A nonaffiliate is permitted to deduct any obligations of an affiliate of the member bank to the nonaffiliate when settling the nonaffiliate's obligations to the member bank; or",
+      "order": 76
+    },
+    {
+      "id": "12 CFR 223.3(j)(2)",
+      "parent": "12 CFR 223.3(j)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(j)(2)",
+      "text": "The member bank is permitted or required to add any obligations of its affiliate to a nonaffiliate when determining the member bank's obligations to the nonaffiliate.",
+      "order": 77
+    },
+    {
+      "id": "12 CFR 223.3(k)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(k)",
+      "text": "“Depository institution” means, unless otherwise noted, an insured depository institution (as defined in section 3 of the Federal Deposit Insurance Act (12 U.S.C. 1813)), but does not include any branch of a foreign bank. For purposes of this definition, an operating subsidiary of a depository institution is treated as part of the depository institution.",
+      "order": 78
+    },
+    {
+      "id": "12 CFR 223.3(l)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(l)",
+      "text": "“Derivative transaction” means any derivative contract listed in sections III.E.1.a. through d. of appendix A to 12 CFR part 225 and any similar derivative contract, including a credit derivative contract.",
+      "order": 79
+    },
+    {
+      "id": "12 CFR 223.3(m)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(m)",
+      "text": "“Eligible affiliated mutual fund securities” has the meaning specified in paragraph (c)(2) of § 223.24.",
+      "order": 80
+    },
+    {
+      "id": "12 CFR 223.3(n)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(n)",
+      "text": "“Equity capital” means:",
+      "order": 81
+    },
+    {
+      "id": "12 CFR 223.3(n)(1)",
+      "parent": "12 CFR 223.3(n)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(n)(1)",
+      "text": "With respect to a corporation, preferred stock, common stock, capital surplus, retained earnings, and accumulated other comprehensive income, less treasury stock, plus any other account that constitutes equity of the corporation; and",
+      "order": 82
+    },
+    {
+      "id": "12 CFR 223.3(n)(2)",
+      "parent": "12 CFR 223.3(n)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(n)(2)",
+      "text": "With respect to a partnership, limited liability company, or other company, equity accounts similar to those described in paragraph (n)(1) of this section.",
+      "order": 83
+    },
+    {
+      "id": "12 CFR 223.3(o)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(o)",
+      "text": "“Extension of credit” to an affiliate means the making or renewal of a loan, the granting of a line of credit, or the extending of credit in any manner whatsoever, including on an intraday basis, to an affiliate. An extension of credit to an affiliate includes, without limitation:",
+      "order": 84
+    },
+    {
+      "id": "12 CFR 223.3(o)(1)",
+      "parent": "12 CFR 223.3(o)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(o)(1)",
+      "text": "An advance to an affiliate by means of an overdraft, cash item, or otherwise;",
+      "order": 85
+    },
+    {
+      "id": "12 CFR 223.3(o)(2)",
+      "parent": "12 CFR 223.3(o)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(o)(2)",
+      "text": "A sale of Federal funds to an affiliate;",
+      "order": 86
+    },
+    {
+      "id": "12 CFR 223.3(o)(3)",
+      "parent": "12 CFR 223.3(o)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(o)(3)",
+      "text": "A lease that is the functional equivalent of an extension of credit to an affiliate;",
+      "order": 87
+    },
+    {
+      "id": "12 CFR 223.3(o)(4)",
+      "parent": "12 CFR 223.3(o)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(o)(4)",
+      "text": "An acquisition by purchase, discount, exchange, or otherwise of a note or other obligation, including commercial paper or other debt securities, of an affiliate;",
+      "order": 88
+    },
+    {
+      "id": "12 CFR 223.3(o)(5)",
+      "parent": "12 CFR 223.3(o)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(o)(5)",
+      "text": "Any increase in the amount of, extension of the maturity of, or adjustment to the interest rate term or other material term of, an extension of credit to an affiliate; and",
+      "order": 89
+    },
+    {
+      "id": "12 CFR 223.3(o)(6)",
+      "parent": "12 CFR 223.3(o)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(o)(6)",
+      "text": "Any other similar transaction as a result of which an affiliate becomes obligated to pay money (or its equivalent).",
+      "order": 90
+    },
+    {
+      "id": "12 CFR 223.3(p)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(p)",
+      "text": "“Financial subsidiary”",
+      "order": 91
+    },
+    {
+      "id": "12 CFR 223.3(p)(1)",
+      "parent": "12 CFR 223.3(p)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(p)(1)",
+      "title": "In general",
+      "text": "Except as provided in paragraph (p)(2) of this section, the term “financial subsidiary” means any subsidiary of a member bank that:",
+      "order": 92
+    },
+    {
+      "id": "12 CFR 223.3(p)(1)(i)",
+      "parent": "12 CFR 223.3(p)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(p)(1)(i)",
+      "text": "Engages, directly or indirectly, in any activity that national banks are not permitted to engage in directly or that is conducted under terms and conditions that differ from those that govern the conduct of such activity by national banks; and",
+      "order": 93
+    },
+    {
+      "id": "12 CFR 223.3(p)(1)(ii)",
+      "parent": "12 CFR 223.3(p)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(p)(1)(ii)",
+      "text": "Is not a subsidiary that a national bank is specifically authorized to own or control by the express terms of a Federal statute (other than 12 U.S.C. 24a), and not by implication or interpretation.",
+      "order": 94
+    },
+    {
+      "id": "12 CFR 223.3(p)(2)",
+      "parent": "12 CFR 223.3(p)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(p)(2)",
+      "title": "Exceptions",
+      "text": "“Financial subsidiary” does not include:",
+      "order": 95
+    },
+    {
+      "id": "12 CFR 223.3(p)(2)(i)",
+      "parent": "12 CFR 223.3(p)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(p)(2)(i)",
+      "text": "A subsidiary of a member bank that is considered a financial subsidiary under paragraph (p)(1) of this section solely because the subsidiary engages in the sale of insurance as agent or broker in a manner that is not permitted for national banks; and",
+      "order": 96
+    },
+    {
+      "id": "12 CFR 223.3(p)(2)(ii)",
+      "parent": "12 CFR 223.3(p)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(p)(2)(ii)",
+      "text": "A subsidiary of a State bank (other than a subsidiary described in section 46(a) of the Federal Deposit Insurance Act (12 U.S.C. 1831w(a))) that is considered a financial subsidiary under paragraph (p)(1) of this section solely because the subsidiary engages in one or more of the following activities:",
+      "order": 97
+    },
+    {
+      "id": "12 CFR 223.3(p)(2)(ii)(A)",
+      "parent": "12 CFR 223.3(p)(2)(ii)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(p)(2)(ii)(A)",
+      "text": "An activity that the State bank may engage in directly under applicable Federal and State law and that is conducted under the same terms and conditions that govern the conduct of the activity by the State bank; and",
+      "order": 98
+    },
+    {
+      "id": "12 CFR 223.3(p)(2)(ii)(B)",
+      "parent": "12 CFR 223.3(p)(2)(ii)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(p)(2)(ii)(B)",
+      "text": "An activity that the subsidiary was authorized by applicable Federal and State law to engage in prior to December 12, 2002, and that was lawfully engaged in by the subsidiary on that date.",
+      "order": 99
+    },
+    {
+      "id": "12 CFR 223.3(p)(3)",
+      "parent": "12 CFR 223.3(p)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(p)(3)",
+      "title": "Subsidiaries of financial subsidiaries",
+      "text": "If a company is a financial subsidiary under paragraphs (p)(1) and (p)(2) of this section, any subsidiary of such a company is also a financial subsidiary.",
+      "order": 100
+    },
+    {
+      "id": "12 CFR 223.3(q)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(q)",
+      "text": "“Foreign bank” and an “agency,” “branch,” or “commercial lending company” of a foreign bank have the same meanings as in section 1(b) of the International Banking Act of 1978 (12 U.S.C. 3101).",
+      "order": 101
+    },
+    {
+      "id": "12 CFR 223.3(r)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(r)",
+      "text": "“GAAP” means U.S. generally accepted accounting principles.",
+      "order": 102
+    },
+    {
+      "id": "12 CFR 223.3(s)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(s)",
+      "text": "“General purpose credit card” has the meaning specified in paragraph (c)(4)(ii) of § 223.16.",
+      "order": 103
+    },
+    {
+      "id": "12 CFR 223.3(t)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(t)",
+      "title": "In contemplation",
+      "text": "A transaction between a member bank and a nonaffiliate is presumed to be “in contemplation” of the nonaffiliate becoming an affiliate of the member bank if the member bank enters into the transaction with the nonaffiliate after the execution of, or commencement of negotiations designed to result in, an agreement under the terms of which the nonaffiliate would become an affiliate.",
+      "order": 104
+    },
+    {
+      "id": "12 CFR 223.3(u)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(u)",
+      "text": "“Intraday extension of credit” has the meaning specified in paragraph (l)(2) of § 223.42.",
+      "order": 105
+    },
+    {
+      "id": "12 CFR 223.3(v)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(v)",
+      "text": "“Low-quality asset” means:",
+      "order": 106
+    },
+    {
+      "id": "12 CFR 223.3(v)(1)",
+      "parent": "12 CFR 223.3(v)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(v)(1)",
+      "text": "An asset (including a security) classified as “substandard,” “doubtful,” or “loss,” or treated as “special mention” or “other transfer risk problems,” either in the most recent report of examination or inspection of an affiliate prepared by either a Federal or State supervisory agency or in any internal classification system used by the member bank or the affiliate (including an asset that receives a rating that is substantially equivalent to “classified” or “special mention” in the internal system of the member bank or affiliate);",
+      "order": 107
+    },
+    {
+      "id": "12 CFR 223.3(v)(2)",
+      "parent": "12 CFR 223.3(v)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(v)(2)",
+      "text": "An asset in a nonaccrual status;",
+      "order": 108
+    },
+    {
+      "id": "12 CFR 223.3(v)(3)",
+      "parent": "12 CFR 223.3(v)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(v)(3)",
+      "text": "An asset on which principal or interest payments are more than thirty days past due;",
+      "order": 109
+    },
+    {
+      "id": "12 CFR 223.3(v)(4)",
+      "parent": "12 CFR 223.3(v)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(v)(4)",
+      "text": "An asset whose terms have been renegotiated or compromised due to the deteriorating financial condition of the obligor; and",
+      "order": 110
+    },
+    {
+      "id": "12 CFR 223.3(v)(5)",
+      "parent": "12 CFR 223.3(v)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(v)(5)",
+      "text": "An asset acquired through foreclosure, repossession, or otherwise in satisfaction of a debt previously contracted, if the asset has not yet been reviewed in an examination or inspection.",
+      "order": 111
+    },
+    {
+      "id": "12 CFR 223.3(w)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(w)",
+      "text": "“Member bank” means any national bank, State bank, banking association, or trust company that is a member of the Federal Reserve System. For purposes of this definition, an operating subsidiary of a member bank is treated as part of the member bank.",
+      "order": 112
+    },
+    {
+      "id": "12 CFR 223.3(x)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(x)",
+      "text": "“Municipal securities” has the same meaning as in section 3(a)(29) of the Securities Exchange Act of 1934 (17 U.S.C. 78c(a)(29)).",
+      "order": 113
+    },
+    {
+      "id": "12 CFR 223.3(y)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(y)",
+      "text": "“Nonaffiliate” with respect to a member bank means any person that is not an affiliate of the member bank.",
+      "order": 114
+    },
+    {
+      "id": "12 CFR 223.3(z)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(z)",
+      "text": "“Obligations of, or fully guaranteed as to principal and interest by, the United States or its agencies” includes those obligations listed in 12 CFR 201.108(b) and any additional obligations as determined by the Board. The term does not include Federal Housing Administration or Veterans Administration loans.",
+      "order": 115
+    },
+    {
+      "id": "12 CFR 223.3(aa)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(aa)",
+      "text": "“Operating subsidiary” with respect to a member bank or other depository institution means any subsidiary of the member bank or depository institution other than a subsidiary described in paragraphs (b)(1)(i) through (v) of § 223.2.",
+      "order": 116
+    },
+    {
+      "id": "12 CFR 223.3(bb)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(bb)",
+      "text": "“Person” means an individual, company, trust, joint venture, pool, syndicate, sole proprietorship, unincorporated organization, or any other form of entity.",
+      "order": 117
+    },
+    {
+      "id": "12 CFR 223.3(cc)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(cc)",
+      "text": "“Principal underwriter” has the meaning specified in paragraph (c)(1) of § 223.53.",
+      "order": 118
+    },
+    {
+      "id": "12 CFR 223.3(dd)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(dd)",
+      "text": "“Purchase of an asset” by a member bank from an affiliate means the acquisition by a member bank of an asset from an affiliate in exchange for cash or any other consideration, including an assumption of liabilities. The merger of an affiliate into a member bank is a purchase of assets by the member bank from an affiliate if the member bank assumes any liabilities of the affiliate or pays any other form of consideration in the transaction.",
+      "order": 119
+    },
+    {
+      "id": "12 CFR 223.3(ee)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(ee)",
+      "title": "Riskless principal",
+      "text": "A company is “acting exclusively as a riskless principal” if, after receiving an order to buy (or sell) a security from a customer, the company purchases (or sells) the security in the secondary market for its own account to offset a contemporaneous sale to (or purchase from) the customer.",
+      "order": 120
+    },
+    {
+      "id": "12 CFR 223.3(ff)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(ff)",
+      "text": "“Securities” means stocks, bonds, debentures, notes, or similar obligations (including commercial paper).",
+      "order": 121
+    },
+    {
+      "id": "12 CFR 223.3(gg)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(gg)",
+      "text": "“Securities affiliate” with respect to a member bank means:",
+      "order": 122
+    },
+    {
+      "id": "12 CFR 223.3(gg)(1)",
+      "parent": "12 CFR 223.3(gg)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(gg)(1)",
+      "text": "An affiliate of the member bank that is registered with the Securities and Exchange Commission as a broker or dealer; or",
+      "order": 123
+    },
+    {
+      "id": "12 CFR 223.3(gg)(2)",
+      "parent": "12 CFR 223.3(gg)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(gg)(2)",
+      "text": "Any other securities broker or dealer affiliate of a member bank that is approved by the Board.",
+      "order": 124
+    },
+    {
+      "id": "12 CFR 223.3(hh)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(hh)",
+      "text": "“State bank” has the same meaning as in section 3 of the Federal Deposit Insurance Act (12 U.S.C. 1813).",
+      "order": 125
+    },
+    {
+      "id": "12 CFR 223.3(ii)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(ii)",
+      "text": "“Subsidiary” with respect to a specified company means a company that is controlled by the specified company.",
+      "order": 126
+    },
+    {
+      "id": "12 CFR 223.3(jj)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(jj)",
+      "text": "“Voting securities” has the same meaning as in 12 CFR 225.2.",
+      "order": 127
+    },
+    {
+      "id": "12 CFR 223.3(kk)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(kk)",
+      "text": "“Well capitalized” has the same meaning as in 12 CFR 225.2 and, in the case of any holding company that is not a bank holding company, “well capitalized” means that the holding company has and maintains at least the capital levels required for a bank holding company to be well capitalized under 12 CFR 225.2.",
+      "order": 128
+    },
+    {
+      "id": "12 CFR 223.3(ll)",
+      "parent": "12 CFR 223.3",
+      "kind": "paragraph",
+      "label": "12 CFR 223.3(ll)",
+      "text": "“Well managed” has the same meaning as in 12 CFR 225.2.",
+      "order": 129
+    },
+    {
+      "id": "12 CFR Part 223 Subpart B",
+      "parent": "12 CFR Part 223",
+      "kind": "subpart",
+      "label": "12 CFR Part 223 Subpart B",
+      "title": "General Provisions of Section 23A",
+      "order": 130
+    },
+    {
+      "id": "12 CFR 223.11",
+      "parent": "12 CFR Part 223 Subpart B",
+      "kind": "section",
+      "label": "12 CFR 223.11",
+      "title": "What is the maximum amount of covered transactions that a member bank may enter into with any single affiliate?",
+      "text": "A member bank may not engage in a covered transaction with an affiliate (other than a financial subsidiary of the member bank) if the aggregate amount of the member bank's covered transactions with such affiliate would exceed 10 percent of the capital stock and surplus of the member bank.",
+      "order": 131
+    },
+    {
+      "id": "12 CFR 223.12",
+      "parent": "12 CFR Part 223 Subpart B",
+      "kind": "section",
+      "label": "12 CFR 223.12",
+      "title": "What is the maximum amount of covered transactions that a member bank may enter into with all affiliates?",
+      "text": "A member bank may not engage in a covered transaction with any affiliate if the aggregate amount of the member bank's covered transactions with all affiliates would exceed 20 percent of the capital stock and surplus of the member bank.",
+      "order": 132
+    },
+    {
+      "id": "12 CFR 223.13",
+      "parent": "12 CFR Part 223 Subpart B",
+      "kind": "section",
+      "label": "12 CFR 223.13",
+      "title": "What safety and soundness requirement applies to covered transactions?",
+      "text": "A member bank may not engage in any covered transaction, including any transaction exempt under this regulation, unless the transaction is on terms and conditions that are consistent with safe and sound banking practices.",
+      "order": 133
+    },
+    {
+      "id": "12 CFR 223.14",
+      "parent": "12 CFR Part 223 Subpart B",
+      "kind": "section",
+      "label": "12 CFR 223.14",
+      "title": "What are the collateral requirements for a credit transaction with an affiliate?",
+      "order": 134
+    },
+    {
+      "id": "12 CFR 223.14(a)",
+      "parent": "12 CFR 223.14",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(a)",
+      "title": "Collateral required for extensions of credit and certain other covered transactions",
+      "text": "A member bank must ensure that each of its credit transactions with an affiliate is secured by the amount of collateral required by paragraph (b) of this section at the time of the transaction.",
+      "order": 135
+    },
+    {
+      "id": "12 CFR 223.14(b)",
+      "parent": "12 CFR 223.14",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(b)",
+      "title": "Amount of collateral required",
+      "order": 136
+    },
+    {
+      "id": "12 CFR 223.14(b)(1)",
+      "parent": "12 CFR 223.14(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(b)(1)",
+      "title": "The rule",
+      "text": "A credit transaction described in paragraph (a) of this section must be secured by collateral having a market value equal to at least:",
+      "order": 137
+    },
+    {
+      "id": "12 CFR 223.14(b)(1)(i)",
+      "parent": "12 CFR 223.14(b)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(b)(1)(i)",
+      "text": "100 percent of the amount of the transaction, if the collateral is:",
+      "order": 138
+    },
+    {
+      "id": "12 CFR 223.14(b)(1)(i)(A)",
+      "parent": "12 CFR 223.14(b)(1)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(b)(1)(i)(A)",
+      "text": "Obligations of the United States or its agencies;",
+      "order": 139
+    },
+    {
+      "id": "12 CFR 223.14(b)(1)(i)(B)",
+      "parent": "12 CFR 223.14(b)(1)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(b)(1)(i)(B)",
+      "text": "Obligations fully guaranteed by the United States or its agencies as to principal and interest;",
+      "order": 140
+    },
+    {
+      "id": "12 CFR 223.14(b)(1)(i)(C)",
+      "parent": "12 CFR 223.14(b)(1)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(b)(1)(i)(C)",
+      "text": "Notes, drafts, bills of exchange, or bankers' acceptances that are eligible for rediscount or purchase by a Federal Reserve Bank; or",
+      "order": 141
+    },
+    {
+      "id": "12 CFR 223.14(b)(1)(i)(D)",
+      "parent": "12 CFR 223.14(b)(1)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(b)(1)(i)(D)",
+      "text": "A segregated, earmarked deposit account with the member bank that is for the sole purpose of securing credit transactions between the member bank and its affiliates and is identified as such;",
+      "order": 142
+    },
+    {
+      "id": "12 CFR 223.14(b)(1)(ii)",
+      "parent": "12 CFR 223.14(b)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(b)(1)(ii)",
+      "text": "110 percent of the amount of the transaction, if the collateral is obligations of any State or political subdivision of any State;",
+      "order": 143
+    },
+    {
+      "id": "12 CFR 223.14(b)(1)(iii)",
+      "parent": "12 CFR 223.14(b)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(b)(1)(iii)",
+      "text": "120 percent of the amount of the transaction, if the collateral is other debt instruments, including loans and other receivables; or",
+      "order": 144
+    },
+    {
+      "id": "12 CFR 223.14(b)(1)(iv)",
+      "parent": "12 CFR 223.14(b)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(b)(1)(iv)",
+      "text": "130 percent of the amount of the transaction, if the collateral is stock, leases, or other real or personal property.",
+      "order": 145
+    },
+    {
+      "id": "12 CFR 223.14(b)(2)",
+      "parent": "12 CFR 223.14(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(b)(2)",
+      "title": "Example",
+      "text": "A member bank makes a $1,000 loan to an affiliate. The affiliate posts as collateral for the loan $500 in U.S. Treasury securities, $480 in corporate debt securities, and $130 in real estate. The loan satisfies the collateral requirements of this section because $500 of the loan is 100 percent secured by obligations of the United States, $400 of the loan is 120 percent secured by debt instruments, and $100 of the loan is 130 percent secured by real estate.",
+      "order": 146
+    },
+    {
+      "id": "12 CFR 223.14(c)",
+      "parent": "12 CFR 223.14",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(c)",
+      "title": "Ineligible collateral",
+      "text": "The following items are not eligible collateral for purposes of this section:",
+      "order": 147
+    },
+    {
+      "id": "12 CFR 223.14(c)(1)",
+      "parent": "12 CFR 223.14(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(c)(1)",
+      "text": "Low-quality assets;",
+      "order": 148
+    },
+    {
+      "id": "12 CFR 223.14(c)(2)",
+      "parent": "12 CFR 223.14(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(c)(2)",
+      "text": "Securities issued by any affiliate;",
+      "order": 149
+    },
+    {
+      "id": "12 CFR 223.14(c)(3)",
+      "parent": "12 CFR 223.14(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(c)(3)",
+      "text": "Equity securities issued by the member bank, and debt securities issued by the member bank that represent regulatory capital of the member bank;",
+      "order": 150
+    },
+    {
+      "id": "12 CFR 223.14(c)(4)",
+      "parent": "12 CFR 223.14(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(c)(4)",
+      "text": "Intangible assets (including servicing assets), unless specifically approved by the Board; and",
+      "order": 151
+    },
+    {
+      "id": "12 CFR 223.14(c)(5)",
+      "parent": "12 CFR 223.14(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(c)(5)",
+      "text": "Guarantees, letters of credit, and other similar instruments.",
+      "order": 152
+    },
+    {
+      "id": "12 CFR 223.14(d)",
+      "parent": "12 CFR 223.14",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(d)",
+      "title": "Perfection and priority requirements for collateral",
+      "order": 153
+    },
+    {
+      "id": "12 CFR 223.14(d)(1)",
+      "parent": "12 CFR 223.14(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(d)(1)",
+      "title": "Perfection",
+      "text": "A member bank must maintain a security interest in collateral required by this section that is perfected and enforceable under applicable law, including in the event of default resulting from bankruptcy, insolvency, liquidation, or similar circumstances.",
+      "order": 154
+    },
+    {
+      "id": "12 CFR 223.14(d)(2)",
+      "parent": "12 CFR 223.14(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(d)(2)",
+      "title": "Priority",
+      "text": "A member bank either must obtain a first priority security interest in collateral required by this section or must deduct from the value of collateral obtained by the member bank the lesser of:",
+      "order": 155
+    },
+    {
+      "id": "12 CFR 223.14(d)(2)(i)",
+      "parent": "12 CFR 223.14(d)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(d)(2)(i)",
+      "text": "The amount of any security interest in the collateral that is senior to that of the member bank; or",
+      "order": 156
+    },
+    {
+      "id": "12 CFR 223.14(d)(2)(ii)",
+      "parent": "12 CFR 223.14(d)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(d)(2)(ii)",
+      "text": "The amount of any credit secured by the collateral that is senior to that of the member bank.",
+      "order": 157
+    },
+    {
+      "id": "12 CFR 223.14(d)(3)",
+      "parent": "12 CFR 223.14(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(d)(3)",
+      "title": "Example",
+      "text": "A member bank makes a $2,000 loan to an affiliate. The affiliate grants the member bank a second priority security interest in a piece of real estate valued at $3,000. Another institution that previously lent $1,000 to the affiliate has a first priority security interest in the entire parcel of real estate. This transaction is not in compliance with the collateral requirements of this section. Due to the existence of the prior third-party lien on the real estate, the effective value of the real estate collateral for the member bank for purposes of this section is only $2,000—$600 less than the amount of real estate collateral required by this section for the transaction ($2,000 × 130 percent = $2,600).",
+      "order": 158
+    },
+    {
+      "id": "12 CFR 223.14(e)",
+      "parent": "12 CFR 223.14",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(e)",
+      "title": "Replacement requirement for retired or amortized collateral",
+      "text": "A member bank must ensure that any required collateral that subsequently is retired or amortized is replaced with additional eligible collateral as needed to keep the percentage of the collateral value relative to the amount of the outstanding credit transaction equal to the minimum percentage required at the inception of the transaction.",
+      "order": 159
+    },
+    {
+      "id": "12 CFR 223.14(f)",
+      "parent": "12 CFR 223.14",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(f)",
+      "title": "Inapplicability of the collateral requirements to certain transactions",
+      "text": "The collateral requirements of this section do not apply to the following transactions.",
+      "order": 160
+    },
+    {
+      "id": "12 CFR 223.14(f)(1)",
+      "parent": "12 CFR 223.14(f)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(f)(1)",
+      "title": "Acceptances",
+      "text": "An acceptance that already is fully secured either by attached documents or by other property that is involved in the transaction and has an ascertainable market value.",
+      "order": 161
+    },
+    {
+      "id": "12 CFR 223.14(f)(2)",
+      "parent": "12 CFR 223.14(f)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(f)(2)",
+      "title": "The unused portion of certain extensions of credit",
+      "text": "The unused portion of an extension of credit to an affiliate as long as the member bank does not have any legal obligation to advance additional funds under the extension of credit until the affiliate provides the amount of collateral required by paragraph (b) of this section with respect to the entire used portion (including the amount of the requested advance) of the extension of credit.",
+      "order": 162
+    },
+    {
+      "id": "12 CFR 223.14(f)(3)",
+      "parent": "12 CFR 223.14(f)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.14(f)(3)",
+      "title": "Purchases of affiliate debt securities in the secondary market",
+      "text": "The purchase of a debt security issued by an affiliate as long as the member bank purchases the debt security from a nonaffiliate in a bona fide secondary market transaction.",
+      "order": 163
+    },
+    {
+      "id": "12 CFR 223.15",
+      "parent": "12 CFR Part 223 Subpart B",
+      "kind": "section",
+      "label": "12 CFR 223.15",
+      "title": "May a member bank purchase a low-quality asset from an affiliate?",
+      "order": 164
+    },
+    {
+      "id": "12 CFR 223.15(a)",
+      "parent": "12 CFR 223.15",
+      "kind": "paragraph",
+      "label": "12 CFR 223.15(a)",
+      "title": "In general",
+      "text": "A member bank may not purchase a low-quality asset from an affiliate unless, pursuant to an independent credit evaluation, the member bank had committed itself to purchase the asset before the time the asset was acquired by the affiliate.",
+      "order": 165
+    },
+    {
+      "id": "12 CFR 223.15(b)",
+      "parent": "12 CFR 223.15",
+      "kind": "paragraph",
+      "label": "12 CFR 223.15(b)",
+      "title": "Exemption for renewals of loan participations involving problem loans",
+      "text": "The prohibition contained in paragraph (a) of this section does not apply to the renewal of, or extension of additional credit with respect to, a member bank's participation in a loan to a nonaffiliate that was originated by an affiliate if:",
+      "order": 166
+    },
+    {
+      "id": "12 CFR 223.15(b)(1)",
+      "parent": "12 CFR 223.15(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.15(b)(1)",
+      "text": "The loan was not a low-quality asset at the time the member bank purchased its participation;",
+      "order": 167
+    },
+    {
+      "id": "12 CFR 223.15(b)(2)",
+      "parent": "12 CFR 223.15(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.15(b)(2)",
+      "text": "The renewal or extension of additional credit is approved, as necessary to protect the participating member bank's investment by enhancing the ultimate collection of the original indebtedness, by the board of directors of the participating member bank or, if the originating affiliate is a depository institution, by:",
+      "order": 168
+    },
+    {
+      "id": "12 CFR 223.15(b)(2)(i)",
+      "parent": "12 CFR 223.15(b)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.15(b)(2)(i)",
+      "text": "An executive committee of the board of directors of the participating member bank; or",
+      "order": 169
+    },
+    {
+      "id": "12 CFR 223.15(b)(2)(ii)",
+      "parent": "12 CFR 223.15(b)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.15(b)(2)(ii)",
+      "text": "One or more senior management officials of the participating member bank, if:",
+      "order": 170
+    },
+    {
+      "id": "12 CFR 223.15(b)(2)(ii)(A)",
+      "parent": "12 CFR 223.15(b)(2)(ii)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.15(b)(2)(ii)(A)",
+      "text": "The board of directors of the member bank approves standards for the member bank's renewals or extensions of additional credit described in this paragraph (b), based on the determination set forth in paragraph (b)(2) of this section;",
+      "order": 171
+    },
+    {
+      "id": "12 CFR 223.15(b)(2)(ii)(B)",
+      "parent": "12 CFR 223.15(b)(2)(ii)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.15(b)(2)(ii)(B)",
+      "text": "Each renewal or extension of additional credit described in this paragraph (b) meets the standards; and",
+      "order": 172
+    },
+    {
+      "id": "12 CFR 223.15(b)(2)(ii)(C)",
+      "parent": "12 CFR 223.15(b)(2)(ii)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.15(b)(2)(ii)(C)",
+      "text": "The board of directors of the member bank periodically reviews renewals and extensions of additional credit described in this paragraph (b) to ensure that they meet the standards and periodically reviews the standards to ensure that they continue to meet the criterion set forth in paragraph (b)(2) of this section;",
+      "order": 173
+    },
+    {
+      "id": "12 CFR 223.15(b)(3)",
+      "parent": "12 CFR 223.15(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.15(b)(3)",
+      "text": "The participating member bank's share of the renewal or extension of additional credit does not exceed its proportional share of the original transaction by more than 5 percent, unless the member bank obtains the prior written approval of its appropriate Federal banking agency; and",
+      "order": 174
+    },
+    {
+      "id": "12 CFR 223.15(b)(4)",
+      "parent": "12 CFR 223.15(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.15(b)(4)",
+      "text": "The participating member bank provides its appropriate Federal banking agency with written notice of the renewal or extension of additional credit not later than 20 days after consummation.",
+      "order": 175
+    },
+    {
+      "id": "12 CFR 223.16",
+      "parent": "12 CFR Part 223 Subpart B",
+      "kind": "section",
+      "label": "12 CFR 223.16",
+      "title": "What transactions by a member bank with any person are treated as transactions with an affiliate?",
+      "order": 176
+    },
+    {
+      "id": "12 CFR 223.16(a)",
+      "parent": "12 CFR 223.16",
+      "kind": "paragraph",
+      "label": "12 CFR 223.16(a)",
+      "title": "In general",
+      "text": "A member bank must treat any of its transactions with any person as a transaction with an affiliate to the extent that the proceeds of the transaction are used for the benefit of, or transferred to, an affiliate.",
+      "order": 177
+    },
+    {
+      "id": "12 CFR 223.16(b)",
+      "parent": "12 CFR 223.16",
+      "kind": "paragraph",
+      "label": "12 CFR 223.16(b)",
+      "title": "Certain agency transactions",
+      "order": 178
+    },
+    {
+      "id": "12 CFR 223.16(b)(1)",
+      "parent": "12 CFR 223.16(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.16(b)(1)",
+      "text": "Except to the extent described in paragraph (b)(2) of this section, an extension of credit by a member bank to a nonaffiliate is not treated as an extension of credit to an affiliate under paragraph (a) of this section if:",
+      "order": 179
+    },
+    {
+      "id": "12 CFR 223.16(b)(1)(i)",
+      "parent": "12 CFR 223.16(b)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.16(b)(1)(i)",
+      "text": "The proceeds of the extension of credit are used to purchase an asset through an affiliate of the member bank, and the affiliate is acting exclusively as an agent or broker in the transaction; and",
+      "order": 180
+    },
+    {
+      "id": "12 CFR 223.16(b)(1)(ii)",
+      "parent": "12 CFR 223.16(b)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.16(b)(1)(ii)",
+      "text": "The asset purchased by the nonaffiliate is not issued, underwritten, or sold as principal by any affiliate of the member bank.",
+      "order": 181
+    },
+    {
+      "id": "12 CFR 223.16(b)(2)",
+      "parent": "12 CFR 223.16(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.16(b)(2)",
+      "text": "The interpretation set forth in paragraph (b)(1) of this section does not apply to the extent of any agency fee, brokerage commission, or other compensation received by an affiliate from the proceeds of the extension of credit. The receipt of such compensation may qualify, however, for the exemption contained in paragraph (c)(2) of this section.",
+      "order": 182
+    },
+    {
+      "id": "12 CFR 223.16(c)",
+      "parent": "12 CFR 223.16",
+      "kind": "paragraph",
+      "label": "12 CFR 223.16(c)",
+      "title": "Exemptions",
+      "text": "Notwithstanding paragraph (a) of this section, the following transactions are not subject to the quantitative limits of §§ 223.11 and 223.12 or the collateral requirements of § 223.14. The transactions are, however, subject to the safety and soundness requirement of § 223.13 and the market terms requirement and other provisions of subpart F (implementing section 23B).",
+      "order": 183
+    },
+    {
+      "id": "12 CFR 223.16(c)(1)",
+      "parent": "12 CFR 223.16(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.16(c)(1)",
+      "title": "Certain riskless principal transactions",
+      "text": "An extension of credit by a member bank to a nonaffiliate, if:",
+      "order": 184
+    },
+    {
+      "id": "12 CFR 223.16(c)(1)(i)",
+      "parent": "12 CFR 223.16(c)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.16(c)(1)(i)",
+      "text": "The proceeds of the extension of credit are used to purchase a security through a securities affiliate of the member bank, and the securities affiliate is acting exclusively as a riskless principal in the transaction;",
+      "order": 185
+    },
+    {
+      "id": "12 CFR 223.16(c)(1)(ii)",
+      "parent": "12 CFR 223.16(c)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.16(c)(1)(ii)",
+      "text": "The security purchased by the nonaffiliate is not issued, underwritten, or sold as principal (other than as riskless principal) by any affiliate of the member bank; and",
+      "order": 186
+    },
+    {
+      "id": "12 CFR 223.16(c)(1)(iii)",
+      "parent": "12 CFR 223.16(c)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.16(c)(1)(iii)",
+      "text": "Any riskless principal mark-up or other compensation received by the securities affiliate from the proceeds of the extension of credit meets the market terms standard set forth in paragraph (c)(2) of this section.",
+      "order": 187
+    },
+    {
+      "id": "12 CFR 223.16(c)(2)",
+      "parent": "12 CFR 223.16(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.16(c)(2)",
+      "title": "Brokerage commissions, agency fees, and riskless principal mark-ups",
+      "text": "An affiliate's retention of a portion of the proceeds of an extension of credit described in paragraph (b) or (c)(1) of this section as a brokerage commission, agency fee, or riskless principal mark-up, if that commission, fee, or mark-up is substantially the same as, or lower than, those prevailing at the same time for comparable transactions with or involving other nonaffiliates, in accordance with the market terms requirement of § 223.51.",
+      "order": 188
+    },
+    {
+      "id": "12 CFR 223.16(c)(3)",
+      "parent": "12 CFR 223.16(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.16(c)(3)",
+      "title": "Preexisting lines of credit",
+      "text": "An extension of credit by a member bank to a nonaffiliate, if:",
+      "order": 189
+    },
+    {
+      "id": "12 CFR 223.16(c)(3)(i)",
+      "parent": "12 CFR 223.16(c)(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.16(c)(3)(i)",
+      "text": "The proceeds of the extension of credit are used to purchase a security from or through a securities affiliate of the member bank; and",
+      "order": 190
+    },
+    {
+      "id": "12 CFR 223.16(c)(3)(ii)",
+      "parent": "12 CFR 223.16(c)(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.16(c)(3)(ii)",
+      "text": "The extension of credit is made pursuant to, and consistent with any conditions imposed in, a preexisting line of credit that was not established in contemplation of the purchase of securities from or through an affiliate of the member bank.",
+      "order": 191
+    },
+    {
+      "id": "12 CFR 223.16(c)(4)",
+      "parent": "12 CFR 223.16(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.16(c)(4)",
+      "title": "General purpose credit card transactions",
+      "order": 192
+    },
+    {
+      "id": "12 CFR 223.16(c)(4)(i)",
+      "parent": "12 CFR 223.16(c)(4)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.16(c)(4)(i)",
+      "title": "In general",
+      "text": "An extension of credit by a member bank to a nonaffiliate, if:",
+      "order": 193
+    },
+    {
+      "id": "12 CFR 223.16(c)(4)(i)(A)",
+      "parent": "12 CFR 223.16(c)(4)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.16(c)(4)(i)(A)",
+      "text": "The proceeds of the extension of credit are used by the nonaffiliate to purchase a product or service from an affiliate of the member bank; and",
+      "order": 194
+    },
+    {
+      "id": "12 CFR 223.16(c)(4)(i)(B)",
+      "parent": "12 CFR 223.16(c)(4)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.16(c)(4)(i)(B)",
+      "text": "The extension of credit is made pursuant to, and consistent with any conditions imposed in, a general purpose credit card issued by the member bank to the nonaffiliate.",
+      "order": 195
+    },
+    {
+      "id": "12 CFR 223.16(c)(4)(ii)",
+      "parent": "12 CFR 223.16(c)(4)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.16(c)(4)(ii)",
+      "title": "Definition",
+      "text": "“General purpose credit card” means a credit card issued by a member bank that is widely accepted by merchants that are not affiliates of the member bank for the purchase of products or services, if:",
+      "order": 196
+    },
+    {
+      "id": "12 CFR 223.16(c)(4)(ii)(A)",
+      "parent": "12 CFR 223.16(c)(4)(ii)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.16(c)(4)(ii)(A)",
+      "text": "Less than 25 percent of the total value of products and services purchased with the card by all cardholders are purchases of products and services from one or more affiliates of the member bank;",
+      "order": 197
+    },
+    {
+      "id": "12 CFR 223.16(c)(4)(ii)(B)",
+      "parent": "12 CFR 223.16(c)(4)(ii)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.16(c)(4)(ii)(B)",
+      "text": "All affiliates of the member bank would be permissible for a financial holding company (as defined in 12 U.S.C. 1841) under section 4 of the Bank Holding Company Act (12 U.S.C. 1843), and the member bank has no reason to believe that 25 percent or more of the total value of products and services purchased with the card by all cardholders are or would be purchases of products and services from one or more affiliates of the member bank; or",
+      "order": 198
+    },
+    {
+      "id": "12 CFR 223.16(c)(4)(ii)(C)",
+      "parent": "12 CFR 223.16(c)(4)(ii)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.16(c)(4)(ii)(C)",
+      "text": "The member bank presents information to the Board that demonstrates, to the Board's satisfaction, that less than 25 percent of the total value of products and services purchased with the card by all cardholders are and would be purchases of products and services from one or more affiliates of the member bank.",
+      "order": 199
+    },
+    {
+      "id": "12 CFR 223.16(c)(4)(iii)",
+      "parent": "12 CFR 223.16(c)(4)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.16(c)(4)(iii)",
+      "title": "Calculating compliance",
+      "text": "To determine whether a credit card qualifies as a general purpose credit card under the standard set forth in paragraph (c)(4)(ii)(A) of this section, a member bank must compute compliance on a monthly basis, based on cardholder purchases that were financed by the credit card during the preceding 12 calendar months. If a credit card has qualified as a general purpose credit card for 3 consecutive months but then ceases to qualify in the following month, the member bank may continue to treat the credit card as a general purpose credit card for such month and three additional months (or such longer period as may be permitted by the Board).",
+      "order": 200
+    },
+    {
+      "id": "12 CFR 223.16(c)(4)(iv)",
+      "parent": "12 CFR 223.16(c)(4)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.16(c)(4)(iv)",
+      "title": "Example of calculating compliance with the 25 percent test",
+      "text": "A member bank seeks to qualify a credit card as a general purpose credit card under paragraph (c)(4)(ii)(A) of this section. The member bank assesses its compliance under paragraph (c)(4)(iii) of this section on the 15th day of every month (for the preceding 12 calendar months). The credit card qualifies as a general purpose credit card for at least three consecutive months. On June 15, 2005, however, the member bank determines that, for the 12-calendar-month period from June 1, 2004, through May 31, 2005, 27 percent of the total value of products and services purchased with the card by all cardholders were purchases of products and services from an affiliate of the member bank. Unless the credit card returns to compliance with the 25 percent limit by the 12-calendar-month period ending August 31, 2005, the card will cease to qualify as a general purpose credit card as of September 1, 2005. Any outstanding extensions of credit under the credit card that were used to purchase products or services from an affiliate of the member bank would become covered transactions at such time.",
+      "order": 201
+    },
+    {
+      "id": "12 CFR Part 223 Subpart C",
+      "parent": "12 CFR Part 223",
+      "kind": "subpart",
+      "label": "12 CFR Part 223 Subpart C",
+      "title": "Valuation and Timing Principles Under Section 23A",
+      "order": 202
+    },
+    {
+      "id": "12 CFR 223.21",
+      "parent": "12 CFR Part 223 Subpart C",
+      "kind": "section",
+      "label": "12 CFR 223.21",
+      "title": "What valuation and timing principles apply to credit transactions?",
+      "order": 203
+    },
+    {
+      "id": "12 CFR 223.21(a)",
+      "parent": "12 CFR 223.21",
+      "kind": "paragraph",
+      "label": "12 CFR 223.21(a)",
+      "title": "Valuation",
+      "order": 204
+    },
+    {
+      "id": "12 CFR 223.21(a)(1)",
+      "parent": "12 CFR 223.21(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.21(a)(1)",
+      "title": "Initial valuation",
+      "text": "Except as provided in paragraph (a)(2) or (3) of this section, a credit transaction with an affiliate initially must be valued at the greater of:",
+      "order": 205
+    },
+    {
+      "id": "12 CFR 223.21(a)(1)(i)",
+      "parent": "12 CFR 223.21(a)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.21(a)(1)(i)",
+      "text": "The principal amount of the transaction;",
+      "order": 206
+    },
+    {
+      "id": "12 CFR 223.21(a)(1)(ii)",
+      "parent": "12 CFR 223.21(a)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.21(a)(1)(ii)",
+      "text": "The amount owed by the affiliate to the member bank under the transaction; or",
+      "order": 207
+    },
+    {
+      "id": "12 CFR 223.21(a)(1)(iii)",
+      "parent": "12 CFR 223.21(a)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.21(a)(1)(iii)",
+      "text": "The sum of:",
+      "order": 208
+    },
+    {
+      "id": "12 CFR 223.21(a)(1)(iii)(A)",
+      "parent": "12 CFR 223.21(a)(1)(iii)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.21(a)(1)(iii)(A)",
+      "text": "The amount provided to, or on behalf of, the affiliate in the transaction; and",
+      "order": 209
+    },
+    {
+      "id": "12 CFR 223.21(a)(1)(iii)(B)",
+      "parent": "12 CFR 223.21(a)(1)(iii)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.21(a)(1)(iii)(B)",
+      "text": "Any additional amount that the member bank could be required to provide to, or on behalf of, the affiliate under the terms of the transaction.",
+      "order": 210
+    },
+    {
+      "id": "12 CFR 223.21(a)(2)",
+      "parent": "12 CFR 223.21(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.21(a)(2)",
+      "title": "Initial valuation of certain acquisitions of a credit transaction",
+      "text": "If a member bank acquires from a nonaffiliate a credit transaction with an affiliate, the covered transaction initially must be valued at the sum of:",
+      "order": 211
+    },
+    {
+      "id": "12 CFR 223.21(a)(2)(i)",
+      "parent": "12 CFR 223.21(a)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.21(a)(2)(i)",
+      "text": "The total amount of consideration given (including liabilities assumed) by the member bank in exchange for the credit transaction; and",
+      "order": 212
+    },
+    {
+      "id": "12 CFR 223.21(a)(2)(ii)",
+      "parent": "12 CFR 223.21(a)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.21(a)(2)(ii)",
+      "text": "Any additional amount that the member bank could be required to provide to, or on behalf of, the affiliate under the terms of the transaction.",
+      "order": 213
+    },
+    {
+      "id": "12 CFR 223.21(a)(3)",
+      "parent": "12 CFR 223.21(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.21(a)(3)",
+      "title": "Debt securities",
+      "text": "The valuation principles of paragraphs (a)(1) and (2) of this section do not apply to a member bank's purchase of or investment in a debt security issued by an affiliate, which is governed by § 223.23.",
+      "order": 214
+    },
+    {
+      "id": "12 CFR 223.21(a)(4)",
+      "parent": "12 CFR 223.21(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.21(a)(4)",
+      "title": "Examples",
+      "text": "The following are examples of how to value a member bank's credit transactions with an affiliate.",
+      "order": 215
+    },
+    {
+      "id": "12 CFR 223.21(a)(4)(i)",
+      "parent": "12 CFR 223.21(a)(4)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.21(a)(4)(i)",
+      "title": "Term loan",
+      "text": "A member bank makes a loan to an affiliate that has a principal amount of $100. The affiliate pays $2 in up-front fees to the member bank, and the affiliate receives net loan proceeds of $98. The member bank must initially value the covered transaction at $100.",
+      "order": 216
+    },
+    {
+      "id": "12 CFR 223.21(a)(4)(ii)",
+      "parent": "12 CFR 223.21(a)(4)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.21(a)(4)(ii)",
+      "title": "Revolving credit",
+      "text": "A member bank establishes a $300 revolving credit facility for an affiliate. The affiliate has drawn down $100 under the facility. The member bank must value the covered transaction at $300 throughout the life of the facility.",
+      "order": 217
+    },
+    {
+      "id": "12 CFR 223.21(a)(4)(iii)",
+      "parent": "12 CFR 223.21(a)(4)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.21(a)(4)(iii)",
+      "title": "Guarantee",
+      "text": "A member bank has issued a guarantee to a nonaffiliate on behalf of an affiliate under which the member bank would be obligated to pay the nonaffiliate $500 if the affiliate defaults on an issuance of debt securities. The member bank must value the guarantee at $500 throughout the life of the guarantee.",
+      "order": 218
+    },
+    {
+      "id": "12 CFR 223.21(a)(4)(iv)",
+      "parent": "12 CFR 223.21(a)(4)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.21(a)(4)(iv)",
+      "title": "Acquisition of a loan to an affiliate",
+      "text": "A member bank purchases from a nonaffiliate a fixed-rate loan to an affiliate. The loan has an outstanding principal amount of $100 but, due to movements in the general level of interest rates since the time of the loan's origination, the member bank is able to purchase the loan for $90. The member bank initially must value the credit transaction at $90 (and must ensure that the credit transaction complies with the collateral requirements of § 223.14 at the time of its acquisition of the loan).",
+      "order": 219
+    },
+    {
+      "id": "12 CFR 223.21(b)",
+      "parent": "12 CFR 223.21",
+      "kind": "paragraph",
+      "label": "12 CFR 223.21(b)",
+      "title": "Timing",
+      "order": 220
+    },
+    {
+      "id": "12 CFR 223.21(b)(1)",
+      "parent": "12 CFR 223.21(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.21(b)(1)",
+      "title": "In general",
+      "text": "A member bank engages in a credit transaction with an affiliate at the time during the day that:",
+      "order": 221
+    },
+    {
+      "id": "12 CFR 223.21(b)(1)(i)",
+      "parent": "12 CFR 223.21(b)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.21(b)(1)(i)",
+      "text": "The member bank becomes legally obligated to make an extension of credit to, issue a guarantee, acceptance, or letter of credit on behalf of, or confirm a letter of credit issued by, an affiliate;",
+      "order": 222
+    },
+    {
+      "id": "12 CFR 223.21(b)(1)(ii)",
+      "parent": "12 CFR 223.21(b)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.21(b)(1)(ii)",
+      "text": "The member bank enters into a cross-affiliate netting arrangement; or",
+      "order": 223
+    },
+    {
+      "id": "12 CFR 223.21(b)(1)(iii)",
+      "parent": "12 CFR 223.21(b)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.21(b)(1)(iii)",
+      "text": "The member bank acquires an extension of credit to, or guarantee, acceptance, or letter of credit issued on behalf of, an affiliate.",
+      "order": 224
+    },
+    {
+      "id": "12 CFR 223.21(b)(2)",
+      "parent": "12 CFR 223.21(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.21(b)(2)",
+      "title": "Credit transactions by a member bank with a nonaffiliate that becomes an affiliate of the member bank",
+      "order": 225
+    },
+    {
+      "id": "12 CFR 223.21(b)(2)(i)",
+      "parent": "12 CFR 223.21(b)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.21(b)(2)(i)",
+      "title": "In general",
+      "text": "A credit transaction with a nonaffiliate becomes a covered transaction at the time that the nonaffiliate becomes an affiliate of the member bank. The member bank must treat the amount of any such credit transaction as part of the aggregate amount of the member bank's covered transactions for purposes of determining compliance with the quantitative limits of §§ 223.11 and 223.12 in connection with any future covered transactions. Except as described in paragraph (b)(2)(ii) of this section, the member bank is not required to reduce the amount of its covered transactions with any affiliate because the nonaffiliate has become an affiliate. If the nonaffiliate becomes an affiliate less than one year after the member bank enters into the credit transaction with the nonaffiliate, the member bank also must ensure that the credit transaction complies with the collateral requirements of § 223.14 promptly after the nonaffiliate becomes an affiliate.",
+      "order": 226
+    },
+    {
+      "id": "12 CFR 223.21(b)(2)(ii)",
+      "parent": "12 CFR 223.21(b)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.21(b)(2)(ii)",
+      "title": "Credit transactions by a member bank with a nonaffiliate in contemplation of the nonaffiliate becoming an affiliate of the member bank",
+      "text": "Notwithstanding the provisions of paragraph (b)(2)(i) of this section, if a member bank engages in a credit transaction with a nonaffiliate in contemplation of the nonaffiliate becoming an affiliate of the member bank, the member bank must ensure that:",
+      "order": 227
+    },
+    {
+      "id": "12 CFR 223.21(b)(2)(ii)(A)",
+      "parent": "12 CFR 223.21(b)(2)(ii)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.21(b)(2)(ii)(A)",
+      "text": "The aggregate amount of the member bank's covered transactions (including any such credit transaction with the nonaffiliate) would not exceed the quantitative limits of § 223.11 or 223.12 at the time the nonaffiliate becomes an affiliate; and",
+      "order": 228
+    },
+    {
+      "id": "12 CFR 223.21(b)(2)(ii)(B)",
+      "parent": "12 CFR 223.21(b)(2)(ii)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.21(b)(2)(ii)(B)",
+      "text": "The credit transaction complies with the collateral requirements of § 223.14 at the time the nonaffiliate becomes an affiliate.",
+      "order": 229
+    },
+    {
+      "id": "12 CFR 223.21(b)(2)(iii)",
+      "parent": "12 CFR 223.21(b)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.21(b)(2)(iii)",
+      "title": "Example",
+      "text": "A member bank with capital stock and surplus of $1,000 and no outstanding covered transactions makes a $120 unsecured loan to a nonaffiliate. The member bank does not make the loan in contemplation of the nonaffiliate becoming an affiliate. Nine months later, the member bank's holding company purchases all the stock of the nonaffiliate, thereby making the nonaffiliate an affiliate of the member bank. The member bank is not in violation of the quantitative limits of § 223.11 or 223.12 at the time of the stock acquisition. The member bank is, however, prohibited from engaging in any additional covered transactions with the new affiliate at least until such time as the value of the loan transaction falls below 10 percent of the member bank's capital stock and surplus. In addition, the member bank must bring the loan into compliance with the collateral requirements of § 223.14 promptly after the stock acquisition.",
+      "order": 230
+    },
+    {
+      "id": "12 CFR 223.22",
+      "parent": "12 CFR Part 223 Subpart C",
+      "kind": "section",
+      "label": "12 CFR 223.22",
+      "title": "What valuation and timing principles apply to asset purchases?",
+      "order": 231
+    },
+    {
+      "id": "12 CFR 223.22(a)",
+      "parent": "12 CFR 223.22",
+      "kind": "paragraph",
+      "label": "12 CFR 223.22(a)",
+      "title": "Valuation",
+      "order": 232
+    },
+    {
+      "id": "12 CFR 223.22(a)(1)",
+      "parent": "12 CFR 223.22(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.22(a)(1)",
+      "title": "In general",
+      "text": "Except as provided in paragraph (a)(2) of this section, a purchase of an asset by a member bank from an affiliate must be valued initially at the total amount of consideration given (including liabilities assumed) by the member bank in exchange for the asset. The value of the covered transaction after the purchase may be reduced to reflect amortization or depreciation of the asset, to the extent that such reductions are consistent with GAAP.",
+      "order": 233
+    },
+    {
+      "id": "12 CFR 223.22(a)(2)",
+      "parent": "12 CFR 223.22(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.22(a)(2)",
+      "title": "Exceptions",
+      "order": 234
+    },
+    {
+      "id": "12 CFR 223.22(a)(2)(i)",
+      "parent": "12 CFR 223.22(a)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.22(a)(2)(i)",
+      "title": "Purchase of an extension of credit to an affiliate",
+      "text": "A purchase from an affiliate of an extension of credit to an affiliate must be valued in accordance with § 223.21, unless the note or obligation evidencing the extension of credit is a security issued by an affiliate (in which case the transaction must be valued in accordance with § 223.23).",
+      "order": 235
+    },
+    {
+      "id": "12 CFR 223.22(a)(2)(ii)",
+      "parent": "12 CFR 223.22(a)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.22(a)(2)(ii)",
+      "title": "Purchase of a security issued by an affiliate",
+      "text": "A purchase from an affiliate of a security issued by an affiliate must be valued in accordance with § 223.23.",
+      "order": 236
+    },
+    {
+      "id": "12 CFR 223.22(a)(2)(iii)",
+      "parent": "12 CFR 223.22(a)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.22(a)(2)(iii)",
+      "title": "Transfer of a subsidiary",
+      "text": "A transfer to a member bank of securities issued by an affiliate that is treated as a purchase of assets from an affiliate under § 223.31 must be valued in accordance with paragraph (b) of § 223.31.",
+      "order": 237
+    },
+    {
+      "id": "12 CFR 223.22(a)(2)(iv)",
+      "parent": "12 CFR 223.22(a)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.22(a)(2)(iv)",
+      "title": "Purchase of a line of credit",
+      "text": "A purchase from an affiliate of a line of credit, revolving credit facility, or other similar credit arrangement for a nonaffiliate must be valued initially at the total amount of consideration given by the member bank in exchange for the asset plus any additional amount that the member bank could be required to provide to the borrower under the terms of the credit arrangement.",
+      "order": 238
+    },
+    {
+      "id": "12 CFR 223.22(b)",
+      "parent": "12 CFR 223.22",
+      "kind": "paragraph",
+      "label": "12 CFR 223.22(b)",
+      "title": "Timing",
+      "order": 239
+    },
+    {
+      "id": "12 CFR 223.22(b)(1)",
+      "parent": "12 CFR 223.22(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.22(b)(1)",
+      "title": "In general",
+      "text": "A purchase of an asset from an affiliate remains a covered transaction for a member bank for as long as the member bank holds the asset.",
+      "order": 240
+    },
+    {
+      "id": "12 CFR 223.22(b)(2)",
+      "parent": "12 CFR 223.22(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.22(b)(2)",
+      "title": "Asset purchases by a member bank from a nonaffiliate in contemplation of the nonaffiliate becoming an affiliate of the member bank",
+      "text": "If a member bank purchases an asset from a nonaffiliate in contemplation of the nonaffiliate becoming an affiliate of the member bank, the asset purchase becomes a covered transaction at the time that the nonaffiliate becomes an affiliate of the member bank. In addition, the member bank must ensure that the aggregate amount of the member bank's covered transactions (including any such transaction with the nonaffiliate) would not exceed the quantitative limits of § 223.11 or 223.12 at the time the nonaffiliate becomes an affiliate.",
+      "order": 241
+    },
+    {
+      "id": "12 CFR 223.22(c)",
+      "parent": "12 CFR 223.22",
+      "kind": "paragraph",
+      "label": "12 CFR 223.22(c)",
+      "title": "Examples",
+      "text": "The following are examples of how to value a member bank's purchase of an asset from an affiliate.",
+      "order": 242
+    },
+    {
+      "id": "12 CFR 223.22(c)(1)",
+      "parent": "12 CFR 223.22(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.22(c)(1)",
+      "title": "Cash purchase of assets",
+      "text": "A member bank purchases a pool of loans from an affiliate for $10 million. The member bank initially must value the covered transaction at $10 million. Going forward, if the borrowers repay $6 million of the principal amount of the loans, the member bank may value the covered transaction at $4 million.",
+      "order": 243
+    },
+    {
+      "id": "12 CFR 223.22(c)(2)",
+      "parent": "12 CFR 223.22(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.22(c)(2)",
+      "title": "Purchase of assets through an assumption of liabilities",
+      "text": "An affiliate of a member bank contributes real property with a fair market value of $200,000 to the member bank. The member bank pays the affiliate no cash for the property, but assumes a $50,000 mortgage on the property. The member bank has engaged in a covered transaction with the affiliate and initially must value the transaction at $50,000. Going forward, if the member bank retains the real property but pays off the mortgage, the member bank must continue to value the covered transaction at $50,000. If the member bank, however, sells the real property, the transaction ceases to be a covered transaction at the time of the sale (regardless of the status of the mortgage).",
+      "order": 244
+    },
+    {
+      "id": "12 CFR 223.23",
+      "parent": "12 CFR Part 223 Subpart C",
+      "kind": "section",
+      "label": "12 CFR 223.23",
+      "title": "What valuation and timing principles apply to purchases of and investments in securities issued by an affiliate?",
+      "order": 245
+    },
+    {
+      "id": "12 CFR 223.23(a)",
+      "parent": "12 CFR 223.23",
+      "kind": "paragraph",
+      "label": "12 CFR 223.23(a)",
+      "title": "Valuation",
+      "order": 246
+    },
+    {
+      "id": "12 CFR 223.23(a)(1)",
+      "parent": "12 CFR 223.23(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.23(a)(1)",
+      "title": "In general",
+      "text": "Except as provided in paragraph (b) of § 223.32 with respect to financial subsidiaries, a member bank's purchase of or investment in a security issued by an affiliate must be valued at the greater of:",
+      "order": 247
+    },
+    {
+      "id": "12 CFR 223.23(a)(1)(i)",
+      "parent": "12 CFR 223.23(a)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.23(a)(1)(i)",
+      "text": "The total amount of consideration given (including liabilities assumed) by the member bank in exchange for the security, reduced to reflect amortization of the security to the extent consistent with GAAP; or",
+      "order": 248
+    },
+    {
+      "id": "12 CFR 223.23(a)(1)(ii)",
+      "parent": "12 CFR 223.23(a)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.23(a)(1)(ii)",
+      "text": "The carrying value of the security.",
+      "order": 249
+    },
+    {
+      "id": "12 CFR 223.23(a)(2)",
+      "parent": "12 CFR 223.23(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.23(a)(2)",
+      "title": "Examples",
+      "text": "The following are examples of how to value a member bank's purchase of or investment in securities issued by an affiliate (other than a financial subsidiary of the member bank).",
+      "order": 250
+    },
+    {
+      "id": "12 CFR 223.23(a)(2)(i)",
+      "parent": "12 CFR 223.23(a)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.23(a)(2)(i)",
+      "title": "Purchase of the debt securities of an affiliate",
+      "text": "The parent holding company of a member bank owns 100 percent of the shares of a mortgage company. The member bank purchases debt securities issued by the mortgage company for $600. The initial carrying value of the securities is $600. The member bank initially must value the investment at $600.",
+      "order": 251
+    },
+    {
+      "id": "12 CFR 223.23(a)(2)(ii)",
+      "parent": "12 CFR 223.23(a)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.23(a)(2)(ii)",
+      "title": "Purchase of the shares of an affiliate",
+      "text": "The parent holding company of a member bank owns 51 percent of the shares of a mortgage company. The member bank purchases an additional 30 percent of the shares of the mortgage company from a third party for $100. The initial carrying value of the shares is $100. The member bank initially must value the investment at $100. Going forward, if the member bank's carrying value of the shares declines to $40, the member bank must continue to value the investment at $100.",
+      "order": 252
+    },
+    {
+      "id": "12 CFR 223.23(a)(2)(iii)",
+      "parent": "12 CFR 223.23(a)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.23(a)(2)(iii)",
+      "title": "Contribution of the shares of an affiliate",
+      "text": "The parent holding company of a member bank owns 100 percent of the shares of a mortgage company and contributes 30 percent of the shares to the member bank. The member bank gives no consideration in exchange for the shares. If the initial carrying value of the shares is $300, then the member bank initially must value the investment at $300. Going forward, if the member bank's carrying value of the shares increases to $500, the member bank must value the investment at $500.",
+      "order": 253
+    },
+    {
+      "id": "12 CFR 223.23(b)",
+      "parent": "12 CFR 223.23",
+      "kind": "paragraph",
+      "label": "12 CFR 223.23(b)",
+      "title": "Timing",
+      "order": 254
+    },
+    {
+      "id": "12 CFR 223.23(b)(1)",
+      "parent": "12 CFR 223.23(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.23(b)(1)",
+      "title": "In general",
+      "text": "A purchase of or investment in a security issued by an affiliate remains a covered transaction for a member bank for as long as the member bank holds the security.",
+      "order": 255
+    },
+    {
+      "id": "12 CFR 223.23(b)(2)",
+      "parent": "12 CFR 223.23(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.23(b)(2)",
+      "title": "A member bank's purchase of or investment in a security issued by a nonaffiliate that becomes an affiliate of the member bank",
+      "text": "A member bank's purchase of or investment in a security issued by a nonaffiliate that becomes an affiliate of the member bank must be treated according to the same transition rules that apply to credit transactions described in paragraph (b)(2) of § 223.21.",
+      "order": 256
+    },
+    {
+      "id": "12 CFR 223.24",
+      "parent": "12 CFR Part 223 Subpart C",
+      "kind": "section",
+      "label": "12 CFR 223.24",
+      "title": "What valuation principles apply to extensions of credit secured by affiliate securities?",
+      "order": 257
+    },
+    {
+      "id": "12 CFR 223.24(a)",
+      "parent": "12 CFR 223.24",
+      "kind": "paragraph",
+      "label": "12 CFR 223.24(a)",
+      "title": "Valuation of extensions of credit secured exclusively by affiliate securities",
+      "text": "An extension of credit by a member bank to a nonaffiliate secured exclusively by securities issued by an affiliate of the member bank must be valued at the lesser of:",
+      "order": 258
+    },
+    {
+      "id": "12 CFR 223.24(a)(1)",
+      "parent": "12 CFR 223.24(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.24(a)(1)",
+      "text": "The total value of the extension of credit; or",
+      "order": 259
+    },
+    {
+      "id": "12 CFR 223.24(a)(2)",
+      "parent": "12 CFR 223.24(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.24(a)(2)",
+      "text": "The fair market value of the securities issued by an affiliate that are pledged as collateral, if the member bank verifies that such securities meet the market quotation standard contained in paragraph (e) of § 223.42 or the standards set forth in paragraphs (f)(1) and (5) of § 223.42.",
+      "order": 260
+    },
+    {
+      "id": "12 CFR 223.24(b)",
+      "parent": "12 CFR 223.24",
+      "kind": "paragraph",
+      "label": "12 CFR 223.24(b)",
+      "title": "Valuation of extensions of credit secured by affiliate securities and other collateral",
+      "text": "An extension of credit by a member bank to a nonaffiliate secured in part by securities issued by an affiliate of the member bank and in part by nonaffiliate collateral must be valued at the lesser of:",
+      "order": 261
+    },
+    {
+      "id": "12 CFR 223.24(b)(1)",
+      "parent": "12 CFR 223.24(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.24(b)(1)",
+      "text": "The total value of the extension of credit less the fair market value of the nonaffiliate collateral; or",
+      "order": 262
+    },
+    {
+      "id": "12 CFR 223.24(b)(2)",
+      "parent": "12 CFR 223.24(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.24(b)(2)",
+      "text": "The fair market value of the securities issued by an affiliate that are pledged as collateral, if the member bank verifies that such securities meet the market quotation standard contained in paragraph (e) of § 223.42 or the standards set forth in paragraphs (f)(1) and (5) of § 223.42.",
+      "order": 263
+    },
+    {
+      "id": "12 CFR 223.24(c)",
+      "parent": "12 CFR 223.24",
+      "kind": "paragraph",
+      "label": "12 CFR 223.24(c)",
+      "title": "Exclusion of eligible affiliated mutual fund securities",
+      "order": 264
+    },
+    {
+      "id": "12 CFR 223.24(c)(1)",
+      "parent": "12 CFR 223.24(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.24(c)(1)",
+      "title": "The exclusion",
+      "text": "Eligible affiliated mutual fund securities are not considered to be securities issued by an affiliate, and are instead considered to be nonaffiliate collateral, for purposes of paragraphs (a) and (b) of this section, unless the member bank knows or has reason to know that the proceeds of the extension of credit will be used to purchase the eligible affiliated mutual fund securities collateral or will otherwise be used for the benefit of or transferred to an affiliate of the member bank.",
+      "order": 265
+    },
+    {
+      "id": "12 CFR 223.24(c)(2)",
+      "parent": "12 CFR 223.24(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.24(c)(2)",
+      "title": "Definition",
+      "text": "“Eligible affiliated mutual fund securities” with respect to a member bank are securities issued by an affiliate of the member bank that is an open-end investment company registered with the Securities and Exchange Commission under the Investment Company Act of 1940 (15 U.S.C. 80a-1 et seq.), if:",
+      "order": 266
+    },
+    {
+      "id": "12 CFR 223.24(c)(2)(i)",
+      "parent": "12 CFR 223.24(c)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.24(c)(2)(i)",
+      "text": "The securities issued by the investment company:",
+      "order": 267
+    },
+    {
+      "id": "12 CFR 223.24(c)(2)(i)(A)",
+      "parent": "12 CFR 223.24(c)(2)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.24(c)(2)(i)(A)",
+      "text": "Meet the market quotation standard contained in paragraph (e) of § 223.42;",
+      "order": 268
+    },
+    {
+      "id": "12 CFR 223.24(c)(2)(i)(B)",
+      "parent": "12 CFR 223.24(c)(2)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.24(c)(2)(i)(B)",
+      "text": "Meet the standards set forth in paragraphs (f)(1) and (5) of § 223.42; or",
+      "order": 269
+    },
+    {
+      "id": "12 CFR 223.24(c)(2)(i)(C)",
+      "parent": "12 CFR 223.24(c)(2)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.24(c)(2)(i)(C)",
+      "text": "Have closing prices that are made public through a mutual fund “supermarket” website maintained by an unaffiliated securities broker-dealer or mutual fund distributor; and",
+      "order": 270
+    },
+    {
+      "id": "12 CFR 223.24(c)(2)(ii)",
+      "parent": "12 CFR 223.24(c)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.24(c)(2)(ii)",
+      "text": "The member bank and its affiliates do not own or control in the aggregate more than 5 percent of any class of voting securities or of the equity capital of the investment company (excluding securities held by the member bank or an affiliate in good faith in a fiduciary capacity, unless the member bank or affiliate holds the securities for the benefit of the member bank or affiliate, or the shareholders, employees, or subsidiaries of the member bank or affiliate).",
+      "order": 271
+    },
+    {
+      "id": "12 CFR 223.24(c)(3)",
+      "parent": "12 CFR 223.24(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.24(c)(3)",
+      "title": "Example",
+      "text": "A member bank proposes to lend $100 to a nonaffiliate secured exclusively by eligible affiliated mutual fund securities. The member bank knows that the nonaffiliate intends to use all the loan proceeds to purchase the eligible affiliated mutual fund securities that would serve as collateral for the loan. Under the attribution rule in § 223.16, the member bank must treat the loan to the nonaffiliate as a loan to an affiliate, and, because securities issued by an affiliate are ineligible collateral under § 223.14, the loan would not be in compliance with § 223.14.",
+      "order": 272
+    },
+    {
+      "id": "12 CFR Part 223 Subpart D",
+      "parent": "12 CFR Part 223",
+      "kind": "subpart",
+      "label": "12 CFR Part 223 Subpart D",
+      "title": "Other Requirements Under Section 23A",
+      "order": 273
+    },
+    {
+      "id": "12 CFR 223.31",
+      "parent": "12 CFR Part 223 Subpart D",
+      "kind": "section",
+      "label": "12 CFR 223.31",
+      "title": "How does section 23A apply to a member bank's acquisition of an affiliate that becomes an operating subsidiary of the member bank after the acquisition?",
+      "order": 274
+    },
+    {
+      "id": "12 CFR 223.31(a)",
+      "parent": "12 CFR 223.31",
+      "kind": "paragraph",
+      "label": "12 CFR 223.31(a)",
+      "title": "Certain acquisitions by a member bank of securities issued by an affiliate are treated as a purchase of assets from an affiliate",
+      "text": "A member bank's acquisition of a security issued by a company that was an affiliate of the member bank before the acquisition is treated as a purchase of assets from an affiliate, if:",
+      "order": 275
+    },
+    {
+      "id": "12 CFR 223.31(a)(1)",
+      "parent": "12 CFR 223.31(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.31(a)(1)",
+      "text": "As a result of the transaction, the company becomes an operating subsidiary of the member bank; and",
+      "order": 276
+    },
+    {
+      "id": "12 CFR 223.31(a)(2)",
+      "parent": "12 CFR 223.31(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.31(a)(2)",
+      "text": "The company has liabilities, or the member bank gives cash or any other consideration in exchange for the security.",
+      "order": 277
+    },
+    {
+      "id": "12 CFR 223.31(b)",
+      "parent": "12 CFR 223.31",
+      "kind": "paragraph",
+      "label": "12 CFR 223.31(b)",
+      "title": "Valuation",
+      "order": 278
+    },
+    {
+      "id": "12 CFR 223.31(b)(1)",
+      "parent": "12 CFR 223.31(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.31(b)(1)",
+      "title": "Initial valuation",
+      "text": "A transaction described in paragraph (a) of this section must be valued initially at the greater of:",
+      "order": 279
+    },
+    {
+      "id": "12 CFR 223.31(b)(1)(i)",
+      "parent": "12 CFR 223.31(b)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.31(b)(1)(i)",
+      "text": "The sum of:",
+      "order": 280
+    },
+    {
+      "id": "12 CFR 223.31(b)(1)(i)(A)",
+      "parent": "12 CFR 223.31(b)(1)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.31(b)(1)(i)(A)",
+      "text": "The total amount of consideration given by the member bank in exchange for the security; and",
+      "order": 281
+    },
+    {
+      "id": "12 CFR 223.31(b)(1)(i)(B)",
+      "parent": "12 CFR 223.31(b)(1)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.31(b)(1)(i)(B)",
+      "text": "The total liabilities of the company whose security has been acquired by the member bank, as of the time of the acquisition; or",
+      "order": 282
+    },
+    {
+      "id": "12 CFR 223.31(b)(1)(ii)",
+      "parent": "12 CFR 223.31(b)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.31(b)(1)(ii)",
+      "text": "The total value of all covered transactions (as computed under this part) acquired by the member bank as a result of the security acquisition.",
+      "order": 283
+    },
+    {
+      "id": "12 CFR 223.31(b)(2)",
+      "parent": "12 CFR 223.31(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.31(b)(2)",
+      "title": "Ongoing valuation",
+      "text": "The value of a transaction described in paragraph (a) of this section may be reduced after the initial transfer to reflect:",
+      "order": 284
+    },
+    {
+      "id": "12 CFR 223.31(b)(2)(i)",
+      "parent": "12 CFR 223.31(b)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.31(b)(2)(i)",
+      "text": "Amortization or depreciation of the assets of the transferred company, to the extent that such reductions are consistent with GAAP; and",
+      "order": 285
+    },
+    {
+      "id": "12 CFR 223.31(b)(2)(ii)",
+      "parent": "12 CFR 223.31(b)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.31(b)(2)(ii)",
+      "text": "Sales of the assets of the transferred company.",
+      "order": 286
+    },
+    {
+      "id": "12 CFR 223.31(c)",
+      "parent": "12 CFR 223.31",
+      "kind": "paragraph",
+      "label": "12 CFR 223.31(c)",
+      "title": "Valuation example",
+      "text": "The parent holding company of a member bank contributes between 25 and 100 percent of the voting shares of a mortgage company to the member bank. The parent holding company retains no shares of the mortgage company. The member bank gives no consideration in exchange for the transferred shares. The mortgage company has total assets of $300,000 and total liabilities of $100,000. The mortgage company's assets do not include any loans to an affiliate of the member bank or any other asset that would represent a separate covered transaction for the member bank upon consummation of the share transfer. As a result of the transaction, the mortgage company becomes an operating subsidiary of the member bank. The transaction is treated as a purchase of the assets of the mortgage company by the member bank from an affiliate under paragraph (a) of this section. The member bank initially must value the transaction at $100,000, the total amount of the liabilities of the mortgage company. Going forward, if the member bank pays off the liabilities, the member bank must continue to value the covered transaction at $100,000. If the member bank, however, sells $15,000 of the transferred assets of the mortgage company or if $15,000 of the transferred assets amortize, the member bank may value the covered transaction at $85,000.",
+      "order": 287
+    },
+    {
+      "id": "12 CFR 223.31(d)",
+      "parent": "12 CFR 223.31",
+      "kind": "paragraph",
+      "label": "12 CFR 223.31(d)",
+      "title": "Exemption for step transactions",
+      "text": "A transaction described in paragraph (a) of this section is exempt from the requirements of this regulation (other than the safety and soundness requirement of § 223.13 and the market terms requirement of § 223.51) if:",
+      "order": 288
+    },
+    {
+      "id": "12 CFR 223.31(d)(1)",
+      "parent": "12 CFR 223.31(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.31(d)(1)",
+      "text": "The member bank acquires the securities issued by the transferred company within one business day (or such longer period, up to three months, as may be permitted by the member bank's appropriate Federal banking agency) after the company becomes an affiliate of the member bank;",
+      "order": 289
+    },
+    {
+      "id": "12 CFR 223.31(d)(2)",
+      "parent": "12 CFR 223.31(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.31(d)(2)",
+      "text": "The member bank acquires all the securities of the transferred company that were transferred in connection with the transaction that made the company an affiliate of the member bank;",
+      "order": 290
+    },
+    {
+      "id": "12 CFR 223.31(d)(3)",
+      "parent": "12 CFR 223.31(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.31(d)(3)",
+      "text": "The business and financial condition (including the asset quality and liabilities) of the transferred company does not materially change from the time the company becomes an affiliate of the member bank and the time the member bank acquires the securities issued by the company; and",
+      "order": 291
+    },
+    {
+      "id": "12 CFR 223.31(d)(4)",
+      "parent": "12 CFR 223.31(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.31(d)(4)",
+      "text": "At or before the time that the transferred company becomes an affiliate of the member bank, the member bank notifies its appropriate Federal banking agency and the Board of the member bank's intent to acquire the company.",
+      "order": 292
+    },
+    {
+      "id": "12 CFR 223.31(e)",
+      "parent": "12 CFR 223.31",
+      "kind": "paragraph",
+      "label": "12 CFR 223.31(e)",
+      "title": "Example of step transaction",
+      "text": "A bank holding company acquires 100 percent of the shares of an unaffiliated leasing company. At that time, the subsidiary member bank of the holding company notifies its appropriate Federal banking agency and the Board of its intent to acquire the leasing company from its holding company. On the day after consummation of the acquisition, the holding company transfers all of the shares of the leasing company to the member bank. No material change in the business or financial condition of the leasing company occurs between the time of the holding company's acquisition and the member bank's acquisition. The leasing company has liabilities. The leasing company becomes an operating subsidiary of the member bank at the time of the transfer. This transfer by the holding company to the member bank, although deemed an asset purchase by the member bank from an affiliate under paragraph (a) of this section, would qualify for the exemption in paragraph (d) of this section.",
+      "order": 293
+    },
+    {
+      "id": "12 CFR 223.32",
+      "parent": "12 CFR Part 223 Subpart D",
+      "kind": "section",
+      "label": "12 CFR 223.32",
+      "title": "What rules apply to financial subsidiaries of a member bank?",
+      "order": 294
+    },
+    {
+      "id": "12 CFR 223.32(a)",
+      "parent": "12 CFR 223.32",
+      "kind": "paragraph",
+      "label": "12 CFR 223.32(a)",
+      "title": "Exemption from the 10 percent limit for covered transactions between a member bank and a single financial subsidiary",
+      "text": "The 10 percent quantitative limit contained in § 223.11 does not apply with respect to covered transactions between a member bank and a financial subsidiary of the member bank. The 20 percent quantitative limit contained in § 223.12 does apply to such transactions.",
+      "order": 295
+    },
+    {
+      "id": "12 CFR 223.32(b)",
+      "parent": "12 CFR 223.32",
+      "kind": "paragraph",
+      "label": "12 CFR 223.32(b)",
+      "title": "Valuation of purchases of or investments in the securities of a financial subsidiary",
+      "order": 296
+    },
+    {
+      "id": "12 CFR 223.32(b)(1)",
+      "parent": "12 CFR 223.32(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.32(b)(1)",
+      "title": "General rule",
+      "text": "A member bank's purchase of or investment in a security issued by a financial subsidiary of the member bank must be valued at the greater of:",
+      "order": 297
+    },
+    {
+      "id": "12 CFR 223.32(b)(1)(i)",
+      "parent": "12 CFR 223.32(b)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.32(b)(1)(i)",
+      "text": "The total amount of consideration given (including liabilities assumed) by the member bank in exchange for the security, reduced to reflect amortization of the security to the extent consistent with GAAP; and",
+      "order": 298
+    },
+    {
+      "id": "12 CFR 223.32(b)(1)(ii)",
+      "parent": "12 CFR 223.32(b)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.32(b)(1)(ii)",
+      "text": "The carrying value of the security (adjusted so as not to reflect the member bank's pro rata portion of any earnings retained or losses incurred by the financial subsidiary after the member bank's acquisition of the security).",
+      "order": 299
+    },
+    {
+      "id": "12 CFR 223.32(b)(2)",
+      "parent": "12 CFR 223.32(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.32(b)(2)",
+      "title": "Carrying value of an investment in a consolidated financial subsidiary",
+      "text": "If a financial subsidiary is consolidated with its parent member bank under GAAP, the carrying value of the member bank's investment in securities issued by the financial subsidiary shall be equal to the carrying value of the securities on parent-only financial statements of the member bank, determined in accordance with GAAP (adjusted so as not to reflect the member bank's pro rata portion of any earnings retained or losses incurred by the financial subsidiary after the member bank's acquisition of the securities).",
+      "order": 300
+    },
+    {
+      "id": "12 CFR 223.32(b)(3)",
+      "parent": "12 CFR 223.32(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.32(b)(3)",
+      "title": "Examples of the valuation of purchases of and investments in the securities of a financial subsidiary",
+      "text": "The following are examples of how a member bank must value its purchase of or investment in securities issued by a financial subsidiary of the member bank. Each example involves a securities underwriter that becomes a financial subsidiary of the member bank after the transactions described below.",
+      "order": 301
+    },
+    {
+      "id": "12 CFR 223.32(b)(3)(i)",
+      "parent": "12 CFR 223.32(b)(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.32(b)(3)(i)",
+      "title": "Initial valuation",
+      "order": 302
+    },
+    {
+      "id": "12 CFR 223.32(b)(3)(i)(A)",
+      "parent": "12 CFR 223.32(b)(3)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.32(b)(3)(i)(A)",
+      "title": "Direct acquisition by a member bank",
+      "text": "A member bank pays $500 to acquire 100 percent of the shares of a securities underwriter. The initial carrying value of the shares on the member bank's parent-only GAAP financial statements is $500. The member bank initially must value the investment at $500.",
+      "order": 303
+    },
+    {
+      "id": "12 CFR 223.32(b)(3)(i)(B)",
+      "parent": "12 CFR 223.32(b)(3)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.32(b)(3)(i)(B)",
+      "title": "Contribution of a financial subsidiary to a member bank",
+      "text": "The parent holding company of a member bank acquires 100 percent of the shares of a securities underwriter in a transaction valued at $500, and immediately contributes the shares to the member bank. The member bank gives no consideration in exchange for the shares. The member bank initially must value the investment at the carrying value of the shares on the member bank's parent-only GAAP financial statements. Under GAAP, the member bank's initial carrying value of the shares would be $500.",
+      "order": 304
+    },
+    {
+      "id": "12 CFR 223.32(b)(3)(ii)",
+      "parent": "12 CFR 223.32(b)(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.32(b)(3)(ii)",
+      "title": "Carrying value not adjusted for earnings and losses of the financial subsidiary",
+      "text": "A member bank and its parent holding company engage in the transaction described in paragraph (b)(3)(i)(B) of this section, and the member bank initially values the investment at $500. In the following year, the securities underwriter earns $25 in profit, which is added to its retained earnings. The member bank's carrying value of the shares of the underwriter is not adjusted for purposes of this part, and the member bank must continue to value the investment at $500. If, however, the member bank contributes $100 of additional capital to the securities underwriter, the member bank must value the aggregate investment at $600.",
+      "order": 305
+    },
+    {
+      "id": "12 CFR 223.32(c)",
+      "parent": "12 CFR 223.32",
+      "kind": "paragraph",
+      "label": "12 CFR 223.32(c)",
+      "title": "Treatment of an affiliate's investments in, and extensions of credit to, a financial subsidiary of a member bank",
+      "order": 306
+    },
+    {
+      "id": "12 CFR 223.32(c)(1)",
+      "parent": "12 CFR 223.32(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.32(c)(1)",
+      "title": "Investments",
+      "text": "Any purchase of, or investment in, the securities of a financial subsidiary of a member bank by an affiliate of the member bank is treated as a purchase of or investment in such securities by the member bank.",
+      "order": 307
+    },
+    {
+      "id": "12 CFR 223.32(c)(2)",
+      "parent": "12 CFR 223.32(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.32(c)(2)",
+      "title": "Extensions of credit that are treated as regulatory capital of the financial subsidiary",
+      "text": "Any extension of credit to a financial subsidiary of a member bank by an affiliate of the member bank is treated as an extension of credit by the member bank to the financial subsidiary if the extension of credit is treated as capital of the financial subsidiary under any Federal or State law, regulation, or interpretation applicable to the subsidiary.",
+      "order": 308
+    },
+    {
+      "id": "12 CFR 223.32(c)(3)",
+      "parent": "12 CFR 223.32(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.32(c)(3)",
+      "title": "Other extensions of credit",
+      "text": "Any other extension of credit to a financial subsidiary of a member bank by an affiliate of the member bank will be treated as an extension of credit by the member bank to the financial subsidiary, if the Board determines, by regulation or order, that such treatment is necessary or appropriate to prevent evasions of the Federal Reserve Act or the Gramm-Leach-Bliley Act.",
+      "order": 309
+    },
+    {
+      "id": "12 CFR 223.33",
+      "parent": "12 CFR Part 223 Subpart D",
+      "kind": "section",
+      "label": "12 CFR 223.33",
+      "title": "What rules apply to derivative transactions?",
+      "order": 310
+    },
+    {
+      "id": "12 CFR 223.33(a)",
+      "parent": "12 CFR 223.33",
+      "kind": "paragraph",
+      "label": "12 CFR 223.33(a)",
+      "title": "Market terms requirement",
+      "text": "Derivative transactions between a member bank and its affiliates (other than depository institutions) are subject to the market terms requirement of § 223.51.",
+      "order": 311
+    },
+    {
+      "id": "12 CFR 223.33(b)",
+      "parent": "12 CFR 223.33",
+      "kind": "paragraph",
+      "label": "12 CFR 223.33(b)",
+      "title": "Policies and procedures",
+      "text": "A member bank must establish and maintain policies and procedures reasonably designed to manage the credit exposure arising from its derivative transactions with affiliates in a safe and sound manner. The policies and procedures must at a minimum provide for:",
+      "order": 312
+    },
+    {
+      "id": "12 CFR 223.33(b)(1)",
+      "parent": "12 CFR 223.33(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.33(b)(1)",
+      "text": "Monitoring and controlling the credit exposure arising at any one time from the member bank's derivative transactions with each affiliate and all affiliates in the aggregate (through, among other things, imposing appropriate credit limits, mark-to-market requirements, and collateral requirements); and",
+      "order": 313
+    },
+    {
+      "id": "12 CFR 223.33(b)(2)",
+      "parent": "12 CFR 223.33(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.33(b)(2)",
+      "text": "Ensuring that the member bank's derivative transactions with affiliates comply with the market terms requirement of § 223.51.",
+      "order": 314
+    },
+    {
+      "id": "12 CFR 223.33(c)",
+      "parent": "12 CFR 223.33",
+      "kind": "paragraph",
+      "label": "12 CFR 223.33(c)",
+      "title": "Credit derivatives",
+      "text": "A credit derivative between a member bank and a nonaffiliate in which the member bank provides credit protection to the nonaffiliate with respect to an obligation of an affiliate of the member bank is a guarantee by a member bank on behalf of an affiliate for purposes of this regulation. Such derivatives would include:",
+      "order": 315
+    },
+    {
+      "id": "12 CFR 223.33(c)(1)",
+      "parent": "12 CFR 223.33(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.33(c)(1)",
+      "text": "An agreement under which the member bank, in exchange for a fee, agrees to compensate the nonaffiliate for any default of the underlying obligation of the affiliate; and",
+      "order": 316
+    },
+    {
+      "id": "12 CFR 223.33(c)(2)",
+      "parent": "12 CFR 223.33(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.33(c)(2)",
+      "text": "An agreement under which the member bank, in exchange for payments based on the total return of the underlying obligation of the affiliate, agrees to pay the nonaffiliate a spread over funding costs plus any depreciation in the value of the underlying obligation of the affiliate.",
+      "order": 317
+    },
+    {
+      "id": "12 CFR Part 223 Subpart E",
+      "parent": "12 CFR Part 223",
+      "kind": "subpart",
+      "label": "12 CFR Part 223 Subpart E",
+      "title": "Exemptions from the Provisions of Section 23A",
+      "order": 318
+    },
+    {
+      "id": "12 CFR 223.41",
+      "parent": "12 CFR Part 223 Subpart E",
+      "kind": "section",
+      "label": "12 CFR 223.41",
+      "title": "What covered transactions are exempt from the quantitative limits and collateral requirements?",
+      "text": "The following transactions are not subject to the quantitative limits of §§ 223.11 and 223.12 or the collateral requirements of § 223.14. The transactions are, however, subject to the safety and soundness requirement of § 223.13 and the prohibition on the purchase of a low-quality asset of § 223.15.",
+      "order": 319
+    },
+    {
+      "id": "12 CFR 223.41(a)",
+      "parent": "12 CFR 223.41",
+      "kind": "paragraph",
+      "label": "12 CFR 223.41(a)",
+      "title": "Parent institution/subsidiary institution transactions",
+      "text": "Transactions with a depository institution if the member bank controls 80 percent or more of the voting securities of the depository institution or the depository institution controls 80 percent or more of the voting securities of the member bank.",
+      "order": 320
+    },
+    {
+      "id": "12 CFR 223.41(b)",
+      "parent": "12 CFR 223.41",
+      "kind": "paragraph",
+      "label": "12 CFR 223.41(b)",
+      "title": "Transactions between a member bank and a depository institution owned by the same holding company",
+      "text": "Transactions with a depository institution if the same company controls 80 percent or more of the voting securities of the member bank and the depository institution.",
+      "order": 321
+    },
+    {
+      "id": "12 CFR 223.41(c)",
+      "parent": "12 CFR 223.41",
+      "kind": "paragraph",
+      "label": "12 CFR 223.41(c)",
+      "title": "Certain loan purchases from an affiliated depository institution",
+      "text": "Purchasing a loan on a nonrecourse basis from an affiliated depository institution.",
+      "order": 322
+    },
+    {
+      "id": "12 CFR 223.41(d)",
+      "parent": "12 CFR 223.41",
+      "kind": "paragraph",
+      "label": "12 CFR 223.41(d)",
+      "title": "Internal corporate reorganization transactions",
+      "text": "Purchasing assets from an affiliate (including in connection with a transfer of securities issued by an affiliate to a member bank described in paragraph (a) of § 223.31), if:",
+      "order": 323
+    },
+    {
+      "id": "12 CFR 223.41(d)(1)",
+      "parent": "12 CFR 223.41(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.41(d)(1)",
+      "text": "The asset purchase is part of an internal corporate reorganization of a holding company and involves the transfer of all or substantially all of the shares or assets of an affiliate or of a division or department of an affiliate;",
+      "order": 324
+    },
+    {
+      "id": "12 CFR 223.41(d)(2)",
+      "parent": "12 CFR 223.41(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.41(d)(2)",
+      "text": "The member bank provides its appropriate Federal banking agency and the Board with written notice of the transaction before consummation, including a description of the primary business activities of the affiliate and an indication of the proposed date of the asset purchase;",
+      "order": 325
+    },
+    {
+      "id": "12 CFR 223.41(d)(3)",
+      "parent": "12 CFR 223.41(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.41(d)(3)",
+      "text": "The member bank's top-tier holding company commits to its appropriate Federal banking agency and the Board before consummation either:",
+      "order": 326
+    },
+    {
+      "id": "12 CFR 223.41(d)(3)(i)",
+      "parent": "12 CFR 223.41(d)(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.41(d)(3)(i)",
+      "text": "To make quarterly cash contributions to the member bank, for a two-year period following the member bank's purchase, equal to the book value plus any write-downs taken by the member bank, of any transferred assets that have become low-quality assets during the quarter; or",
+      "order": 327
+    },
+    {
+      "id": "12 CFR 223.41(d)(3)(ii)",
+      "parent": "12 CFR 223.41(d)(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.41(d)(3)(ii)",
+      "text": "To repurchase, on a quarterly basis for a two-year period following the member bank's purchase, at a price equal to the book value plus any write-downs taken by the member bank, any transferred assets that have become low-quality assets during the quarter;",
+      "order": 328
+    },
+    {
+      "id": "12 CFR 223.41(d)(4)",
+      "parent": "12 CFR 223.41(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.41(d)(4)",
+      "text": "The member bank's top-tier holding company complies with the commitment made under paragraph (d)(3) of this section;",
+      "order": 329
+    },
+    {
+      "id": "12 CFR 223.41(d)(5)",
+      "parent": "12 CFR 223.41(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.41(d)(5)",
+      "text": "A majority of the member bank's directors reviews and approves the transaction before consummation;",
+      "order": 330
+    },
+    {
+      "id": "12 CFR 223.41(d)(6)",
+      "parent": "12 CFR 223.41(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.41(d)(6)",
+      "text": "The value of the covered transaction (as computed under this part), when aggregated with the value of any other covered transactions (as computed under this part) engaged in by the member bank under this exemption during the preceding 12 calendar months, represents less than 10 percent of the member bank's capital stock and surplus (or such higher amount, up to 25 percent of the member bank's capital stock and surplus, as may be permitted by the member bank's appropriate Federal banking agency after conducting a review of the member bank's financial condition and the quality of the assets transferred to the member bank); and",
+      "order": 331
+    },
+    {
+      "id": "12 CFR 223.41(d)(7)",
+      "parent": "12 CFR 223.41(d)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.41(d)(7)",
+      "text": "The holding company and all its subsidiary member banks and other subsidiary depository institutions are well capitalized and well managed and would remain well capitalized upon consummation of the transaction.",
+      "order": 332
+    },
+    {
+      "id": "12 CFR 223.42",
+      "parent": "12 CFR Part 223 Subpart E",
+      "kind": "section",
+      "label": "12 CFR 223.42",
+      "title": "What covered transactions are exempt from the quantitative limits, collateral requirements, and low-quality asset prohibition?",
+      "text": "The following transactions are not subject to the quantitative limits of §§ 223.11 and 223.12, the collateral requirements of § 223.14, or the prohibition on the purchase of a low-quality asset of § 223.15. The transactions are, however, subject to the safety and soundness requirement of § 223.13.",
+      "order": 333,
+      "props": {
+        "source-note": "67 FR 76604, Dec. 12, 2002, as amended at 73 FR 54308, Sept. 19, 2008; 73 FR 55709, Sept. 26, 2008; 74 FR 6226, 6227, Feb. 6, 2009"
+      }
+    },
+    {
+      "id": "12 CFR 223.42(a)",
+      "parent": "12 CFR 223.42",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(a)",
+      "title": "Making correspondent banking deposits",
+      "text": "Making a deposit in an affiliated depository institution (as defined in section 3 of the Federal Deposit Insurance Act (12 U.S.C. 1813)) or affiliated foreign bank that represents an ongoing, working balance maintained in the ordinary course of correspondent business.",
+      "order": 334
+    },
+    {
+      "id": "12 CFR 223.42(b)",
+      "parent": "12 CFR 223.42",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(b)",
+      "title": "Giving credit for uncollected items",
+      "text": "Giving immediate credit to an affiliate for uncollected items received in the ordinary course of business.",
+      "order": 335
+    },
+    {
+      "id": "12 CFR 223.42(c)",
+      "parent": "12 CFR 223.42",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(c)",
+      "title": "Transactions secured by cash or U.S. government securities",
+      "order": 336
+    },
+    {
+      "id": "12 CFR 223.42(c)(1)",
+      "parent": "12 CFR 223.42(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(c)(1)",
+      "title": "In general",
+      "text": "Engaging in a credit transaction with an affiliate to the extent that the transaction is and remains secured by:",
+      "order": 337
+    },
+    {
+      "id": "12 CFR 223.42(c)(1)(i)",
+      "parent": "12 CFR 223.42(c)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(c)(1)(i)",
+      "text": "Obligations of the United States or its agencies;",
+      "order": 338
+    },
+    {
+      "id": "12 CFR 223.42(c)(1)(ii)",
+      "parent": "12 CFR 223.42(c)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(c)(1)(ii)",
+      "text": "Obligations fully guaranteed by the United States or its agencies as to principal and interest; or",
+      "order": 339
+    },
+    {
+      "id": "12 CFR 223.42(c)(1)(iii)",
+      "parent": "12 CFR 223.42(c)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(c)(1)(iii)",
+      "text": "A segregated, earmarked deposit account with the member bank that is for the sole purpose of securing credit transactions between the member bank and its affiliates and is identified as such.",
+      "order": 340
+    },
+    {
+      "id": "12 CFR 223.42(c)(2)",
+      "parent": "12 CFR 223.42(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(c)(2)",
+      "title": "Example",
+      "text": "A member bank makes a $100 non-amortizing term loan to an affiliate secured by U.S. Treasury securities with a market value of $50 and real estate with a market value of $75. The value of the covered transaction is $50. If the market value of the U.S. Treasury securities falls to $45 during the life of the loan, the value of the covered transaction would increase to $55.",
+      "order": 341
+    },
+    {
+      "id": "12 CFR 223.42(d)",
+      "parent": "12 CFR 223.42",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(d)",
+      "title": "Purchasing securities of a servicing affiliate",
+      "text": "Purchasing a security issued by any company engaged solely in providing services described in section 4(c)(1) of the Bank Holding Company Act (12 U.S.C. 1843(c)(1)).",
+      "order": 342
+    },
+    {
+      "id": "12 CFR 223.42(e)",
+      "parent": "12 CFR 223.42",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(e)",
+      "title": "Purchasing certain liquid assets",
+      "text": "Purchasing an asset having a readily identifiable and publicly available market quotation and purchased at or below the asset's current market quotation. An asset has a readily identifiable and publicly available market quotation if the asset's price is quoted routinely in a widely disseminated publication that is readily available to the general public.",
+      "order": 343
+    },
+    {
+      "id": "12 CFR 223.42(f)",
+      "parent": "12 CFR 223.42",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(f)",
+      "title": "Purchasing certain marketable securities",
+      "text": "Purchasing a security from a securities affiliate, if:",
+      "order": 344
+    },
+    {
+      "id": "12 CFR 223.42(f)(1)",
+      "parent": "12 CFR 223.42(f)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(f)(1)",
+      "text": "The security has a “ready market,” as defined in 17 CFR 240.15c3-1(c)(11)(i);",
+      "order": 345
+    },
+    {
+      "id": "12 CFR 223.42(f)(2)",
+      "parent": "12 CFR 223.42(f)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(f)(2)",
+      "text": "The security is eligible for a State member bank to purchase directly, subject to the same terms and conditions that govern the investment activities of a State member bank, and the member bank records the transaction as a purchase of a security for purposes of its Call Report, consistent with the requirements for a State member bank;",
+      "order": 346
+    },
+    {
+      "id": "12 CFR 223.42(f)(3)",
+      "parent": "12 CFR 223.42(f)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(f)(3)",
+      "text": "The security is not a low-quality asset;",
+      "order": 347
+    },
+    {
+      "id": "12 CFR 223.42(f)(4)",
+      "parent": "12 CFR 223.42(f)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(f)(4)",
+      "text": "The member bank does not purchase the security during an underwriting, or within 30 days of an underwriting, if an affiliate is an underwriter of the security, unless the security is purchased as part of an issue of obligations of, or obligations fully guaranteed as to principal and interest by, the United States or its agencies;",
+      "order": 348
+    },
+    {
+      "id": "12 CFR 223.42(f)(5)",
+      "parent": "12 CFR 223.42(f)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(f)(5)",
+      "text": "The security's price is quoted routinely on an unaffiliated electronic service that provides indicative data from real-time financial networks, provided that:",
+      "order": 349
+    },
+    {
+      "id": "12 CFR 223.42(f)(5)(i)",
+      "parent": "12 CFR 223.42(f)(5)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(f)(5)(i)",
+      "text": "The price paid by the member bank is at or below the current market quotation for the security; and",
+      "order": 350
+    },
+    {
+      "id": "12 CFR 223.42(f)(5)(ii)",
+      "parent": "12 CFR 223.42(f)(5)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(f)(5)(ii)",
+      "text": "The size of the transaction executed by the member bank does not cast material doubt on the appropriateness of relying on the current market quotation for the security; and",
+      "order": 351
+    },
+    {
+      "id": "12 CFR 223.42(f)(6)",
+      "parent": "12 CFR 223.42(f)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(f)(6)",
+      "text": "The member bank maintains, for a period of two years, records and supporting information that are sufficient to enable the appropriate Federal banking agency to ensure the member bank's compliance with the terms of this exemption.",
+      "order": 352
+    },
+    {
+      "id": "12 CFR 223.42(g)",
+      "parent": "12 CFR 223.42",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(g)",
+      "title": "Purchasing municipal securities",
+      "text": "Purchasing a municipal security from a securities affiliate if:",
+      "order": 353
+    },
+    {
+      "id": "12 CFR 223.42(g)(1)",
+      "parent": "12 CFR 223.42(g)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(g)(1)",
+      "text": "The security is rated by a nationally recognized statistical rating organization or is part of an issue of securities that does not exceed $25 million;",
+      "order": 354
+    },
+    {
+      "id": "12 CFR 223.42(g)(2)",
+      "parent": "12 CFR 223.42(g)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(g)(2)",
+      "text": "The security is eligible for purchase by a State member bank, subject to the same terms and conditions that govern the investment activities of a State member bank, and the member bank records the transaction as a purchase of a security for purposes of its Call Report, consistent with the requirements for a State member bank; and",
+      "order": 355
+    },
+    {
+      "id": "12 CFR 223.42(g)(3)",
+      "parent": "12 CFR 223.42(g)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(g)(3)",
+      "order": 356
+    },
+    {
+      "id": "12 CFR 223.42(g)(3)(i)",
+      "parent": "12 CFR 223.42(g)(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(g)(3)(i)",
+      "text": "The security's price is quoted routinely on an unaffiliated electronic service that provides indicative data from real-time financial networks, provided that:",
+      "order": 357
+    },
+    {
+      "id": "12 CFR 223.42(g)(3)(i)(A)",
+      "parent": "12 CFR 223.42(g)(3)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(g)(3)(i)(A)",
+      "text": "The price paid by the member bank is at or below the current market quotation for the security; and",
+      "order": 358
+    },
+    {
+      "id": "12 CFR 223.42(g)(3)(i)(B)",
+      "parent": "12 CFR 223.42(g)(3)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(g)(3)(i)(B)",
+      "text": "The size of the transaction executed by the member bank does not cast material doubt on the appropriateness of relying on the current market quotation for the security; or",
+      "order": 359
+    },
+    {
+      "id": "12 CFR 223.42(g)(3)(ii)",
+      "parent": "12 CFR 223.42(g)(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(g)(3)(ii)",
+      "text": "The price paid for the security can be verified by reference to two or more actual, current price quotes from unaffiliated broker-dealers on the exact security to be purchased or a security comparable to the security to be purchased, where:",
+      "order": 360
+    },
+    {
+      "id": "12 CFR 223.42(g)(3)(ii)(A)",
+      "parent": "12 CFR 223.42(g)(3)(ii)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(g)(3)(ii)(A)",
+      "text": "The price quotes obtained from the unaffiliated broker-dealers are based on a transaction similar in size to the transaction that is actually executed; and",
+      "order": 361
+    },
+    {
+      "id": "12 CFR 223.42(g)(3)(ii)(B)",
+      "parent": "12 CFR 223.42(g)(3)(ii)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(g)(3)(ii)(B)",
+      "text": "The price paid is no higher than the average of the price quotes; or",
+      "order": 362
+    },
+    {
+      "id": "12 CFR 223.42(g)(3)(iii)",
+      "parent": "12 CFR 223.42(g)(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(g)(3)(iii)",
+      "text": "The price paid for the security can be verified by reference to the written summary provided by the syndicate manager to syndicate members that discloses the aggregate par values and prices of all bonds sold from the syndicate account, if the member bank:",
+      "order": 363
+    },
+    {
+      "id": "12 CFR 223.42(g)(3)(iii)(A)",
+      "parent": "12 CFR 223.42(g)(3)(iii)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(g)(3)(iii)(A)",
+      "text": "Purchases the municipal security during the underwriting period at a price that is at or below that indicated in the summary; and",
+      "order": 364
+    },
+    {
+      "id": "12 CFR 223.42(g)(3)(iii)(B)",
+      "parent": "12 CFR 223.42(g)(3)(iii)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(g)(3)(iii)(B)",
+      "text": "Obtains a copy of the summary from its securities affiliate and retains the summary for three years.",
+      "order": 365
+    },
+    {
+      "id": "12 CFR 223.42(h)",
+      "parent": "12 CFR 223.42",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(h)",
+      "title": "Purchasing an extension of credit subject to a repurchase agreement",
+      "text": "Purchasing from an affiliate an extension of credit that was originated by the member bank and sold to the affiliate subject to a repurchase agreement or with recourse.",
+      "order": 366
+    },
+    {
+      "id": "12 CFR 223.42(i)",
+      "parent": "12 CFR 223.42",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(i)",
+      "title": "Asset purchases by a newly formed member bank",
+      "text": "The purchase of an asset from an affiliate by a newly formed member bank, if the appropriate Federal banking agency for the member bank has approved the asset purchase in writing in connection with its review of the formation of the member bank.",
+      "order": 367
+    },
+    {
+      "id": "12 CFR 223.42(j)",
+      "parent": "12 CFR 223.42",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(j)",
+      "title": "Transactions approved under the Bank Merger Act",
+      "text": "Any merger or consolidation between a member bank and an affiliated depository institution or U.S. branch or agency of a foreign bank, or any acquisition of assets or assumption of deposit liabilities by a member bank from an affiliated depository institution or U.S. branch or agency of a foreign bank, if the transaction has been approved by the responsible Federal banking agency pursuant to the Bank Merger Act (12 U.S.C. 1828(c)).",
+      "order": 368
+    },
+    {
+      "id": "12 CFR 223.42(k)",
+      "parent": "12 CFR 223.42",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(k)",
+      "title": "Purchasing an extension of credit from an affiliate",
+      "text": "Purchasing from an affiliate, on a nonrecourse basis, an extension of credit, if:",
+      "order": 369
+    },
+    {
+      "id": "12 CFR 223.42(k)(1)",
+      "parent": "12 CFR 223.42(k)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(k)(1)",
+      "text": "The extension of credit was originated by the affiliate;",
+      "order": 370
+    },
+    {
+      "id": "12 CFR 223.42(k)(2)",
+      "parent": "12 CFR 223.42(k)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(k)(2)",
+      "text": "The member bank makes an independent evaluation of the creditworthiness of the borrower before the affiliate makes or commits to make the extension of credit;",
+      "order": 371
+    },
+    {
+      "id": "12 CFR 223.42(k)(3)",
+      "parent": "12 CFR 223.42(k)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(k)(3)",
+      "text": "The member bank commits to purchase the extension of credit before the affiliate makes or commits to make the extension of credit;",
+      "order": 372
+    },
+    {
+      "id": "12 CFR 223.42(k)(4)",
+      "parent": "12 CFR 223.42(k)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(k)(4)",
+      "text": "The member bank does not make a blanket advance commitment to purchase extensions of credit from the affiliate; and",
+      "order": 373
+    },
+    {
+      "id": "12 CFR 223.42(k)(5)",
+      "parent": "12 CFR 223.42(k)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(k)(5)",
+      "text": "The dollar amount of the extension of credit, when aggregated with the dollar amount of all other extensions of credit purchased from the affiliate during the preceding 12 calendar months by the member bank and its depository institution affiliates, does not represent more than 50 percent (or such lower percent as is imposed by the member bank's appropriate Federal banking agency) of the dollar amount of extensions of credit originated by the affiliate during the preceding 12 calendar months.",
+      "order": 374
+    },
+    {
+      "id": "12 CFR 223.42(l)",
+      "parent": "12 CFR 223.42",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(l)",
+      "title": "Intraday extensions of credit",
+      "order": 375
+    },
+    {
+      "id": "12 CFR 223.42(l)(1)",
+      "parent": "12 CFR 223.42(l)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(l)(1)",
+      "title": "In general",
+      "text": "An intraday extension of credit to an affiliate, if the member bank:",
+      "order": 376
+    },
+    {
+      "id": "12 CFR 223.42(l)(1)(i)",
+      "parent": "12 CFR 223.42(l)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(l)(1)(i)",
+      "text": "Has established and maintains policies and procedures reasonably designed to manage the credit exposure arising from the member bank's intraday extensions of credit to affiliates in a safe and sound manner, including policies and procedures for:",
+      "order": 377
+    },
+    {
+      "id": "12 CFR 223.42(l)(1)(i)(A)",
+      "parent": "12 CFR 223.42(l)(1)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(l)(1)(i)(A)",
+      "text": "Monitoring and controlling the credit exposure arising at any one time from the member bank's intraday extensions of credit to each affiliate and all affiliates in the aggregate; and",
+      "order": 378
+    },
+    {
+      "id": "12 CFR 223.42(l)(1)(i)(B)",
+      "parent": "12 CFR 223.42(l)(1)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(l)(1)(i)(B)",
+      "text": "Ensuring that any intraday extension of credit by the member bank to an affiliate complies with the market terms requirement of § 223.51;",
+      "order": 379
+    },
+    {
+      "id": "12 CFR 223.42(l)(1)(ii)",
+      "parent": "12 CFR 223.42(l)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(l)(1)(ii)",
+      "text": "Has no reason to believe that the affiliate will have difficulty repaying the extension of credit in accordance with its terms; and",
+      "order": 380
+    },
+    {
+      "id": "12 CFR 223.42(l)(1)(iii)",
+      "parent": "12 CFR 223.42(l)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(l)(1)(iii)",
+      "text": "Ceases to treat any such extension of credit (regardless of jurisdiction) as an intraday extension of credit at the end of the member bank's business day in the United States.",
+      "order": 381
+    },
+    {
+      "id": "12 CFR 223.42(l)(2)",
+      "parent": "12 CFR 223.42(l)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(l)(2)",
+      "text": "Definition. Intraday extension of credit by a member bank to an affiliate means an extension of credit by a member bank to an affiliate that the member bank expects to be repaid, sold, or terminated, or to qualify for a complete exemption under this regulation, by the end of its business day in the United States.",
+      "order": 382
+    },
+    {
+      "id": "12 CFR 223.42(m)",
+      "parent": "12 CFR 223.42",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(m)",
+      "title": "Riskless principal transactions",
+      "text": "Purchasing a security from a securities affiliate of the member bank if:",
+      "order": 383
+    },
+    {
+      "id": "12 CFR 223.42(m)(1)",
+      "parent": "12 CFR 223.42(m)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(m)(1)",
+      "text": "The member bank or the securities affiliate is acting exclusively as a riskless principal in the transaction; and",
+      "order": 384
+    },
+    {
+      "id": "12 CFR 223.42(m)(2)",
+      "parent": "12 CFR 223.42(m)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(m)(2)",
+      "text": "The security purchased is not issued, underwritten, or sold as principal (other than as riskless principal) by any affiliate of the member bank.",
+      "order": 385
+    },
+    {
+      "id": "12 CFR 223.42(n)",
+      "parent": "12 CFR 223.42",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(n)",
+      "title": "Securities financing transactions",
+      "order": 386
+    },
+    {
+      "id": "12 CFR 223.42(n)(1)",
+      "parent": "12 CFR 223.42(n)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(n)(1)",
+      "text": "From September 15, 2008, until October 30, 2009 (unless further extended by the Board), securities financing transactions with an affiliate, if:",
+      "order": 387
+    },
+    {
+      "id": "12 CFR 223.42(n)(1)(i)",
+      "parent": "12 CFR 223.42(n)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(n)(1)(i)",
+      "text": "The security or other asset financed by the member bank in the transaction is of a type that the affiliate financed in the U.S. tri-party repurchase agreement market at any time during the week of September 8-12, 2008;",
+      "order": 388
+    },
+    {
+      "id": "12 CFR 223.42(n)(1)(ii)",
+      "parent": "12 CFR 223.42(n)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(n)(1)(ii)",
+      "text": "The transaction is marked to market daily and subject to daily margin-maintenance requirements, and the member bank is at least as over-collateralized in the transaction as the affiliate's clearing bank was over-collateralized in comparable transactions with the affiliate in the U.S. tri-party repurchase agreement market on September 12, 2008;",
+      "order": 389
+    },
+    {
+      "id": "12 CFR 223.42(n)(1)(iii)",
+      "parent": "12 CFR 223.42(n)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(n)(1)(iii)",
+      "text": "The aggregate risk profile of the securities financing transactions under this exemption is no greater than the aggregate risk profile of the securities financing transactions of the affiliate in the U.S. tri-party repurchase agreement market on September 12, 2008;",
+      "order": 390
+    },
+    {
+      "id": "12 CFR 223.42(n)(1)(iv)",
+      "parent": "12 CFR 223.42(n)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(n)(1)(iv)",
+      "text": "The member bank's top-tier holding company guarantees the obligations of the affiliate under the securities financing transactions (or provides other security to the bank that is acceptable to the Board); and",
+      "order": 391
+    },
+    {
+      "id": "12 CFR 223.42(n)(1)(v)",
+      "parent": "12 CFR 223.42(n)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(n)(1)(v)",
+      "text": "The member bank has not been specifically informed by the Board, after consultation with the member bank's appropriate Federal banking agency, that the member bank may not use this exemption.",
+      "order": 392
+    },
+    {
+      "id": "12 CFR 223.42(n)(2)",
+      "parent": "12 CFR 223.42(n)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(n)(2)",
+      "text": "For purposes of this exemption:",
+      "order": 393
+    },
+    {
+      "id": "12 CFR 223.42(n)(2)(i)",
+      "parent": "12 CFR 223.42(n)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(n)(2)(i)",
+      "text": "Securities financing transaction means:",
+      "order": 394
+    },
+    {
+      "id": "12 CFR 223.42(n)(2)(i)(A)",
+      "parent": "12 CFR 223.42(n)(2)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(n)(2)(i)(A)",
+      "text": "A purchase by a member bank from an affiliate of a security or other asset, subject to an agreement by the affiliate to repurchase the asset from the member bank;",
+      "order": 395
+    },
+    {
+      "id": "12 CFR 223.42(n)(2)(i)(B)",
+      "parent": "12 CFR 223.42(n)(2)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(n)(2)(i)(B)",
+      "text": "A borrowing of a security by a member bank from an affiliate on a collateralized basis; or",
+      "order": 396
+    },
+    {
+      "id": "12 CFR 223.42(n)(2)(i)(C)",
+      "parent": "12 CFR 223.42(n)(2)(i)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(n)(2)(i)(C)",
+      "text": "A secured extension of credit by a member bank to an affiliate.",
+      "order": 397
+    },
+    {
+      "id": "12 CFR 223.42(n)(2)(ii)",
+      "parent": "12 CFR 223.42(n)(2)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(n)(2)(ii)",
+      "text": "U.S. tri-party repurchase agreement market means the U.S. market for securities financing transactions in which the counterparties use custodial arrangements provided by JPMorgan Chase Bank or Bank of New York or another financial institution approved by the Board.",
+      "order": 398
+    },
+    {
+      "id": "12 CFR 223.42(o)",
+      "parent": "12 CFR 223.42",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(o)",
+      "title": "Purchases of certain asset-backed commercial paper",
+      "text": "Purchases of asset-backed commercial paper from an affiliated SEC-registered open-end investment company that holds itself out as a money market mutual fund under SEC Rule 2a-7 (17 CFR 270.2a-7), if the member bank:",
+      "order": 399
+    },
+    {
+      "id": "12 CFR 223.42(o)(1)",
+      "parent": "12 CFR 223.42(o)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(o)(1)",
+      "text": "Purchases the asset-backed commercial paper on or after September 19, 2008;",
+      "order": 400
+    },
+    {
+      "id": "12 CFR 223.42(o)(2)",
+      "parent": "12 CFR 223.42(o)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(o)(2)",
+      "text": "Pledges the asset-backed commercial paper to a Federal Reserve Bank to secure financing from the asset-backed commercial paper lending facility (AMLF) established by the Board on September 19, 2008; and",
+      "order": 401
+    },
+    {
+      "id": "12 CFR 223.42(o)(3)",
+      "parent": "12 CFR 223.42(o)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.42(o)(3)",
+      "text": "Has not been specifically informed by the Board, after consultation with the member bank's appropriate Federal banking agency, that the member bank may not use this exemption.",
+      "order": 402
+    },
+    {
+      "id": "12 CFR 223.43",
+      "parent": "12 CFR Part 223 Subpart E",
+      "kind": "section",
+      "label": "12 CFR 223.43",
+      "title": "What are the standards under which the Board may grant additional exemptions from the requirements of section 23A?",
+      "order": 403
+    },
+    {
+      "id": "12 CFR 223.43(a)",
+      "parent": "12 CFR 223.43",
+      "kind": "paragraph",
+      "label": "12 CFR 223.43(a)",
+      "title": "The standards",
+      "text": "The Board may, at its discretion, by regulation or order, exempt transactions or relationships from the requirements of section 23A and subparts B, C, and D of this part if it finds such exemptions to be in the public interest and consistent with the purposes of section 23A.",
+      "order": 404
+    },
+    {
+      "id": "12 CFR 223.43(b)",
+      "parent": "12 CFR 223.43",
+      "kind": "paragraph",
+      "label": "12 CFR 223.43(b)",
+      "title": "Procedure",
+      "text": "A member bank may request an exemption from the requirements of section 23A and subparts B, C, and D of this part by submitting a written request to the General Counsel of the Board. Such a request must:",
+      "order": 405
+    },
+    {
+      "id": "12 CFR 223.43(b)(1)",
+      "parent": "12 CFR 223.43(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.43(b)(1)",
+      "text": "Describe in detail the transaction or relationship for which the member bank seeks exemption;",
+      "order": 406
+    },
+    {
+      "id": "12 CFR 223.43(b)(2)",
+      "parent": "12 CFR 223.43(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.43(b)(2)",
+      "text": "Explain why the Board should exempt the transaction or relationship; and",
+      "order": 407
+    },
+    {
+      "id": "12 CFR 223.43(b)(3)",
+      "parent": "12 CFR 223.43(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.43(b)(3)",
+      "text": "Explain how the exemption would be in the public interest and consistent with the purposes of section 23A.",
+      "order": 408
+    },
+    {
+      "id": "12 CFR Part 223 Subpart F",
+      "parent": "12 CFR Part 223",
+      "kind": "subpart",
+      "label": "12 CFR Part 223 Subpart F",
+      "title": "General Provisions of Section 23B",
+      "order": 409
+    },
+    {
+      "id": "12 CFR 223.51",
+      "parent": "12 CFR Part 223 Subpart F",
+      "kind": "section",
+      "label": "12 CFR 223.51",
+      "title": "What is the market terms requirement of section 23B?",
+      "text": "A member bank may not engage in a transaction described in § 223.52 unless the transaction is:",
+      "order": 410
+    },
+    {
+      "id": "12 CFR 223.51(a)",
+      "parent": "12 CFR 223.51",
+      "kind": "paragraph",
+      "label": "12 CFR 223.51(a)",
+      "text": "On terms and under circumstances, including credit standards, that are substantially the same, or at least as favorable to the member bank, as those prevailing at the time for comparable transactions with or involving nonaffiliates; or",
+      "order": 411
+    },
+    {
+      "id": "12 CFR 223.51(b)",
+      "parent": "12 CFR 223.51",
+      "kind": "paragraph",
+      "label": "12 CFR 223.51(b)",
+      "text": "In the absence of comparable transactions, on terms and under circumstances, including credit standards, that in good faith would be offered to, or would apply to, nonaffiliates.",
+      "order": 412
+    },
+    {
+      "id": "12 CFR 223.52",
+      "parent": "12 CFR Part 223 Subpart F",
+      "kind": "section",
+      "label": "12 CFR 223.52",
+      "title": "What transactions with affiliates or others must comply with section 23B's market terms requirement?",
+      "order": 413
+    },
+    {
+      "id": "12 CFR 223.52(a)",
+      "parent": "12 CFR 223.52",
+      "kind": "paragraph",
+      "label": "12 CFR 223.52(a)",
+      "text": "The market terms requirement of § 223.51 applies to the following transactions:",
+      "order": 414
+    },
+    {
+      "id": "12 CFR 223.52(a)(1)",
+      "parent": "12 CFR 223.52(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.52(a)(1)",
+      "text": "Any covered transaction with an affiliate, unless the transaction is exempt under paragraphs (a) through (c) of § 223.41 or paragraphs (a) through (e) or (h) through (j) of § 223.42;",
+      "order": 415
+    },
+    {
+      "id": "12 CFR 223.52(a)(2)",
+      "parent": "12 CFR 223.52(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.52(a)(2)",
+      "text": "The sale of a security or other asset to an affiliate, including an asset subject to an agreement to repurchase;",
+      "order": 416
+    },
+    {
+      "id": "12 CFR 223.52(a)(3)",
+      "parent": "12 CFR 223.52(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.52(a)(3)",
+      "text": "The payment of money or the furnishing of a service to an affiliate under contract, lease, or otherwise;",
+      "order": 417
+    },
+    {
+      "id": "12 CFR 223.52(a)(4)",
+      "parent": "12 CFR 223.52(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.52(a)(4)",
+      "text": "Any transaction in which an affiliate acts as an agent or broker or receives a fee for its services to the member bank or to any other person; and",
+      "order": 418
+    },
+    {
+      "id": "12 CFR 223.52(a)(5)",
+      "parent": "12 CFR 223.52(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.52(a)(5)",
+      "text": "Any transaction or series of transactions with a nonaffiliate, if an affiliate:",
+      "order": 419
+    },
+    {
+      "id": "12 CFR 223.52(a)(5)(i)",
+      "parent": "12 CFR 223.52(a)(5)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.52(a)(5)(i)",
+      "text": "Has a financial interest in the nonaffiliate; or",
+      "order": 420
+    },
+    {
+      "id": "12 CFR 223.52(a)(5)(ii)",
+      "parent": "12 CFR 223.52(a)(5)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.52(a)(5)(ii)",
+      "text": "Is a participant in the transaction or series of transactions.",
+      "order": 421
+    },
+    {
+      "id": "12 CFR 223.52(b)",
+      "parent": "12 CFR 223.52",
+      "kind": "paragraph",
+      "label": "12 CFR 223.52(b)",
+      "text": "For the purpose of this section, any transaction by a member bank with any person will be deemed to be a transaction with an affiliate of the member bank if any of the proceeds of the transaction are used for the benefit of, or transferred to, the affiliate.",
+      "order": 422
+    },
+    {
+      "id": "12 CFR 223.53",
+      "parent": "12 CFR Part 223 Subpart F",
+      "kind": "section",
+      "label": "12 CFR 223.53",
+      "title": "What asset purchases are prohibited by section 23B?",
+      "order": 423
+    },
+    {
+      "id": "12 CFR 223.53(a)",
+      "parent": "12 CFR 223.53",
+      "kind": "paragraph",
+      "label": "12 CFR 223.53(a)",
+      "title": "Fiduciary purchases of assets from an affiliate",
+      "text": "A member bank may not purchase as fiduciary any security or other asset from any affiliate unless the purchase is permitted:",
+      "order": 424
+    },
+    {
+      "id": "12 CFR 223.53(a)(1)",
+      "parent": "12 CFR 223.53(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.53(a)(1)",
+      "text": "Under the instrument creating the fiduciary relationship;",
+      "order": 425
+    },
+    {
+      "id": "12 CFR 223.53(a)(2)",
+      "parent": "12 CFR 223.53(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.53(a)(2)",
+      "text": "By court order; or",
+      "order": 426
+    },
+    {
+      "id": "12 CFR 223.53(a)(3)",
+      "parent": "12 CFR 223.53(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.53(a)(3)",
+      "text": "By law of the jurisdiction governing the fiduciary relationship.",
+      "order": 427
+    },
+    {
+      "id": "12 CFR 223.53(b)",
+      "parent": "12 CFR 223.53",
+      "kind": "paragraph",
+      "label": "12 CFR 223.53(b)",
+      "title": "Purchase of a security underwritten by an affiliate",
+      "order": 428
+    },
+    {
+      "id": "12 CFR 223.53(b)(1)",
+      "parent": "12 CFR 223.53(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.53(b)(1)",
+      "text": "A member bank, whether acting as principal or fiduciary, may not knowingly purchase or otherwise acquire, during the existence of any underwriting or selling syndicate, any security if a principal underwriter of that security is an affiliate of the member bank.",
+      "order": 429
+    },
+    {
+      "id": "12 CFR 223.53(b)(2)",
+      "parent": "12 CFR 223.53(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.53(b)(2)",
+      "text": "Paragraph (b)(1) of this section does not apply if the purchase or acquisition of the security has been approved, before the security is initially offered for sale to the public, by a majority of the directors of the member bank based on a determination that the purchase is a sound investment for the member bank, or for the person on whose behalf the member bank is acting as fiduciary, as the case may be, irrespective of the fact that an affiliate of the member bank is a principal underwriter of the security.",
+      "order": 430
+    },
+    {
+      "id": "12 CFR 223.53(b)(3)",
+      "parent": "12 CFR 223.53(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.53(b)(3)",
+      "text": "The approval requirement of paragraph (b)(2) of this section may be met if:",
+      "order": 431
+    },
+    {
+      "id": "12 CFR 223.53(b)(3)(i)",
+      "parent": "12 CFR 223.53(b)(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.53(b)(3)(i)",
+      "text": "A majority of the directors of the member bank approves standards for the member bank's acquisitions of securities described in paragraph (b)(1) of this section, based on the determination set forth in paragraph (b)(2) of this section;",
+      "order": 432
+    },
+    {
+      "id": "12 CFR 223.53(b)(3)(ii)",
+      "parent": "12 CFR 223.53(b)(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.53(b)(3)(ii)",
+      "text": "Each acquisition described in paragraph (b)(1) of this section meets the standards; and",
+      "order": 433
+    },
+    {
+      "id": "12 CFR 223.53(b)(3)(iii)",
+      "parent": "12 CFR 223.53(b)(3)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.53(b)(3)(iii)",
+      "text": "A majority of the directors of the member bank periodically reviews acquisitions described in paragraph (b)(1) of this section to ensure that they meet the standards and periodically reviews the standards to ensure that they continue to meet the criterion set forth in paragraph (b)(2) of this section.",
+      "order": 434
+    },
+    {
+      "id": "12 CFR 223.53(b)(4)",
+      "parent": "12 CFR 223.53(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.53(b)(4)",
+      "text": "A U.S. branch, agency, or commercial lending company of a foreign bank may comply with paragraphs (b)(2) and (b)(3) of this section by obtaining the approvals and reviews required by paragraphs (b)(2) and (b)(3) from either:",
+      "order": 435
+    },
+    {
+      "id": "12 CFR 223.53(b)(4)(i)",
+      "parent": "12 CFR 223.53(b)(4)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.53(b)(4)(i)",
+      "text": "A majority of the directors of the foreign bank; or",
+      "order": 436
+    },
+    {
+      "id": "12 CFR 223.53(b)(4)(ii)",
+      "parent": "12 CFR 223.53(b)(4)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.53(b)(4)(ii)",
+      "text": "A majority of the senior executive officers of the foreign bank.",
+      "order": 437
+    },
+    {
+      "id": "12 CFR 223.53(c)",
+      "parent": "12 CFR 223.53",
+      "kind": "paragraph",
+      "label": "12 CFR 223.53(c)",
+      "title": "Special definitions",
+      "text": "For purposes of this section:",
+      "order": 438
+    },
+    {
+      "id": "12 CFR 223.53(c)(1)",
+      "parent": "12 CFR 223.53(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.53(c)(1)",
+      "text": "“Principal underwriter” means any underwriter who, in connection with a primary distribution of securities:",
+      "order": 439
+    },
+    {
+      "id": "12 CFR 223.53(c)(1)(i)",
+      "parent": "12 CFR 223.53(c)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.53(c)(1)(i)",
+      "text": "Is in privity of contract with the issuer or an affiliated person of the issuer;",
+      "order": 440
+    },
+    {
+      "id": "12 CFR 223.53(c)(1)(ii)",
+      "parent": "12 CFR 223.53(c)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.53(c)(1)(ii)",
+      "text": "Acting alone or in concert with one or more other persons, initiates or directs the formation of an underwriting syndicate; or",
+      "order": 441
+    },
+    {
+      "id": "12 CFR 223.53(c)(1)(iii)",
+      "parent": "12 CFR 223.53(c)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.53(c)(1)(iii)",
+      "text": "Is allowed a rate of gross commission, spread, or other profit greater than the rate allowed another underwriter participating in the distribution.",
+      "order": 442
+    },
+    {
+      "id": "12 CFR 223.53(c)(2)",
+      "parent": "12 CFR 223.53(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.53(c)(2)",
+      "text": "“Security” has the same meaning as in section 3(a)(10) of the Securities Exchange Act of 1934 (15 U.S.C. 78c(a)(10)).",
+      "order": 443
+    },
+    {
+      "id": "12 CFR 223.54",
+      "parent": "12 CFR Part 223 Subpart F",
+      "kind": "section",
+      "label": "12 CFR 223.54",
+      "title": "What advertisements and statements are prohibited by section 23B?",
+      "order": 444
+    },
+    {
+      "id": "12 CFR 223.54(a)",
+      "parent": "12 CFR 223.54",
+      "kind": "paragraph",
+      "label": "12 CFR 223.54(a)",
+      "title": "In general",
+      "text": "A member bank and its affiliates may not publish any advertisement or enter into any agreement stating or suggesting that the member bank will in any way be responsible for the obligations of its affiliates.",
+      "order": 445
+    },
+    {
+      "id": "12 CFR 223.54(b)",
+      "parent": "12 CFR 223.54",
+      "kind": "paragraph",
+      "label": "12 CFR 223.54(b)",
+      "title": "Guarantees, acceptances, letters of credit, and cross-affiliate netting arrangements subject to section 23A",
+      "text": "Paragraph (a) of this section does not prohibit a member bank from:",
+      "order": 446
+    },
+    {
+      "id": "12 CFR 223.54(b)(1)",
+      "parent": "12 CFR 223.54(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.54(b)(1)",
+      "text": "Issuing a guarantee, acceptance, or letter of credit on behalf of an affiliate, confirming a letter of credit issued by an affiliate, or entering into a cross-affiliate netting arrangement, to the extent such transaction satisfies the quantitative limits of §§ 223.11 and 223.12 and the collateral requirements of § 223.14, and is otherwise permitted under this regulation; or",
+      "order": 447
+    },
+    {
+      "id": "12 CFR 223.54(b)(2)",
+      "parent": "12 CFR 223.54(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.54(b)(2)",
+      "text": "Making reference to such a guarantee, acceptance, letter of credit, or cross-affiliate netting arrangement if otherwise required by law.",
+      "order": 448
+    },
+    {
+      "id": "12 CFR 223.55",
+      "parent": "12 CFR Part 223 Subpart F",
+      "kind": "section",
+      "label": "12 CFR 223.55",
+      "title": "What are the standards under which the Board may grant exemptions from the requirements of section 23B?",
+      "text": "The Board may prescribe regulations to exempt transactions or relationships from the requirements of section 23B and subpart F of this part if it finds such exemptions to be in the public interest and consistent with the purposes of section 23B.",
+      "order": 449
+    },
+    {
+      "id": "12 CFR 223.56",
+      "parent": "12 CFR Part 223 Subpart F",
+      "kind": "section",
+      "label": "12 CFR 223.56",
+      "title": "What transactions are exempt from the market-terms requirement of section 23B?",
+      "text": "The following transactions are exempt from the market-terms requirement of § 223.51.",
+      "order": 450,
+      "props": {
+        "source-note": "Reg. W, 74 FR 6228, Feb. 6, 2009"
+      }
+    },
+    {
+      "id": "12 CFR 223.56(a)",
+      "parent": "12 CFR 223.56",
+      "kind": "paragraph",
+      "label": "12 CFR 223.56(a)",
+      "title": "Purchases of certain asset-backed commercial paper",
+      "text": "Purchases of asset-backed commercial paper from an affiliated SEC-registered open-end investment company that holds itself out as a money market mutual fund under SEC Rule 2a-7 (17 CFR 270.2a-7), if the member bank:",
+      "order": 451
+    },
+    {
+      "id": "12 CFR 223.56(a)(1)",
+      "parent": "12 CFR 223.56(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.56(a)(1)",
+      "text": "Purchases the asset-backed commercial paper on or after September 19, 2008;",
+      "order": 452
+    },
+    {
+      "id": "12 CFR 223.56(a)(2)",
+      "parent": "12 CFR 223.56(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.56(a)(2)",
+      "text": "Pledges the asset-backed commercial paper to a Federal Reserve Bank to secure financing from the asset-backed commercial paper lending facility (AMLF) established by the Board on September 19, 2008; and",
+      "order": 453
+    },
+    {
+      "id": "12 CFR 223.56(a)(3)",
+      "parent": "12 CFR 223.56(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.56(a)(3)",
+      "text": "Has not been specifically informed by the Board, after consultation with the member bank's appropriate Federal banking agency, that the member bank may not use this exemption.",
+      "order": 454
+    },
+    {
+      "id": "12 CFR 223.56(b)",
+      "parent": "12 CFR 223.56",
+      "kind": "paragraph",
+      "label": "12 CFR 223.56(b)",
+      "text": "[Reserved]",
+      "order": 455
+    },
+    {
+      "id": "12 CFR Part 223 Subpart G",
+      "parent": "12 CFR Part 223",
+      "kind": "subpart",
+      "label": "12 CFR Part 223 Subpart G",
+      "title": "Application of Sections 23A and 23B to U.S. Branches and Agencies of Foreign Banks",
+      "order": 456
+    },
+    {
+      "id": "12 CFR 223.61",
+      "parent": "12 CFR Part 223 Subpart G",
+      "kind": "section",
+      "label": "12 CFR 223.61",
+      "title": "How do sections 23A and 23B apply to U.S. branches and agencies of foreign banks?",
+      "order": 457
+    },
+    {
+      "id": "12 CFR 223.61(a)",
+      "parent": "12 CFR 223.61",
+      "kind": "paragraph",
+      "label": "12 CFR 223.61(a)",
+      "text": "Applicability of sections 23A and 23B to foreign banks engaged in underwriting insurance, underwriting or dealing in securities, merchant banking, or insurance company investment in the United States. Except as provided in this subpart, sections 23A and 23B of the Federal Reserve Act and the provisions of this regulation apply to each U.S. branch, agency, or commercial lending company of a foreign bank in the same manner and to the same extent as if the branch, agency, or commercial lending company were a member bank.",
+      "order": 458
+    },
+    {
+      "id": "12 CFR 223.61(b)",
+      "parent": "12 CFR 223.61",
+      "kind": "paragraph",
+      "label": "12 CFR 223.61(b)",
+      "title": "Affiliate defined",
+      "text": "For purposes of this subpart, any company that would be an affiliate of a U.S. branch, agency, or commercial lending company of a foreign bank if such branch, agency, or commercial lending company were a member bank is an affiliate of the branch, agency, or commercial lending company if the company also is:",
+      "order": 459
+    },
+    {
+      "id": "12 CFR 223.61(b)(1)",
+      "parent": "12 CFR 223.61(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.61(b)(1)",
+      "text": "Directly engaged in the United States in any of the following activities:",
+      "order": 460
+    },
+    {
+      "id": "12 CFR 223.61(b)(1)(i)",
+      "parent": "12 CFR 223.61(b)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.61(b)(1)(i)",
+      "text": "Insurance underwriting pursuant to section 4(k)(4)(B) of the Bank Holding Company Act (12 U.S.C. 1843(k)(4)(B));",
+      "order": 461
+    },
+    {
+      "id": "12 CFR 223.61(b)(1)(ii)",
+      "parent": "12 CFR 223.61(b)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.61(b)(1)(ii)",
+      "text": "Securities underwriting, dealing, or market making pursuant to section 4(k)(4)(E) of the Bank Holding Company Act (12 U.S.C. 1843(k)(4)(E));",
+      "order": 462
+    },
+    {
+      "id": "12 CFR 223.61(b)(1)(iii)",
+      "parent": "12 CFR 223.61(b)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.61(b)(1)(iii)",
+      "text": "Merchant banking activities pursuant to section 4(k)(4)(H) of the Bank Holding Company Act (12 U.S.C. 1843(k)(4)(H)) (but only to the extent that the proceeds of the transaction are used for the purpose of funding the affiliate's merchant banking activities);",
+      "order": 463
+    },
+    {
+      "id": "12 CFR 223.61(b)(1)(iv)",
+      "parent": "12 CFR 223.61(b)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.61(b)(1)(iv)",
+      "text": "Insurance company investment activities pursuant to section 4(k)(4)(I) of the Bank Holding Company Act (12 U.S.C. 1843(k)(4)(I)); or",
+      "order": 464
+    },
+    {
+      "id": "12 CFR 223.61(b)(1)(v)",
+      "parent": "12 CFR 223.61(b)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.61(b)(1)(v)",
+      "text": "Any other activity designated by the Board;",
+      "order": 465
+    },
+    {
+      "id": "12 CFR 223.61(b)(2)",
+      "parent": "12 CFR 223.61(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.61(b)(2)",
+      "text": "A portfolio company (as defined in the merchant banking subpart of Regulation Y (12 CFR 225.177(c))) controlled by the foreign bank or an affiliate of the foreign bank or a company that would be an affiliate of the branch, agency, or commercial lending company of the foreign bank under paragraph (a)(9) of § 223.2 if such branch, agency, or commercial lending company were a member bank; or",
+      "order": 466
+    },
+    {
+      "id": "12 CFR 223.61(b)(3)",
+      "parent": "12 CFR 223.61(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.61(b)(3)",
+      "text": "A subsidiary of an affiliate described in paragraph (b)(1) or (2) of this section.",
+      "order": 467
+    },
+    {
+      "id": "12 CFR 223.61(c)",
+      "parent": "12 CFR 223.61",
+      "kind": "paragraph",
+      "label": "12 CFR 223.61(c)",
+      "title": "Capital stock and surplus",
+      "text": "For purposes of this subpart, the “capital stock and surplus” of a U.S. branch, agency, or commercial lending company of a foreign bank will be determined by reference to the capital of the foreign bank as calculated under its home country capital standards.",
+      "order": 468
+    },
+    {
+      "id": "12 CFR Part 223 Subpart H",
+      "parent": "12 CFR Part 223",
+      "kind": "subpart",
+      "label": "12 CFR Part 223 Subpart H",
+      "title": "Miscellaneous Interpretations",
+      "order": 469
+    },
+    {
+      "id": "12 CFR 223.71",
+      "parent": "12 CFR Part 223 Subpart H",
+      "kind": "section",
+      "label": "12 CFR 223.71",
+      "title": "How do sections 23A and 23B apply to transactions in which a member bank purchases from one affiliate an asset relating to another affiliate?",
+      "order": 470
+    },
+    {
+      "id": "12 CFR 223.71(a)",
+      "parent": "12 CFR 223.71",
+      "kind": "paragraph",
+      "label": "12 CFR 223.71(a)",
+      "title": "In general",
+      "text": "In some situations in which a member bank purchases an asset from an affiliate, the asset purchase qualifies for an exemption under this regulation, but the member bank's resulting ownership of the purchased asset also represents a covered transaction (which may or may not qualify for an exemption under this part). In these situations, the transaction engaged in by the member bank would qualify as two different types of covered transaction. Although an asset purchase exemption may suffice to exempt the member bank's asset purchase from the first affiliate, the asset purchase exemption does not exempt the member bank's resulting covered transaction with the second affiliate. The exemptions subject to this interpretation include §§ 223.31(e), 223.41(a) through (d), and 223.42(e), (f), (i), (j), (k), and (m).",
+      "order": 471
+    },
+    {
+      "id": "12 CFR 223.71(b)",
+      "parent": "12 CFR 223.71",
+      "kind": "paragraph",
+      "label": "12 CFR 223.71(b)",
+      "title": "Examples",
+      "order": 472
+    },
+    {
+      "id": "12 CFR 223.71(b)(1)",
+      "parent": "12 CFR 223.71(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.71(b)(1)",
+      "title": "The (d)(6) exemption",
+      "text": "A member bank purchases from Affiliate A securities issued by Affiliate B in a purchase that qualifies for the (d)(6) exemption in section 23A. The member bank's asset purchase from Affiliate A would be an exempt covered transaction under § 223.42(e); but the member bank also would have acquired an investment in securities issued by Affiliate B, which would be a covered transaction between the member bank and Affiliate B under § 223.3(h)(2) that does not qualify for the (d)(6) exemption. The (d)(6) exemption, by its terms, only exempts asset purchases by a member bank from an affiliate; hence, the (d)(6) exemption cannot exempt a member bank's investment in securities issued by an affiliate (even if the securities would qualify for the (d)(6) exemption).",
+      "order": 473
+    },
+    {
+      "id": "12 CFR 223.71(b)(2)",
+      "parent": "12 CFR 223.71(b)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.71(b)(2)",
+      "text": "The sister-bank exemption. A member bank purchases from Sister-Bank Affiliate A a loan to Affiliate B in a purchase that qualifies for the sister-bank exemption in section 23A. The member bank's asset purchase from Sister-Bank Affiliate A would be an exempt covered transaction under § 223.41(b); but the member bank also would have acquired an extension of credit to Affiliate B, which would be a covered transaction between the member bank and Affiliate B under § 223.3(h)(1) that does not qualify for the sister-bank exemption. The sister-bank exemption, by its terms, only exempts transactions by a member bank with a sister-bank affiliate; hence, the sister-bank exemption cannot exempt a member bank's extension of credit to an affiliate that is not a sister bank (even if the extension of credit was purchased from a sister bank).",
+      "order": 474
+    },
+    {
+      "id": "12 CFR Part 223 Subpart I",
+      "parent": "12 CFR Part 223",
+      "kind": "subpart",
+      "label": "12 CFR Part 223 Subpart I",
+      "title": "Savings Associations—Transactions with Affiliates",
+      "order": 475
+    },
+    {
+      "id": "12 CFR 223.72",
+      "parent": "12 CFR Part 223 Subpart I",
+      "kind": "section",
+      "label": "12 CFR 223.72",
+      "title": "Transactions with affiliates",
+      "order": 476,
+      "props": {
+        "source-note": "76 FR 56531, Sept. 13, 2011"
+      }
+    },
+    {
+      "id": "12 CFR 223.72(a)",
+      "parent": "12 CFR 223.72",
+      "kind": "paragraph",
+      "label": "12 CFR 223.72(a)",
+      "title": "Scope",
+      "order": 477
+    },
+    {
+      "id": "12 CFR 223.72(a)(1)",
+      "parent": "12 CFR 223.72(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.72(a)(1)",
+      "text": "This subpart implements section 11(a) of the Home Owners' Loan Act (12 U.S.C. 1468(a)). Section 11(a) applies sections 23A and 23B of the FRA (12 U.S.C. 371c and 371c1) to every savings association in the same manner and to the same extent as if the association were a member bank; prohibits certain types of transactions with affiliates; and authorizes the Board to impose additional restrictions on a savings association's transactions with affiliates.",
+      "order": 478
+    },
+    {
+      "id": "12 CFR 223.72(a)(2)",
+      "parent": "12 CFR 223.72(a)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.72(a)(2)",
+      "text": "For the purposes of this subpart, “savings association” is defined at section 3 of the Federal Deposit Insurance Act (12 U.S.C. 1813), and also includes any savings bank or any cooperative bank that is a savings association under 12 U.S.C. 1467a(l). A non-affiliate subsidiary of a savings association is treated as part of the savings association. For purposes of this subpart, a “non-affiliate subsidiary” is a subsidiary of a savings association other than a subsidiary described at 12 CFR 223.2(b)(1)(i), and (b)(1)(iii) through (v).",
+      "order": 479
+    },
+    {
+      "id": "12 CFR 223.72(b)",
+      "parent": "12 CFR 223.72",
+      "kind": "paragraph",
+      "label": "12 CFR 223.72(b)",
+      "title": "Sections 23A and 23B of the FRA",
+      "text": "A savings association must comply with sections 23A and 23B of the Federal Reserve Act and this part as if it were a member bank, except as described in the following chart.",
+      "order": 480
+    },
+    {
+      "id": "12 CFR 223.72(c)",
+      "parent": "12 CFR 223.72",
+      "kind": "paragraph",
+      "label": "12 CFR 223.72(c)",
+      "title": "Additional prohibitions and restrictions",
+      "text": "A savings association must comply with the additional prohibitions and restrictions in this paragraph (c). Except as described in paragraph (b) of this section, the definitions in this part apply to these additional prohibitions and restrictions.",
+      "order": 481
+    },
+    {
+      "id": "12 CFR 223.72(c)(1)",
+      "parent": "12 CFR 223.72(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.72(c)(1)",
+      "title": "Loans and extensions of credit",
+      "order": 482
+    },
+    {
+      "id": "12 CFR 223.72(c)(1)(i)",
+      "parent": "12 CFR 223.72(c)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.72(c)(1)(i)",
+      "text": "A savings association may not make a loan or other extension of credit to an affiliate, unless the affiliate is solely engaged in the activities described at 12 U.S.C. 1467a(c)(2)(F)(i), as defined in § 238.54 of Regulation LL (12 CFR 238.54). A loan or extension of credit to a third party is not prohibited merely because proceeds of the transaction are used for the benefit of, or are transferred to, an affiliate.",
+      "order": 483
+    },
+    {
+      "id": "12 CFR 223.72(c)(1)(ii)",
+      "parent": "12 CFR 223.72(c)(1)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.72(c)(1)(ii)",
+      "text": "If the Board determines that a particular transaction is, in substance, a loan or extension of credit to an affiliate that is engaged in activities other than those described at 12 U.S.C. 1467a(c)(2)(F)(i), as defined in § 238.54 of Regulation LL (12 CFR 238.54), or the Board has other supervisory concerns concerning the transaction, the Board may inform the savings association that the transaction is prohibited under this paragraph (c)(1), and require the savings association to divest the loan, unwind the transaction, or take other appropriate action.",
+      "order": 484
+    },
+    {
+      "id": "12 CFR 223.72(c)(2)",
+      "parent": "12 CFR 223.72(c)",
+      "kind": "paragraph",
+      "label": "12 CFR 223.72(c)(2)",
+      "title": "Purchases or investments in securities",
+      "text": "A savings association may not purchase or invest in securities issued by any affiliate other than with respect to shares of a subsidiary. For the purposes of this paragraph (c)(2), subsidiary includes a bank and a savings association.",
+      "order": 485
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+id: nist-ai-rmf
+name: "NIST AI Risk Management Framework (AI RMF 1.0, NIST AI 100-1)"
+short-name: "NIST AI RMF"
+owner: National Institute of Standards and Technology (NIST)
+jurisdiction: US (voluntary)
+content-level: full
+status: active
+edition: "1.0"
+official-url: https://www.nist.gov/itl/ai-risk-management-framework
+license: "US government work, public domain in the US; NIST asks to be credited."
+notes: "Functions, categories and subcategories of AI RMF 1.0, with the AI RMF Playbook's explanation and suggested actions as guidance. Read from NIST's CPRT export; csrc.nist.gov is not reachable from the build sandbox, so sync runs on the self-hosted runner."
+loader:
+  type: cprt
+  url: https://csrc.nist.gov/extensions/nudp/services/json/nudp/framework/version/ai_100_1_0_0/export/json?element=all
+  published: "2023-01-26"
+  levels: [function, category, subcategory]
+  guidance:
+    about: ""
+    suggested_action: Suggested actions
+mappable:
+  kinds: [subcategory]

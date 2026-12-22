@@ -1,0 +1,5 @@
+id: energy
+name: Energy and utilities
+description: Bulk electric system owners and operators. The NERC Critical Infrastructure Protection standards as an index of standards and requirements.
+sources:
+  - nerc-cip

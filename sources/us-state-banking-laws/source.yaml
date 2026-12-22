@@ -1,0 +1,14 @@
+id: us-state-banking-laws
+name: "US state banking and financial institution codes"
+short-name: "State Banking Laws"
+owner: "State legislatures"
+jurisdiction: "US states and DC"
+content-level: reference
+status: active
+official-url: https://www.law.cornell.edu/wex/table_financial
+license: "State statute citations only. No statute text."
+notes: "Manual index (Dec 2026): one entry per state and DC with the main banking or financial institutions code and a link to the state's own statute site (its home page where there is no stable deep link). Checked against Cornell LII's table of state financial institution laws, with newer recodifications applied (North Carolina ch. 53C, Washington tit. 30A). No summaries of our own. Separate state credit union, consumer lending and money transmitter acts are not listed. Edit manual-citations.json to change entries; sync writes the version folder."
+mappable:
+  kinds: [statute]
+loader:
+  type: manual

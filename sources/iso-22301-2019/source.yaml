@@ -1,0 +1,15 @@
+id: iso-22301-2019
+name: "ISO 22301:2019 Business continuity management systems"
+short-name: "ISO 22301:2019"
+owner: "ISO"
+jurisdiction: "Global (certification)"
+content-level: reference
+status: active
+edition: "2019 with Amendment 1:2024"
+official-url: https://www.iso.org/standard/75106.html
+license: "ISO copyright. Clause numbers and our own short titles only."
+notes: "Manual index (Dec 2026): the certifiable clauses 4 to 10, clause numbers and short titles in our own words, checked against the published table of contents. Amendment 1:2024 (climate action) changes clauses 4.1 and 4.2 and adds no clause. Reference level: no publisher text ships here; customers who own the standard import the text from their own copy. Edit manual-citations.json to change entries; sync writes the version folder."
+mappable:
+  kinds: [requirement]
+loader:
+  type: manual

@@ -1,0 +1,622 @@
+{
+  "source": "cisa-cpg",
+  "version": "2026-12-22",
+  "upstream": {
+    "url": "https://www.cisa.gov/cross-sector-cybersecurity-performance-goals",
+    "sha256": "fc82b15f129ee8c916efb4b95604951d308cc941813c0286c54032e43a78b72d",
+    "retrievedAt": "2026-12-22T21:43:14.7020385+00:00",
+    "publisherVersion": "Curated in manual-citations.json, version 2026-12-22."
+  },
+  "items": [
+    {
+      "id": "govern",
+      "kind": "function",
+      "label": "Govern",
+      "title": "Govern",
+      "order": 1,
+      "props": {
+        "code": "1",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "establish-cybersecurity-responsibilities",
+      "parent": "govern",
+      "kind": "goal",
+      "label": "1.A",
+      "title": "Establish Cybersecurity Responsibilities",
+      "text": "Outcome: Roles, responsibilities, and authorities related to the organization's cybersecurity program are established, communicated, enforced, and aligned within the organization and external partners.\nRisk Addressed: Lack of sufficient cybersecurity accountability, investment, or effectiveness.\nScope: C-suite personnel, critical section leadership, physical and cybersecurity personnel, third-party contractors, vendors, and suppliers\nRecommended Action:\n• All roles and responsibilities involving cybersecurity should be documented in an organization’s cybersecurity policy.\n• Roles and responsibilities related to the cybersecurity policy and program are distributed across the organization. Third-party contractors can also be involved to assist with these activities.\n• Ensure that legal and regulatory requirements regarding cybersecurity, including privacy, are implemented and managed.\n• OT: Establish and maintain continuous collaboration between information technology (IT) and operational technology (OT) teams in order to streamline processes, enhance security measures, and boost operational effectiveness.",
+      "order": 2,
+      "props": {
+        "code": "1.A",
+        "cost": "Low",
+        "ease": "Moderate",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "manage-cybersecurity-oversight",
+      "parent": "govern",
+      "kind": "goal",
+      "label": "1.B",
+      "title": "Manage Cybersecurity Oversight",
+      "text": "Outcome: The organization’s cybersecurity risk management strategy, expectations, and policies are established.\nRisk Addressed: Insufficient cybersecurity policies and procedures/practices that can manage cybersecurity risk for the organization's technologies and processes.\nScope: Organization-wide.\nRecommended Action:\n• Policies for managing the cybersecurity program are reviewed at least annually, updated when changes are applied, communicated, and enforced to reflect changes in requirements, risks, threats, technology, and organizational mission. Policies are established based on the organization and its cybersecurity strategy, and priorities are communicated and enforced. It is recommended that organizational governance encompass the policies, procedures, and processes necessary to manage the organization’s regulatory, legal, risk, environmental, and operational obligations.\n• OT: OT-specific policies and procedures should consider the limitations of the existing IT cybersecurity program to identify priorities for critical operational functions, OT-specific security concerns, and compensating controls.",
+      "order": 3,
+      "props": {
+        "code": "1.B",
+        "cost": "Low",
+        "ease": "Moderate",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "manage-incident-response-plans",
+      "parent": "govern",
+      "kind": "goal",
+      "label": "1.C",
+      "title": "Manage Incident Response Plans",
+      "text": "Outcome: Identify improvements by practicing cybersecurity and incident response (IR) plans to maintain and update the organization’s cybersecurity program.\nRisk Addressed: Inability to quickly and effectively isolate, contain, eradicate, remediate, and communicate about cybersecurity incidents.\nScope: Organization-wide.\nRecommended Action:\n• Organizations develop, maintain, update, and regularly exercise IR plans for common and organizationally specific (e.g., by sector, locality) threat scenarios and tactics, techniques, and procedures (TTPs). Ensure drills are realistic and include all relevant stakeholders. IR plans should be reviewed and drilled, at a minimum, on an annual basis.\n• OT: OT IR plans account for specific safety and containment considerations, which differ from existing IT plans and priorities.",
+      "order": 4,
+      "props": {
+        "code": "1.C",
+        "cost": "Low",
+        "ease": "Moderate",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "supply-chain-incident-reporting-vulnerability-disclosure",
+      "parent": "govern",
+      "kind": "goal",
+      "label": "1.D",
+      "title": "Supply Chain Incident Reporting & Vulnerability Disclosure",
+      "text": "Outcome: Organizations more rapidly learn about and respond to known incidents or breaches across vendors and service providers\nRisk Addressed: Insufficient cybersecurity supply chain risk management (C-SCRM) practices that cannot securely support the organization's technologies and processes.\nScope: Third-party vendors and service providers.\nRecommended Action:\n• Procurement documents and contracts, such as service-level agreements (SLAs), stipulate that vendors and/or service providers notify the procuring customer of security incidents and vulnerabilities within a risk-informed time frame as determined by the organization.\n• OT: Organizations with OT assets need to document and track serial numbers, checksums, digital certificates/signatures, or other identifying features that can enable them to verify the authenticity of vendor-provided OT hardware, software and firmware.",
+      "order": 5,
+      "props": {
+        "code": "1.D",
+        "cost": "Moderate",
+        "ease": "Complex",
+        "impact": "Moderate",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "manage-risks-from-managed-service-providers",
+      "parent": "govern",
+      "kind": "goal",
+      "label": "1.E",
+      "title": "Manage Risks from Managed Service Providers",
+      "text": "Outcome: The risks posed by a managed service provider (MSP) are identified, recorded, assessed, prioritized, monitored, and updated over the course of the relationship.\nRisk Addressed: Adversaries can exploit vulnerabilities by abusing trusted third-party relationships.\nScope: Service providers that remotely manage an organization's IT and/or OT infrastructure, cybersecurity processes, and/or other related business operations.\nRecommended Action:\n• Develop and maintain an understanding of the services, including the security products provided by MSPs. Understand contractual agreements and proactively address any security gaps that fall outside the scope of the contract. For example: contracts should detail how and when MSPs notify the customer of an incident affecting the customer's environment.",
+      "order": 6,
+      "props": {
+        "code": "1.E",
+        "cost": "Moderate",
+        "ease": "Complex",
+        "impact": "Moderate",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "identify",
+      "kind": "function",
+      "label": "Identify",
+      "title": "Identify",
+      "order": 7,
+      "props": {
+        "code": "2",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "manage-organizational-assets",
+      "parent": "identify",
+      "kind": "goal",
+      "label": "2.A",
+      "title": "Manage Organizational Assets",
+      "text": "Outcome: A maintained asset inventory to improve cybersecurity resilience by reducing downtime, aiding recovery, bolstering defenses, and improving preparedness.\nRisk Addressed: Adversaries might use computer accessories, networking hardware, or other devices as entry points to infiltrate systems or networks.\nScope: Data, hardware, software, systems, facilities, personnel.\nRecommended Action:\n• Maintain a regularly updated inventory of all organizational assets (i.e., data, hardware, software, systems, facilities, and personnel).\n• IT and OT assets determined to be critical for business or operational functions should be updated on a more frequent basis.",
+      "order": 8,
+      "props": {
+        "code": "2.A",
+        "cost": "Low",
+        "ease": "Moderate",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "mitigate-known-vulnerabilities",
+      "parent": "identify",
+      "kind": "goal",
+      "label": "2.B",
+      "title": "Mitigate Known Vulnerabilities",
+      "text": "Outcome: Reduced likelihood of threat actors exploiting known vulnerabilities to breach organizational networks.\nRisk Addressed: Adversaries frequently target unpatched and misconfigured systems, particularly those exposed to the internet. Adversaries often leverage software vulnerabilities, temporary malfunctions, or configuration errors to gain initial access to a network.\nScope: All organizational assets, to include those that face the internet.\nRecommended Action:\n• Implement a vulnerability management program to patch and mitigate misconfigured software in a timely manner.\n• Monitor risk response progress through tools such as plan of action and milestones (POA&M), risk registers, and risk detail reports.\n• Document potential risks of proposed changes and provide rollback guidance. Assign responsibilities and ensure procedures are followed for processing and responding to cybersecurity threats, vulnerabilities, or incident disclosures from various stakeholders. Incorporate compensating security controls (e.g., defense in depth) to address legacy systems, where possible.\n• OT: For assets where patching is either not possible or may substantially compromise availability or safety, compensating controls are applied (e.g., segmentation, monitoring) and recorded. Sufficient controls either make the asset inaccessible from the public internet or reduce the ability of threat actors to exploit the vulnerabilities in these assets.",
+      "order": 9,
+      "props": {
+        "code": "2.B",
+        "cost": "High",
+        "ease": "Complex",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "obtain-independent-validation-of-cybersecurity-controls",
+      "parent": "identify",
+      "kind": "goal",
+      "label": "2.C",
+      "title": "Obtain Independent Validation of Cybersecurity Controls",
+      "text": "Outcome: Validate that implemented security controls are properly configured and working as intended\nRisk Addressed: Reduce the risk of gaps in cyber defenses or overconfidence in existing protections.\nScope: Organizational assets and networks.\nRecommended Action:\n• Organizations regularly engage third-party cybersecurity experts to validate their defenses through various exercises, such as penetration tests, bug bounties, incident simulations, and table-top exercises. These tests, both announced and unannounced, assess the ability of adversaries to infiltrate and move laterally within the network, targeting critical systems. Ensure findings from these tests are addressed.",
+      "order": 10,
+      "props": {
+        "code": "2.C",
+        "cost": "High",
+        "ease": "Complex",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "maintain-vulnerability-disclosure-reporting-process",
+      "parent": "identify",
+      "kind": "goal",
+      "label": "2.D",
+      "title": "Maintain Vulnerability Disclosure/Reporting Process",
+      "text": "Outcome: Organizations more rapidly learn about vulnerabilities or weaknesses.\nRisk Addressed: Reporting known security vulnerabilities in a company's software, networks, devices, and systems directly to the organization allows them to address and mitigate these vulnerabilities before adversaries can exploit them.\nScope: All public-facing assets and web domains.\nRecommended Action:\n• Organizations maintain a public, easily discoverable method for individuals to notify (e.g., via email address or web form) organizations’ security teams of vulnerable, misconfigured, or otherwise exploitable assets. Valid submissions are acknowledged and responded to in a timely manner, taking into account the completeness and complexity of the vulnerability. Validated and exploitable weaknesses are mitigated consistent with their severity.\n• Individuals who identify and report vulnerabilities discovered in good faith should be protected under safe harbor rules. Safe harbor rules are provisions in law that protect individuals or entities from penalties under certain conditions.\n• Security.txt files that conform with the recommendations in RFC 9116 are one commonly utilized standard to streamline vulnerability notifications. This should be applied to all public-facing web domains.",
+      "order": 11,
+      "props": {
+        "code": "2.D",
+        "cost": "Low",
+        "ease": "Moderate",
+        "impact": "Low",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "document-network-topology",
+      "parent": "identify",
+      "kind": "goal",
+      "label": "2.E",
+      "title": "Document Network Topology",
+      "text": "Outcome: More efficiently and effectively respond to incidents and maintain service continuity.\nRisk Addressed: Incomplete or inaccurate understanding of network topology inhibits effective incident response and recovery.\nScope: Organizational networks.\nRecommended Action:\n• Organizations maintain accurate documentation describing current network topology and relevant information across all IT and OT networks. Network reviews should be performed and tracked on an annual basis and documentation updated when network topology changes are made.",
+      "order": 12,
+      "props": {
+        "code": "2.E",
+        "cost": "Low",
+        "ease": "Moderate",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "protect",
+      "kind": "function",
+      "label": "Protect",
+      "title": "Protect",
+      "order": 13,
+      "props": {
+        "code": "3",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "changing-default-passwords",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.A",
+      "title": "Changing Default Passwords",
+      "text": "Outcome: Prevent threat actors from using default passwords to achieve initial access and move laterally in a network.\nRisk Addressed: Adversaries might acquire and exploit default account credentials to gain initial access, maintain persistence, escalate privileges, or evade defenses.\nScope: Password-protected newly acquired and legacy IT and OT assets.\nRecommended Action:\n• Implement an organization-wide policy that requires changing default manufacturer passwords for all hardware, software, and firmware before connecting them to any internal or external network. This includes IT assets used in OT, such as OT administration web pages.\n• If changing default passwords is not feasible (e.g., due to hard-coded passwords in control systems), document and implement appropriate compensating security controls and monitor logs for network traffic and login attempts on these devices.\n• OT: Change default passwords on existing OT systems and establish a policy for changing default credentials on all new or future devices. This will reduce potential risk in the future if vulnerabilities change.",
+      "order": 14,
+      "props": {
+        "code": "3.A",
+        "cost": "Low",
+        "ease": "Simple",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "establish-minimum-password-strength",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.B",
+      "title": "Establish Minimum Password Strength",
+      "text": "Outcome: Organizational passwords are harder for threat actors to guess or crack.\nRisk Addressed: Adversaries use brute force techniques to crack passwords when unknown or hashes are obtained. They systematically guess using repetitive methods, either interacting with services to validate credentials or working offline with acquired data.\nScope: User account passwords.\nRecommended Action:\n• Organizations have a system-enforced policy to establish a minimum password strength, to include a password length of 16 or more characters for all password-protected IT assets and all OT assets, when technically feasible. Organizations should consider leveraging passphrases and password managers to make it easier for users to maintain sufficiently long passwords. In instances where minimum password lengths are not technically feasible, compensating controls are applied and recorded, and all login attempts to those assets are logged. Assets that cannot support passwords of sufficient strength are prioritized for upgrade or replacement.",
+      "order": 15,
+      "props": {
+        "code": "3.B",
+        "cost": "Low",
+        "ease": "Simple",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "create-unique-credentials",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.C",
+      "title": "Create Unique Credentials",
+      "text": "Outcome: Adversaries are unable to reuse compromised credentials to move laterally across the organization, particularly between IT and OT networks.\nRisk Addressed: Adversaries can obtain and exploit account credentials to gain access, maintain persistence, escalate privileges, or evade defenses. These credentials can bypass network access controls for continuous access to remote systems and external services.\nScope: User accounts.\nRecommended Action:\n• Organizations create distinct and separate credentials for similar services and asset access across IT and OT networks. Users refrain from reusing passwords for their accounts, applications, and services. Additionally, system administrators and service/machine accounts have unique passwords that differ from those of regular user accounts.\n• No universal non-person entity (NPE) account passwords should be deployed. If NPE devices are used, leverage different passwords for each.\n• Role based accounts for IT and OT systems are utilized when possible.",
+      "order": 16,
+      "props": {
+        "code": "3.C",
+        "cost": "Low",
+        "ease": "Simple",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "revoking-credentials-for-departing-staff",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.D",
+      "title": "Revoking Credentials for Departing Staff",
+      "text": "Outcome: Prevent unauthorized access to organizational accounts or resources by former staff.\nRisk Addressed: Adversaries can exploit inactive accounts of former staff to evade detection.\nScope: Departing staff, who may include contractors, vendors, etc.\nRecommended Action:\n• Organizations should have a defined and enforced administrative process to off board staff (e.g., personnel, contractors, vendors). This process should include the return of all physical tokens and/or badges and the revocation of all access to systems and facilities.\n• Review user access and disable accounts when inactive for a specified period (e.g., 30 days). Ideally this review is conducted using an automated process and preset policies implemented via script or platform feature.",
+      "order": 17,
+      "props": {
+        "code": "3.D",
+        "cost": "Low",
+        "ease": "Moderate",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "monitor-unsuccessful-login-attempts",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.E",
+      "title": "Monitor Unsuccessful (Automated) Login Attempts",
+      "text": "Outcome: Protect organizations from automated, credential-based attacks.\nRisk Addressed: Adversaries might acquire and exploit default account credentials to gain access, maintain persistence, escalate privileges, or evade defenses.\nScope: Password-protected newly acquired and legacy IT and OT assets.\nRecommended Action:\n• All unsuccessful logins are captured and logged as directed by the organization's security policy. Security personnel are notified (e.g., by an alert) after a specific number of consecutive unsuccessful login attempts in a short period and a deviation from normal user behavior. This alert is logged and stored in the relevant security or ticketing system for retroactive analysis.",
+      "order": 18,
+      "props": {
+        "code": "3.E",
+        "cost": "Moderate",
+        "ease": "Moderate",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "implement-multi-factor-authentication",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.F",
+      "title": "Implement Multi-factor Authentication",
+      "text": "Outcome: Add a critical, additional layer of security to protect assets accounts.\nRisk Addressed: Adversaries without prior knowledge of legitimate credentials might try commonly used passwords across various accounts to gain access. They might also systematically guess passwords using repetitive or iterative methods.\nScope: Organizational assets with remote access, such as workstations and human-machine interfaces (HMIs), where safe and technically feasible.\nRecommended Action:\n• Organizations require MFA to access assets using the strongest available method, if MFA is available for that asset.\n• MFA options sorted by strength, high to low, are as follows:1. Phishing-resistant MFA (e.g., FIDO/WebAuthn or public key infrastructure [PKI]-based—see CISA guidance in “Support Resources”).2. If phishing-resistant MFA is not available, then mobile app-based soft tokens (preferably push notification with number matching).3. MFA via short message service (SMS) or voice is only used when no other options are possible.\n• IT: All IT accounts leverage MFA to access organizational resources. Prioritize accounts with highest risk, such as privileged administrative accounts for key IT systems.\n• OT: MFA is enabled on all accounts and systems that can be accessed remotely, including vendors/maintenance accounts, remotely accessible user and engineering workstations, and remotely accessible HMIs when available. If MFA is not available, remove remote access, introduce additional segmentation steps, and prioritize credential management.",
+      "order": 19,
+      "props": {
+        "code": "3.F",
+        "cost": "Moderate",
+        "ease": "Moderate",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "administrators-separate-user-and-privileged-accounts",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.G",
+      "title": "Administrators Maintain Separate User and Privileged Accounts",
+      "text": "Outcome: Make it harder for threat actors to gain access to administrator or privileged accounts, even if common user accounts are compromised.\nRisk Addressed: Adversaries might obtain and exploit credentials from existing accounts for initial access, persistence, privilege escalation, or defense evasion. These compromised credentials can bypass network access controls and provide continuous access to remote systems and external services.\nScope: Organizational assets, where safe and technically feasible.\nRecommended Action:\n• User accounts do not have administrator privileges. Administrators maintain separate user accounts for activities unrelated to their admin role, such as business email and web browsing. Privileges are re-evaluated on a recurring basis to validate continued need for a given set of permissions.\n• Separation of duties is maintained by distributing responsibilities across multiple individuals or roles to reduce the risk of unauthorized actions, errors, or fraud.",
+      "order": 20,
+      "props": {
+        "code": "3.G",
+        "cost": "Low",
+        "ease": "Simple",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "implement-least-privilege",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.H",
+      "title": "Implement the Principles of Least Privilege",
+      "text": "Outcome: Minimizes unauthorized access to systems, data, and processes, reduces human error, and prevents malicious actions; helping ensure the organization's sensitive information and critical assets remain protected.\nRisk Addressed: Unauthorized access to network resources and the potential for adversaries to move across systems undetected, compromising sensitive data and critical systems.\nScope: All organizational accounts.\nRecommended Action:\n• All user accounts, system roles, and processes operate with the minimum privileges necessary to perform their tasks.\n• Perform quarterly reviews of access permissions and role assignments to verify compliance with established policies.",
+      "order": 21,
+      "props": {
+        "code": "3.H",
+        "cost": "Low",
+        "ease": "Simple",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "implement-network-segmentation",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.I",
+      "title": "Implement Logical/Physical Network Segmentation",
+      "text": "Outcome: Limiting the impact(s) of a potential breach and preventing adversaries from accessing sensitive data, spaces, and/or critical infrastructure.\nRisk Addressed: If a network is compromised by an unauthorized user, a securely segregated network can contain malicious occurrences.\nScope: Organizational assets, where safe and technically feasible.\nRecommended Action:\n• Routers are placed between networks to create boundaries, increase the number of broadcast domains, and effectively filter users’ broadcast traffic. These boundaries can be used to contain security breaches by restricting traffic to separate segments and can even shut down segments of the network during an intrusion, restricting adversary access.\n• OT: When applicable, physically segment OT enclaves (e.g., data diodes).",
+      "order": 22,
+      "props": {
+        "code": "3.I",
+        "cost": "High",
+        "ease": "Complex",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "implement-cybersecurity-training",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.J",
+      "title": "Implement Cybersecurity Training",
+      "text": "Outcome: Organizational users learn and perform more secure behaviors.\nRisk Addressed: Train users on recognizing access or manipulation attempts by adversaries to lower the risk of successful spear phishing, social engineering, and other techniques that involve user interaction.\nScope: All employees, contractors, partners, suppliers, providers, and other users of the organization’s non-public resources.\nRecommended Action:\n• New employees receive initial cybersecurity training prior to accessing computer systems.\n• Provide at least annual cybersecurity training for all organizational users to train personnel in recognizing social engineering attempts and other common attacks, reporting attacks and suspicious activity, complying with acceptable use policies, and performing basic cyber hygiene tasks (e.g., choosing passwords, protecting credentials).\n• Identify the specialized roles within the organization that require additional cybersecurity training, such as physical and cybersecurity personnel, system administrators, finance personnel, senior leadership, and anyone with access to business-critical data. Provide role-based cybersecurity training to all those in specialized roles, including contractors, partners, suppliers, and other third parties.\n• OT: Personnel should receive security awareness and training for the OT environment. In addition, organizations should identify, document, and train all personnel who have significant OT roles and responsibilities.",
+      "order": 23,
+      "props": {
+        "code": "3.J",
+        "cost": "Low",
+        "ease": "Moderate",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "utilize-strong-encryption",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.K",
+      "title": "Utilize Strong Encryption",
+      "text": "Outcome: Encryption is deployed to maintain confidentiality and integrity of sensitive data across the organization's network to protect from unauthorized access.\nRisk Addressed: Adversaries can position themselves between networked devices to enable network sniffing and data manipulation, or to steal operational data from environments for personal gain or future operations.\nScope: Passwords, credentials, secrets, and other sensitive or controlled information.\nRecommended Action:\n• Use encryption, digital signatures, and cryptographic hashes to protect the confidentiality and integrity of network communications.\n• Identify critical electronic file types and data to protect while in transit and at rest. This may include personally identifiable information and sensitive, proprietary or trade secret information (e.g., PLC program code, robot programs, computer-aided drafting [CAD] or computer-aided manufacturing [MAC] files, operating manuals and documentation, electrical diagrams, network diagrams, historical production data).\n• Sensitive data, including passwords, are not electronically stored in plaintext anywhere in the organization and can only be accessed by authenticated and authorized users. Credentials are stored in a secure manner, such as with a credential/password manager.\n• OT: Use encryption for external connections and where latency issues would not result in an impact to operations.",
+      "order": 24,
+      "props": {
+        "code": "3.K",
+        "cost": "Moderate",
+        "ease": "Complex",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "enable-email-security",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.L",
+      "title": "Enable Email Security",
+      "text": "Outcome: Reduce risk from common email-based threats, such as spoofing, phishing, and interception.\nRisk Addressed: Adversaries might send victims emails with malicious attachments or links, aiming to run harmful code on their systems. They can also conduct phishing through third-party services like social media platforms.\nScope: All organizational email infrastructure.\nRecommended Action:\n• On all corporate email infrastructure (1) STARTTLS is enabled, (2) Sender Policy Framework (SPF) and DomainKeys Identified Mail (DKIM) are enabled, and (3) Domain-based Message Authentication, Reporting, and Conformance (DMARC) is enabled and set to “reject.”",
+      "order": 25,
+      "props": {
+        "code": "3.L",
+        "cost": "Low",
+        "ease": "Moderate",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "disable-autorun-and-macros-by-default",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.M",
+      "title": "Disable Autorun & Macros By Default",
+      "text": "Outcome: Reduce the risk from embedded macros and similar executable code.\nRisk Addressed: Adversaries rely on users to open malicious files to execute code. Social engineering tactics could be used to convince users to open such files.\nScope: All organizational assets.\nRecommended Action:\n• A system-enforced policy that disables macros, or similar embedded code, by default on all devices to prevent automatic execution of code or applications.\n• If macros must be enabled in specific circumstances, establish a policy for authorized users to request that macros are enabled on specific assets.\n• Autorun, or AutoPlay, should also be disabled by default to prevent unintentional code execution from sources such as USB or optical drives.",
+      "order": 26,
+      "props": {
+        "code": "3.M",
+        "cost": "Low",
+        "ease": "Simple",
+        "impact": "Moderate",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "establish-change-management-processes",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.N",
+      "title": "Establish Change Management Processes",
+      "text": "Outcome: Policies and procedures exist to manage system changes and configurations.\nRisk Addressed: Delayed, insufficient, or incomplete ability to maintain or restore functionality of critical devices and service operations.\nScope: Organizational assets.\nRecommended Action:\n• Implement policies and processes to develop, document, and maintain secure change management for technology platforms and enforce configuration restrictions to prevent unauthorized changes.\n• Technical configuration change control processes are in place, prohibiting unauthorized changes unless approved. Test and document proposed changes in a non-production environment and analyze potential security impacts before implementation.\n• OT: Implement limited functionality by permitting only specific functions, protocols, and services necessary for OT operations.",
+      "order": 27,
+      "props": {
+        "code": "3.N",
+        "cost": "Moderate",
+        "ease": "Complex",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "maintain-system-backups-and-restoration",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.O",
+      "title": "Maintain System Backups & Restoration Ability",
+      "text": "Outcome: Organizations reduce data loss and service disruption risks while efficiently managing, responding to, and recovering from incidents to maintain continuous service delivery.\nRisk Addressed: Adversaries can disrupt critical systems to halt the delivery of products or services. They can delete data and disable recovery services, preventing system recovery. Adversaries may turn off services designed to aid in recovering a corrupted system.\nScope: Organizational assets necessary for business operations.\nRecommended Action:\n• Develop a list of all maintained backups, including installation media, license keys, configuration information, and backup retention period of the information.\n• Back up critical operations systems in near-real-time, and frequently back up all systems necessary for operations on a regular schedule consistent with the needs of the organization.\n• Securely store backups offsite and offline. Test backups and recovery on a recurring basis, no less than once per year.\n• Before initiating restoration, validate the integrity of backups and other assets intended for restoration. This verification process is to ensure that data is intact, accurate, and reliable, minimizing the risk of data corruption during the restoration process.\n• Check restoration assets for indicators of compromise, file corruption, and other integrity issues before use.\n• Regularly test backup information to verify media reliability and information integrity.\n• OT: Stored information for OT assets includes, at a minimum, device configurations, roles, engineering drawings, and tools.",
+      "order": 28,
+      "props": {
+        "code": "3.O",
+        "cost": "High",
+        "ease": "Moderate",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "maintain-hardware-and-software-approval-process",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.P",
+      "title": "Maintain Hardware & Software Approval Process",
+      "text": "Outcome: Increase visibility into deployed technology assets and reduce the likelihood of breach by users installing unapproved hardware, firmware, or software.\nRisk Addressed: Adversaries can manipulate products or delivery mechanisms before they reach final users and attempt data or system compromise. They can target devices that move across industrial control systems and production networks.\nScope: Organizational assets.\nRecommended Action:\n• Implement an administrative policy and process that requires review, testing, and approval before new hardware, firmware, or software is installed or deployed.\n• Organizations maintain a list of approved hardware, firmware, and software that includes specification of approved versions, when technically feasible.\n• OT: Consider additional requirements for organizations with OT environments when deploying patches and updates. This includes testing and validation to ensure they do not impact operational capabilities or safety.",
+      "order": 29,
+      "props": {
+        "code": "3.P",
+        "cost": "Moderate",
+        "ease": "Moderate",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "maintain-log-collection-and-storage",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.Q",
+      "title": "Maintain Log Collection & Storage",
+      "text": "Outcome: Enhance visibility to detect and respond to cyber incidents while ensuring security logs are protected from unauthorized access and tampering.\nRisk Addressed: Delayed, insufficient, or incomplete ability to detect and respond to potential cyber incidents\nScope: Organizational assets on all assets, where safe and technically feasible.\nRecommended Action:\n• Administrative and security-focused logs (e.g., operating systems, applications, and services; intrusion detection systems/intrusion prevention systems; firewalls; data loss prevention; virtual private networks) are collected and stored for use in both detection and incident response activities (e.g., forensics).\n• Logs are stored in a central system, such as a security information and event management tool or central database and can only be accessed or modified by authorized and authenticated users. Logs are stored for a duration informed by risk or pertinent regulatory guidelines.\n• Security teams are notified when a critical log function is disabled.\n• OT: For OT assets where logs are non-standard or not available, network traffic and communications between those assets and other assets is collected.",
+      "order": 30,
+      "props": {
+        "code": "3.Q",
+        "cost": "Moderate",
+        "ease": "Moderate",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "prohibit-unauthorized-devices",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.R",
+      "title": "Prohibit Connection of Unauthorized Devices",
+      "text": "Outcome: Prevent malicious actors from achieving initial access or data exfiltration via unauthorized portable media devices.\nRisk Addressed: Adversaries might infiltrate systems, including disconnected or air-gapped networks, by copying malware to removable media such as USB drives.\nScope: Organizational assets.\nRecommended Action:\n• Organizations maintain policies and processes to ensure that unauthorized media and hardware are not connected to IT and OT assets, such as limiting use of USB devices and removable media.\n• OT: When feasible, establish procedures to remove, disable, or otherwise secure physical ports to prevent the connection of unauthorized devices or establish procedures for granting access through approved exceptions.",
+      "order": 31,
+      "props": {
+        "code": "3.R",
+        "cost": "Moderate",
+        "ease": "Complex",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "secure-internet-facing-devices",
+      "parent": "protect",
+      "kind": "goal",
+      "label": "3.S",
+      "title": "Secure Internet Facing Devices",
+      "text": "Outcome: Unauthorized users cannot gain an initial system foothold by exploiting known weaknesses in internet-facing assets.\nRisk Addressed: Adversaries might exploit weaknesses in internet-facing hosts or systems to gain initial network access, targeting software bugs, temporary glitches, or misconfigurations.\nScope: Organizational assets on the public internet.\nRecommended Action:\n• Minimize internet-facing assets whenever possible. Prioritize keeping software current with timely patches and updates. If unable to apply updates, consider removing that asset, or implement compensating controls to prevent common forms of exploitation. These controls may include network segmentation or firewalls.\n• All operating system applications, software and network protocols that are not necessary for mission-critical applications are disabled on internet-facing assets.\n• Network management interfaces (NMI’s) should never be exposed to the public internet and should only be accessible from within enterprise networks.\n• Logically segment enterprise networks and production networks, including cloud-based platforms, according to trust boundaries and platform types (e.g., IT, IoT, OT, mobile, guests), and only permit required communications between segments.",
+      "order": 32,
+      "props": {
+        "code": "3.S",
+        "cost": "Moderate",
+        "ease": "Complex",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "detect",
+      "kind": "function",
+      "label": "Detect",
+      "title": "Detect",
+      "order": 33,
+      "props": {
+        "code": "4",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "establish-malicious-code-detection",
+      "parent": "detect",
+      "kind": "goal",
+      "label": "4.A",
+      "title": "Establish Malicious Code Detection",
+      "text": "Outcome: Enables early threat identification, strengthens system integrity, provides insights for faster remediation, and minimizes downtime.\nRisk Addressed: Malicious software can involve payloads, droppers, backdoors, etc. Adversaries use malware to control remote machines, evade defenses, and execute post-compromise actions.\nScope: Organization-wide.\nRecommended Action:\n• Implement signature-based mechanisms (relying on known patterns or signatures of malicious code used by antivirus software to identify and block threats) and non-signature-based mechanisms (focusing behavior, heuristics, or anomalies) to detect and eradicate malicious code at system endpoints. Ensure antivirus software is updated, active, and configured to automatically scan emails and removable media (e.g., flash drives) for ransomware and other malware.\n• OT: Using antivirus software with OT devices may require special practices, including compatibility checks, change management, and performance impact metrics. These practices should be employed to test new signatures and new versions of malicious code protection solutions.",
+      "order": 34,
+      "props": {
+        "code": "4.A",
+        "cost": "Moderate",
+        "ease": "Moderate",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "identify-adverse-events",
+      "parent": "detect",
+      "kind": "goal",
+      "label": "4.B",
+      "title": "Identify Adverse Events",
+      "text": "Outcome: Organizations can identify adverse security events.\nRisk Addressed: Initial access, privilege escalation, and lateral movement.\nScope: Organization-wide.\nRecommended Action:\n• Ensure the organization has defined clear criteria and processes for adverse events. If an adverse event is suspected, follow the protocol outlined in the incident response plan to escalate the situation.\n• Automate event information analysis as much as possible to accelerate the investigative timeline for managing suspected adverse events. This will give analysts the time and capacity to mitigate these events effectively.\n• Conduct analyst role-specific training on the proper protocols and procedures to follow in the event of a suspected cyber incident.\n• OT: Organizations should account for OT-specific events and anomalies in their processes and environments. It’s important to recognize that certain tools and alerts for behaviors or events that could indicate an intrusion might actually be normal within the OT environment.",
+      "order": 35,
+      "props": {
+        "code": "4.B",
+        "cost": "Moderate",
+        "ease": "Complex",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "respond",
+      "kind": "function",
+      "label": "Respond",
+      "title": "Respond",
+      "order": 36,
+      "props": {
+        "code": "5",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "establish-incident-communication-procedures",
+      "parent": "respond",
+      "kind": "goal",
+      "label": "5.A",
+      "title": "Establish Incident Communication Procedures",
+      "text": "Outcome: Coordinate crisis communication methods between internal and external organization partners and critical suppliers.\nRisk Addressed: Without established communication procedures, incidents can disrupt coordination among response teams, slowing incident resolution, increasing downtime, and amplifying overall damage.\nScope: Organization-wide.\nRecommended Action:\n• Design a communications plan that identifies stakeholders and mechanisms for coordination and communications during an incident.\n• Collaborate with stakeholders and securely share information consistent with response plans and information-sharing agreements. Priorities for sharing information include preventing the spread of infections to other systems and networks.\n• Regularly update senior leadership on the status of major incidents.\n• Notify human resources when malicious insider activity occurs.\n• Establish and follow media communications procedures for incident response that comply with the organization’s policies on media interaction and information disclosure.",
+      "order": 37,
+      "props": {
+        "code": "5.A",
+        "cost": "Low",
+        "ease": "Moderate",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "establish-incident-reporting-procedures",
+      "parent": "respond",
+      "kind": "goal",
+      "label": "5.B",
+      "title": "Establish Incident Reporting Procedures",
+      "text": "Outcome: CISA and other organizations are better able to provide assistance or understand the broader scope of a cyber incident.\nRisk Addressed: Without timely incident reporting, CISA and other groups are less able to assist affected organizations and lack critical insight into the broader threat landscape, such as whether a broader attack is occurring against a specific sector.\nScope: Organization-wide.\nRecommended Action:\n• Organizations maintain policy and procedures on to whom and how to report all confirmed cybersecurity incidents to appropriate external entities (e.g., state/federal regulators or sector risk management agencies [SRMAs] as required, information sharing and analysis centers [ISACs], information sharing and analysis organizations [ISAOs], and CISA).\n• Known incidents are reported to CISA as well as other necessary parties within time frames directed by applicable regulatory guidance or in the absence of guidance, as soon as safely feasible.",
+      "order": 38,
+      "props": {
+        "code": "5.B",
+        "cost": "Moderate",
+        "ease": "Moderate",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "recover",
+      "kind": "function",
+      "label": "Recover",
+      "title": "Recover",
+      "order": 39,
+      "props": {
+        "code": "6",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    },
+    {
+      "id": "incident-planning-and-preparedness",
+      "parent": "recover",
+      "kind": "goal",
+      "label": "6.A",
+      "title": "Incident Planning and Preparedness",
+      "text": "Outcome: Organizations are capable of safely and effectively recovering from a cybersecurity incident.\nRisk Addressed: Disruption to the availability of an asset, service, or system.\nScope: Organizational assets.\nRecommended Action:\n• Execute plans to recover and restore service to business- or mission-critical assets or systems that might be impacted by a cybersecurity incident. This may include the ability to execute mission essential functions in a degraded manner without access to critical assets or even internet access (e.g., shift to paper-based operations, radio communications, etc.)\n• Complete post-incident analysis to identify areas for improvement and refine the incident response plan. Focus on incorporating lessons learned, enhancing detection and response capabilities, updating policies and procedures including training, and ensuring that all stakeholders are informed of the changes.",
+      "order": 40,
+      "props": {
+        "code": "6.A",
+        "cost": "Moderate",
+        "ease": "Complex",
+        "impact": "High",
+        "url": "https://www.cisa.gov/cybersecurity-performance-goals-2-0-cpg-2-0"
+      }
+    }
+  ]
+}

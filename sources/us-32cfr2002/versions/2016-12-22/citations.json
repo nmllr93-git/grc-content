@@ -1,0 +1,3030 @@
+{
+  "source": "us-32cfr2002",
+  "version": "2016-12-22",
+  "upstream": {
+    "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-18/title-32.xml?part=2002",
+    "sha256": "3c595476a48f2b16cec4aacc6d5e78588dafa7ddf4d4c56a5c6bbb2641a1e930",
+    "retrievedAt": "2026-12-22T21:34:42.6707824+00:00",
+    "publisherVersion": "eCFR up to date as of 2026-12-18"
+  },
+  "items": [
+    {
+      "id": "32 CFR Part 2002",
+      "kind": "part",
+      "label": "32 CFR Part 2002",
+      "title": "CONTROLLED UNCLASSIFIED INFORMATION (CUI)",
+      "order": 1,
+      "props": {
+        "authority": "E.O. 13556, 75 FR 68675, 3 CFR, 2010 Comp., pp. 267-270.",
+        "source-note": "81 FR 63336, Sept. 14, 2016, unless otherwise noted."
+      }
+    },
+    {
+      "id": "32 CFR Part 2002 Subpart A",
+      "parent": "32 CFR Part 2002",
+      "kind": "subpart",
+      "label": "32 CFR Part 2002 Subpart A",
+      "title": "General Information",
+      "order": 2
+    },
+    {
+      "id": "32 CFR 2002.1",
+      "parent": "32 CFR Part 2002 Subpart A",
+      "kind": "section",
+      "label": "32 CFR 2002.1",
+      "title": "Purpose and scope",
+      "order": 3
+    },
+    {
+      "id": "32 CFR 2002.1(a)",
+      "parent": "32 CFR 2002.1",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.1(a)",
+      "text": "This part describes the executive branch's Controlled Unclassified Information (CUI) Program (the CUI Program) and establishes policy for designating, handling, and decontrolling information that qualifies as CUI.",
+      "order": 4
+    },
+    {
+      "id": "32 CFR 2002.1(b)",
+      "parent": "32 CFR 2002.1",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.1(b)",
+      "text": "The CUI Program standardizes the way the executive branch handles information that requires protection under laws, regulations, or Government-wide policies, but that does not qualify as classified under Executive Order 13526, Classified National Security Information, December 29, 2009 (3 CFR, 2010 Comp., p. 298), or any predecessor or successor order, or the Atomic Energy Act of 1954 (42 U.S.C. 2011, et seq.), as amended.",
+      "order": 5
+    },
+    {
+      "id": "32 CFR 2002.1(c)",
+      "parent": "32 CFR 2002.1",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.1(c)",
+      "text": "All unclassified information throughout the executive branch that requires any safeguarding or dissemination control is CUI. Law, regulation (to include this part), or Government-wide policy must require or permit such controls. Agencies therefore may not implement safeguarding or dissemination controls for any unclassified information other than those controls consistent with the CUI Program.",
+      "order": 6
+    },
+    {
+      "id": "32 CFR 2002.1(d)",
+      "parent": "32 CFR 2002.1",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.1(d)",
+      "text": "Prior to the CUI Program, agencies often employed ad hoc, agency-specific policies, procedures, and markings to handle this information. This patchwork approach caused agencies to mark and handle information inconsistently, implement unclear or unnecessarily restrictive disseminating policies, and create obstacles to sharing information.",
+      "order": 7
+    },
+    {
+      "id": "32 CFR 2002.1(e)",
+      "parent": "32 CFR 2002.1",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.1(e)",
+      "text": "An executive branch-wide CUI policy balances the need to safeguard CUI with the public interest in sharing information appropriately and without unnecessary burdens.",
+      "order": 8
+    },
+    {
+      "id": "32 CFR 2002.1(f)",
+      "parent": "32 CFR 2002.1",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.1(f)",
+      "text": "This part applies to all executive branch agencies that designate or handle information that meets the standards for CUI. This part does not apply directly to non-executive branch entities, but it does apply indirectly to non-executive branch CUI recipients, through incorporation into agreements (see §§ 2002.4(c) and 2002.16(a) for more information).",
+      "order": 9
+    },
+    {
+      "id": "32 CFR 2002.1(g)",
+      "parent": "32 CFR 2002.1",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.1(g)",
+      "text": "This part rescinds Controlled Unclassified Information (CUI) Office Notice 2011-01: Initial Implementation Guidance for Executive Order 13556 (June 9, 2011).",
+      "order": 10
+    },
+    {
+      "id": "32 CFR 2002.1(h)",
+      "parent": "32 CFR 2002.1",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.1(h)",
+      "text": "This part creates no right or benefit, substantive or procedural, enforceable by law or in equity by any party against the United States, its departments, agencies, or entities, its officers, employees, or agents, or any other person.",
+      "order": 11
+    },
+    {
+      "id": "32 CFR 2002.1(i)",
+      "parent": "32 CFR 2002.1",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.1(i)",
+      "text": "This part, which contains the CUI Executive Agent (EA)'s control policy, overrides agency-specific or ad hoc requirements when they conflict. This part does not alter, limit, or supersede a requirement stated in laws, regulations, or Government-wide policies or impede the statutory authority of agency heads.",
+      "order": 12
+    },
+    {
+      "id": "32 CFR 2002.2",
+      "parent": "32 CFR Part 2002 Subpart A",
+      "kind": "section",
+      "label": "32 CFR 2002.2",
+      "title": "Incorporation by reference",
+      "order": 13
+    },
+    {
+      "id": "32 CFR 2002.2(a)",
+      "parent": "32 CFR 2002.2",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.2(a)",
+      "text": "NARA incorporates certain material by reference into this part with the approval of the Director of the Federal Register under 5 U.S.C. 552(a) and 1 CFR part 51. To enforce any edition other than that specified in this section, NARA must publish notice of change in the Federal Register and the material must be available to the public. You may inspect all approved material incorporated by reference at NARA's textual research room, located at National Archives and Records Administration; 8601 Adelphi Road; Room 2000; College Park, MD 20740-6001. To arrange to inspect this approved material at NARA, contact NARA's Regulation Comments Desk (Strategy and Performance Division (SP)) by email at regulation_comments@nara.gov or by telephone at 301.837.3151. All approved material is available from the sources listed below. You may also inspect approved material at the Office of the Federal Register (OFR). For information on the availability of this material at the OFR, call 202-741-6030 or go to http://www.archives.gov/federal_register/code_of_federal_regulations/ibr_locations.html.",
+      "order": 14
+    },
+    {
+      "id": "32 CFR 2002.2(b)",
+      "parent": "32 CFR 2002.2",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.2(b)",
+      "text": "The National Institute of Standards and Technology (NIST), by mail at 100 Bureau Drive, Stop 1070; Gaithersburg, MD 20899-1070, by email at inquiries@nist.gov, by phone at (301) 975-NIST (6478) or Federal Relay Service (800) 877-8339 (TTY), or online at http://nist.gov/publication-portal.cfm.",
+      "order": 15
+    },
+    {
+      "id": "32 CFR 2002.2(b)(1)",
+      "parent": "32 CFR 2002.2(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.2(b)(1)",
+      "text": "FIPS PUB 199, Standards for Security Categorization of Federal Information and Information Systems, February 2004. IBR approved for §§ 2002.14(c) and (g), and 2002.16(c).",
+      "order": 16
+    },
+    {
+      "id": "32 CFR 2002.2(b)(2)",
+      "parent": "32 CFR 2002.2(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.2(b)(2)",
+      "text": "FIPS PUB 200, Minimum Security Requirements for Federal Information and Information Systems, March 2006. IBR approved for §§ 2002.14(c) and (g), and 2002.16(c).",
+      "order": 17
+    },
+    {
+      "id": "32 CFR 2002.2(b)(3)",
+      "parent": "32 CFR 2002.2(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.2(b)(3)",
+      "text": "NIST Special Publication 800-53, Security and Privacy Controls for Federal Information Systems and Organizations, Revision 4, April 2013 (includes updates as of 01-22-2015), (NIST SP 800-53). IBR approved for §§ 2002.14(c), (e), (f), and (g), and 2002.16(c).",
+      "order": 18
+    },
+    {
+      "id": "32 CFR 2002.2(b)(4)",
+      "parent": "32 CFR 2002.2(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.2(b)(4)",
+      "text": "NIST Special Publication 800-88, Guidelines for Media Sanitization, Revision 1, December 2014, (NIST SP 800-88). IBR approved for § 2002.14(f).",
+      "order": 19
+    },
+    {
+      "id": "32 CFR 2002.2(b)(5)",
+      "parent": "32 CFR 2002.2(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.2(b)(5)",
+      "text": "NIST Special Publication 800-171, Protecting Controlled Unclassified Information in Nonfederal Systems and Organizations, June 2015 (includes updates as of January 14, 2016), (NIST SP 800-171). IBR approved for § 2002.14(h).",
+      "order": 20
+    },
+    {
+      "id": "32 CFR 2002.4",
+      "parent": "32 CFR Part 2002 Subpart A",
+      "kind": "section",
+      "label": "32 CFR 2002.4",
+      "title": "Definitions",
+      "text": "As used in this part:",
+      "order": 21
+    },
+    {
+      "id": "32 CFR 2002.4(a)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(a)",
+      "text": "Agency (also Federal agency, executive agency, executive branch agency) is any “executive agency,” as defined in 5 U.S.C. 105; the United States Postal Service; and any other independent entity within the executive branch that designates or handles CUI.",
+      "order": 22
+    },
+    {
+      "id": "32 CFR 2002.4(b)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(b)",
+      "text": "Agency CUI policies are the policies the agency enacts to implement the CUI Program within the agency. They must be in accordance with the Order, this part, and the CUI Registry and approved by the CUI EA.",
+      "order": 23
+    },
+    {
+      "id": "32 CFR 2002.4(c)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(c)",
+      "text": "Agreements and arrangements are any vehicle that sets out specific CUI handling requirements for contractors and other information-sharing partners when the arrangement with the other party involves CUI. Agreements and arrangements include, but are not limited to, contracts, grants, licenses, certificates, memoranda of agreement/arrangement or understanding, and information-sharing agreements or arrangements. When disseminating or sharing CUI with non-executive branch entities, agencies should enter into written agreements or arrangements that include CUI provisions whenever feasible (see § 2002.16(a)(5) and (6) for details). When sharing information with foreign entities, agencies should enter agreements or arrangements when feasible (see § 2002.16(a)(5)(iii) and (a)(6) for details).",
+      "order": 24
+    },
+    {
+      "id": "32 CFR 2002.4(d)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(d)",
+      "text": "Authorized holder is an individual, agency, organization, or group of users that is permitted to designate or handle CUI, in accordance with this part.",
+      "order": 25
+    },
+    {
+      "id": "32 CFR 2002.4(e)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(e)",
+      "text": "Classified information is information that Executive Order 13526, “Classified National Security Information,” December 29, 2009 (3 CFR, 2010 Comp., p. 298), or any predecessor or successor order, or the Atomic Energy Act of 1954, as amended, requires agencies to mark with classified markings and protect against unauthorized disclosure.",
+      "order": 26
+    },
+    {
+      "id": "32 CFR 2002.4(f)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(f)",
+      "text": "Controlled environment is any area or space an authorized holder deems to have adequate physical or procedural controls (e.g., barriers or managed access controls) to protect CUI from unauthorized access or disclosure.",
+      "order": 27
+    },
+    {
+      "id": "32 CFR 2002.4(g)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(g)",
+      "text": "Control level is a general term that indicates the safeguarding and disseminating requirements associated with CUI Basic and CUI Specified.",
+      "order": 28
+    },
+    {
+      "id": "32 CFR 2002.4(h)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(h)",
+      "text": "Controlled Unclassified Information (CUI) is information the Government creates or possesses, or that an entity creates or possesses for or on behalf of the Government, that a law, regulation, or Government-wide policy requires or permits an agency to handle using safeguarding or dissemination controls. However, CUI does not include classified information (see paragraph (e) of this section) or information a non-executive branch entity possesses and maintains in its own systems that did not come from, or was not created or possessed by or for, an executive branch agency or an entity acting for an agency. Law, regulation, or Government-wide policy may require or permit safeguarding or dissemination controls in three ways: Requiring or permitting agencies to control or protect the information but providing no specific controls, which makes the information CUI Basic; requiring or permitting agencies to control or protect the information and providing specific controls for doing so, which makes the information CUI Specified; or requiring or permitting agencies to control the information and specifying only some of those controls, which makes the information CUI Specified, but with CUI Basic controls where the authority does not specify.",
+      "order": 29
+    },
+    {
+      "id": "32 CFR 2002.4(i)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(i)",
+      "text": "Controls are safeguarding or dissemination controls that a law, regulation, or Government-wide policy requires or permits agencies to use when handling CUI. The authority may specify the controls it requires or permits the agency to apply, or the authority may generally require or permit agencies to control the information (in which case, the agency applies controls from the Order, this part, and the CUI Registry).",
+      "order": 30
+    },
+    {
+      "id": "32 CFR 2002.4(j)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(j)",
+      "text": "CUI Basic is the subset of CUI for which the authorizing law, regulation, or Government-wide policy does not set out specific handling or dissemination controls. Agencies handle CUI Basic according to the uniform set of controls set forth in this part and the CUI Registry. CUI Basic differs from CUI Specified (see definition for CUI Specified in this section), and CUI Basic controls apply whenever CUI Specified ones do not cover the involved CUI.",
+      "order": 31
+    },
+    {
+      "id": "32 CFR 2002.4(k)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(k)",
+      "text": "CUI categories and subcategories are those types of information for which laws, regulations, or Government-wide policies require or permit agencies to exercise safeguarding or dissemination controls, and which the CUI EA has approved and listed in the CUI Registry. The controls for any CUI Basic categories and any CUI Basic subcategories are the same, but the controls for CUI Specified categories and subcategories can differ from CUI Basic ones and from each other. A CUI category may be Specified, while some or all of its subcategories may not be, and vice versa. If dealing with CUI that falls into a CUI Specified category or subcategory, review the controls for that category or subcategory on the CUI Registry. Also consult the agency's CUI policy for specific direction from the Senior Agency Official.",
+      "order": 32
+    },
+    {
+      "id": "32 CFR 2002.4(l)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(l)",
+      "text": "CUI category or subcategory markings are the markings approved by the CUI EA for the categories and subcategories listed in the CUI Registry.",
+      "order": 33
+    },
+    {
+      "id": "32 CFR 2002.4(m)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(m)",
+      "text": "CUI Executive Agent (EA) is the National Archives and Records Administration (NARA), which implements the executive branch-wide CUI Program and oversees Federal agency actions to comply with the Order. NARA has delegated this authority to the Director of the Information Security Oversight Office (ISOO).",
+      "order": 34
+    },
+    {
+      "id": "32 CFR 2002.4(n)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(n)",
+      "text": "CUI Program is the executive branch-wide program to standardize CUI handling by all Federal agencies. The Program includes the rules, organization, and procedures for CUI, established by the Order, this part, and the CUI Registry.",
+      "order": 35
+    },
+    {
+      "id": "32 CFR 2002.4(o)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(o)",
+      "text": "CUI Program manager is an agency official, designated by the agency head or CUI SAO, to serve as the official representative to the CUI EA on the agency's day-to-day CUI Program operations, both within the agency and in interagency contexts.",
+      "order": 36
+    },
+    {
+      "id": "32 CFR 2002.4(p)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(p)",
+      "text": "CUI Registry is the online repository for all information, guidance, policy, and requirements on handling CUI, including everything issued by the CUI EA other than this part. Among other information, the CUI Registry identifies all approved CUI categories and subcategories, provides general descriptions for each, identifies the basis for controls, establishes markings, and includes guidance on handling procedures.",
+      "order": 37
+    },
+    {
+      "id": "32 CFR 2002.4(q)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(q)",
+      "text": "CUI senior agency official (SAO) is a senior official designated in writing by an agency head and responsible to that agency head for implementation of the CUI Program within that agency. The CUI SAO is the primary point of contact for official correspondence, accountability reporting, and other matters of record between the agency and the CUI EA.",
+      "order": 38
+    },
+    {
+      "id": "32 CFR 2002.4(r)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(r)",
+      "text": "CUI Specified is the subset of CUI in which the authorizing law, regulation, or Government-wide policy contains specific handling controls that it requires or permits agencies to use that differ from those for CUI Basic. The CUI Registry indicates which laws, regulations, and Government-wide policies include such specific requirements. CUI Specified controls may be more stringent than, or may simply differ from, those required by CUI Basic; the distinction is that the underlying authority spells out specific controls for CUI Specified information and does not for CUI Basic information. CUI Basic controls apply to those aspects of CUI Specified where the authorizing laws, regulations, and Government-wide policies do not provide specific guidance.",
+      "order": 39
+    },
+    {
+      "id": "32 CFR 2002.4(s)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(s)",
+      "text": "Decontrolling occurs when an authorized holder, consistent with this part and the CUI Registry, removes safeguarding or dissemination controls from CUI that no longer requires such controls. Decontrol may occur automatically or through agency action. See § 2002.18.",
+      "order": 40
+    },
+    {
+      "id": "32 CFR 2002.4(t)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(t)",
+      "text": "DesignatingCUI occurs when an authorized holder, consistent with this part and the CUI Registry, determines that a specific item of information falls into a CUI category or subcategory. The authorized holder who designates the CUI must make recipients aware of the information's CUI status in accordance with this part.",
+      "order": 41
+    },
+    {
+      "id": "32 CFR 2002.4(u)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(u)",
+      "text": "Designating agency is the executive branch agency that designates or approves the designation of a specific item of information as CUI.",
+      "order": 42
+    },
+    {
+      "id": "32 CFR 2002.4(v)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(v)",
+      "text": "Disseminating occurs when authorized holders provide access, transmit, or transfer CUI to other authorized holders through any means, whether internal or external to an agency.",
+      "order": 43
+    },
+    {
+      "id": "32 CFR 2002.4(w)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(w)",
+      "text": "Document means any tangible thing which constitutes or contains information, and means the original and any copies (whether different from the originals because of notes made on such copies or otherwise) of all writings of every kind and description over which an agency has authority, whether inscribed by hand or by mechanical, facsimile, electronic, magnetic, microfilm, photographic, or other means, as well as phonic or visual reproductions or oral statements, conversations, or events, and including, but not limited to: Correspondence, email, notes, reports, papers, files, manuals, books, pamphlets, periodicals, letters, memoranda, notations, messages, telegrams, cables, facsimiles, records, studies, working papers, accounting papers, contracts, licenses, certificates, grants, agreements, computer disks, computer tapes, telephone logs, computer mail, computer printouts, worksheets, sent or received communications of any kind, teletype messages, agreements, diary entries, calendars and journals, printouts, drafts, tables, compilations, tabulations, recommendations, accounts, work papers, summaries, address books, other records and recordings or transcriptions of conferences, meetings, visits, interviews, discussions, or telephone conversations, charts, graphs, indexes, tapes, minutes, contracts, leases, invoices, records of purchase or sale correspondence, electronic or other transcription of taping of personal conversations or conferences, and any written, printed, typed, punched, taped, filmed, or graphic matter however produced or reproduced. Document also includes the file, folder, exhibits, and containers, the labels on them, and any metadata, associated with each original or copy. Document also includes voice records, film, tapes, video tapes, email, personal computer files, electronic matter, and other data compilations from which information can be obtained, including materials used in data processing.",
+      "order": 44
+    },
+    {
+      "id": "32 CFR 2002.4(x)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(x)",
+      "text": "Federal information system is an information system used or operated by an agency or by a contractor of an agency or other organization on behalf of an agency. 44 U.S.C. 3554(a)(1)(A)(ii).",
+      "order": 45
+    },
+    {
+      "id": "32 CFR 2002.4(y)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(y)",
+      "text": "Foreign entity is a foreign government, an international organization of governments or any element thereof, an international or foreign public or judicial body, or an international or foreign private or non-governmental organization.",
+      "order": 46
+    },
+    {
+      "id": "32 CFR 2002.4(z)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(z)",
+      "text": "Formerly Restricted Data (FRD) is a type of information classified under the Atomic Energy Act, and defined in 10 CFR 1045, Nuclear Classification and Declassification.",
+      "order": 47
+    },
+    {
+      "id": "32 CFR 2002.4(aa)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(aa)",
+      "text": "Handling is any use of CUI, including but not limited to marking, safeguarding, transporting, disseminating, re-using, and disposing of the information.",
+      "order": 48
+    },
+    {
+      "id": "32 CFR 2002.4(bb)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(bb)",
+      "text": "Lawful Government purpose is any activity, mission, function, operation, or endeavor that the U.S. Government authorizes or recognizes as within the scope of its legal authorities or the legal authorities of non-executive branch entities (such as state and local law enforcement).",
+      "order": 49
+    },
+    {
+      "id": "32 CFR 2002.4(cc)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(cc)",
+      "text": "Legacy material is unclassified information that an agency marked as restricted from access or dissemination in some way, or otherwise controlled, prior to the CUI Program.",
+      "order": 50
+    },
+    {
+      "id": "32 CFR 2002.4(dd)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(dd)",
+      "text": "Limited dissemination control is any CUI EA-approved control that agencies may use to limit or specify CUI dissemination.",
+      "order": 51
+    },
+    {
+      "id": "32 CFR 2002.4(ee)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(ee)",
+      "text": "Misuse of CUI occurs when someone uses CUI in a manner not in accordance with the policy contained in the Order, this part, the CUI Registry, agency CUI policy, or the applicable laws, regulations, and Government-wide policies that govern the affected information. This may include intentional violations or unintentional errors in safeguarding or disseminating CUI. This may also include designating or marking information as CUI when it does not qualify as CUI.",
+      "order": 52
+    },
+    {
+      "id": "32 CFR 2002.4(ff)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(ff)",
+      "text": "National Security System is a special type of information system (including telecommunications systems) whose function, operation, or use is defined in National Security Directive 42 and 44 U.S.C. 3542(b)(2).",
+      "order": 53
+    },
+    {
+      "id": "32 CFR 2002.4(gg)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(gg)",
+      "text": "Non-executive branch entity is a person or organization established, operated, and controlled by individual(s) acting outside the scope of any official capacity as officers, employees, or agents of the executive branch of the Federal Government. Such entities may include: Elements of the legislative or judicial branches of the Federal Government; state, interstate, tribal, or local government elements; and private organizations. Non-executive branch entity does not include foreign entities as defined in this part, nor does it include individuals or organizations when they receive CUI information pursuant to federal disclosure laws, including the Freedom of Information Act (FOIA) and the Privacy Act of 1974.",
+      "order": 54
+    },
+    {
+      "id": "32 CFR 2002.4(hh)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(hh)",
+      "text": "On behalf of an agency occurs when a non-executive branch entity uses or operates an information system or maintains or collects information for the purpose of processing, storing, or transmitting Federal information, and those activities are not incidental to providing a service or product to the Government.",
+      "order": 55
+    },
+    {
+      "id": "32 CFR 2002.4(ii)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(ii)",
+      "text": "Order is Executive Order 13556, Controlled Unclassified Information, November 4, 2010 (3 CFR, 2011 Comp., p. 267), or any successor order.",
+      "order": 56
+    },
+    {
+      "id": "32 CFR 2002.4(jj)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(jj)",
+      "text": "Portion is ordinarily a section within a document, and may include subjects, titles, graphics, tables, charts, bullet statements, sub-paragraphs, bullets points, or other sections.",
+      "order": 57
+    },
+    {
+      "id": "32 CFR 2002.4(kk)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(kk)",
+      "text": "Protection includes all controls an agency applies or must apply when handling information that qualifies as CUI.",
+      "order": 58
+    },
+    {
+      "id": "32 CFR 2002.4(ll)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(ll)",
+      "text": "Public release occurs when the agency that originally designated particular information as CUI makes that information available to the public through the agency's official public release processes. Disseminating CUI to non-executive branch entities as authorized does not constitute public release. Releasing information to an individual pursuant to the Privacy Act of 1974 or disclosing it in response to a FOIA request also does not automatically constitute public release, although it may if that agency ties such actions to its official public release processes. Even though an agency may disclose some CUI to a member of the public, the Government must still control that CUI unless the agency publicly releases it through its official public release processes.",
+      "order": 59
+    },
+    {
+      "id": "32 CFR 2002.4(mm)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(mm)",
+      "text": "Records are agency records and Presidential papers or Presidential records (or Vice-Presidential), as those terms are defined in 44 U.S.C. 3301 and 44 U.S.C. 2201 and 2207. Records also include such items created or maintained by a Government contractor, licensee, certificate holder, or grantee that are subject to the sponsoring agency's control under the terms of the entity's agreement with the agency.",
+      "order": 60
+    },
+    {
+      "id": "32 CFR 2002.4(nn)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(nn)",
+      "text": "Required or permitted (by a law, regulation, or Government-wide policy) is the basis by which information may qualify as CUI. If a law, regulation, or Government-wide policy requires that agencies exercise safeguarding or dissemination controls over certain information, or specifically permits agencies the discretion to do so, then that information qualifies as CUI. The term 'specifically permits' in this context can include language such as “is exempt from” applying certain information release or disclosure requirements, “may” release or disclose the information, “may not be required to” release or disclose the information, “is responsible for protecting” the information, and similar specific but indirect, forms of granting the agency discretion regarding safeguarding or dissemination controls. This does not include general agency or agency head authority and discretion to make decisions, risk assessments, or other broad agency authorities, discretions, and powers, regardless of the source. The CUI Registry reflects all appropriate authorizing authorities.",
+      "order": 61
+    },
+    {
+      "id": "32 CFR 2002.4(oo)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(oo)",
+      "text": "Restricted Data (RD) is a type of information classified under the Atomic Energy Act, defined in 10 CFR part 1045, Nuclear Classification and Declassification.",
+      "order": 62
+    },
+    {
+      "id": "32 CFR 2002.4(pp)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(pp)",
+      "text": "Re-use means incorporating, restating, or paraphrasing information from its originally designated form into a newly created document.",
+      "order": 63
+    },
+    {
+      "id": "32 CFR 2002.4(qq)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(qq)",
+      "text": "Self-inspection is an agency's internally managed review and evaluation of its activities to implement the CUI Program.",
+      "order": 64
+    },
+    {
+      "id": "32 CFR 2002.4(rr)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(rr)",
+      "text": "Unauthorized disclosure occurs when an authorized holder of CUI intentionally or unintentionally discloses CUI without a lawful Government purpose, in violation of restrictions imposed by safeguarding or dissemination controls, or contrary to limited dissemination controls.",
+      "order": 65
+    },
+    {
+      "id": "32 CFR 2002.4(ss)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(ss)",
+      "text": "Uncontrolled unclassified information is information that neither the Order nor the authorities governing classified information cover as protected. Although this information is not controlled or classified, agencies must still handle it in accordance with Federal Information Security Modernization Act (FISMA) requirements.",
+      "order": 66
+    },
+    {
+      "id": "32 CFR 2002.4(tt)",
+      "parent": "32 CFR 2002.4",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.4(tt)",
+      "text": "Working papers are documents or materials, regardless of form, that an agency or user expects to revise prior to creating a finished product.",
+      "order": 67
+    },
+    {
+      "id": "32 CFR 2002.6",
+      "parent": "32 CFR Part 2002 Subpart A",
+      "kind": "section",
+      "label": "32 CFR 2002.6",
+      "title": "CUI Executive Agent (EA)",
+      "order": 68
+    },
+    {
+      "id": "32 CFR 2002.6(a)",
+      "parent": "32 CFR 2002.6",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.6(a)",
+      "text": "Section 2(c) of the Order designates NARA as the CUI Executive Agent (EA) to implement the Order and to oversee agency efforts to comply with the Order, this part, and the CUI Registry.",
+      "order": 69
+    },
+    {
+      "id": "32 CFR 2002.6(b)",
+      "parent": "32 CFR 2002.6",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.6(b)",
+      "text": "NARA has delegated the CUI EA responsibilities to the Director of ISOO. Under this authority, ISOO staff carry out CUI oversight responsibilities and manage the Federal CUI program.",
+      "order": 70
+    },
+    {
+      "id": "32 CFR 2002.8",
+      "parent": "32 CFR Part 2002 Subpart A",
+      "kind": "section",
+      "label": "32 CFR 2002.8",
+      "title": "Roles and responsibilities",
+      "order": 71
+    },
+    {
+      "id": "32 CFR 2002.8(a)",
+      "parent": "32 CFR 2002.8",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(a)",
+      "text": "The CUI EA:",
+      "order": 72
+    },
+    {
+      "id": "32 CFR 2002.8(a)(1)",
+      "parent": "32 CFR 2002.8(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(a)(1)",
+      "text": "Develops and issues policy, guidance, and other materials, as needed, to implement the Order, the CUI Registry, and this part, and to establish and maintain the CUI Program;",
+      "order": 73
+    },
+    {
+      "id": "32 CFR 2002.8(a)(2)",
+      "parent": "32 CFR 2002.8(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(a)(2)",
+      "text": "Consults with affected agencies, Government-wide policy bodies, State, local, Tribal, and private sector partners, and representatives of the public on matters pertaining to CUI as needed;",
+      "order": 74
+    },
+    {
+      "id": "32 CFR 2002.8(a)(3)",
+      "parent": "32 CFR 2002.8(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(a)(3)",
+      "text": "Establishes, convenes, and chairs the CUI Advisory Council (the Council) to address matters pertaining to the CUI Program. The CUI EA consults with affected agencies to develop and document the Council's structure and procedures, and submits the details to OMB for approval;",
+      "order": 75
+    },
+    {
+      "id": "32 CFR 2002.8(a)(4)",
+      "parent": "32 CFR 2002.8(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(a)(4)",
+      "text": "Reviews and approves agency policies implementing this part to ensure their consistency with the Order, this part, and the CUI Registry;",
+      "order": 76
+    },
+    {
+      "id": "32 CFR 2002.8(a)(5)",
+      "parent": "32 CFR 2002.8(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(a)(5)",
+      "text": "Reviews, evaluates, and oversees agencies' actions to implement the CUI Program, to ensure compliance with the Order, this part, and the CUI Registry;",
+      "order": 77
+    },
+    {
+      "id": "32 CFR 2002.8(a)(6)",
+      "parent": "32 CFR 2002.8(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(a)(6)",
+      "text": "Establishes a management and planning framework, including associated deadlines for phased implementation, based on agency compliance plans submitted pursuant to section 5(b) of the Order, and in consultation with affected agencies and OMB;",
+      "order": 78
+    },
+    {
+      "id": "32 CFR 2002.8(a)(7)",
+      "parent": "32 CFR 2002.8(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(a)(7)",
+      "text": "Approves categories and subcategories of CUI as needed and publishes them in the CUI Registry;",
+      "order": 79
+    },
+    {
+      "id": "32 CFR 2002.8(a)(8)",
+      "parent": "32 CFR 2002.8(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(a)(8)",
+      "text": "Maintains and updates the CUI Registry as needed;",
+      "order": 80
+    },
+    {
+      "id": "32 CFR 2002.8(a)(9)",
+      "parent": "32 CFR 2002.8(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(a)(9)",
+      "text": "Prescribes standards, procedures, guidance, and instructions for oversight and agency self-inspection programs, to include performing on-site inspections;",
+      "order": 81
+    },
+    {
+      "id": "32 CFR 2002.8(a)(10)",
+      "parent": "32 CFR 2002.8(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(a)(10)",
+      "text": "Standardizes forms and procedures to implement the CUI Program;",
+      "order": 82
+    },
+    {
+      "id": "32 CFR 2002.8(a)(11)",
+      "parent": "32 CFR 2002.8(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(a)(11)",
+      "text": "Considers and resolves, as appropriate, disputes, complaints, and suggestions about the CUI Program from entities in or outside the Government; and",
+      "order": 83
+    },
+    {
+      "id": "32 CFR 2002.8(a)(12)",
+      "parent": "32 CFR 2002.8(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(a)(12)",
+      "text": "Reports to the President on implementation of the Order and the requirements of this part. This includes publishing a report on the status of agency implementation at least biennially, or more frequently at the discretion of the CUI EA.",
+      "order": 84
+    },
+    {
+      "id": "32 CFR 2002.8(b)",
+      "parent": "32 CFR 2002.8",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(b)",
+      "text": "Agency heads:",
+      "order": 85
+    },
+    {
+      "id": "32 CFR 2002.8(b)(1)",
+      "parent": "32 CFR 2002.8(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(b)(1)",
+      "text": "Ensure agency senior leadership support, and make adequate resources available to implement, manage, and comply with the CUI Program as administered by the CUI EA;",
+      "order": 86
+    },
+    {
+      "id": "32 CFR 2002.8(b)(2)",
+      "parent": "32 CFR 2002.8(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(b)(2)",
+      "text": "Designate a CUI senior agency official (SAO) responsible for oversight of the agency's CUI Program implementation, compliance, and management, and include the official in agency contact listings;",
+      "order": 87
+    },
+    {
+      "id": "32 CFR 2002.8(b)(3)",
+      "parent": "32 CFR 2002.8(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(b)(3)",
+      "text": "Approve agency policies, as required, to implement the CUI Program; and",
+      "order": 88
+    },
+    {
+      "id": "32 CFR 2002.8(b)(4)",
+      "parent": "32 CFR 2002.8(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(b)(4)",
+      "text": "Establish and maintain a self-inspection program to ensure the agency complies with the principles and requirements of the Order, this part, and the CUI Registry.",
+      "order": 89
+    },
+    {
+      "id": "32 CFR 2002.8(c)",
+      "parent": "32 CFR 2002.8",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(c)",
+      "text": "The CUI SAO:",
+      "order": 90
+    },
+    {
+      "id": "32 CFR 2002.8(c)(1)",
+      "parent": "32 CFR 2002.8(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(c)(1)",
+      "text": "Must be at the Senior Executive Service level or equivalent;",
+      "order": 91
+    },
+    {
+      "id": "32 CFR 2002.8(c)(2)",
+      "parent": "32 CFR 2002.8(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(c)(2)",
+      "text": "Directs and oversees the agency's CUI Program;",
+      "order": 92
+    },
+    {
+      "id": "32 CFR 2002.8(c)(3)",
+      "parent": "32 CFR 2002.8(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(c)(3)",
+      "text": "Designates a CUI Program manager;",
+      "order": 93
+    },
+    {
+      "id": "32 CFR 2002.8(c)(4)",
+      "parent": "32 CFR 2002.8(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(c)(4)",
+      "text": "Ensures the agency has CUI implementing policies and plans, as needed;",
+      "order": 94
+    },
+    {
+      "id": "32 CFR 2002.8(c)(5)",
+      "parent": "32 CFR 2002.8(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(c)(5)",
+      "text": "Implements an education and training program pursuant to § 2002.30;",
+      "order": 95
+    },
+    {
+      "id": "32 CFR 2002.8(c)(6)",
+      "parent": "32 CFR 2002.8(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(c)(6)",
+      "text": "Upon request of the CUI EA under section 5(c) of the Order, provides an update of CUI implementation efforts for subsequent reporting;",
+      "order": 96
+    },
+    {
+      "id": "32 CFR 2002.8(c)(7)",
+      "parent": "32 CFR 2002.8(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(c)(7)",
+      "text": "Submits to the CUI EA any law, regulation, or Government-wide policy not already incorporated into the CUI Registry that the agency proposes to use to designate unclassified information for safeguarding or dissemination controls;",
+      "order": 97
+    },
+    {
+      "id": "32 CFR 2002.8(c)(8)",
+      "parent": "32 CFR 2002.8(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(c)(8)",
+      "text": "Coordinates with the CUI EA, as appropriate, any proposed law, regulation, or Government-wide policy that would establish, eliminate, or modify a category or subcategory of CUI, or change information controls applicable to CUI;",
+      "order": 98
+    },
+    {
+      "id": "32 CFR 2002.8(c)(9)",
+      "parent": "32 CFR 2002.8(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(c)(9)",
+      "text": "Establishes processes for handling CUI decontrol requests submitted by authorized holders;",
+      "order": 99
+    },
+    {
+      "id": "32 CFR 2002.8(c)(10)",
+      "parent": "32 CFR 2002.8(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(c)(10)",
+      "text": "Includes a description of all existing waivers in the annual report to the CUI EA, along with the rationale for each waiver and, where applicable, the alternative steps the agency is taking to ensure sufficient protection of CUI within the agency;",
+      "order": 100
+    },
+    {
+      "id": "32 CFR 2002.8(c)(11)",
+      "parent": "32 CFR 2002.8(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(c)(11)",
+      "text": "Develops and implements the agency's self-inspection program;",
+      "order": 101
+    },
+    {
+      "id": "32 CFR 2002.8(c)(12)",
+      "parent": "32 CFR 2002.8(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(c)(12)",
+      "text": "Establishes a mechanism by which authorized holders (both inside and outside the agency) can contact a designated agency representative for instructions when they receive unmarked or improperly marked information the agency designated as CUI;",
+      "order": 102
+    },
+    {
+      "id": "32 CFR 2002.8(c)(13)",
+      "parent": "32 CFR 2002.8(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(c)(13)",
+      "text": "Establishes a process to accept and manage challenges to CUI status (which may include improper or absent marking);",
+      "order": 103
+    },
+    {
+      "id": "32 CFR 2002.8(c)(14)",
+      "parent": "32 CFR 2002.8(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(c)(14)",
+      "text": "Establish processes and criteria for reporting and investigating misuse of CUI; and",
+      "order": 104
+    },
+    {
+      "id": "32 CFR 2002.8(c)(15)",
+      "parent": "32 CFR 2002.8(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(c)(15)",
+      "text": "Follows the requirements for the CUI SAO listed in § 2002.38(e), regarding waivers for CUI.",
+      "order": 105
+    },
+    {
+      "id": "32 CFR 2002.8(d)",
+      "parent": "32 CFR 2002.8",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.8(d)",
+      "text": "The Director of National Intelligence: After consulting with the heads of affected agencies and the Director of ISOO, may issue directives to implement this part with respect to the protection of intelligence sources, methods, and activities. Such directives must be in accordance with the Order, this part, and the CUI Registry.",
+      "order": 106
+    },
+    {
+      "id": "32 CFR Part 2002 Subpart B",
+      "parent": "32 CFR Part 2002",
+      "kind": "subpart",
+      "label": "32 CFR Part 2002 Subpart B",
+      "title": "Key Elements of the CUI Program",
+      "order": 107
+    },
+    {
+      "id": "32 CFR 2002.10",
+      "parent": "32 CFR Part 2002 Subpart B",
+      "kind": "section",
+      "label": "32 CFR 2002.10",
+      "title": "The CUI Registry",
+      "order": 108
+    },
+    {
+      "id": "32 CFR 2002.10(a)",
+      "parent": "32 CFR 2002.10",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.10(a)",
+      "text": "The CUI EA maintains the CUI Registry, which:",
+      "order": 109
+    },
+    {
+      "id": "32 CFR 2002.10(a)(1)",
+      "parent": "32 CFR 2002.10(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.10(a)(1)",
+      "text": "Is the authoritative central repository for all guidance, policy, instructions, and information on CUI (other than the Order and this part);",
+      "order": 110
+    },
+    {
+      "id": "32 CFR 2002.10(a)(2)",
+      "parent": "32 CFR 2002.10(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.10(a)(2)",
+      "text": "Is publicly accessible;",
+      "order": 111
+    },
+    {
+      "id": "32 CFR 2002.10(a)(3)",
+      "parent": "32 CFR 2002.10(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.10(a)(3)",
+      "text": "Includes authorized CUI categories and subcategories, associated markings, applicable decontrolling procedures, and other guidance and policy information; and",
+      "order": 112
+    },
+    {
+      "id": "32 CFR 2002.10(a)(4)",
+      "parent": "32 CFR 2002.10(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.10(a)(4)",
+      "text": "Includes citation(s) to laws, regulations, or Government-wide policies that form the basis for each category and subcategory.",
+      "order": 113
+    },
+    {
+      "id": "32 CFR 2002.10(b)",
+      "parent": "32 CFR 2002.10",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.10(b)",
+      "text": "Agencies and authorized holders must follow the instructions contained in the CUI Registry in addition to all requirements in the Order and this part.",
+      "order": 114
+    },
+    {
+      "id": "32 CFR 2002.12",
+      "parent": "32 CFR Part 2002 Subpart B",
+      "kind": "section",
+      "label": "32 CFR 2002.12",
+      "title": "CUI categories and subcategories",
+      "order": 115
+    },
+    {
+      "id": "32 CFR 2002.12(a)",
+      "parent": "32 CFR 2002.12",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.12(a)",
+      "text": "CUI categories and subcategories are the exclusive designations for identifying unclassified information that a law, regulation, or Government-wide policy requires or permits agencies to handle by means of safeguarding or dissemination controls. All unclassified information throughout the executive branch that requires any kind of safeguarding or dissemination control is CUI. Agencies may not implement safeguarding or dissemination controls for any unclassified information other than those controls permitted by the CUI Program.",
+      "order": 116
+    },
+    {
+      "id": "32 CFR 2002.12(b)",
+      "parent": "32 CFR 2002.12",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.12(b)",
+      "text": "Agencies may use only those categories or subcategories approved by the CUI EA and published in the CUI Registry to designate information as CUI.",
+      "order": 117
+    },
+    {
+      "id": "32 CFR 2002.14",
+      "parent": "32 CFR Part 2002 Subpart B",
+      "kind": "section",
+      "label": "32 CFR 2002.14",
+      "title": "Safeguarding",
+      "order": 118
+    },
+    {
+      "id": "32 CFR 2002.14(a)",
+      "parent": "32 CFR 2002.14",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(a)",
+      "title": "General safeguarding policy",
+      "order": 119
+    },
+    {
+      "id": "32 CFR 2002.14(a)(1)",
+      "parent": "32 CFR 2002.14(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(a)(1)",
+      "text": "Pursuant to the Order and this part, and in consultation with affected agencies, the CUI EA issues safeguarding standards in this part and, as necessary, in the CUI Registry, updating them as needed. These standards require agencies to safeguard CUI at all times in a manner that minimizes the risk of unauthorized disclosure while allowing timely access by authorized holders.",
+      "order": 120
+    },
+    {
+      "id": "32 CFR 2002.14(a)(2)",
+      "parent": "32 CFR 2002.14(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(a)(2)",
+      "text": "Safeguarding measures that agencies are authorized or accredited to use for classified information and national security systems are also sufficient for safeguarding CUI in accordance with the organization's management and acceptance of risk.",
+      "order": 121
+    },
+    {
+      "id": "32 CFR 2002.14(a)(3)",
+      "parent": "32 CFR 2002.14(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(a)(3)",
+      "text": "Agencies may increase CUI Basic's confidentiality impact level above moderate only internally, or by means of agreements with agencies or non-executive branch entities (including agreements for the operation of an information system on behalf of the agencies). Agencies may not otherwise require controls for CUI Basic at a level higher than permitted in the CUI Basic requirements when disseminating the CUI Basic outside the agency.",
+      "order": 122
+    },
+    {
+      "id": "32 CFR 2002.14(a)(4)",
+      "parent": "32 CFR 2002.14(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(a)(4)",
+      "text": "Authorized holders must comply with policy in the Order, this part, and the CUI Registry, and review any applicable agency CUI policies for additional instructions. For information designated as CUI Specified, authorized holders must also follow the procedures in the underlying laws, regulations, or Government-wide policies.",
+      "order": 123
+    },
+    {
+      "id": "32 CFR 2002.14(b)",
+      "parent": "32 CFR 2002.14",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(b)",
+      "title": "CUI safeguarding standards",
+      "text": "Authorized holders must safeguard CUI using one of the following types of standards:",
+      "order": 124
+    },
+    {
+      "id": "32 CFR 2002.14(b)(1)",
+      "parent": "32 CFR 2002.14(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(b)(1)",
+      "title": "CUI Basic",
+      "text": "CUI Basic is the default set of standards authorized holders must apply to all CUI unless the CUI Registry annotates that CUI as CUI Specified.",
+      "order": 125
+    },
+    {
+      "id": "32 CFR 2002.14(b)(2)",
+      "parent": "32 CFR 2002.14(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(b)(2)",
+      "title": "CUI Specified",
+      "order": 126
+    },
+    {
+      "id": "32 CFR 2002.14(b)(2)(i)",
+      "parent": "32 CFR 2002.14(b)(2)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(b)(2)(i)",
+      "text": "Authorized holders safeguard CUI Specified in accordance with the requirements of the underlying authorities indicated in the CUI Registry.",
+      "order": 127
+    },
+    {
+      "id": "32 CFR 2002.14(b)(2)(ii)",
+      "parent": "32 CFR 2002.14(b)(2)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(b)(2)(ii)",
+      "text": "When the laws, regulations, or Government-wide policies governing a specific type of CUI Specified are silent on either a safeguarding or disseminating control, agencies must apply CUI Basic standards to that aspect of the information's controls, unless this results in treatment that does not accord with the CUI Specified authority. In such cases, agencies must apply the CUI Specified standards and may apply limited dissemination controls listed in the CUI Registry to ensure they treat the information in accord with the CUI Specified authority.",
+      "order": 128
+    },
+    {
+      "id": "32 CFR 2002.14(c)",
+      "parent": "32 CFR 2002.14",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(c)",
+      "title": "Protecting CUI under the control of an authorized holder",
+      "text": "Authorized holders must take reasonable precautions to guard against unauthorized disclosure of CUI. They must include the following measures among the reasonable precautions:",
+      "order": 129
+    },
+    {
+      "id": "32 CFR 2002.14(c)(1)",
+      "parent": "32 CFR 2002.14(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(c)(1)",
+      "text": "Establish controlled environments in which to protect CUI from unauthorized access or disclosure and make use of those controlled environments;",
+      "order": 130
+    },
+    {
+      "id": "32 CFR 2002.14(c)(2)",
+      "parent": "32 CFR 2002.14(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(c)(2)",
+      "text": "Reasonably ensure that unauthorized individuals cannot access or observe CUI, or overhear conversations discussing CUI;",
+      "order": 131
+    },
+    {
+      "id": "32 CFR 2002.14(c)(3)",
+      "parent": "32 CFR 2002.14(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(c)(3)",
+      "text": "Keep CUI under the authorized holder's direct control or protect it with at least one physical barrier, and reasonably ensure that the authorized holder or the physical barrier protects the CUI from unauthorized access or observation when outside a controlled environment; and",
+      "order": 132
+    },
+    {
+      "id": "32 CFR 2002.14(c)(4)",
+      "parent": "32 CFR 2002.14(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(c)(4)",
+      "text": "Protect the confidentiality of CUI that agencies or authorized holders process, store, or transmit on Federal information systems in accordance with the applicable security requirements and controls established in FIPS PUB 199, FIPS PUB 200, and NIST SP 800-53, (incorporated by reference, see § 2002.2), and paragraph (g) of this section.",
+      "order": 133
+    },
+    {
+      "id": "32 CFR 2002.14(d)",
+      "parent": "32 CFR 2002.14",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(d)",
+      "title": "Protecting CUI when shipping or mailing",
+      "text": "When sending CUI, authorized holders:",
+      "order": 134
+    },
+    {
+      "id": "32 CFR 2002.14(d)(1)",
+      "parent": "32 CFR 2002.14(d)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(d)(1)",
+      "text": "May use the United States Postal Service or any commercial delivery service when they need to transport or deliver CUI to another entity;",
+      "order": 135
+    },
+    {
+      "id": "32 CFR 2002.14(d)(2)",
+      "parent": "32 CFR 2002.14(d)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(d)(2)",
+      "text": "Should use in-transit automated tracking and accountability tools when they send CUI;",
+      "order": 136
+    },
+    {
+      "id": "32 CFR 2002.14(d)(3)",
+      "parent": "32 CFR 2002.14(d)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(d)(3)",
+      "text": "May use interoffice or interagency mail systems to transport CUI; and",
+      "order": 137
+    },
+    {
+      "id": "32 CFR 2002.14(d)(4)",
+      "parent": "32 CFR 2002.14(d)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(d)(4)",
+      "text": "Must mark packages that contain CUI according to marking requirements contained in this part and in guidance published by the CUI EA. See § 2002.20 for more guidance on marking requirements.",
+      "order": 138
+    },
+    {
+      "id": "32 CFR 2002.14(e)",
+      "parent": "32 CFR 2002.14",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(e)",
+      "title": "Reproducing CUI",
+      "text": "Authorized holders:",
+      "order": 139
+    },
+    {
+      "id": "32 CFR 2002.14(e)(1)",
+      "parent": "32 CFR 2002.14(e)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(e)(1)",
+      "text": "May reproduce (e.g., copy, scan, print, electronically duplicate) CUI in furtherance of a lawful Government purpose; and",
+      "order": 140
+    },
+    {
+      "id": "32 CFR 2002.14(e)(2)",
+      "parent": "32 CFR 2002.14(e)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(e)(2)",
+      "text": "Must ensure, when reproducing CUI documents on equipment such as printers, copiers, scanners, or fax machines, that the equipment does not retain data or the agency must otherwise sanitize it in accordance with NIST SP 800-53 (incorporated by reference, see § 2002.2).",
+      "order": 141
+    },
+    {
+      "id": "32 CFR 2002.14(f)",
+      "parent": "32 CFR 2002.14",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(f)",
+      "title": "Destroying CUI",
+      "order": 142
+    },
+    {
+      "id": "32 CFR 2002.14(f)(1)",
+      "parent": "32 CFR 2002.14(f)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(f)(1)",
+      "text": "Authorized holders may destroy CUI when:",
+      "order": 143
+    },
+    {
+      "id": "32 CFR 2002.14(f)(1)(i)",
+      "parent": "32 CFR 2002.14(f)(1)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(f)(1)(i)",
+      "text": "The agency no longer needs the information; and",
+      "order": 144
+    },
+    {
+      "id": "32 CFR 2002.14(f)(1)(ii)",
+      "parent": "32 CFR 2002.14(f)(1)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(f)(1)(ii)",
+      "text": "Records disposition schedules published or approved by NARA allow.",
+      "order": 145
+    },
+    {
+      "id": "32 CFR 2002.14(f)(2)",
+      "parent": "32 CFR 2002.14(f)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(f)(2)",
+      "text": "When destroying CUI, including in electronic form, agencies must do so in a manner that makes it unreadable, indecipherable, and irrecoverable. Agencies must use any destruction method specifically required by law, regulation, or Government-wide policy for that CUI. If the authority does not specify a destruction method, agencies must use one of the following methods:",
+      "order": 146
+    },
+    {
+      "id": "32 CFR 2002.14(f)(2)(i)",
+      "parent": "32 CFR 2002.14(f)(2)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(f)(2)(i)",
+      "text": "Guidance for destruction in NIST SP 800-53, Security and Privacy Controls for Federal Information Systems and Organizations, and NIST SP 800-88, Guidelines for Media Sanitization (incorporated by reference, see § 2002.2); or",
+      "order": 147
+    },
+    {
+      "id": "32 CFR 2002.14(f)(2)(ii)",
+      "parent": "32 CFR 2002.14(f)(2)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(f)(2)(ii)",
+      "text": "Any method of destruction approved for Classified National Security Information, as delineated in 32 CFR 2001.47, Destruction, or any implementing or successor guidance.",
+      "order": 148
+    },
+    {
+      "id": "32 CFR 2002.14(g)",
+      "parent": "32 CFR 2002.14",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(g)",
+      "title": "Information systems that process, store, or transmit CUI",
+      "text": "In accordance with FIPS PUB 199 (incorporated by reference, see § 2002.2), CUI Basic is categorized at no less than the moderate confidentiality impact level. FIPS PUB 199 defines the security impact levels for Federal information and Federal information systems. Agencies must also apply the appropriate security requirements and controls from FIPS PUB 200 and NIST SP 800-53 (incorporated by reference, see § 2002.2) to CUI in accordance with any risk-based tailoring decisions they make. Agencies may increase CUI Basic's confidentiality impact level above moderate only internally, or by means of agreements with agencies or non-executive branch entities (including agreements for the operation of an information system on behalf of the agencies). Agencies may not otherwise require controls for CUI Basic at a level higher or different from those permitted in the CUI Basic requirements when disseminating the CUI Basic outside the agency.",
+      "order": 149
+    },
+    {
+      "id": "32 CFR 2002.14(h)",
+      "parent": "32 CFR 2002.14",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(h)",
+      "text": "Information systems that process, store, or transmit CUI are of two different types:",
+      "order": 150
+    },
+    {
+      "id": "32 CFR 2002.14(h)(1)",
+      "parent": "32 CFR 2002.14(h)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(h)(1)",
+      "text": "A Federal information system is an information system used or operated by an agency or by a contractor of an agency or other organization on behalf of an agency. An information system operated on behalf of an agency provides information processing services to the agency that the Government might otherwise perform itself but has decided to outsource. This includes systems operated exclusively for Government use and systems operated for multiple users (multiple Federal agencies or Government and private sector users). Information systems that a non-executive branch entity operates on behalf of an agency are subject to the requirements of this part as though they are the agency's systems, and agencies may require these systems to meet additional requirements the agency sets for its own internal systems.",
+      "order": 151
+    },
+    {
+      "id": "32 CFR 2002.14(h)(2)",
+      "parent": "32 CFR 2002.14(h)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.14(h)(2)",
+      "text": "A non-Federal information system is any information system that does not meet the criteria for a Federal information system. Agencies may not treat non-Federal information systems as though they are agency systems, so agencies cannot require that non-executive branch entities protect these systems in the same manner that the agencies might protect their own information systems. When a non-executive branch entity receives Federal information only incidental to providing a service or product to the Government other than processing services, its information systems are not considered Federal information systems. NIST SP 800-171 (incorporated by reference, see § 2002.2) defines the requirements necessary to protect CUI Basic on non-Federal information systems in accordance with the requirements of this part. Agencies must use NIST SP 800-171 when establishing security requirements to protect CUI's confidentiality on non-Federal information systems (unless the authorizing law, regulation, or Government-wide policy listed in the CUI Registry for the CUI category or subcategory of the information involved prescribes specific safeguarding requirements for protecting the information's confidentiality, or unless an agreement establishes requirements to protect CUI Basic at higher than moderate confidentiality).",
+      "order": 152
+    },
+    {
+      "id": "32 CFR 2002.16",
+      "parent": "32 CFR Part 2002 Subpart B",
+      "kind": "section",
+      "label": "32 CFR 2002.16",
+      "title": "Accessing and disseminating",
+      "order": 153
+    },
+    {
+      "id": "32 CFR 2002.16(a)",
+      "parent": "32 CFR 2002.16",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(a)",
+      "title": "General policy",
+      "order": 154
+    },
+    {
+      "id": "32 CFR 2002.16(a)(1)",
+      "parent": "32 CFR 2002.16(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(a)(1)",
+      "title": "Access",
+      "text": "Agencies should disseminate and permit access to CUI, provided such access or dissemination:",
+      "order": 155
+    },
+    {
+      "id": "32 CFR 2002.16(a)(1)(i)",
+      "parent": "32 CFR 2002.16(a)(1)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(a)(1)(i)",
+      "text": "Abides by the laws, regulations, or Government-wide policies that established the CUI category or subcategory;",
+      "order": 156
+    },
+    {
+      "id": "32 CFR 2002.16(a)(1)(ii)",
+      "parent": "32 CFR 2002.16(a)(1)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(a)(1)(ii)",
+      "text": "Furthers a lawful Government purpose;",
+      "order": 157
+    },
+    {
+      "id": "32 CFR 2002.16(a)(1)(iii)",
+      "parent": "32 CFR 2002.16(a)(1)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(a)(1)(iii)",
+      "text": "Is not restricted by an authorized limited dissemination control established by the CUI EA; and,",
+      "order": 158
+    },
+    {
+      "id": "32 CFR 2002.16(a)(1)(iv)",
+      "parent": "32 CFR 2002.16(a)(1)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(a)(1)(iv)",
+      "text": "Is not otherwise prohibited by law.",
+      "order": 159
+    },
+    {
+      "id": "32 CFR 2002.16(a)(2)",
+      "parent": "32 CFR 2002.16(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(a)(2)",
+      "title": "Dissemination controls",
+      "order": 160
+    },
+    {
+      "id": "32 CFR 2002.16(a)(2)(i)",
+      "parent": "32 CFR 2002.16(a)(2)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(a)(2)(i)",
+      "text": "Agencies must impose dissemination controls judiciously and should do so only to apply necessary restrictions on access to CUI, including those required by law, regulation, or Government-wide policy.",
+      "order": 161
+    },
+    {
+      "id": "32 CFR 2002.16(a)(2)(ii)",
+      "parent": "32 CFR 2002.16(a)(2)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(a)(2)(ii)",
+      "text": "Agencies may not impose controls that unlawfully or improperly restrict access to CUI.",
+      "order": 162
+    },
+    {
+      "id": "32 CFR 2002.16(a)(3)",
+      "parent": "32 CFR 2002.16(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(a)(3)",
+      "title": "Marking",
+      "text": "Prior to disseminating CUI, authorized holders must label CUI according to marking guidance issued by the CUI EA, and must include any specific markings required by law, regulation, or Government-wide policy.",
+      "order": 163
+    },
+    {
+      "id": "32 CFR 2002.16(a)(4)",
+      "parent": "32 CFR 2002.16(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(a)(4)",
+      "title": "Reasonable expectation",
+      "text": "To disseminate CUI to a non-executive branch entity, authorized holders must reasonably expect that all intended recipients are authorized to receive the CUI and have a basic understanding of how to handle it.",
+      "order": 164
+    },
+    {
+      "id": "32 CFR 2002.16(a)(5)",
+      "parent": "32 CFR 2002.16(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(a)(5)",
+      "title": "Agreements",
+      "text": "Agencies should enter into agreements with any non-executive branch or foreign entity with which the agency shares or intends to share CUI, as follows (except as provided in paragraph (a)(7) of this section):",
+      "order": 165
+    },
+    {
+      "id": "32 CFR 2002.16(a)(5)(i)",
+      "parent": "32 CFR 2002.16(a)(5)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(a)(5)(i)",
+      "title": "Information-sharing agreements",
+      "text": "When agencies intend to share CUI with a non-executive branch entity, they should enter into a formal agreement (see § 2004.4(c) for more information on agreements), whenever feasible. Such an agreement may take any form the agency head approves, but when established, it must include a requirement to comply with Executive Order 13556, Controlled Unclassified Information, November 4, 2010 (3 CFR, 2011 Comp., p. 267) or any successor order (the Order), this part, and the CUI Registry.",
+      "order": 166
+    },
+    {
+      "id": "32 CFR 2002.16(a)(5)(ii)",
+      "parent": "32 CFR 2002.16(a)(5)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(a)(5)(ii)",
+      "title": "Sharing CUI without a formal agreement",
+      "text": "When an agency cannot enter into agreements under paragraph (a)(6)(i) of this section, but the agency's mission requires it to disseminate CUI to non-executive branch entities, the agency must communicate to the recipient that the Government strongly encourages the non-executive branch entity to protect CUI in accordance with the Order, this part, and the CUI Registry, and that such protections should accompany the CUI if the entity disseminates it further.",
+      "order": 167
+    },
+    {
+      "id": "32 CFR 2002.16(a)(5)(iii)",
+      "parent": "32 CFR 2002.16(a)(5)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(a)(5)(iii)",
+      "title": "Foreign entity sharing",
+      "text": "When entering into agreements or arrangements with a foreign entity, agencies should encourage that entity to protect CUI in accordance with the Order, this part, and the CUI Registry to the extent possible, but agencies may use their judgment as to what and how much to communicate, keeping in mind the ultimate goal of safeguarding CUI. If such agreements or arrangements include safeguarding or dissemination controls on unclassified information, the agency must not establish a parallel protection regime to the CUI Program: For example, the agency must use CUI markings rather than alternative ones (e.g., such as SBU) for safeguarding or dissemination controls on CUI received from or sent to foreign entities, must abide by any requirements set by the CUI category or subcategory's governing laws, regulations, or Government-wide policies, etc.",
+      "order": 168
+    },
+    {
+      "id": "32 CFR 2002.16(a)(5)(iv)",
+      "parent": "32 CFR 2002.16(a)(5)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(a)(5)(iv)",
+      "title": "Pre-existing agreements",
+      "text": "When an agency entered into an information-sharing agreement prior to November 14, 2016, the agency should modify any terms in that agreement that conflict with the requirements in the Order, this part, and the CUI Registry, when feasible.",
+      "order": 169
+    },
+    {
+      "id": "32 CFR 2002.16(a)(6)",
+      "parent": "32 CFR 2002.16(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(a)(6)",
+      "title": "Agreement content",
+      "text": "At a minimum, agreements with non-executive branch entities must include provisions that state:",
+      "order": 170
+    },
+    {
+      "id": "32 CFR 2002.16(a)(6)(i)",
+      "parent": "32 CFR 2002.16(a)(6)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(a)(6)(i)",
+      "text": "Non-executive branch entities must handle CUI in accordance with the Order, this part, and the CUI Registry;",
+      "order": 171
+    },
+    {
+      "id": "32 CFR 2002.16(a)(6)(ii)",
+      "parent": "32 CFR 2002.16(a)(6)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(a)(6)(ii)",
+      "text": "Misuse of CUI is subject to penalties established in applicable laws, regulations, or Government-wide policies; and",
+      "order": 172
+    },
+    {
+      "id": "32 CFR 2002.16(a)(6)(iii)",
+      "parent": "32 CFR 2002.16(a)(6)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(a)(6)(iii)",
+      "text": "The non-executive branch entity must report any non-compliance with handling requirements to the disseminating agency using methods approved by that agency's SAO. When the disseminating agency is not the designating agency, the disseminating agency must notify the designating agency.",
+      "order": 173
+    },
+    {
+      "id": "32 CFR 2002.16(a)(7)",
+      "parent": "32 CFR 2002.16(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(a)(7)",
+      "title": "Exceptions to agreements",
+      "text": "Agencies need not enter a written agreement when they share CUI with the following entities:",
+      "order": 174
+    },
+    {
+      "id": "32 CFR 2002.16(a)(7)(i)",
+      "parent": "32 CFR 2002.16(a)(7)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(a)(7)(i)",
+      "text": "Congress, including any committee, subcommittee, joint committee, joint subcommittee, or office thereof;",
+      "order": 175
+    },
+    {
+      "id": "32 CFR 2002.16(a)(7)(ii)",
+      "parent": "32 CFR 2002.16(a)(7)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(a)(7)(ii)",
+      "text": "A court of competent jurisdiction, or any individual or entity when directed by an order of a court of competent jurisdiction or a Federal administrative law judge (ALJ) appointed under 5 U.S.C. 3501;",
+      "order": 176
+    },
+    {
+      "id": "32 CFR 2002.16(a)(7)(iii)",
+      "parent": "32 CFR 2002.16(a)(7)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(a)(7)(iii)",
+      "text": "The Comptroller General, in the course of performing duties of the Government Accountability Office; or",
+      "order": 177
+    },
+    {
+      "id": "32 CFR 2002.16(a)(7)(iv)",
+      "parent": "32 CFR 2002.16(a)(7)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(a)(7)(iv)",
+      "text": "Individuals or entities, when the agency releases information to them pursuant to a FOIA or Privacy Act request.",
+      "order": 178
+    },
+    {
+      "id": "32 CFR 2002.16(b)",
+      "parent": "32 CFR 2002.16",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(b)",
+      "title": "Controls on accessing and disseminating CUI",
+      "order": 179
+    },
+    {
+      "id": "32 CFR 2002.16(b)(1)",
+      "parent": "32 CFR 2002.16(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(b)(1)",
+      "title": "CUI Basic",
+      "text": "Authorized holders should disseminate and encourage access to CUI Basic for any recipient when the access meets the requirements set out in paragraph (a)(1) of this section.",
+      "order": 180
+    },
+    {
+      "id": "32 CFR 2002.16(b)(2)",
+      "parent": "32 CFR 2002.16(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(b)(2)",
+      "title": "CUI Specified",
+      "text": "Authorized holders disseminate and allow access to CUI Specified as required or permitted by the authorizing laws, regulations, or Government-wide policies that established that CUI Specified.",
+      "order": 181
+    },
+    {
+      "id": "32 CFR 2002.16(b)(2)(i)",
+      "parent": "32 CFR 2002.16(b)(2)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(b)(2)(i)",
+      "text": "The CUI Registry annotates CUI that requires or permits Specified controls based on law, regulation, and Government-wide policy.",
+      "order": 182
+    },
+    {
+      "id": "32 CFR 2002.16(b)(2)(ii)",
+      "parent": "32 CFR 2002.16(b)(2)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(b)(2)(ii)",
+      "text": "In the absence of specific dissemination restrictions in the authorizing law, regulation, or Government-wide policy, agencies may disseminate CUI Specified as they would CUI Basic.",
+      "order": 183
+    },
+    {
+      "id": "32 CFR 2002.16(b)(3)",
+      "parent": "32 CFR 2002.16(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(b)(3)",
+      "title": "Receipt of CUI",
+      "text": "Non-executive branch entities may receive CUI directly from members of the executive branch or as sub-recipients from other non-executive branch entities.",
+      "order": 184
+    },
+    {
+      "id": "32 CFR 2002.16(b)(4)",
+      "parent": "32 CFR 2002.16(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(b)(4)",
+      "title": "Limited dissemination",
+      "order": 185
+    },
+    {
+      "id": "32 CFR 2002.16(b)(4)(i)",
+      "parent": "32 CFR 2002.16(b)(4)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(b)(4)(i)",
+      "text": "Agencies may place additional limits on disseminating CUI only through use of the limited dissemination controls approved by the CUI EA and published in the CUI Registry. These limited dissemination controls are separate from any controls that a CUI Specified authority requires or permits.",
+      "order": 186
+    },
+    {
+      "id": "32 CFR 2002.16(b)(4)(ii)",
+      "parent": "32 CFR 2002.16(b)(4)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(b)(4)(ii)",
+      "text": "Using limited dissemination controls to unnecessarily restrict access to CUI is contrary to the goals of the CUI Program. Agencies may therefore use these controls only when it furthers a lawful Government purpose, or laws, regulations, or Government-wide policies require or permit an agency to do so. If an authorized holder has significant doubt about whether it is appropriate to use a limited dissemination control, the authorized holder should consult with and follow the designating agency's policy. If, after consulting the policy, significant doubt still remains, the authorized holder should not apply the limited dissemination control.",
+      "order": 187
+    },
+    {
+      "id": "32 CFR 2002.16(b)(4)(iii)",
+      "parent": "32 CFR 2002.16(b)(4)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(b)(4)(iii)",
+      "text": "Only the designating agency may apply limited dissemination controls to CUI. Other entities that receive CUI and seek to apply additional controls must request permission to do so from the designating agency.",
+      "order": 188
+    },
+    {
+      "id": "32 CFR 2002.16(b)(4)(iv)",
+      "parent": "32 CFR 2002.16(b)(4)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(b)(4)(iv)",
+      "text": "Authorized holders may apply limited dissemination controls to any CUI for which they are required or permitted to restrict access by or to certain entities.",
+      "order": 189
+    },
+    {
+      "id": "32 CFR 2002.16(b)(4)(v)",
+      "parent": "32 CFR 2002.16(b)(4)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(b)(4)(v)",
+      "text": "Designating entities may combine approved limited dissemination controls listed in the CUI Registry to accommodate necessary practices.",
+      "order": 190
+    },
+    {
+      "id": "32 CFR 2002.16(c)",
+      "parent": "32 CFR 2002.16",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(c)",
+      "title": "Methods of disseminating CUI",
+      "order": 191
+    },
+    {
+      "id": "32 CFR 2002.16(c)(1)",
+      "parent": "32 CFR 2002.16(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(c)(1)",
+      "text": "Before disseminating CUI, authorized holders must reasonably expect that all intended recipients have a lawful Government purpose to receive the CUI. Authorized holders may then disseminate the CUI by any method that meets the safeguarding requirements of this part and the CUI Registry and ensures receipt in a timely manner, unless the laws, regulations, or Government-wide policies that govern that CUI require otherwise.",
+      "order": 192
+    },
+    {
+      "id": "32 CFR 2002.16(c)(2)",
+      "parent": "32 CFR 2002.16(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.16(c)(2)",
+      "text": "To disseminate CUI using systems or components that are subject to NIST guidelines and publications (e.g., email applications, text messaging, facsimile, or voicemail), agencies must do so in accordance with the no-less-than-moderate confidentiality impact value set out in FIPS PUB 199, FIPS PUB 200, NIST SP 800-53 (incorporated by reference, see § 2002.2).",
+      "order": 193
+    },
+    {
+      "id": "32 CFR 2002.18",
+      "parent": "32 CFR Part 2002 Subpart B",
+      "kind": "section",
+      "label": "32 CFR 2002.18",
+      "title": "Decontrolling",
+      "order": 194
+    },
+    {
+      "id": "32 CFR 2002.18(a)",
+      "parent": "32 CFR 2002.18",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.18(a)",
+      "text": "Agencies should decontrol as soon as practicable any CUI designated by their agency that no longer requires safeguarding or dissemination controls, unless doing so conflicts with the governing law, regulation, or Government-wide policy.",
+      "order": 195
+    },
+    {
+      "id": "32 CFR 2002.18(b)",
+      "parent": "32 CFR 2002.18",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.18(b)",
+      "text": "Agencies may decontrol CUI automatically upon the occurrence of one of the conditions below, or through an affirmative decision by the designating agency:",
+      "order": 196
+    },
+    {
+      "id": "32 CFR 2002.18(b)(1)",
+      "parent": "32 CFR 2002.18(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.18(b)(1)",
+      "text": "When laws, regulations or Government-wide policies no longer require its control as CUI and the authorized holder has the appropriate authority under the authorizing law, regulation, or Government-wide policy;",
+      "order": 197
+    },
+    {
+      "id": "32 CFR 2002.18(b)(2)",
+      "parent": "32 CFR 2002.18(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.18(b)(2)",
+      "text": "When the designating agency decides to release it to the public by making an affirmative, proactive disclosure;",
+      "order": 198
+    },
+    {
+      "id": "32 CFR 2002.18(b)(3)",
+      "parent": "32 CFR 2002.18(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.18(b)(3)",
+      "text": "When the agency discloses it in accordance with an applicable information access statute, such as the FOIA, or the Privacy Act (when legally permissible), if the agency incorporates such disclosures into its public release processes; or",
+      "order": 199
+    },
+    {
+      "id": "32 CFR 2002.18(b)(4)",
+      "parent": "32 CFR 2002.18(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.18(b)(4)",
+      "text": "When a pre-determined event or date occurs, as described in § 2002.20(g), unless law, regulation, or Government-wide policy requires coordination first.",
+      "order": 200
+    },
+    {
+      "id": "32 CFR 2002.18(c)",
+      "parent": "32 CFR 2002.18",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.18(c)",
+      "text": "The designating agency may also decontrol CUI:",
+      "order": 201
+    },
+    {
+      "id": "32 CFR 2002.18(c)(1)",
+      "parent": "32 CFR 2002.18(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.18(c)(1)",
+      "text": "In response to a request by an authorized holder to decontrol it; or",
+      "order": 202
+    },
+    {
+      "id": "32 CFR 2002.18(c)(2)",
+      "parent": "32 CFR 2002.18(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.18(c)(2)",
+      "text": "Concurrently with any declassification action under Executive Order 13526 or any predecessor or successor order, as long as the information also appropriately qualifies for decontrol as CUI.",
+      "order": 203
+    },
+    {
+      "id": "32 CFR 2002.18(d)",
+      "parent": "32 CFR 2002.18",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.18(d)",
+      "text": "An agency may designate in its CUI policies which agency personnel it authorizes to decontrol CUI, consistent with law, regulation, and Government-wide policy.",
+      "order": 204
+    },
+    {
+      "id": "32 CFR 2002.18(e)",
+      "parent": "32 CFR 2002.18",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.18(e)",
+      "text": "Decontrolling CUI relieves authorized holders from requirements to handle the information under the CUI Program, but does not constitute authorization for public release.",
+      "order": 205
+    },
+    {
+      "id": "32 CFR 2002.18(f)",
+      "parent": "32 CFR 2002.18",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.18(f)",
+      "text": "Authorized holders must clearly indicate that CUI is no longer controlled when restating, paraphrasing, re-using, releasing to the public, or donating it to a private institution. Otherwise, authorized holders do not have to mark, review, or take other actions to indicate the CUI is no longer controlled.",
+      "order": 206
+    },
+    {
+      "id": "32 CFR 2002.18(f)(1)",
+      "parent": "32 CFR 2002.18(f)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.18(f)(1)",
+      "text": "Agency policy may allow authorized holders to remove or strike through only those CUI markings on the first or cover page of the decontrolled CUI and markings on the first page of any attachments that contain CUI.",
+      "order": 207
+    },
+    {
+      "id": "32 CFR 2002.18(f)(2)",
+      "parent": "32 CFR 2002.18(f)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.18(f)(2)",
+      "text": "If an authorized holder uses the decontrolled CUI in a newly created document, the authorized holder must remove all CUI markings for the decontrolled information.",
+      "order": 208
+    },
+    {
+      "id": "32 CFR 2002.18(g)",
+      "parent": "32 CFR 2002.18",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.18(g)",
+      "text": "Once decontrolled, any public release of information that was formerly CUI must be in accordance with applicable law and agency policies on the public release of information.",
+      "order": 209
+    },
+    {
+      "id": "32 CFR 2002.18(h)",
+      "parent": "32 CFR 2002.18",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.18(h)",
+      "text": "Authorized holders may request that the designating agency decontrol certain CUI.",
+      "order": 210
+    },
+    {
+      "id": "32 CFR 2002.18(i)",
+      "parent": "32 CFR 2002.18",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.18(i)",
+      "text": "If an authorized holder publicly releases CUI in accordance with the designating agency's authorized procedures, the release constitutes decontrol of the information.",
+      "order": 211
+    },
+    {
+      "id": "32 CFR 2002.18(j)",
+      "parent": "32 CFR 2002.18",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.18(j)",
+      "text": "Unauthorized disclosure of CUI does not constitute decontrol.",
+      "order": 212
+    },
+    {
+      "id": "32 CFR 2002.18(k)",
+      "parent": "32 CFR 2002.18",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.18(k)",
+      "text": "Agencies must not decontrol CUI in an attempt to conceal, or to otherwise circumvent accountability for, an identified unauthorized disclosure.",
+      "order": 213
+    },
+    {
+      "id": "32 CFR 2002.18(l)",
+      "parent": "32 CFR 2002.18",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.18(l)",
+      "text": "When laws, regulations, or Government-wide policies require specific decontrol procedures, authorized holders must follow such requirements.",
+      "order": 214
+    },
+    {
+      "id": "32 CFR 2002.18(m)",
+      "parent": "32 CFR 2002.18",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.18(m)",
+      "text": "The Archivist of the United States may decontrol records transferred to the National Archives in accordance with § 2002.34, absent a specific agreement otherwise with the designating agency. The Archivist decontrols records to facilitate public access pursuant to 44 U.S.C. 2108 and NARA's regulations at 36 CFR parts 1235, 1250, and 1256.",
+      "order": 215
+    },
+    {
+      "id": "32 CFR 2002.20",
+      "parent": "32 CFR Part 2002 Subpart B",
+      "kind": "section",
+      "label": "32 CFR 2002.20",
+      "title": "Marking",
+      "order": 216
+    },
+    {
+      "id": "32 CFR 2002.20(a)",
+      "parent": "32 CFR 2002.20",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(a)",
+      "title": "General marking policy",
+      "order": 217
+    },
+    {
+      "id": "32 CFR 2002.20(a)(1)",
+      "parent": "32 CFR 2002.20(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(a)(1)",
+      "text": "CUI markings listed in the CUI Registry are the only markings authorized to designate unclassified information requiring safeguarding or dissemination controls. Agencies and authorized holders must, in accordance with the implementation timelines established for the agency by the CUI EA:",
+      "order": 218
+    },
+    {
+      "id": "32 CFR 2002.20(a)(1)(i)",
+      "parent": "32 CFR 2002.20(a)(1)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(a)(1)(i)",
+      "text": "Discontinue all use of legacy or other markings not permitted by this part or included in the CUI Registry; and",
+      "order": 219
+    },
+    {
+      "id": "32 CFR 2002.20(a)(1)(ii)",
+      "parent": "32 CFR 2002.20(a)(1)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(a)(1)(ii)",
+      "text": "Uniformly and conspicuously apply CUI markings to all CUI exclusively in accordance with the part and the CUI Registry, unless this part or the CUI EA otherwise specifically permits. See paragraph (a)(6) of this section and §§ 2002.38, Waivers of CUI requirements, and 2002.36, Legacy materials, for more information.",
+      "order": 220
+    },
+    {
+      "id": "32 CFR 2002.20(a)(2)",
+      "parent": "32 CFR 2002.20(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(a)(2)",
+      "text": "Agencies may not modify CUI Program markings or deviate from the method of use prescribed by the CUI EA (in this part and the CUI Registry) in an effort to accommodate existing agency marking practices, except in circumstances approved by the CUI EA. The CUI Program prohibits using markings or practices not included in this part or the CUI Registry. If legacy markings remain on information, the legacy markings are void and no longer indicate that the information is protected or that it is or qualifies as CUI.",
+      "order": 221
+    },
+    {
+      "id": "32 CFR 2002.20(a)(3)",
+      "parent": "32 CFR 2002.20(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(a)(3)",
+      "text": "An agency receiving an incorrectly marked document should notify either the disseminating entity or the designating agency, and request a properly marked document.",
+      "order": 222
+    },
+    {
+      "id": "32 CFR 2002.20(a)(4)",
+      "parent": "32 CFR 2002.20(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(a)(4)",
+      "text": "The designating agency determines that the information qualifies for CUI status and applies the appropriate CUI marking when it designates that information as CUI.",
+      "order": 223
+    },
+    {
+      "id": "32 CFR 2002.20(a)(5)",
+      "parent": "32 CFR 2002.20(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(a)(5)",
+      "text": "If an agency has information within its control that qualifies as CUI but has not been previously marked as CUI for any reason (for example, pursuant to an agency internal marking waiver as referenced in § 2002.38 (a)), the agency must mark it as CUI prior to disseminating it.",
+      "order": 224
+    },
+    {
+      "id": "32 CFR 2002.20(a)(6)",
+      "parent": "32 CFR 2002.20(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(a)(6)",
+      "text": "Agencies must not mark information as CUI to conceal illegality, negligence, ineptitude, or other disreputable circumstances embarrassing to any person, any agency, the Federal Government, or any of their partners, or for any purpose other than to adhere to the law, regulation, or Government-wide policy authorizing the control.",
+      "order": 225
+    },
+    {
+      "id": "32 CFR 2002.20(a)(7)",
+      "parent": "32 CFR 2002.20(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(a)(7)",
+      "text": "The lack of a CUI marking on information that qualifies as CUI does not exempt the authorized holder from abiding by applicable handling requirements as described in the Order, this part, and the CUI Registry.",
+      "order": 226
+    },
+    {
+      "id": "32 CFR 2002.20(a)(8)",
+      "parent": "32 CFR 2002.20(a)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(a)(8)",
+      "text": "When it is impractical for an agency to individually mark CUI due to quantity or nature of the information, or when an agency has issued a limited CUI marking waiver, authorized holders must make recipients aware of the information's CUI status using an alternate marking method that is readily apparent (for example, through user access agreements, a computer system digital splash screen (e.g., alerts that flash up when accessing the system), or signs in storage areas or on containers).",
+      "order": 227
+    },
+    {
+      "id": "32 CFR 2002.20(b)",
+      "parent": "32 CFR 2002.20",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(b)",
+      "title": "The CUI banner marking",
+      "text": "Designators of CUI must mark all CUI with a CUI banner marking, which may include up to three elements:",
+      "order": 228
+    },
+    {
+      "id": "32 CFR 2002.20(b)(1)",
+      "parent": "32 CFR 2002.20(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(b)(1)",
+      "title": "The CUI control marking (mandatory)",
+      "order": 229
+    },
+    {
+      "id": "32 CFR 2002.20(b)(1)(i)",
+      "parent": "32 CFR 2002.20(b)(1)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(b)(1)(i)",
+      "text": "The CUI control marking may consist of either the word “CONTROLLED” or the acronym “CUI,” at the designator's discretion. Agencies may specify in their CUI policy that employees must use one or the other.",
+      "order": 230
+    },
+    {
+      "id": "32 CFR 2002.20(b)(1)(ii)",
+      "parent": "32 CFR 2002.20(b)(1)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(b)(1)(ii)",
+      "text": "The CUI Registry contains additional, specific guidance and instructions for using the CUI control marking.",
+      "order": 231
+    },
+    {
+      "id": "32 CFR 2002.20(b)(1)(iii)",
+      "parent": "32 CFR 2002.20(b)(1)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(b)(1)(iii)",
+      "text": "Authorized holders who designate CUI may not use alternative markings to identify or mark items as CUI.",
+      "order": 232
+    },
+    {
+      "id": "32 CFR 2002.20(b)(2)",
+      "parent": "32 CFR 2002.20(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(b)(2)",
+      "title": "CUI category or subcategory markings (mandatory for CUI Specified)",
+      "order": 233
+    },
+    {
+      "id": "32 CFR 2002.20(b)(2)(i)",
+      "parent": "32 CFR 2002.20(b)(2)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(b)(2)(i)",
+      "text": "The CUI Registry lists the category and subcategory markings, which align with the CUI's governing category or subcategory.",
+      "order": 234
+    },
+    {
+      "id": "32 CFR 2002.20(b)(2)(ii)",
+      "parent": "32 CFR 2002.20(b)(2)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(b)(2)(ii)",
+      "text": "Although the CUI Program does not require agencies to use category or subcategory markings on CUI Basic, an agency's CUI SAO may establish agency policy that mandates use of CUI category or subcategory markings on CUI Basic.",
+      "order": 235
+    },
+    {
+      "id": "32 CFR 2002.20(b)(2)(iii)",
+      "parent": "32 CFR 2002.20(b)(2)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(b)(2)(iii)",
+      "text": "However, authorized holders must include in the CUI banner marking all CUI Specified category or subcategory markings that pertain to the information in the document. If law, regulation, or Government-wide policy requires specific marking, disseminating, informing, distribution limitation, or warning statements, agencies must use those indicators as those authorities require or permit. However, agencies must not include these additional indicators in the CUI banner marking or CUI portion markings.",
+      "order": 236
+    },
+    {
+      "id": "32 CFR 2002.20(b)(2)(iv)",
+      "parent": "32 CFR 2002.20(b)(2)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(b)(2)(iv)",
+      "text": "The CUI Registry contains additional, specific guidance and instructions for using CUI category and subcategory markings.",
+      "order": 237
+    },
+    {
+      "id": "32 CFR 2002.20(b)(3)",
+      "parent": "32 CFR 2002.20(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(b)(3)",
+      "title": "Limited dissemination control markings",
+      "order": 238
+    },
+    {
+      "id": "32 CFR 2002.20(b)(3)(i)",
+      "parent": "32 CFR 2002.20(b)(3)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(b)(3)(i)",
+      "text": "CUI limited dissemination control markings align with limited dissemination controls established by the CUI EA under § 2002.16(b)(4).",
+      "order": 239
+    },
+    {
+      "id": "32 CFR 2002.20(b)(3)(ii)",
+      "parent": "32 CFR 2002.20(b)(3)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(b)(3)(ii)",
+      "text": "Agency policy should include specific criteria establishing which authorized holders may apply limited dissemination controls and their corresponding markings, and when. Such agency policy must align with the requirements in § 2002.16(b)(4).",
+      "order": 240
+    },
+    {
+      "id": "32 CFR 2002.20(b)(3)(iii)",
+      "parent": "32 CFR 2002.20(b)(3)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(b)(3)(iii)",
+      "text": "The CUI Registry contains additional, specific guidance and instructions for using limited dissemination control markings.",
+      "order": 241
+    },
+    {
+      "id": "32 CFR 2002.20(c)",
+      "parent": "32 CFR 2002.20",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(c)",
+      "title": "Using the CUI banner marking",
+      "order": 242
+    },
+    {
+      "id": "32 CFR 2002.20(c)(1)",
+      "parent": "32 CFR 2002.20(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(c)(1)",
+      "text": "The content of the CUI banner marking must apply to the whole document (i.e., inclusive of all CUI within the document) and must be the same on each page of the document that includes CUI.",
+      "order": 243
+    },
+    {
+      "id": "32 CFR 2002.20(c)(2)",
+      "parent": "32 CFR 2002.20(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(c)(2)",
+      "text": "The CUI Registry contains additional, specific guidelines and instructions for using the CUI banner marking.",
+      "order": 244
+    },
+    {
+      "id": "32 CFR 2002.20(d)",
+      "parent": "32 CFR 2002.20",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(d)",
+      "title": "CUI designation indicator (mandatory)",
+      "order": 245
+    },
+    {
+      "id": "32 CFR 2002.20(d)(1)",
+      "parent": "32 CFR 2002.20(d)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(d)(1)",
+      "text": "All documents containing CUI must carry an indicator of who designated the CUI within it. This must include the designator's agency (at a minimum) and may take any form that identifies the designating agency, including letterhead or other standard agency indicators, or adding a “Controlled by” line (for example, “Controlled by: Division 5, Department of Good Works.”).",
+      "order": 246
+    },
+    {
+      "id": "32 CFR 2002.20(d)(2)",
+      "parent": "32 CFR 2002.20(d)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(d)(2)",
+      "text": "The designation indicator must be readily apparent to authorized holders and may appear only on the first page or cover. The CUI Registry contains additional, specific guidance and requirements for using CUI designation indicators.",
+      "order": 247
+    },
+    {
+      "id": "32 CFR 2002.20(e)",
+      "parent": "32 CFR 2002.20",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(e)",
+      "title": "CUI decontrolling indicators",
+      "order": 248
+    },
+    {
+      "id": "32 CFR 2002.20(e)(1)",
+      "parent": "32 CFR 2002.20(e)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(e)(1)",
+      "text": "Where feasible, designating agencies must include a specific decontrolling date or event with all CUI. Agencies may do so in any manner that makes the decontrolling schedule readily apparent to an authorized holder.",
+      "order": 249
+    },
+    {
+      "id": "32 CFR 2002.20(e)(2)",
+      "parent": "32 CFR 2002.20(e)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(e)(2)",
+      "text": "Authorized holders may consider specific items of CUI as decontrolled as of the date indicated, requiring no further review by, or communication with, the designator.",
+      "order": 250
+    },
+    {
+      "id": "32 CFR 2002.20(e)(3)",
+      "parent": "32 CFR 2002.20(e)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(e)(3)",
+      "text": "If using a specific event after which the CUI is considered decontrolled:",
+      "order": 251
+    },
+    {
+      "id": "32 CFR 2002.20(e)(3)(i)",
+      "parent": "32 CFR 2002.20(e)(3)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(e)(3)(i)",
+      "text": "The event must be foreseeable and verifiable by any authorized holder (e.g., not based on or requiring special access or knowledge); and",
+      "order": 252
+    },
+    {
+      "id": "32 CFR 2002.20(e)(3)(ii)",
+      "parent": "32 CFR 2002.20(e)(3)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(e)(3)(ii)",
+      "text": "The designator should include point of contact and preferred method of contact information in the decontrol indicator when using this method, to allow authorized holders to verify that a specified event has occurred.",
+      "order": 253
+    },
+    {
+      "id": "32 CFR 2002.20(e)(4)",
+      "parent": "32 CFR 2002.20(e)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(e)(4)",
+      "text": "The CUI Registry contains additional, specific guidance and instructions for using limited dissemination control markings.",
+      "order": 254
+    },
+    {
+      "id": "32 CFR 2002.20(f)",
+      "parent": "32 CFR 2002.20",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(f)",
+      "title": "Portion marking CUI",
+      "order": 255
+    },
+    {
+      "id": "32 CFR 2002.20(f)(1)",
+      "parent": "32 CFR 2002.20(f)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(f)(1)",
+      "text": "Agencies are permitted and encouraged to portion mark all CUI, to facilitate information sharing and proper handling.",
+      "order": 256
+    },
+    {
+      "id": "32 CFR 2002.20(f)(2)",
+      "parent": "32 CFR 2002.20(f)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(f)(2)",
+      "text": "Authorized holders who designate CUI may mark CUI only with portion markings approved by the CUI EA and listed in the CUI Registry.",
+      "order": 257
+    },
+    {
+      "id": "32 CFR 2002.20(f)(3)",
+      "parent": "32 CFR 2002.20(f)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(f)(3)",
+      "text": "CUI portion markings consist of the following elements:",
+      "order": 258
+    },
+    {
+      "id": "32 CFR 2002.20(f)(3)(i)",
+      "parent": "32 CFR 2002.20(f)(3)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(f)(3)(i)",
+      "text": "The CUI control marking, which must be the acronym “CUI”;",
+      "order": 259
+    },
+    {
+      "id": "32 CFR 2002.20(f)(3)(ii)",
+      "parent": "32 CFR 2002.20(f)(3)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(f)(3)(ii)",
+      "text": "CUI category/subcategory portion markings (if required or permitted); and",
+      "order": 260
+    },
+    {
+      "id": "32 CFR 2002.20(f)(3)(iii)",
+      "parent": "32 CFR 2002.20(f)(3)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(f)(3)(iii)",
+      "text": "CUI limited dissemination control portion markings (if required).",
+      "order": 261
+    },
+    {
+      "id": "32 CFR 2002.20(f)(4)",
+      "parent": "32 CFR 2002.20(f)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(f)(4)",
+      "text": "When using portion markings:",
+      "order": 262
+    },
+    {
+      "id": "32 CFR 2002.20(f)(4)(i)",
+      "parent": "32 CFR 2002.20(f)(4)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(f)(4)(i)",
+      "text": "CUI category and subcategory portion markings are optional for CUI Basic. Agencies may manage their use by means of agency policy.",
+      "order": 263
+    },
+    {
+      "id": "32 CFR 2002.20(f)(4)(ii)",
+      "parent": "32 CFR 2002.20(f)(4)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(f)(4)(ii)",
+      "text": "Authorized holders permitted to designate CUI must portion mark both CUI and uncontrolled unclassified portions.",
+      "order": 264
+    },
+    {
+      "id": "32 CFR 2002.20(f)(5)",
+      "parent": "32 CFR 2002.20(f)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(f)(5)",
+      "text": "In cases where portions consist of several segments, such as paragraphs, sub-paragraphs, bullets, and sub-bullets, and the control level is the same throughout, designators of CUI may place a single portion marking at the beginning of the primary paragraph or bullet. However, if the portion includes different CUI categories or subcategories, or if the portion includes some CUI and some uncontrolled unclassified information, authorized holders should portion mark all segments separately to avoid improper control of any one segment.",
+      "order": 265
+    },
+    {
+      "id": "32 CFR 2002.20(f)(6)",
+      "parent": "32 CFR 2002.20(f)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(f)(6)",
+      "text": "Each portion must reflect the control level of only that individual portion. If the information contained in a sub-paragraph or sub-bullet is a different CUI category or subcategory from its parent paragraph or parent bullet, this does not make the parent paragraph or parent bullet controlled at that same level.",
+      "order": 266
+    },
+    {
+      "id": "32 CFR 2002.20(f)(7)",
+      "parent": "32 CFR 2002.20(f)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(f)(7)",
+      "text": "The CUI Registry contains additional, specific guidance and instructions for using CUI portion markings and uncontrolled unclassified portion markings.",
+      "order": 267
+    },
+    {
+      "id": "32 CFR 2002.20(g)",
+      "parent": "32 CFR 2002.20",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(g)",
+      "title": "Commingling CUI markings with Classified National Security Information (CNSI)",
+      "text": "When authorized holders include CUI in documents that also contain CNSI, the decontrolling provisions of the Order and this part apply only to portions marked as CUI. In addition, authorized holders must:",
+      "order": 268
+    },
+    {
+      "id": "32 CFR 2002.20(g)(1)",
+      "parent": "32 CFR 2002.20(g)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(g)(1)",
+      "text": "Portion mark all CUI to ensure that authorized holders can distinguish CUI portions from portions containing classified and uncontrolled unclassified information;",
+      "order": 269
+    },
+    {
+      "id": "32 CFR 2002.20(g)(2)",
+      "parent": "32 CFR 2002.20(g)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(g)(2)",
+      "text": "Include the CUI control marking, CUI Specified category and subcategory markings, and limited dissemination control markings in an overall banner marking; and",
+      "order": 270
+    },
+    {
+      "id": "32 CFR 2002.20(g)(3)",
+      "parent": "32 CFR 2002.20(g)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(g)(3)",
+      "text": "Follow the requirements of the Order and this part, and instructions in the CUI Registry on marking CUI when commingled with CNSI.",
+      "order": 271
+    },
+    {
+      "id": "32 CFR 2002.20(h)",
+      "parent": "32 CFR 2002.20",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(h)",
+      "title": "Commingling restricted data (RD) and formerly restricted data (FRD) with CUI",
+      "order": 272
+    },
+    {
+      "id": "32 CFR 2002.20(h)(1)",
+      "parent": "32 CFR 2002.20(h)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(h)(1)",
+      "text": "To the extent possible, avoid commingling RD or FRD with CUI in the same document. When it is not practicable to avoid such commingling, follow the marking requirements in the Order and this part, and instructions in the CUI Registry, as well as the marking requirements in 10 CFR part 1045, Nuclear Classification and Declassification.",
+      "order": 273
+    },
+    {
+      "id": "32 CFR 2002.20(h)(2)",
+      "parent": "32 CFR 2002.20(h)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(h)(2)",
+      "text": "Follow the requirements of 10 CFR part 1045 when extracting an RD or FRD portion for use in a new document.",
+      "order": 274
+    },
+    {
+      "id": "32 CFR 2002.20(h)(3)",
+      "parent": "32 CFR 2002.20(h)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(h)(3)",
+      "text": "Follow the requirements of the Order and this part, and instructions in the CUI Registry if extracting a CUI portion for use in a new document.",
+      "order": 275
+    },
+    {
+      "id": "32 CFR 2002.20(h)(4)",
+      "parent": "32 CFR 2002.20(h)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(h)(4)",
+      "text": "The lack of declassification instructions for RD or FRD portions does not eliminate the requirement to process commingled documents for declassification in accordance with the Atomic Energy Act, or 10 CFR part 1045.",
+      "order": 276
+    },
+    {
+      "id": "32 CFR 2002.20(i)",
+      "parent": "32 CFR 2002.20",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(i)",
+      "title": "Packages and parcels containing CUI",
+      "order": 277
+    },
+    {
+      "id": "32 CFR 2002.20(i)(1)",
+      "parent": "32 CFR 2002.20(i)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(i)(1)",
+      "text": "Address packages that contain CUI for delivery only to a specific recipient.",
+      "order": 278
+    },
+    {
+      "id": "32 CFR 2002.20(i)(2)",
+      "parent": "32 CFR 2002.20(i)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(i)(2)",
+      "text": "Do not put CUI markings on the outside of an envelope or package, or otherwise indicate on the outside that the item contains CUI.",
+      "order": 279
+    },
+    {
+      "id": "32 CFR 2002.20(j)",
+      "parent": "32 CFR 2002.20",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(j)",
+      "title": "Transmittal document marking requirements",
+      "order": 280
+    },
+    {
+      "id": "32 CFR 2002.20(j)(1)",
+      "parent": "32 CFR 2002.20(j)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(j)(1)",
+      "text": "When a transmittal document accompanies CUI, the transmittal document must include a CUI marking on its face (“CONTROLLED” or “CUI”), indicating that CUI is attached or enclosed.",
+      "order": 281
+    },
+    {
+      "id": "32 CFR 2002.20(j)(2)",
+      "parent": "32 CFR 2002.20(j)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(j)(2)",
+      "text": "The transmittal document must also include conspicuously on its face the following or similar instructions, as appropriate:",
+      "order": 282
+    },
+    {
+      "id": "32 CFR 2002.20(j)(2)(i)",
+      "parent": "32 CFR 2002.20(j)(2)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(j)(2)(i)",
+      "text": "“When enclosure is removed, this document is Uncontrolled Unclassified Information”; or",
+      "order": 283
+    },
+    {
+      "id": "32 CFR 2002.20(j)(2)(ii)",
+      "parent": "32 CFR 2002.20(j)(2)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(j)(2)(ii)",
+      "text": "“When enclosure is removed, this document is (control level); upon removal, this document does not contain CUI.”",
+      "order": 284
+    },
+    {
+      "id": "32 CFR 2002.20(k)",
+      "parent": "32 CFR 2002.20",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(k)",
+      "title": "Working papers",
+      "text": "Mark working papers containing CUI the same way as the finished product containing CUI would be marked and as required for any CUI contained within them. Handle them in accordance with this part and the CUI Registry.",
+      "order": 285
+    },
+    {
+      "id": "32 CFR 2002.20(l)",
+      "parent": "32 CFR 2002.20",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(l)",
+      "title": "Using supplemental administrative markings with CUI",
+      "order": 286
+    },
+    {
+      "id": "32 CFR 2002.20(l)(1)",
+      "parent": "32 CFR 2002.20(l)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(l)(1)",
+      "text": "Agency heads may authorize the use of supplemental administrative markings (e.g. “Pre-decisional,” “Deliberative,” “Draft”) for use with CUI.",
+      "order": 287
+    },
+    {
+      "id": "32 CFR 2002.20(l)(2)",
+      "parent": "32 CFR 2002.20(l)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(l)(2)",
+      "text": "Agency heads may not authorize the use of supplemental administrative markings to establish safeguarding requirements or disseminating restrictions, or to designate the information as CUI. However, agencies may use these markings to inform recipients of the non-final status of documents under development to avoid confusion and maintain the integrity of an agency's decision-making process.",
+      "order": 288
+    },
+    {
+      "id": "32 CFR 2002.20(l)(3)",
+      "parent": "32 CFR 2002.20(l)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(l)(3)",
+      "text": "Agencies must detail requirements for using supplemental administrative markings with CUI in agency policy that is available to anyone who may come into possession of CUI with these markings.",
+      "order": 289
+    },
+    {
+      "id": "32 CFR 2002.20(l)(4)",
+      "parent": "32 CFR 2002.20(l)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(l)(4)",
+      "text": "Authorized holders must not incorporate or include supplemental administrative markings in the CUI marking scheme detailed in this part and the CUI Registry.",
+      "order": 290
+    },
+    {
+      "id": "32 CFR 2002.20(l)(5)",
+      "parent": "32 CFR 2002.20(l)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(l)(5)",
+      "text": "Supplemental administrative markings must not duplicate any CUI marking described in this part or the CUI Registry.",
+      "order": 291
+    },
+    {
+      "id": "32 CFR 2002.20(m)",
+      "parent": "32 CFR 2002.20",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.20(m)",
+      "title": "Unmarked CUI",
+      "text": "Treat unmarked information that qualifies as CUI as described in the Order, § 2002.8(c), and the CUI Registry.",
+      "order": 292
+    },
+    {
+      "id": "32 CFR 2002.22",
+      "parent": "32 CFR Part 2002 Subpart B",
+      "kind": "section",
+      "label": "32 CFR 2002.22",
+      "title": "Limitations on applicability of agency CUI policies",
+      "order": 293
+    },
+    {
+      "id": "32 CFR 2002.22(a)",
+      "parent": "32 CFR 2002.22",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.22(a)",
+      "text": "Agency CUI policies do not apply to entities outside that agency unless a law, regulation, or Government-wide policy requires or permits the controls contained in the agency policy to do so, and the CUI Registry lists that law, regulation, or Government-wide policy as a CUI authority.",
+      "order": 294
+    },
+    {
+      "id": "32 CFR 2002.22(b)",
+      "parent": "32 CFR 2002.22",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.22(b)",
+      "text": "Agencies may not include additional requirements or restrictions on handling CUI other than those permitted in the Order, this part, or the CUI Registry when entering into agreements.",
+      "order": 295
+    },
+    {
+      "id": "32 CFR 2002.24",
+      "parent": "32 CFR Part 2002 Subpart B",
+      "kind": "section",
+      "label": "32 CFR 2002.24",
+      "title": "Agency self-inspection program",
+      "order": 296
+    },
+    {
+      "id": "32 CFR 2002.24(a)",
+      "parent": "32 CFR 2002.24",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.24(a)",
+      "text": "The agency must establish a self-inspection program pursuant to the requirement in § 2002.8(b)(4).",
+      "order": 297
+    },
+    {
+      "id": "32 CFR 2002.24(b)",
+      "parent": "32 CFR 2002.24",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.24(b)",
+      "text": "The self-inspection program must include:",
+      "order": 298
+    },
+    {
+      "id": "32 CFR 2002.24(b)(1)",
+      "parent": "32 CFR 2002.24(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.24(b)(1)",
+      "text": "At least annual review and assessment of the agency's CUI program. The agency head or CUI SAO should determine any greater frequency based on program needs and the degree to which the agency engages in designating CUI;",
+      "order": 299
+    },
+    {
+      "id": "32 CFR 2002.24(b)(2)",
+      "parent": "32 CFR 2002.24(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.24(b)(2)",
+      "text": "Self-inspection methods, reviews, and assessments that serve to evaluate program effectiveness, measure the level of compliance, and monitor the progress of CUI implementation;",
+      "order": 300
+    },
+    {
+      "id": "32 CFR 2002.24(b)(3)",
+      "parent": "32 CFR 2002.24(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.24(b)(3)",
+      "text": "Formats for documenting self-inspections and recording findings when not prescribed by the CUI EA;",
+      "order": 301
+    },
+    {
+      "id": "32 CFR 2002.24(b)(4)",
+      "parent": "32 CFR 2002.24(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.24(b)(4)",
+      "text": "Procedures by which to integrate lessons learned and best practices arising from reviews and assessments into operational policies, procedures, and training;",
+      "order": 302
+    },
+    {
+      "id": "32 CFR 2002.24(b)(5)",
+      "parent": "32 CFR 2002.24(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.24(b)(5)",
+      "text": "A process for resolving deficiencies and taking corrective actions; and",
+      "order": 303
+    },
+    {
+      "id": "32 CFR 2002.24(b)(6)",
+      "parent": "32 CFR 2002.24(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.24(b)(6)",
+      "text": "Analysis and conclusions from the self-inspection program, documented on an annual basis and as requested by the CUI EA.",
+      "order": 304
+    },
+    {
+      "id": "32 CFR Part 2002 Subpart C",
+      "parent": "32 CFR Part 2002",
+      "kind": "subpart",
+      "label": "32 CFR Part 2002 Subpart C",
+      "title": "CUI Program Management",
+      "order": 305
+    },
+    {
+      "id": "32 CFR 2002.30",
+      "parent": "32 CFR Part 2002 Subpart C",
+      "kind": "section",
+      "label": "32 CFR 2002.30",
+      "title": "Education and training",
+      "order": 306
+    },
+    {
+      "id": "32 CFR 2002.30(a)",
+      "parent": "32 CFR 2002.30",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.30(a)",
+      "text": "The CUI SAO must establish and implement an agency training policy. At a minimum, the training policy must address the means, methods, and frequency of agency CUI training.",
+      "order": 307
+    },
+    {
+      "id": "32 CFR 2002.30(b)",
+      "parent": "32 CFR 2002.30",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.30(b)",
+      "text": "Agency training policy must ensure that personnel who have access to CUI receive training on designating CUI, relevant CUI categories and subcategories, the CUI Registry, associated markings, and applicable safeguarding, disseminating, and decontrolling policies and procedures.",
+      "order": 308
+    },
+    {
+      "id": "32 CFR 2002.30(c)",
+      "parent": "32 CFR 2002.30",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.30(c)",
+      "text": "Agencies must train employees on these matters when the employees first begin working for the agency and at least once every two years thereafter.",
+      "order": 309
+    },
+    {
+      "id": "32 CFR 2002.30(d)",
+      "parent": "32 CFR 2002.30",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.30(d)",
+      "text": "The CUI EA reviews agency training materials to ensure consistency and compliance with the Order, this part, and the CUI Registry.",
+      "order": 310
+    },
+    {
+      "id": "32 CFR 2002.32",
+      "parent": "32 CFR Part 2002 Subpart C",
+      "kind": "section",
+      "label": "32 CFR 2002.32",
+      "title": "CUI cover sheets",
+      "order": 311
+    },
+    {
+      "id": "32 CFR 2002.32(a)",
+      "parent": "32 CFR 2002.32",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.32(a)",
+      "text": "Agencies may use cover sheets for CUI. If an agency chooses to use cover sheets, it must use CUI EA-approved cover sheets, which agencies can find on the CUI Registry.",
+      "order": 312
+    },
+    {
+      "id": "32 CFR 2002.32(b)",
+      "parent": "32 CFR 2002.32",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.32(b)",
+      "text": "Agencies may use cover sheets to identify CUI, alert observers that CUI is present from a distance, and serve as a shield to protect the attached CUI from inadvertent disclosure.",
+      "order": 313
+    },
+    {
+      "id": "32 CFR 2002.34",
+      "parent": "32 CFR Part 2002 Subpart C",
+      "kind": "section",
+      "label": "32 CFR 2002.34",
+      "title": "Transferring records",
+      "order": 314
+    },
+    {
+      "id": "32 CFR 2002.34(a)",
+      "parent": "32 CFR 2002.34",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.34(a)",
+      "text": "When feasible, agencies must decontrol records containing CUI prior to transferring them to NARA.",
+      "order": 315
+    },
+    {
+      "id": "32 CFR 2002.34(b)",
+      "parent": "32 CFR 2002.34",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.34(b)",
+      "text": "When an agency cannot decontrol records before transferring them to NARA, the agency must:",
+      "order": 316
+    },
+    {
+      "id": "32 CFR 2002.34(b)(1)",
+      "parent": "32 CFR 2002.34(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.34(b)(1)",
+      "text": "Indicate on a Transfer Request (TR) in NARA's Electronic Records Archives (ERA) or on an SF 258 paper transfer form, that the records should continue to be controlled as CUI (subject to NARA's regulations on transfer, public availability, and access; see 36 CFR parts 1235, 1250, and 1256); and",
+      "order": 317
+    },
+    {
+      "id": "32 CFR 2002.34(b)(2)",
+      "parent": "32 CFR 2002.34(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.34(b)(2)",
+      "text": "For hard copy transfer, do not place a CUI marking on the outside of the container.",
+      "order": 318
+    },
+    {
+      "id": "32 CFR 2002.34(c)",
+      "parent": "32 CFR 2002.34",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.34(c)",
+      "text": "If the agency does not indicate the status as CUI on the TR or SF 258, NARA may assume the agency decontrolled the information prior to transfer, regardless of any CUI markings on the actual records.",
+      "order": 319
+    },
+    {
+      "id": "32 CFR 2002.36",
+      "parent": "32 CFR Part 2002 Subpart C",
+      "kind": "section",
+      "label": "32 CFR 2002.36",
+      "title": "Legacy materials",
+      "order": 320
+    },
+    {
+      "id": "32 CFR 2002.36(a)",
+      "parent": "32 CFR 2002.36",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.36(a)",
+      "text": "Agencies must review documents created prior to November 14, 2016 and re-mark any that contain information that qualifies as CUI in accordance with the Order, this part, and the CUI Registry. When agencies do not individually re-mark legacy material that qualifies as CUI, agencies must use an alternate permitted marking method (see § 2002.20(a)(8)).",
+      "order": 321
+    },
+    {
+      "id": "32 CFR 2002.36(b)",
+      "parent": "32 CFR 2002.36",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.36(b)",
+      "text": "When the CUI SAO deems re-marking legacy documents to be excessively burdensome, the CUI SAO may grant a legacy material marking waiver under § 2002.38(b).",
+      "order": 322
+    },
+    {
+      "id": "32 CFR 2002.36(c)",
+      "parent": "32 CFR 2002.36",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.36(c)",
+      "text": "When the agency re-uses any information from legacy documents that qualifies as CUI, whether the documents have obsolete control markings or not, the agency must designate the newly-created document (or other re-use) as CUI and mark it accordingly.",
+      "order": 323
+    },
+    {
+      "id": "32 CFR 2002.38",
+      "parent": "32 CFR Part 2002 Subpart C",
+      "kind": "section",
+      "label": "32 CFR 2002.38",
+      "title": "Waivers of CUI requirements",
+      "order": 324
+    },
+    {
+      "id": "32 CFR 2002.38(a)",
+      "parent": "32 CFR 2002.38",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.38(a)",
+      "title": "Limited CUI marking waivers within the agency",
+      "text": "When an agency designates information as CUI but determines that marking it as CUI is excessively burdensome, an agency's CUI SAO may approve waivers of all or some of the CUI marking requirements while that CUI remains within agency control.",
+      "order": 325
+    },
+    {
+      "id": "32 CFR 2002.38(b)",
+      "parent": "32 CFR 2002.38",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.38(b)",
+      "title": "Limited legacy material marking waivers within the agency",
+      "order": 326
+    },
+    {
+      "id": "32 CFR 2002.38(b)(1)",
+      "parent": "32 CFR 2002.38(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.38(b)(1)",
+      "text": "In situations in which the agency has a substantial amount of stored information with legacy markings, and removing legacy markings and designating or re-marking it as CUI would be excessively burdensome, the agency's CUI SAO may approve a waiver of these requirements for some or all of that information while it remains under agency control.",
+      "order": 327
+    },
+    {
+      "id": "32 CFR 2002.38(b)(2)",
+      "parent": "32 CFR 2002.38(b)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.38(b)(2)",
+      "text": "When an authorized holder re-uses any legacy information or information derived from legacy documents that qualifies as CUI, they must remove or redact legacy markings and designate or re-mark the information as CUI, even if the information is under a legacy material marking waiver prior to re-use.",
+      "order": 328
+    },
+    {
+      "id": "32 CFR 2002.38(c)",
+      "parent": "32 CFR 2002.38",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.38(c)",
+      "title": "Exigent circumstances waivers",
+      "order": 329
+    },
+    {
+      "id": "32 CFR 2002.38(c)(1)",
+      "parent": "32 CFR 2002.38(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.38(c)(1)",
+      "text": "In exigent circumstances, the agency head or the CUI SAO may waive the provisions and requirements established in this part or the CUI Registry for any CUI while it is within the agency's possession or control, unless specifically prohibited by applicable laws, regulations, or Government-wide policies.",
+      "order": 330
+    },
+    {
+      "id": "32 CFR 2002.38(c)(2)",
+      "parent": "32 CFR 2002.38(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.38(c)(2)",
+      "text": "Exigent circumstances waivers may apply when an agency shares the information with other agencies or non-Federal entities. In such cases, the authorized holders must make recipients aware of the CUI status of any disseminated information.",
+      "order": 331
+    },
+    {
+      "id": "32 CFR 2002.38(d)",
+      "parent": "32 CFR 2002.38",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.38(d)",
+      "title": "For all waivers",
+      "order": 332
+    },
+    {
+      "id": "32 CFR 2002.38(d)(1)",
+      "parent": "32 CFR 2002.38(d)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.38(d)(1)",
+      "text": "The CUI SAO must still ensure that the agency appropriately safeguards and disseminates the CUI. See § 2002.20(a)(7);",
+      "order": 333
+    },
+    {
+      "id": "32 CFR 2002.38(d)(2)",
+      "parent": "32 CFR 2002.38(d)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.38(d)(2)",
+      "text": "The CUI SAO must detail in each waiver the alternate protection methods the agency will employ to ensure protection of CUI subject to the waiver;",
+      "order": 334
+    },
+    {
+      "id": "32 CFR 2002.38(d)(3)",
+      "parent": "32 CFR 2002.38(d)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.38(d)(3)",
+      "text": "All marking waivers apply to CUI subject to the waiver only while that agency continues to possess that CUI. No marking waiver may accompany CUI when an authorized holder disseminates it outside that agency;",
+      "order": 335
+    },
+    {
+      "id": "32 CFR 2002.38(d)(4)",
+      "parent": "32 CFR 2002.38(d)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.38(d)(4)",
+      "text": "Authorized holders must uniformly and conspicuously apply CUI markings to all CUI prior to disseminating it outside the agency unless otherwise specifically permitted by the CUI EA; and",
+      "order": 336
+    },
+    {
+      "id": "32 CFR 2002.38(d)(5)",
+      "parent": "32 CFR 2002.38(d)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.38(d)(5)",
+      "text": "When the circumstances requiring the waiver end, the CUI SAO must reinstitute the requirements for all CUI subject to the waiver without delay.",
+      "order": 337
+    },
+    {
+      "id": "32 CFR 2002.38(e)",
+      "parent": "32 CFR 2002.38",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.38(e)",
+      "text": "The CUI SAO must:",
+      "order": 338
+    },
+    {
+      "id": "32 CFR 2002.38(e)(1)",
+      "parent": "32 CFR 2002.38(e)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.38(e)(1)",
+      "text": "Retain a record of each waiver;",
+      "order": 339
+    },
+    {
+      "id": "32 CFR 2002.38(e)(2)",
+      "parent": "32 CFR 2002.38(e)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.38(e)(2)",
+      "text": "Include a description of all current waivers and waivers issued during the preceding year in the annual report to the CUI EA, along with the rationale for each waiver and the alternate steps the agency takes to ensure sufficient protection of CUI; and",
+      "order": 340
+    },
+    {
+      "id": "32 CFR 2002.38(e)(3)",
+      "parent": "32 CFR 2002.38(e)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.38(e)(3)",
+      "text": "Notify authorized recipients and the public of these waivers.",
+      "order": 341
+    },
+    {
+      "id": "32 CFR 2002.44",
+      "parent": "32 CFR Part 2002 Subpart C",
+      "kind": "section",
+      "label": "32 CFR 2002.44",
+      "title": "CUI and disclosure statutes",
+      "order": 342
+    },
+    {
+      "id": "32 CFR 2002.44(a)",
+      "parent": "32 CFR 2002.44",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.44(a)",
+      "title": "General policy",
+      "text": "The fact that an agency designates certain information as CUI does not affect an agency's or employee's determinations pursuant to any law that requires the agency or the employee to disclose that information or permits them to do so as a matter of discretion. The agency or employee must make such determinations according to the criteria set out in the governing law, not on the basis of the information's status as CUI.",
+      "order": 343
+    },
+    {
+      "id": "32 CFR 2002.44(b)",
+      "parent": "32 CFR 2002.44",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.44(b)",
+      "title": "CUI and the Freedom of Information Act (FOIA)",
+      "text": "Agencies must not cite the FOIA as a CUI safeguarding or disseminating control authority for CUI. When an agency is determining whether to disclose information in response to a FOIA request, the agency must base its decision on the content of the information and applicability of any FOIA statutory exemptions, regardless of whether an agency designates or marks the information as CUI. There may be circumstances in which an agency may disclose CUI to an individual or entity, including through a FOIA response, but such disclosure does not always constitute public release as defined in this part. Although disclosed via a FOIA response, the agency may still need to control the CUI while the agency continues to hold the information, despite the disclosure, unless the agency otherwise decontrols it (or the agency includes in its policies that FOIA disclosure always results in public release and the CUI does not otherwise have another legal requirement for its continued control).",
+      "order": 344
+    },
+    {
+      "id": "32 CFR 2002.44(c)",
+      "parent": "32 CFR 2002.44",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.44(c)",
+      "title": "CUI and the Whistleblower Protection Act",
+      "text": "This part does not change or affect existing legal protections for whistleblowers. The fact that an agency designates or marks certain information as CUI does not determine whether an individual may lawfully disclose that information under a law or other authority, and does not preempt or otherwise affect whistleblower legal protections provided by law, regulation, or executive order or directive.",
+      "order": 345
+    },
+    {
+      "id": "32 CFR 2002.46",
+      "parent": "32 CFR Part 2002 Subpart C",
+      "kind": "section",
+      "label": "32 CFR 2002.46",
+      "title": "CUI and the Privacy Act",
+      "text": "The fact that records are subject to the Privacy Act of 1974 does not mean that agencies must mark them as CUI. Consult agency policies or guidance to determine which records may be subject to the Privacy Act; consult the CUI Registry to determine which privacy information must be marked as CUI. Information contained in Privacy Act systems of records may also be subject to controls under other CUI categories or subcategories and the agency may need to mark that information as CUI for that reason. In addition, when determining whether the agency must protect certain information under the Privacy Act, or whether the Privacy Act allows the agency to release the information to an individual, the agency must base its decision on the content of the information and the Privacy Act's criteria, regardless of whether an agency designates or marks the information as CUI.",
+      "order": 346
+    },
+    {
+      "id": "32 CFR 2002.48",
+      "parent": "32 CFR Part 2002 Subpart C",
+      "kind": "section",
+      "label": "32 CFR 2002.48",
+      "title": "CUI and the Administrative Procedure Act (APA)",
+      "text": "Nothing in the regulations in this part alters the Administrative Procedure Act (APA) or the powers of Federal administrative law judges (ALJs) appointed thereunder, including the power to determine confidentiality of information in proceedings over which they preside. Nor do the regulations in this part impose requirements concerning the manner in which ALJs designate, disseminate, control access to, decontrol, or mark such information, or make such determinations.",
+      "order": 347
+    },
+    {
+      "id": "32 CFR 2002.50",
+      "parent": "32 CFR Part 2002 Subpart C",
+      "kind": "section",
+      "label": "32 CFR 2002.50",
+      "title": "Challenges to designation of information as CUI",
+      "order": 348
+    },
+    {
+      "id": "32 CFR 2002.50(a)",
+      "parent": "32 CFR 2002.50",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.50(a)",
+      "text": "Authorized holders of CUI who, in good faith, believe that its designation as CUI is improper or incorrect, or who believe they have received unmarked CUI, should notify the disseminating agency of this belief. When the disseminating agency is not the designating agency, the disseminating agency must notify the designating agency.",
+      "order": 349
+    },
+    {
+      "id": "32 CFR 2002.50(b)",
+      "parent": "32 CFR 2002.50",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.50(b)",
+      "text": "If the information at issue is involved in Government litigation, or the challenge to its designation or marking as CUI arises as part of the litigation, the issue of whether the challenger may access the information will be addressed via the litigation process instead of by the agency CUI program. Challengers should nonetheless notify the agency of the issue through the agency process described below, and include its litigation connection.",
+      "order": 350
+    },
+    {
+      "id": "32 CFR 2002.50(c)",
+      "parent": "32 CFR 2002.50",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.50(c)",
+      "text": "CUI SAOs must create a process within their agency to accept and manage challenges to CUI status. At a minimum, this process must include a timely response to the challenger that:",
+      "order": 351
+    },
+    {
+      "id": "32 CFR 2002.50(c)(1)",
+      "parent": "32 CFR 2002.50(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.50(c)(1)",
+      "text": "Acknowledges receipt of the challenge;",
+      "order": 352
+    },
+    {
+      "id": "32 CFR 2002.50(c)(2)",
+      "parent": "32 CFR 2002.50(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.50(c)(2)",
+      "text": "States an expected timetable for response to the challenger;",
+      "order": 353
+    },
+    {
+      "id": "32 CFR 2002.50(c)(3)",
+      "parent": "32 CFR 2002.50(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.50(c)(3)",
+      "text": "Provides an opportunity for the challenger to define a rationale for belief that the CUI in question is inappropriately designated;",
+      "order": 354
+    },
+    {
+      "id": "32 CFR 2002.50(c)(4)",
+      "parent": "32 CFR 2002.50(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.50(c)(4)",
+      "text": "Gives contact information for the official making the agency's decision in this matter; and",
+      "order": 355
+    },
+    {
+      "id": "32 CFR 2002.50(c)(5)",
+      "parent": "32 CFR 2002.50(c)",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.50(c)(5)",
+      "text": "Ensures that challengers who are authorized holders have the option of bringing such challenges anonymously, and that challengers are not subject to retribution for bringing such challenges.",
+      "order": 356
+    },
+    {
+      "id": "32 CFR 2002.50(d)",
+      "parent": "32 CFR 2002.50",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.50(d)",
+      "text": "Until the challenge is resolved, authorized holders should continue to safeguard and disseminate the challenged CUI at the control level indicated in the markings.",
+      "order": 357
+    },
+    {
+      "id": "32 CFR 2002.50(e)",
+      "parent": "32 CFR 2002.50",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.50(e)",
+      "text": "If a challenging party disagrees with the response to a challenge, that party may use the Dispute Resolution procedures described in § 2002.52.",
+      "order": 358
+    },
+    {
+      "id": "32 CFR 2002.52",
+      "parent": "32 CFR Part 2002 Subpart C",
+      "kind": "section",
+      "label": "32 CFR 2002.52",
+      "title": "Dispute resolution for agencies",
+      "order": 359
+    },
+    {
+      "id": "32 CFR 2002.52(a)",
+      "parent": "32 CFR 2002.52",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.52(a)",
+      "text": "When laws, regulations, or Government-wide policies governing the CUI involved in a dispute set out specific procedures, processes, and requirements for resolving disputes, agencies must follow those processes for that CUI. This includes submitting the dispute to someone other than the CUI EA for resolution if the authority so requires. If the CUI at issue is involved in litigation, the agency should refer the issue to the appropriate attorneys for resolution through the litigation process.",
+      "order": 360
+    },
+    {
+      "id": "32 CFR 2002.52(b)",
+      "parent": "32 CFR 2002.52",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.52(b)",
+      "text": "When laws, regulations, and Government-wide policies governing the CUI do not set out specific procedures, processes, or requirements for CUI dispute resolution (or the information is not involved in litigation), this part governs.",
+      "order": 361
+    },
+    {
+      "id": "32 CFR 2002.52(c)",
+      "parent": "32 CFR 2002.52",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.52(c)",
+      "text": "All parties to a dispute arising from implementing or interpreting the Order, this part, or the CUI Registry should make every effort to resolve the dispute expeditiously. Parties should address disputes within a reasonable, mutually acceptable time period, taking into consideration the parties' mission, sharing, and protection requirements.",
+      "order": 362
+    },
+    {
+      "id": "32 CFR 2002.52(d)",
+      "parent": "32 CFR 2002.52",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.52(d)",
+      "text": "If parties to a dispute cannot reach a mutually acceptable resolution, either party may refer the matter to the CUI EA.",
+      "order": 363
+    },
+    {
+      "id": "32 CFR 2002.52(e)",
+      "parent": "32 CFR 2002.52",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.52(e)",
+      "text": "The CUI EA acts as the impartial arbiter of the dispute and has the authority to render a decision on the dispute after consulting with all affected parties. If a party to the dispute is also a member of the Intelligence Community, the CUI EA must consult with the Office of the Director of National Intelligence when the CUI EA receives the dispute for resolution.",
+      "order": 364
+    },
+    {
+      "id": "32 CFR 2002.52(f)",
+      "parent": "32 CFR 2002.52",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.52(f)",
+      "text": "Until the dispute is resolved, authorized holders should continue to safeguard and disseminate any disputed CUI at the control level indicated in the markings, or as directed by the CUI EA if the information is unmarked.",
+      "order": 365
+    },
+    {
+      "id": "32 CFR 2002.52(g)",
+      "parent": "32 CFR 2002.52",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.52(g)",
+      "text": "Parties may appeal the CUI EA's decision through the Director of OMB to the President for resolution, pursuant to section 4(e) of the Order. If one of the parties to the dispute is the CUI EA and the parties cannot resolve the dispute under paragraph (c) of this section, the parties may likewise refer the matter to OMB for resolution.",
+      "order": 366
+    },
+    {
+      "id": "32 CFR 2002.54",
+      "parent": "32 CFR Part 2002 Subpart C",
+      "kind": "section",
+      "label": "32 CFR 2002.54",
+      "title": "Misuse of CUI",
+      "order": 367
+    },
+    {
+      "id": "32 CFR 2002.54(a)",
+      "parent": "32 CFR 2002.54",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.54(a)",
+      "text": "The CUI SAO must establish agency processes and criteria for reporting and investigating misuse of CUI.",
+      "order": 368
+    },
+    {
+      "id": "32 CFR 2002.54(b)",
+      "parent": "32 CFR 2002.54",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.54(b)",
+      "text": "The CUI EA reports findings on any incident involving misuse of CUI to the offending agency's CUI SAO or CUI Program manager for action, as appropriate.",
+      "order": 369
+    },
+    {
+      "id": "32 CFR 2002.56",
+      "parent": "32 CFR Part 2002 Subpart C",
+      "kind": "section",
+      "label": "32 CFR 2002.56",
+      "title": "Sanctions for misuse of CUI",
+      "order": 370
+    },
+    {
+      "id": "32 CFR 2002.56(a)",
+      "parent": "32 CFR 2002.56",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.56(a)",
+      "text": "To the extent that agency heads are otherwise authorized to take administrative action against agency personnel who misuse CUI, agency CUI policy governing misuse should reflect that authority.",
+      "order": 371
+    },
+    {
+      "id": "32 CFR 2002.56(b)",
+      "parent": "32 CFR 2002.56",
+      "kind": "paragraph",
+      "label": "32 CFR 2002.56(b)",
+      "text": "Where laws, regulations, or Government-wide policies governing certain categories or subcategories of CUI specifically establish sanctions, agencies must adhere to such sanctions.",
+      "order": 372
+    },
+    {
+      "id": "32 CFR Part 2002, Appendix A",
+      "parent": "32 CFR Part 2002",
+      "kind": "appendix",
+      "label": "32 CFR Part 2002, Appendix A",
+      "title": "Acronyms",
+      "text": "CNSI—Classified National Security Information\nCouncil or the Council—The CUI Advisory Council\nCUI—Controlled unclassified information\nEA—The CUI Executive Agent (which is ISOO)\nFOIA—Freedom of Information Act\nFRD—Formerly Restricted Data\nISOO—Information Security Oversight Office at the National Archives and Records Administration\nNARA—National Archives and Records Administration\nOMB—Office of Management and Budget within the Office of Information and Regulatory Affairs of the Executive Office of the President\nPM—the agency's CUI program manager\nRD—Restricted Data\nSAO—the senior agency official [for CUI]\nTR—Transfer Request in NARA's Electronic Records Archives (ERA)",
+      "order": 373
+    }
+  ]
+}

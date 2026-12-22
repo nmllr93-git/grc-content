@@ -11,6 +11,9 @@ namespace Grc.ContentSync.Loaders;
 public sealed partial class CprtText
 {
     private readonly Dictionary<string, (string Type, string Text)> _elements = new(StringComparer.Ordinal);
+    private readonly Dictionary<string, string> _titles = new(StringComparer.Ordinal);
+    /// <summary>NIST's display order: helper rows "S-{id}" hold it as "000001.000002".</summary>
+    private readonly Dictionary<string, string> _sort = new(StringComparer.Ordinal);
     private readonly Dictionary<string, List<string>> _children = new(StringComparer.Ordinal);
 
     public CprtText(byte[] json)
@@ -26,6 +29,9 @@ public sealed partial class CprtText
             var id = e.GetProperty("element_identifier").GetString() ?? "";
             var type = e.GetProperty("element_type").GetString() ?? "";
             var text = e.TryGetProperty("text", out var t) ? t.GetString() ?? "" : "";
+            var title = e.TryGetProperty("title", out var ti) ? Clean(ti.GetString() ?? "") : "";
+            if (type == "sort" && id.StartsWith("S-", StringComparison.Ordinal)) _sort.TryAdd(id[2..], title);
+            else if (title.Length > 0) _titles.TryAdd(id, title);
             // Ids are unique within one export; "sort" helper rows can reuse an id, so the first real element wins.
             if (id.Length > 0 && (type != "sort" || !_elements.ContainsKey(id))) _elements.TryAdd(id, (type, Clean(text)));
         }
@@ -52,6 +58,19 @@ public sealed partial class CprtText
         _children.TryGetValue(id, out var list)
             ? list.Where(c => _elements.TryGetValue(c, out var e) && e.Type == type && e.Text.Length > 0).Select(c => _elements[c].Text).ToList()
             : [];
+
+    /// <summary>The element's title, or null when NIST gives none.</summary>
+    public string? Title(string id) => _titles.GetValueOrDefault(id);
+
+    /// <summary>Ids of all elements of one type, in NIST's display order.</summary>
+    public IReadOnlyList<string> OfType(string type) => Sorted(_elements.Where(e => e.Value.Type == type).Select(e => e.Key));
+
+    /// <summary>Ids of the element's children of one type, in NIST's display order.</summary>
+    public IReadOnlyList<string> ChildIds(string id, string type) =>
+        _children.TryGetValue(id, out var list) ? Sorted(list.Distinct(StringComparer.Ordinal).Where(c => _elements.TryGetValue(c, out var e) && e.Type == type)) : [];
+
+    // Elements without a sort row keep the export's order, after the sorted ones.
+    private List<string> Sorted(IEnumerable<string> ids) => ids.OrderBy(i => _sort.GetValueOrDefault(i, "~"), StringComparer.Ordinal).ToList();
 
     /// <summary>CPRT text keeps the PDF's line-break spacing: runs of spaces become one, lines are trimmed.</summary>
     internal static string Clean(string text) =>

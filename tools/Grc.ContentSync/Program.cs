@@ -36,6 +36,9 @@ switch (argList.FirstOrDefault())
             "manual" => new ManualLoader(repo.SourcesDir, http),
             "fedramp-rules" => new FedrampRulesLoader(http),
             "eurlex" => new EurLexLoader(http, repo.SourcesDir),
+            "cprt" => new CprtLoader(http),
+            "uk-legislation" => new UkLegislationLoader(http),
+            "uscode" => new UsCodeLoader(http),
             _ => null,
         }, Console.Out, type => type switch
         {

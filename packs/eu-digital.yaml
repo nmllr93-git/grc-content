@@ -1,0 +1,6 @@
+id: eu-digital
+name: EU cyber and digital resilience
+description: For organizations in scope of EU cyber law, and their suppliers. The Digital Operational Resilience Act for financial entities (DORA) and the NIS2 Directive for essential and important entities, both in full text.
+sources:
+  - eu-dora
+  - eu-nis2

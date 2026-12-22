@@ -1,0 +1,522 @@
+{
+  "source": "us-state-banking-laws",
+  "version": "2026-12-22",
+  "upstream": {
+    "url": "https://www.law.cornell.edu/wex/table_financial",
+    "sha256": "81c910a4f6b7051d8e6e150af4e8c35a3a1f7f96085a1f1f21e62a122aaf3162",
+    "retrievedAt": "2026-12-22T21:42:28.739397+00:00",
+    "publisherVersion": "Curated in manual-citations.json, version 2026-12-22."
+  },
+  "items": [
+    {
+      "id": "al",
+      "kind": "statute",
+      "label": "Ala. Code tit. 5",
+      "title": "Alabama",
+      "order": 1,
+      "props": {
+        "url": "https://alison.legislature.state.al.us/code-of-alabama"
+      }
+    },
+    {
+      "id": "ak",
+      "kind": "statute",
+      "label": "Alaska Stat. tit. 6",
+      "title": "Alaska",
+      "order": 2,
+      "props": {
+        "url": "https://www.akleg.gov/basis/statutes.asp#06"
+      }
+    },
+    {
+      "id": "az",
+      "kind": "statute",
+      "label": "Ariz. Rev. Stat. tit. 6",
+      "title": "Arizona",
+      "order": 3,
+      "props": {
+        "url": "https://www.azleg.gov/arsDetail/?title=6"
+      }
+    },
+    {
+      "id": "ar",
+      "kind": "statute",
+      "label": "Ark. Code tit. 23, subtit. 2",
+      "title": "Arkansas",
+      "order": 4,
+      "props": {
+        "url": "https://www.arkleg.state.ar.us/"
+      }
+    },
+    {
+      "id": "ca",
+      "kind": "statute",
+      "label": "Cal. Fin. Code",
+      "title": "California",
+      "order": 5,
+      "props": {
+        "url": "https://leginfo.legislature.ca.gov/faces/codes.xhtml"
+      }
+    },
+    {
+      "id": "co",
+      "kind": "statute",
+      "label": "Colo. Rev. Stat. tit. 11",
+      "title": "Colorado",
+      "order": 6,
+      "props": {
+        "url": "https://leg.colorado.gov/colorado-revised-statutes"
+      }
+    },
+    {
+      "id": "ct",
+      "kind": "statute",
+      "label": "Conn. Gen. Stat. tit. 36a",
+      "title": "Connecticut",
+      "order": 7,
+      "props": {
+        "url": "https://www.cga.ct.gov/current/pub/title_36a.htm"
+      }
+    },
+    {
+      "id": "de",
+      "kind": "statute",
+      "label": "Del. Code tit. 5",
+      "title": "Delaware",
+      "order": 8,
+      "props": {
+        "url": "https://delcode.delaware.gov/title5/index.html"
+      }
+    },
+    {
+      "id": "dc",
+      "kind": "statute",
+      "label": "D.C. Code tit. 26",
+      "title": "District of Columbia",
+      "order": 9,
+      "props": {
+        "url": "https://code.dccouncil.gov/us/dc/council/code/titles/26"
+      }
+    },
+    {
+      "id": "fl",
+      "kind": "statute",
+      "label": "Fla. Stat. tit. XXXVIII (ch. 655 et seq.)",
+      "title": "Florida",
+      "order": 10,
+      "props": {
+        "url": "http://www.leg.state.fl.us/statutes/"
+      }
+    },
+    {
+      "id": "ga",
+      "kind": "statute",
+      "label": "Ga. Code tit. 7",
+      "title": "Georgia",
+      "order": 11,
+      "props": {
+        "url": "https://www.legis.ga.gov/"
+      }
+    },
+    {
+      "id": "hi",
+      "kind": "statute",
+      "label": "Haw. Rev. Stat. ch. 412",
+      "title": "Hawaii",
+      "order": 12,
+      "props": {
+        "url": "https://www.capitol.hawaii.gov/"
+      }
+    },
+    {
+      "id": "id",
+      "kind": "statute",
+      "label": "Idaho Code tit. 26",
+      "title": "Idaho",
+      "order": 13,
+      "props": {
+        "url": "https://legislature.idaho.gov/statutesrules/idstat/Title26/"
+      }
+    },
+    {
+      "id": "il",
+      "kind": "statute",
+      "label": "205 Ill. Comp. Stat.",
+      "title": "Illinois",
+      "order": 14,
+      "props": {
+        "url": "https://www.ilga.gov/"
+      }
+    },
+    {
+      "id": "in",
+      "kind": "statute",
+      "label": "Ind. Code tit. 28",
+      "title": "Indiana",
+      "order": 15,
+      "props": {
+        "url": "https://iga.in.gov/"
+      }
+    },
+    {
+      "id": "ia",
+      "kind": "statute",
+      "label": "Iowa Code ch. 524",
+      "title": "Iowa",
+      "order": 16,
+      "props": {
+        "url": "https://www.legis.iowa.gov/law/iowaCode"
+      }
+    },
+    {
+      "id": "ks",
+      "kind": "statute",
+      "label": "Kan. Stat. ch. 9",
+      "title": "Kansas",
+      "order": 17,
+      "props": {
+        "url": "https://www.kslegislature.gov/"
+      }
+    },
+    {
+      "id": "ky",
+      "kind": "statute",
+      "label": "Ky. Rev. Stat. ch. 286",
+      "title": "Kentucky",
+      "order": 18,
+      "props": {
+        "url": "https://apps.legislature.ky.gov/law/statutes/"
+      }
+    },
+    {
+      "id": "la",
+      "kind": "statute",
+      "label": "La. Rev. Stat. tit. 6",
+      "title": "Louisiana",
+      "order": 19,
+      "props": {
+        "url": "https://legis.la.gov/Legis/Laws_Toc.aspx?folder=75&level=Parent"
+      }
+    },
+    {
+      "id": "me",
+      "kind": "statute",
+      "label": "Me. Rev. Stat. tit. 9-B",
+      "title": "Maine",
+      "order": 20,
+      "props": {
+        "url": "https://legislature.maine.gov/statutes/9-B/title9-Bch0sec0.html"
+      }
+    },
+    {
+      "id": "md",
+      "kind": "statute",
+      "label": "Md. Code, Fin. Inst.",
+      "title": "Maryland",
+      "order": 21,
+      "props": {
+        "url": "https://mgaleg.maryland.gov/"
+      }
+    },
+    {
+      "id": "ma",
+      "kind": "statute",
+      "label": "Mass. Gen. Laws ch. 167 to 174A",
+      "title": "Massachusetts",
+      "order": 22,
+      "props": {
+        "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII"
+      }
+    },
+    {
+      "id": "mi",
+      "kind": "statute",
+      "label": "Mich. Comp. Laws ch. 487",
+      "title": "Michigan",
+      "order": 23,
+      "props": {
+        "url": "https://www.legislature.mi.gov/"
+      }
+    },
+    {
+      "id": "mn",
+      "kind": "statute",
+      "label": "Minn. Stat. ch. 46 to 59",
+      "title": "Minnesota",
+      "order": 24,
+      "props": {
+        "url": "https://www.revisor.mn.gov/statutes/"
+      }
+    },
+    {
+      "id": "ms",
+      "kind": "statute",
+      "label": "Miss. Code tit. 81",
+      "title": "Mississippi",
+      "order": 25,
+      "props": {
+        "url": "https://www.legislature.ms.gov/"
+      }
+    },
+    {
+      "id": "mo",
+      "kind": "statute",
+      "label": "Mo. Rev. Stat. tit. XXIV (ch. 361 et seq.)",
+      "title": "Missouri",
+      "order": 26,
+      "props": {
+        "url": "https://revisor.mo.gov/main/Home.aspx"
+      }
+    },
+    {
+      "id": "mt",
+      "kind": "statute",
+      "label": "Mont. Code tit. 32",
+      "title": "Montana",
+      "order": 27,
+      "props": {
+        "url": "https://leg.mt.gov/"
+      }
+    },
+    {
+      "id": "ne",
+      "kind": "statute",
+      "label": "Neb. Rev. Stat. ch. 8",
+      "title": "Nebraska",
+      "order": 28,
+      "props": {
+        "url": "https://nebraskalegislature.gov/laws/browse-chapters.php?chapter=8"
+      }
+    },
+    {
+      "id": "nv",
+      "kind": "statute",
+      "label": "Nev. Rev. Stat. tit. 55 (ch. 657 et seq.)",
+      "title": "Nevada",
+      "order": 29,
+      "props": {
+        "url": "https://www.leg.state.nv.us/NRS/"
+      }
+    },
+    {
+      "id": "nh",
+      "kind": "statute",
+      "label": "N.H. Rev. Stat. tit. XXXV",
+      "title": "New Hampshire",
+      "order": 30,
+      "props": {
+        "url": "https://gc.nh.gov/rsa/html/NHTOC/NHTOC-XXXV.htm"
+      }
+    },
+    {
+      "id": "nj",
+      "kind": "statute",
+      "label": "N.J. Stat. tit. 17",
+      "title": "New Jersey",
+      "order": 31,
+      "props": {
+        "url": "https://www.njleg.state.nj.us/"
+      }
+    },
+    {
+      "id": "nm",
+      "kind": "statute",
+      "label": "N.M. Stat. ch. 58",
+      "title": "New Mexico",
+      "order": 32,
+      "props": {
+        "url": "https://www.nmlegis.gov/"
+      }
+    },
+    {
+      "id": "ny",
+      "kind": "statute",
+      "label": "N.Y. Banking Law",
+      "title": "New York",
+      "order": 33,
+      "props": {
+        "url": "https://www.nysenate.gov/legislation/laws/BNK"
+      }
+    },
+    {
+      "id": "nc",
+      "kind": "statute",
+      "label": "N.C. Gen. Stat. ch. 53C",
+      "title": "North Carolina",
+      "order": 34,
+      "props": {
+        "url": "https://www.ncleg.gov/Laws/GeneralStatutes"
+      }
+    },
+    {
+      "id": "nd",
+      "kind": "statute",
+      "label": "N.D. Cent. Code tit. 6",
+      "title": "North Dakota",
+      "order": 35,
+      "props": {
+        "url": "https://ndlegis.gov/cencode/t06.html"
+      }
+    },
+    {
+      "id": "oh",
+      "kind": "statute",
+      "label": "Ohio Rev. Code tit. 11",
+      "title": "Ohio",
+      "order": 36,
+      "props": {
+        "url": "https://codes.ohio.gov/ohio-revised-code/title-11"
+      }
+    },
+    {
+      "id": "ok",
+      "kind": "statute",
+      "label": "Okla. Stat. tit. 6",
+      "title": "Oklahoma",
+      "order": 37,
+      "props": {
+        "url": "https://www.oklegislature.gov/"
+      }
+    },
+    {
+      "id": "or",
+      "kind": "statute",
+      "label": "Or. Rev. Stat. ch. 706 to 726",
+      "title": "Oregon",
+      "order": 38,
+      "props": {
+        "url": "https://www.oregonlegislature.gov/bills_laws/Pages/ORS.aspx"
+      }
+    },
+    {
+      "id": "pa",
+      "kind": "statute",
+      "label": "7 Pa. Stat. (Banking Code of 1965)",
+      "title": "Pennsylvania",
+      "order": 39,
+      "props": {
+        "url": "https://www.palegis.us/statutes"
+      }
+    },
+    {
+      "id": "ri",
+      "kind": "statute",
+      "label": "R.I. Gen. Laws tit. 19",
+      "title": "Rhode Island",
+      "order": 40,
+      "props": {
+        "url": "http://webserver.rilin.state.ri.us/Statutes/TITLE19/INDEX.HTM"
+      }
+    },
+    {
+      "id": "sc",
+      "kind": "statute",
+      "label": "S.C. Code tit. 34",
+      "title": "South Carolina",
+      "order": 41,
+      "props": {
+        "url": "https://www.scstatehouse.gov/code/title34.php"
+      }
+    },
+    {
+      "id": "sd",
+      "kind": "statute",
+      "label": "S.D. Codified Laws tit. 51A",
+      "title": "South Dakota",
+      "order": 42,
+      "props": {
+        "url": "https://sdlegislature.gov/Statutes/51A"
+      }
+    },
+    {
+      "id": "tn",
+      "kind": "statute",
+      "label": "Tenn. Code tit. 45",
+      "title": "Tennessee",
+      "order": 43,
+      "props": {
+        "url": "https://www.capitol.tn.gov/"
+      }
+    },
+    {
+      "id": "tx",
+      "kind": "statute",
+      "label": "Tex. Fin. Code",
+      "title": "Texas",
+      "order": 44,
+      "props": {
+        "url": "https://statutes.capitol.texas.gov/?link=FI"
+      }
+    },
+    {
+      "id": "ut",
+      "kind": "statute",
+      "label": "Utah Code tit. 7",
+      "title": "Utah",
+      "order": 45,
+      "props": {
+        "url": "https://le.utah.gov/xcode/Title7/7.html"
+      }
+    },
+    {
+      "id": "vt",
+      "kind": "statute",
+      "label": "Vt. Stat. tit. 8",
+      "title": "Vermont",
+      "order": 46,
+      "props": {
+        "url": "https://legislature.vermont.gov/statutes/title/08"
+      }
+    },
+    {
+      "id": "va",
+      "kind": "statute",
+      "label": "Va. Code tit. 6.2",
+      "title": "Virginia",
+      "order": 47,
+      "props": {
+        "url": "https://law.lis.virginia.gov/vacode/title6.2/"
+      }
+    },
+    {
+      "id": "wa",
+      "kind": "statute",
+      "label": "Wash. Rev. Code tit. 30A",
+      "title": "Washington",
+      "order": 48,
+      "props": {
+        "url": "https://app.leg.wa.gov/rcw/default.aspx?Cite=30A"
+      }
+    },
+    {
+      "id": "wv",
+      "kind": "statute",
+      "label": "W. Va. Code ch. 31A",
+      "title": "West Virginia",
+      "order": 49,
+      "props": {
+        "url": "https://code.wvlegislature.gov/31A/"
+      }
+    },
+    {
+      "id": "wi",
+      "kind": "statute",
+      "label": "Wis. Stat. ch. 214 to 224",
+      "title": "Wisconsin",
+      "order": 50,
+      "props": {
+        "url": "https://docs.legis.wisconsin.gov/statutes/prefaces/toc"
+      }
+    },
+    {
+      "id": "wy",
+      "kind": "statute",
+      "label": "Wyo. Stat. tit. 13",
+      "title": "Wyoming",
+      "order": 51,
+      "props": {
+        "url": "https://www.wyoleg.gov/"
+      }
+    }
+  ]
+}

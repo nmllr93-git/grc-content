@@ -1,0 +1,14 @@
+id: us-31cfr501
+name: "OFAC Reporting, Procedures and Penalties Regulations (31 CFR Part 501)"
+short-name: "OFAC (31 CFR 501)"
+owner: Department of the Treasury, Office of Foreign Assets Control (OFAC)
+jurisdiction: US federal regulation (all US persons)
+content-level: full
+status: active
+official-url: https://www.ecfr.gov/current/title-31/subtitle-B/chapter-V/part-501
+license: US federal regulation, public domain
+notes: "The rules every sanctions program shares: recordkeeping, blocked property and rejected transaction reports, licensing and penalties. Country and list-based programs have their own parts in 31 CFR chapter V and are not loaded."
+loader:
+  type: ecfr
+  title: 31
+  part: "501"

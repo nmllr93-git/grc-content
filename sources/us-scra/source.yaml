@@ -1,0 +1,16 @@
+id: us-scra
+name: "Servicemembers Civil Relief Act (50 U.S.C. chapter 50)"
+short-name: "SCRA"
+owner: US Congress (US Code, Office of the Law Revision Counsel)
+jurisdiction: US federal law (lenders, landlords and others dealing with servicemembers)
+content-level: full
+status: active
+edition: "US Code 2024 edition"
+official-url: https://www.govinfo.gov/app/details/USCODE-2024-title50/USCODE-2024-title50-chap50
+license: "US Code, published by the US Government Publishing Office (govinfo); public domain"
+notes: "Includes the 6 percent interest cap (section 3937) and the foreclosure, repossession and default-judgment protections. Read from the 2024 edition of the US Code; change loader.url each year when govinfo publishes the next edition. Laws passed after that edition are not shown."
+loader:
+  type: uscode
+  url: https://www.govinfo.gov/content/pkg/USCODE-2024-title50/html/USCODE-2024-title50-chap50.htm
+mappable:
+  rule: requirement-text

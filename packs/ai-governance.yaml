@@ -1,0 +1,7 @@
+id: ai-governance
+name: AI governance
+description: For organizations that build, buy or use AI. The NIST AI Risk Management Framework with its Playbook guidance, the EU Artificial Intelligence Act (full text), and the ISO/IEC 42001 control index.
+sources:
+  - nist-ai-rmf
+  - eu-ai-act
+  - iso-42001-2023

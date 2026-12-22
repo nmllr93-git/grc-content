@@ -9,16 +9,18 @@ namespace Grc.ContentSync.Loaders;
 /// Loads an EU regulation from EUR-Lex HTML (loader type "eurlex"). Articles come from the consolidated
 /// text (<c>url</c>, CELEX 0yyyyRnnnn-yyyymmdd), which has corrigenda applied; recitals come from the
 /// Official Journal text (<c>recitals-url</c>, CELEX 3yyyyRnnnn), because consolidated texts leave them out.
-/// Tree: chapter > section > article > paragraph > point > sub-point; recitals sit under one "Recitals" node.
+/// Tree: chapter > section > article > paragraph > point > sub-point; annexes follow the articles, and
+/// recitals sit under one "Recitals" node.
 /// Ids follow the usual way of citing EU law, e.g. "GDPR Art. 5(1)(a)" and "GDPR Recital 39".
 /// EU legal texts may be reused with acknowledgement of the source (Commission Decision 2011/833/EU).
 /// </summary>
 public sealed partial class EurLexLoader(IFetcher fetcher, string? sourcesDir = null) : ILoader
 {
     /// <summary>
-    /// EUR-Lex answers automated clients with a bot check (202, empty page). When the live page is
-    /// refused, fall back to a pinned copy saved once from a browser: sources/{folder}/pinned/{CELEX}.html.gz.
-    /// The live page is still tried first on every sync, so a newer upstream text wins when reachable.
+    /// EUR-Lex answers automated clients with a bot check (202, empty page). When the live page is refused,
+    /// ask the EU Publications Office's Cellar repository, the EU's own service for automated downloads, which
+    /// serves the same document by CELEX number. If that fails too, use a pinned copy saved once from a browser:
+    /// sources/{folder}/pinned/{CELEX}.html.gz.
     /// </summary>
     private async Task<(byte[] Bytes, bool Pinned)> GetAsync(SourceManifest source, string url, CancellationToken ct)
     {
@@ -26,8 +28,19 @@ public sealed partial class EurLexLoader(IFetcher fetcher, string? sourcesDir = 
         {
             return (await fetcher.GetBytesAsync(url, ct), false);
         }
-        catch (HttpRequestException ex) when (PinnedPath(source, url) is { } path && File.Exists(path))
+        catch (HttpRequestException ex) when (CelexRegex().Match(url) is { Success: true } celex)
         {
+            try
+            {
+                var bytes = await fetcher.GetBytesAsync(CellarUrl + celex.Groups[1].Value, ct);
+                Console.Error.WriteLine($"{source.Id}: live page refused ({ex.Message}); loaded from the EU Publications Office (Cellar).");
+                return (bytes, false);
+            }
+            catch (HttpRequestException) when (PinnedPath(source, url) is { } p && File.Exists(p))
+            {
+                // Fall through to the pinned copy.
+            }
+            var path = PinnedPath(source, url)!;
             Console.Error.WriteLine($"{source.Id}: live page refused ({ex.Message}); using pinned copy {Path.GetFileName(path)}.");
             await using var gz = new System.IO.Compression.GZipStream(File.OpenRead(path), System.IO.Compression.CompressionMode.Decompress);
             using var ms = new MemoryStream();
@@ -35,6 +48,8 @@ public sealed partial class EurLexLoader(IFetcher fetcher, string? sourcesDir = 
             return (ms.ToArray(), true);
         }
     }
+
+    internal const string CellarUrl = "https://publications.europa.eu/resource/celex/";
 
     private string? PinnedPath(SourceManifest source, string url)
     {
@@ -66,7 +81,8 @@ public sealed partial class EurLexLoader(IFetcher fetcher, string? sourcesDir = 
         var m = ConsolidatedDateRegex().Match(url);
         var version = m.Success
             ? DateTime.ParseExact(m.Groups[1].Value, "yyyyMMdd", CultureInfo.InvariantCulture).ToString("yyyy-MM-dd")
-            : DateTime.UtcNow.ToString("yyyy-MM-dd");
+            : source.Loader.Published // An act never consolidated: its Official Journal date.
+                ?? throw new InvalidDataException($"{source.Id}: an Official Journal text needs loader.published (yyyy-MM-dd).");
         return new CitationSet
         {
             Source = source.Id,
@@ -117,6 +133,10 @@ public sealed partial class EurLexLoader(IFetcher fetcher, string? sourcesDir = 
             {
                 Article(e, art.Groups[1].Value, parentId, prefix, items);
             }
+            else if (AnnexIdRegex().Match(id) is { Success: true } anx)
+            {
+                Annex(e, anx.Groups[1].Value, prefix, items);
+            }
             else
             {
                 Walk(e, parentId, prefix, items); // wrappers (eli-container, enacting terms)
@@ -126,6 +146,11 @@ public sealed partial class EurLexLoader(IFetcher fetcher, string? sourcesDir = 
 
     private static void Article(XElement art, string number, string? parentId, string prefix, List<Citation> items)
     {
+        if (art.Elements().Any(e => HasClass(e, "oj-ti-art")))
+        {
+            OjArticle(art, number, parentId, prefix, items);
+            return;
+        }
         var artId = $"{prefix} Art. {number}";
         var title = Clean(art.Descendants().FirstOrDefault(d => HasClass(d, "stitle-article-norm")));
         var isDefinitions = title?.Equals("Definitions", StringComparison.OrdinalIgnoreCase) == true;
@@ -152,6 +177,151 @@ public sealed partial class EurLexLoader(IFetcher fetcher, string? sourcesDir = 
             Add(items, pid, artId, "paragraph", $"Art. {number}({num})", null, OwnText(inner));
             Points(inner, pid, prefix, items, "point");
         }
+    }
+
+    // ---- Official Journal layout, for acts EUR-Lex has not consolidated (DORA) ----------------------
+
+    /// <summary>Paragraphs are plain "1. ..." lines in divs "005.001"; points are two-column table rows.</summary>
+    private static void OjArticle(XElement art, string number, string? parentId, string prefix, List<Citation> items)
+    {
+        var artId = $"{prefix} Art. {number}";
+        var title = Clean(art.Descendants().FirstOrDefault(d => HasClass(d, "oj-sti-art")));
+        var kind = title?.Equals("Definitions", StringComparison.OrdinalIgnoreCase) == true ? "definition" : "point";
+        var body = art.Elements().Where(e => !HasClass(e, "oj-ti-art") && !HasClass(e, "eli-title")).ToList();
+        var paragraphs = body.Where(e => OjParagraphIdRegex().IsMatch((string?)e.Attribute("id") ?? "")).ToList();
+        var loose = body.Except(paragraphs).ToList();
+
+        Add(items, artId, parentId, "article", $"Art. {number}", title, OjText(loose));
+        OjPoints(loose, artId, prefix, items, kind);
+        foreach (var p in paragraphs)
+        {
+            var children = p.Elements().ToList();
+            var text = OjText(children);
+            var m = OjNumberRegex().Match(text ?? "");
+            var id = m.Success ? $"{artId}({m.Groups[1].Value})" : artId;
+            if (m.Success) Add(items, id, artId, "paragraph", id[(prefix.Length + 1)..], null, text![m.Length..]);
+            else if (text is not null && items.First(i => i.Id == artId) is var a) a.Text = a.Text is null ? text : a.Text + "\n" + text;
+            OjPoints(children, id, prefix, items, kind);
+        }
+    }
+
+    private static string? OjText(IEnumerable<XElement> elements)
+    {
+        var lines = elements.Where(e => e.Name.LocalName == "p" && !HasClass(e, "oj-note")).Select(Clean).OfType<string>().ToList();
+        return lines.Count == 0 ? null : string.Join("\n", lines);
+    }
+
+    private static void OjPoints(IEnumerable<XElement> elements, string parentId, string prefix, List<Citation> items, string kind)
+    {
+        var indent = 0;
+        foreach (var row in elements.Where(e => e.Name.LocalName == "table").SelectMany(t => t.Elements()).SelectMany(e => e.Name.LocalName == "tbody" ? e.Elements() : [e]).Where(e => e.Name.LocalName == "tr"))
+        {
+            var cells = row.Elements().Where(c => c.Name.LocalName == "td").ToList();
+            if (cells.Count != 2 || Clean(cells[0]) is not { } mark) continue;
+            var id = IndentMarkerRegex().IsMatch(mark) ? $"{parentId}, indent {++indent}" : $"{parentId}({mark.Trim('(', ')', '.', ' ')})";
+            var children = cells[1].Elements().ToList();
+            Add(items, id, parentId, kind, id[(prefix.Length + 1)..], null, OjText(children));
+            OjPoints(children, id, prefix, items, kind);
+        }
+    }
+
+    /// <summary>
+    /// An annex: optional headings ("Section A. ...", "1. Introduction", "a. ...") that group text, numbered
+    /// points and tables. Ids read "Annex III(1)(a)", or "Annex VIII, Section A(1)" under a lettered section.
+    /// </summary>
+    private static void Annex(XElement annex, string number, string prefix, List<Citation> items)
+    {
+        var titles = annex.Elements().Where(e => HasClass(e, "title-annex-1") || HasClass(e, "title-annex-2")).Select(Clean).OfType<string>().ToList();
+        var annexId = $"{prefix} Annex {number}";
+        var title = titles.Skip(1).FirstOrDefault();
+        var blocks = annex.Elements().Where(e => !HasClass(e, "title-annex-1") && !HasClass(e, "title-annex-2") && !HasClass(e, "footnote")).ToList();
+
+        // Split the annex at its headings; each part is one citation with its own text and points.
+        var parts = new List<(int Level, string? Heading, List<XElement> Content)> { (0, null, []) };
+        foreach (var b in blocks)
+        {
+            var level = HasClass(b, "title-gr-seq-level-1") ? 1 : HasClass(b, "title-gr-seq-level-2") ? 2 : 0;
+            if (level == 0) { parts[^1].Content.Add(b); continue; }
+            var heading = Clean(b);
+            if (heading is null) continue;
+            // "Section 1" followed by its title on the next line is one heading.
+            if (parts[^1] is { Level: > 0, Heading: { } last, Content.Count: 0 } && SectionOnlyRegex().IsMatch(last) && !AnnexHeadingRegex().IsMatch(heading))
+                parts[^1] = (parts[^1].Level, $"{last}. {heading}", []);
+            else
+                parts.Add((level, heading, []));
+        }
+
+        var level1 = annexId;
+        foreach (var (level, heading, content) in parts)
+        {
+            var id = annexId;
+            if (level == 0)
+            {
+                Add(items, annexId, null, "annex", $"Annex {number}", title, AnnexText(content));
+            }
+            else
+            {
+                var parent = level == 1 ? annexId : level1;
+                var m = AnnexHeadingRegex().Match(heading!);
+                id = m.Groups["section"].Success ? $"{parent}, Section {m.Groups["section"].Value}"
+                    : m.Groups["number"].Success ? $"{parent}({m.Groups["number"].Value})"
+                    : $"{parent}, {heading}";
+                var headingTitle = m.Success ? heading![m.Length..].Trim() : heading;
+                Add(items, id, parent, "heading", id[(prefix.Length + 1)..], string.IsNullOrEmpty(headingTitle) ? null : headingTitle, AnnexText(content));
+                if (level == 1) level1 = id;
+            }
+            AnnexPoints(content, id, annexId, prefix, items);
+        }
+    }
+
+    /// <summary>
+    /// Annex points come as list grids or as indented "1. ..." / "5.1. ..." paragraphs. A grid right after an
+    /// indented paragraph that ends in ":" is that paragraph's own list.
+    /// </summary>
+    private static void AnnexPoints(List<XElement> content, string containerId, string annexId, string prefix, List<Citation> items)
+    {
+        Citation? lead = null;
+        var grids = new List<XElement>();
+        void Flush()
+        {
+            Points(grids, lead?.Id ?? containerId, prefix, items, "point");
+            grids.Clear();
+        }
+        foreach (var e in content)
+        {
+            if (HangingPoint(e) is { } point)
+            {
+                Flush();
+                var (mark, text) = point;
+                // "5.1." already names its heading 5, so it hangs off the annex number.
+                var id = mark.Contains('.', StringComparison.Ordinal) ? $"{annexId}({mark})" : $"{containerId}({mark})";
+                Add(items, id, containerId, "point", id[(prefix.Length + 1)..], null, text);
+                lead = text?.EndsWith(':') == true ? items[^1] : null;
+            }
+            else if (HasClass(e, "grid-container"))
+            {
+                grids.Add(e);
+            }
+        }
+        Flush();
+    }
+
+    /// <summary>An indented paragraph whose number is set apart by a wide space: ("5.1", "The purpose of...").</summary>
+    private static (string Mark, string? Text)? HangingPoint(XElement e)
+    {
+        if (e.Name.LocalName != "div" || ((string?)e.Attribute("style"))?.Contains("text-indent", StringComparison.Ordinal) != true) return null;
+        var m = HangingNumberRegex().Match(Clean(e) ?? "");
+        return m.Success ? (m.Groups[1].Value, Clean(e)![m.Length..]) : null;
+    }
+
+    /// <summary>Paragraphs, then any table as one line per row ("cell | cell").</summary>
+    private static string? AnnexText(List<XElement> content)
+    {
+        var rows = content.SelectMany(e => e.DescendantsAndSelf()).Where(e => e.Name.LocalName == "tr" && !e.Ancestors().Any(a => HasClass(a, "grid-container")))
+            .Select(r => string.Join(" | ", r.Elements().Where(c => c.Name.LocalName is "td" or "th").Select(c => Clean(c) ?? "")))
+            .Where(r => r.Trim(' ', '|').Length > 0);
+        var lines = new[] { OwnText(content) }.Concat(rows).OfType<string>().ToList();
+        return lines.Count == 0 ? null : string.Join("\n", lines);
     }
 
     private static void Points(IEnumerable<XElement> elements, string parentId, string prefix, List<Citation> items, string kind)
@@ -195,6 +365,11 @@ public sealed partial class EurLexLoader(IFetcher fetcher, string? sourcesDir = 
 
     private static (string? Label, string? Title) DivisionTitles(XElement div)
     {
+        if (div.Elements().FirstOrDefault(e => HasClass(e, "oj-ti-section-1")) is { } oj)
+        {
+            var t = Clean(div.Elements().FirstOrDefault(e => HasClass(e, "eli-title")));
+            return (Clean(oj)?.Replace("CHAPTER", "Chapter", StringComparison.Ordinal), t);
+        }
         var heads = div.Elements().Where(e => HasClass(e, "title-division-1") || HasClass(e, "title-division-2")).ToList();
         string? Pick(string cls) => Clean(heads.FirstOrDefault(h => HasClass(h, cls)));
         var label = Pick("title-division-1");
@@ -272,11 +447,29 @@ public sealed partial class EurLexLoader(IFetcher fetcher, string? sourcesDir = 
         items.Add(new Citation { Id = id, Parent = parent, Kind = kind, Label = label, Title = title, Text = text, Order = items.Count + 1 });
     }
 
-    [GeneratedRegex(@"^cpt_([IVXLC]+)(?:\.sct_(\d+))?$")]
+    [GeneratedRegex(@"^cpt_([IVXLC]+)(?:\.sct_([IVXLC]+|\d+))?$")]
     private static partial Regex ChapterIdRegex();
 
     [GeneratedRegex(@"^art_(\d+[a-z]?)$")]
     private static partial Regex ArticleIdRegex();
+
+    [GeneratedRegex(@"^\d{3}\.\d{3}$")]
+    private static partial Regex OjParagraphIdRegex();
+
+    [GeneratedRegex(@"^(\d+[a-z]?)\.\s+")]
+    private static partial Regex OjNumberRegex();
+
+    [GeneratedRegex(@"^\(?(\d+(?:\.\d+)*[a-z]?|[a-z]{1,4})[.)]\s*")]
+    private static partial Regex HangingNumberRegex();
+
+    [GeneratedRegex(@"^anx_([IVXLC]+|\d+)$")]
+    private static partial Regex AnnexIdRegex();
+
+    [GeneratedRegex(@"^(?:Section (?<section>[A-Z]|\d+)|(?<number>\d+|[a-z])\.)(?:[\s.—–:]+|$)", RegexOptions.IgnoreCase)]
+    private static partial Regex AnnexHeadingRegex();
+
+    [GeneratedRegex(@"^Section ([A-Z]|\d+)$", RegexOptions.IgnoreCase)]
+    private static partial Regex SectionOnlyRegex();
 
     [GeneratedRegex(@"^rct_\d+$")]
     private static partial Regex RecitalIdRegex();

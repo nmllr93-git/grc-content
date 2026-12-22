@@ -1,0 +1,14 @@
+id: nerc-cip
+name: "NERC Critical Infrastructure Protection (CIP) reliability standards"
+short-name: "NERC CIP"
+owner: "North American Electric Reliability Corporation (NERC)"
+jurisdiction: "US and Canada (bulk electric system)"
+content-level: reference
+status: active
+official-url: https://www.nerc.com/pa/Stand/Pages/ReliabilityStandards.aspx
+license: "NERC copyright, rights reserved. Standard and requirement numbers and our own short titles only."
+notes: "Manual index (Dec 2026): the 14 cyber and physical security standards in force or approved as of Dec 2026 with their requirements (R1, R2...), numbers and short titles in our own words, and the approved next versions with their compliance dates (FERC Orders 918 and 919). Ids leave out the version number so mappings survive a new version. Requirement parts and tables are not indexed. Versions and dates come from published compliance guides; check nerc.com before relying on a date. Reference level: no publisher text ships here; customers who own the standard import the text from their own copy. Edit manual-citations.json to change entries; sync writes the version folder."
+mappable:
+  kinds: [requirement]
+loader:
+  type: manual

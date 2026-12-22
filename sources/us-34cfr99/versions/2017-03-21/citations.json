@@ -1,0 +1,3458 @@
+{
+  "source": "us-34cfr99",
+  "version": "2017-03-21",
+  "upstream": {
+    "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-18/title-34.xml?part=99",
+    "sha256": "5215a3f303ea41cb5bb4c5afb481da1f4623e64307eadc30ef2ad27a2238ffa0",
+    "retrievedAt": "2026-12-22T21:34:47.1191259+00:00",
+    "publisherVersion": "eCFR up to date as of 2026-12-18"
+  },
+  "items": [
+    {
+      "id": "34 CFR Part 99",
+      "kind": "part",
+      "label": "34 CFR Part 99",
+      "title": "FAMILY EDUCATIONAL RIGHTS AND PRIVACY",
+      "order": 1,
+      "props": {
+        "authority": "20 U.S.C. 1232g, unless otherwise noted.",
+        "source-note": "53 FR 11943, Apr. 11, 1988, unless otherwise noted."
+      }
+    },
+    {
+      "id": "34 CFR Part 99 Subpart A",
+      "parent": "34 CFR Part 99",
+      "kind": "subpart",
+      "label": "34 CFR Part 99 Subpart A",
+      "title": "General",
+      "order": 2
+    },
+    {
+      "id": "34 CFR 99.1",
+      "parent": "34 CFR Part 99 Subpart A",
+      "kind": "section",
+      "label": "34 CFR 99.1",
+      "title": "To which educational agencies or institutions do these regulations apply?",
+      "order": 3,
+      "props": {
+        "source-note": "53 FR 11943, Apr. 11, 1988, as amended at 61 FR 59295, Nov. 21, 1996; 65 FR 41852, July 6, 2000"
+      }
+    },
+    {
+      "id": "34 CFR 99.1(a)",
+      "parent": "34 CFR 99.1",
+      "kind": "paragraph",
+      "label": "34 CFR 99.1(a)",
+      "text": "Except as otherwise noted in § 99.10, this part applies to an educational agency or institution to which funds have been made available under any program administered by the Secretary, if—",
+      "order": 4
+    },
+    {
+      "id": "34 CFR 99.1(a)(1)",
+      "parent": "34 CFR 99.1(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.1(a)(1)",
+      "text": "The educational institution provides educational services or instruction, or both, to students; or",
+      "order": 5
+    },
+    {
+      "id": "34 CFR 99.1(a)(2)",
+      "parent": "34 CFR 99.1(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.1(a)(2)",
+      "text": "The educational agency is authorized to direct and control public elementary or secondary, or postsecondary educational institutions.",
+      "order": 6
+    },
+    {
+      "id": "34 CFR 99.1(b)",
+      "parent": "34 CFR 99.1",
+      "kind": "paragraph",
+      "label": "34 CFR 99.1(b)",
+      "text": "This part does not apply to an educational agency or institution solely because students attending that agency or institution receive non-monetary benefits under a program referenced in paragraph (a) of this section, if no funds under that program are made available to the agency or institution.",
+      "order": 7
+    },
+    {
+      "id": "34 CFR 99.1(c)",
+      "parent": "34 CFR 99.1",
+      "kind": "paragraph",
+      "label": "34 CFR 99.1(c)",
+      "text": "The Secretary considers funds to be made available to an educational agency or institution of funds under one or more of the programs referenced in paragraph (a) of this section—",
+      "order": 8
+    },
+    {
+      "id": "34 CFR 99.1(c)(1)",
+      "parent": "34 CFR 99.1(c)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.1(c)(1)",
+      "text": "Are provided to the agency or institution by grant, cooperative agreement, contract, subgrant, or subcontract; or",
+      "order": 9
+    },
+    {
+      "id": "34 CFR 99.1(c)(2)",
+      "parent": "34 CFR 99.1(c)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.1(c)(2)",
+      "text": "Are provided to students attending the agency or institution and the funds may be paid to the agency or institution by those students for educational purposes, such as under the Pell Grant Program and the Guaranteed Student Loan Program (titles IV-A-1 and IV-B, respectively, of the Higher Education Act of 1965, as amended).",
+      "order": 10
+    },
+    {
+      "id": "34 CFR 99.1(d)",
+      "parent": "34 CFR 99.1",
+      "kind": "paragraph",
+      "label": "34 CFR 99.1(d)",
+      "text": "If an educational agency or institution receives funds under one or more of the programs covered by this section, the regulations in this part apply to the recipient as a whole, including each of its components (such as a department within a university).",
+      "order": 11
+    },
+    {
+      "id": "34 CFR 99.2",
+      "parent": "34 CFR Part 99 Subpart A",
+      "kind": "section",
+      "label": "34 CFR 99.2",
+      "title": "What is the purpose of these regulations?",
+      "text": "The purpose of this part is to set out requirements for the protection of privacy of parents and students under section 444 of the General Education Provisions Act, as amended.\nNote to § 99.2:\n34 CFR 300.610 through 300.626 contain requirements regarding the confidentiality of information relating to children with disabilities who receive evaluations, services or other benefits under Part B of the Individuals with Disabilities Education Act (IDEA). 34 CFR 303.402 and 303.460 identify the confidentiality of information requirements regarding children and infants and toddlers with disabilities and their families who receive evaluations, services, or other benefits under Part C of IDEA. 34 CFR 300.610 through 300.627 contain the confidentiality of information requirements that apply to personally identifiable data, information, and records collected or maintained pursuant to Part B of the IDEA.",
+      "order": 12,
+      "props": {
+        "source-note": "53 FR 11943, Apr. 11, 1988, as amended at 61 FR 59295, Nov. 21, 1996; 73 FR 74851, Dec. 9, 2008"
+      }
+    },
+    {
+      "id": "34 CFR 99.3",
+      "parent": "34 CFR Part 99 Subpart A",
+      "kind": "section",
+      "label": "34 CFR 99.3",
+      "title": "What definitions apply to these regulations?",
+      "text": "The following definitions apply to this part:",
+      "order": 13,
+      "props": {
+        "source-note": "53 FR 11943, Apr. 11, 1988, as amended at 60 FR 3468, Jan. 17, 1995; 61 FR 59295, Nov. 21, 1996; 65 FR 41852, July 6, 2000; 73 FR 74851, Dec. 9, 2008; 76 FR 75641, Dec. 2, 2011"
+      }
+    },
+    {
+      "id": "34 CFR 99.3 \"Act\"",
+      "parent": "34 CFR 99.3",
+      "kind": "definition",
+      "label": "34 CFR 99.3 \"Act\"",
+      "title": "Act",
+      "text": "Act means the Family Educational Rights and Privacy Act of 1974, as amended, enacted as section 444 of the General Education Provisions Act.\n(Authority: 20 U.S.C. 1232g)",
+      "order": 14
+    },
+    {
+      "id": "34 CFR 99.3 \"Attendance\"",
+      "parent": "34 CFR 99.3",
+      "kind": "definition",
+      "label": "34 CFR 99.3 \"Attendance\"",
+      "title": "Attendance",
+      "text": "Attendance includes, but is not limited to—",
+      "order": 15
+    },
+    {
+      "id": "34 CFR 99.3 \"Attendance\"(a)",
+      "parent": "34 CFR 99.3 \"Attendance\"",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Attendance\"(a)",
+      "text": "Attendance in person or by paper correspondence, videoconference, satellite, Internet, or other electronic information and telecommunications technologies for students who are not physically present in the classroom; and",
+      "order": 16
+    },
+    {
+      "id": "34 CFR 99.3 \"Attendance\"(b)",
+      "parent": "34 CFR 99.3 \"Attendance\"",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Attendance\"(b)",
+      "text": "The period during which a person is working under a work-study program.\n(Authority: 20 U.S.C. 1232g)",
+      "order": 17
+    },
+    {
+      "id": "34 CFR 99.3 \"Authorized representative\"",
+      "parent": "34 CFR 99.3",
+      "kind": "definition",
+      "label": "34 CFR 99.3 \"Authorized representative\"",
+      "title": "Authorized representative",
+      "text": "Authorized representative means any entity or individual designated by a State or local educational authority or an agency headed by an official listed in § 99.31(a)(3) to conduct—with respect to Federal- or State-supported education programs—any audit or evaluation, or any compliance or enforcement activity in connection with Federal legal requirements that relate to these programs.\n(Authority: 20 U.S.C. 1232g(b)(1)(C), (b)(3), and (b)(5))\nBiometric record, as used in the definition of personally identifiable information, means a record of one or more measurable biological or behavioral characteristics that can be used for automated recognition of an individual. Examples include fingerprints; retina and iris patterns; voiceprints; DNA sequence; facial characteristics; and handwriting.\n(Authority: 20 U.S.C. 1232g)",
+      "order": 18
+    },
+    {
+      "id": "34 CFR 99.3 \"Dates of attendance\"",
+      "parent": "34 CFR 99.3",
+      "kind": "definition",
+      "label": "34 CFR 99.3 \"Dates of attendance\"",
+      "title": "Dates of attendance",
+      "order": 19
+    },
+    {
+      "id": "34 CFR 99.3 \"Dates of attendance\"(a)",
+      "parent": "34 CFR 99.3 \"Dates of attendance\"",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Dates of attendance\"(a)",
+      "text": "The term means the period of time during which a student attends or attended an educational agency or institution. Examples of dates of attendance include an academic year, a spring semester, or a first quarter.",
+      "order": 20
+    },
+    {
+      "id": "34 CFR 99.3 \"Dates of attendance\"(b)",
+      "parent": "34 CFR 99.3 \"Dates of attendance\"",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Dates of attendance\"(b)",
+      "text": "The term does not include specific daily records of a student's attendance at an educational agency or institution.\n(Authority: 20 U.S.C. 1232g(a)(5)(A))",
+      "order": 21
+    },
+    {
+      "id": "34 CFR 99.3 \"Directory information\"",
+      "parent": "34 CFR 99.3",
+      "kind": "definition",
+      "label": "34 CFR 99.3 \"Directory information\"",
+      "title": "Directory information",
+      "text": "Directory information means information contained in an education record of a student that would not generally be considered harmful or an invasion of privacy if disclosed.",
+      "order": 22
+    },
+    {
+      "id": "34 CFR 99.3 \"Directory information\"(a)",
+      "parent": "34 CFR 99.3 \"Directory information\"",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Directory information\"(a)",
+      "text": "Directory information includes, but is not limited to, the student's name; address; telephone listing; electronic mail address; photograph; date and place of birth; major field of study; grade level; enrollment status (e.g., undergraduate or graduate, full-time or part-time); dates of attendance; participation in officially recognized activities and sports; weight and height of members of athletic teams; degrees, honors, and awards received; and the most recent educational agency or institution attended.",
+      "order": 23
+    },
+    {
+      "id": "34 CFR 99.3 \"Directory information\"(b)",
+      "parent": "34 CFR 99.3 \"Directory information\"",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Directory information\"(b)",
+      "text": "Directory information does not include a student's—",
+      "order": 24
+    },
+    {
+      "id": "34 CFR 99.3 \"Directory information\"(b)(1)",
+      "parent": "34 CFR 99.3 \"Directory information\"(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Directory information\"(b)(1)",
+      "text": "Social security number; or",
+      "order": 25
+    },
+    {
+      "id": "34 CFR 99.3 \"Directory information\"(b)(2)",
+      "parent": "34 CFR 99.3 \"Directory information\"(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Directory information\"(b)(2)",
+      "text": "Student identification (ID) number, except as provided in paragraph (c) of this definition.",
+      "order": 26
+    },
+    {
+      "id": "34 CFR 99.3 \"Directory information\"(c)",
+      "parent": "34 CFR 99.3 \"Directory information\"",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Directory information\"(c)",
+      "text": "In accordance with paragraphs (a) and (b) of this definition, directory information includes—",
+      "order": 27
+    },
+    {
+      "id": "34 CFR 99.3 \"Directory information\"(c)(1)",
+      "parent": "34 CFR 99.3 \"Directory information\"(c)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Directory information\"(c)(1)",
+      "text": "A student ID number, user ID, or other unique personal identifier used by a student for purposes of accessing or communicating in electronic systems, but only if the identifier cannot be used to gain access to education records except when used in conjunction with one or more factors that authenticate the user's identity, such as a personal identification number (PIN), password or other factor known or possessed only by the authorized user; and",
+      "order": 28
+    },
+    {
+      "id": "34 CFR 99.3 \"Directory information\"(c)(2)",
+      "parent": "34 CFR 99.3 \"Directory information\"(c)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Directory information\"(c)(2)",
+      "text": "A student ID number or other unique personal identifier that is displayed on a student ID badge, but only if the identifier cannot be used to gain access to education records except when used in conjunction with one or more factors that authenticate the user's identity, such as a PIN, password, or other factor known or possessed only by the authorized user.\n(Authority: 20 U.S.C. 1232g(a)(5)(A))",
+      "order": 29
+    },
+    {
+      "id": "34 CFR 99.3 \"Disciplinary action or proceeding\"",
+      "parent": "34 CFR 99.3",
+      "kind": "definition",
+      "label": "34 CFR 99.3 \"Disciplinary action or proceeding\"",
+      "title": "Disciplinary action or proceeding",
+      "text": "Disciplinary action or proceeding means the investigation, adjudication, or imposition of sanctions by an educational agency or institution with respect to an infraction or violation of the internal rules of conduct applicable to students of the agency or institution.",
+      "order": 30
+    },
+    {
+      "id": "34 CFR 99.3 \"Disclosure\"",
+      "parent": "34 CFR 99.3",
+      "kind": "definition",
+      "label": "34 CFR 99.3 \"Disclosure\"",
+      "title": "Disclosure",
+      "text": "Disclosure means to permit access to or the release, transfer, or other communication of personally identifiable information contained in education records by any means, including oral, written, or electronic means, to any party except the party identified as the party that provided or created the record.\n(Authority: 20 U.S.C. 1232g(b)(1) and (b)(2))",
+      "order": 31
+    },
+    {
+      "id": "34 CFR 99.3 \"Early childhood education program\"",
+      "parent": "34 CFR 99.3",
+      "kind": "definition",
+      "label": "34 CFR 99.3 \"Early childhood education program\"",
+      "title": "Early childhood education program",
+      "text": "Early childhood education program means—",
+      "order": 32
+    },
+    {
+      "id": "34 CFR 99.3 \"Early childhood education program\"(a)",
+      "parent": "34 CFR 99.3 \"Early childhood education program\"",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Early childhood education program\"(a)",
+      "text": "A Head Start program or an Early Head Start program carried out under the Head Start Act (42 U.S.C. 9831 et seq.), including a migrant or seasonal Head Start program, an Indian Head Start program, or a Head Start program or an Early Head Start program that also receives State funding;",
+      "order": 33
+    },
+    {
+      "id": "34 CFR 99.3 \"Early childhood education program\"(b)",
+      "parent": "34 CFR 99.3 \"Early childhood education program\"",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Early childhood education program\"(b)",
+      "text": "A State licensed or regulated child care program; or",
+      "order": 34
+    },
+    {
+      "id": "34 CFR 99.3 \"Early childhood education program\"(c)",
+      "parent": "34 CFR 99.3 \"Early childhood education program\"",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Early childhood education program\"(c)",
+      "text": "A program that—",
+      "order": 35
+    },
+    {
+      "id": "34 CFR 99.3 \"Early childhood education program\"(c)(1)",
+      "parent": "34 CFR 99.3 \"Early childhood education program\"(c)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Early childhood education program\"(c)(1)",
+      "text": "Serves children from birth through age six that addresses the children's cognitive (including language, early literacy, and early mathematics), social, emotional, and physical development; and",
+      "order": 36
+    },
+    {
+      "id": "34 CFR 99.3 \"Early childhood education program\"(c)(2)",
+      "parent": "34 CFR 99.3 \"Early childhood education program\"(c)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Early childhood education program\"(c)(2)",
+      "text": "Is—",
+      "order": 37
+    },
+    {
+      "id": "34 CFR 99.3 \"Early childhood education program\"(c)(2)(i)",
+      "parent": "34 CFR 99.3 \"Early childhood education program\"(c)(2)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Early childhood education program\"(c)(2)(i)",
+      "text": "A State prekindergarten program;",
+      "order": 38
+    },
+    {
+      "id": "34 CFR 99.3 \"Early childhood education program\"(c)(2)(ii)",
+      "parent": "34 CFR 99.3 \"Early childhood education program\"(c)(2)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Early childhood education program\"(c)(2)(ii)",
+      "text": "A program authorized under section 619 or part C of the Individuals with Disabilities Education Act; or",
+      "order": 39
+    },
+    {
+      "id": "34 CFR 99.3 \"Early childhood education program\"(c)(2)(iii)",
+      "parent": "34 CFR 99.3 \"Early childhood education program\"(c)(2)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Early childhood education program\"(c)(2)(iii)",
+      "text": "A program operated by a local educational agency.",
+      "order": 40
+    },
+    {
+      "id": "34 CFR 99.3 \"Educational agency or institution\"",
+      "parent": "34 CFR 99.3",
+      "kind": "definition",
+      "label": "34 CFR 99.3 \"Educational agency or institution\"",
+      "title": "Educational agency or institution",
+      "text": "Educational agency or institution means any public or private agency or institution to which this part applies under § 99.1(a).\n(Authority: 20 U.S.C. 1232g(a)(3))",
+      "order": 41
+    },
+    {
+      "id": "34 CFR 99.3 \"Education program\"",
+      "parent": "34 CFR 99.3",
+      "kind": "definition",
+      "label": "34 CFR 99.3 \"Education program\"",
+      "title": "Education program",
+      "text": "Education program means any program that is principally engaged in the provision of education, including, but not limited to, early childhood education, elementary and secondary education, postsecondary education, special education, job training, career and technical education, and adult education, and any program that is administered by an educational agency or institution.\n(Authority: 20 U.S.C. 1232g(b)(3), (b)(5))",
+      "order": 42
+    },
+    {
+      "id": "34 CFR 99.3 \"Education records\"",
+      "parent": "34 CFR 99.3",
+      "kind": "definition",
+      "label": "34 CFR 99.3 \"Education records\"",
+      "title": "Education records",
+      "order": 43
+    },
+    {
+      "id": "34 CFR 99.3 \"Education records\"(a)",
+      "parent": "34 CFR 99.3 \"Education records\"",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Education records\"(a)",
+      "text": "The term means those records that are:",
+      "order": 44
+    },
+    {
+      "id": "34 CFR 99.3 \"Education records\"(a)(1)",
+      "parent": "34 CFR 99.3 \"Education records\"(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Education records\"(a)(1)",
+      "text": "Directly related to a student; and",
+      "order": 45
+    },
+    {
+      "id": "34 CFR 99.3 \"Education records\"(a)(2)",
+      "parent": "34 CFR 99.3 \"Education records\"(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Education records\"(a)(2)",
+      "text": "Maintained by an educational agency or institution or by a party acting for the agency or institution.",
+      "order": 46
+    },
+    {
+      "id": "34 CFR 99.3 \"Education records\"(b)",
+      "parent": "34 CFR 99.3 \"Education records\"",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Education records\"(b)",
+      "text": "The term does not include:",
+      "order": 47
+    },
+    {
+      "id": "34 CFR 99.3 \"Education records\"(b)(1)",
+      "parent": "34 CFR 99.3 \"Education records\"(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Education records\"(b)(1)",
+      "text": "Records that are kept in the sole possession of the maker, are used only as a personal memory aid, and are not accessible or revealed to any other person except a temporary substitute for the maker of the record.",
+      "order": 48
+    },
+    {
+      "id": "34 CFR 99.3 \"Education records\"(b)(2)",
+      "parent": "34 CFR 99.3 \"Education records\"(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Education records\"(b)(2)",
+      "text": "Records of the law enforcement unit of an educational agency or institution, subject to the provisions of § 99.8.",
+      "order": 49
+    },
+    {
+      "id": "34 CFR 99.3 \"Education records\"(b)(3)",
+      "parent": "34 CFR 99.3 \"Education records\"(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Education records\"(b)(3)",
+      "order": 50
+    },
+    {
+      "id": "34 CFR 99.3 \"Education records\"(b)(3)(i)",
+      "parent": "34 CFR 99.3 \"Education records\"(b)(3)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Education records\"(b)(3)(i)",
+      "text": "Records relating to an individual who is employed by an educational agency or institution, that:",
+      "order": 51
+    },
+    {
+      "id": "34 CFR 99.3 \"Education records\"(b)(3)(i)(A)",
+      "parent": "34 CFR 99.3 \"Education records\"(b)(3)(i)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Education records\"(b)(3)(i)(A)",
+      "text": "Are made and maintained in the normal course of business;",
+      "order": 52
+    },
+    {
+      "id": "34 CFR 99.3 \"Education records\"(b)(3)(i)(B)",
+      "parent": "34 CFR 99.3 \"Education records\"(b)(3)(i)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Education records\"(b)(3)(i)(B)",
+      "text": "Relate exclusively to the individual in that individual's capacity as an employee; and",
+      "order": 53
+    },
+    {
+      "id": "34 CFR 99.3 \"Education records\"(b)(3)(i)(C)",
+      "parent": "34 CFR 99.3 \"Education records\"(b)(3)(i)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Education records\"(b)(3)(i)(C)",
+      "text": "Are not available for use for any other purpose.",
+      "order": 54
+    },
+    {
+      "id": "34 CFR 99.3 \"Education records\"(b)(3)(ii)",
+      "parent": "34 CFR 99.3 \"Education records\"(b)(3)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Education records\"(b)(3)(ii)",
+      "text": "Records relating to an individual in attendance at the agency or institution who is employed as a result of his or her status as a student are education records and not excepted under paragraph (b)(3)(i) of this definition.",
+      "order": 55
+    },
+    {
+      "id": "34 CFR 99.3 \"Education records\"(b)(4)",
+      "parent": "34 CFR 99.3 \"Education records\"(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Education records\"(b)(4)",
+      "text": "Records on a student who is 18 years of age or older, or is attending an institution of postsecondary education, that are:",
+      "order": 56
+    },
+    {
+      "id": "34 CFR 99.3 \"Education records\"(b)(4)(i)",
+      "parent": "34 CFR 99.3 \"Education records\"(b)(4)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Education records\"(b)(4)(i)",
+      "text": "Made or maintained by a physician, psychiatrist, psychologist, or other recognized professional or paraprofessional acting in his or her professional capacity or assisting in a paraprofessional capacity;",
+      "order": 57
+    },
+    {
+      "id": "34 CFR 99.3 \"Education records\"(b)(4)(ii)",
+      "parent": "34 CFR 99.3 \"Education records\"(b)(4)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Education records\"(b)(4)(ii)",
+      "text": "Made, maintained, or used only in connection with treatment of the student; and",
+      "order": 58
+    },
+    {
+      "id": "34 CFR 99.3 \"Education records\"(b)(4)(iii)",
+      "parent": "34 CFR 99.3 \"Education records\"(b)(4)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Education records\"(b)(4)(iii)",
+      "text": "Disclosed only to individuals providing the treatment. For the purpose of this definition, “treatment” does not include remedial educational activities or activities that are part of the program of instruction at the agency or institution; and",
+      "order": 59
+    },
+    {
+      "id": "34 CFR 99.3 \"Education records\"(b)(5)",
+      "parent": "34 CFR 99.3 \"Education records\"(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Education records\"(b)(5)",
+      "text": "Records created or received by an educational agency or institution after an individual is no longer a student in attendance and that are not directly related to the individual's attendance as a student.",
+      "order": 60
+    },
+    {
+      "id": "34 CFR 99.3 \"Education records\"(b)(6)",
+      "parent": "34 CFR 99.3 \"Education records\"(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Education records\"(b)(6)",
+      "text": "Grades on peer-graded papers before they are collected and recorded by a teacher.\n(Authority: 20 U.S.C. 1232g(a)(4))",
+      "order": 61
+    },
+    {
+      "id": "34 CFR 99.3 \"Eligible student\"",
+      "parent": "34 CFR 99.3",
+      "kind": "definition",
+      "label": "34 CFR 99.3 \"Eligible student\"",
+      "title": "Eligible student",
+      "text": "Eligible student means a student who has reached 18 years of age or is attending an institution of postsecondary education.\n(Authority: 20 U.S.C. 1232g(d))",
+      "order": 62
+    },
+    {
+      "id": "34 CFR 99.3 \"Institution of postsecondary education\"",
+      "parent": "34 CFR 99.3",
+      "kind": "definition",
+      "label": "34 CFR 99.3 \"Institution of postsecondary education\"",
+      "title": "Institution of postsecondary education",
+      "text": "Institution of postsecondary education means an institution that provides education to students beyond the secondary school level; “secondary school level” means the educational level (not beyond grade 12) at which secondary education is provided as determined under State law.\n(Authority: 20 U.S.C. 1232g(d))",
+      "order": 63
+    },
+    {
+      "id": "34 CFR 99.3 \"Parent\"",
+      "parent": "34 CFR 99.3",
+      "kind": "definition",
+      "label": "34 CFR 99.3 \"Parent\"",
+      "title": "Parent",
+      "text": "Parent means a parent of a student and includes a natural parent, a guardian, or an individual acting as a parent in the absence of a parent or a guardian.\n(Authority: 20 U.S.C. 1232g)",
+      "order": 64
+    },
+    {
+      "id": "34 CFR 99.3 \"Party\"",
+      "parent": "34 CFR 99.3",
+      "kind": "definition",
+      "label": "34 CFR 99.3 \"Party\"",
+      "title": "Party",
+      "text": "Party means an individual, agency, institution, or organization.\n(Authority: 20 U.S.C. 1232g(b)(4)(A))\nPersonally Identifiable Information\nThe term includes, but is not limited to—",
+      "order": 65
+    },
+    {
+      "id": "34 CFR 99.3 \"Party\"(a)",
+      "parent": "34 CFR 99.3 \"Party\"",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Party\"(a)",
+      "text": "The student's name;",
+      "order": 66
+    },
+    {
+      "id": "34 CFR 99.3 \"Party\"(b)",
+      "parent": "34 CFR 99.3 \"Party\"",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Party\"(b)",
+      "text": "The name of the student's parent or other family members;",
+      "order": 67
+    },
+    {
+      "id": "34 CFR 99.3 \"Party\"(c)",
+      "parent": "34 CFR 99.3 \"Party\"",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Party\"(c)",
+      "text": "The address of the student or student's family;",
+      "order": 68
+    },
+    {
+      "id": "34 CFR 99.3 \"Party\"(d)",
+      "parent": "34 CFR 99.3 \"Party\"",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Party\"(d)",
+      "text": "A personal identifier, such as the student's social security number, student number, or biometric record;",
+      "order": 69
+    },
+    {
+      "id": "34 CFR 99.3 \"Party\"(e)",
+      "parent": "34 CFR 99.3 \"Party\"",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Party\"(e)",
+      "text": "Other indirect identifiers, such as the student's date of birth, place of birth, and mother's maiden name;",
+      "order": 70
+    },
+    {
+      "id": "34 CFR 99.3 \"Party\"(f)",
+      "parent": "34 CFR 99.3 \"Party\"",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Party\"(f)",
+      "text": "Other information that, alone or in combination, is linked or linkable to a specific student that would allow a reasonable person in the school community, who does not have personal knowledge of the relevant circumstances, to identify the student with reasonable certainty; or",
+      "order": 71
+    },
+    {
+      "id": "34 CFR 99.3 \"Party\"(g)",
+      "parent": "34 CFR 99.3 \"Party\"",
+      "kind": "paragraph",
+      "label": "34 CFR 99.3 \"Party\"(g)",
+      "text": "Information requested by a person who the educational agency or institution reasonably believes knows the identity of the student to whom the education record relates.\n(Authority: 20 U.S.C. 1232g)",
+      "order": 72
+    },
+    {
+      "id": "34 CFR 99.3 \"Record\"",
+      "parent": "34 CFR 99.3",
+      "kind": "definition",
+      "label": "34 CFR 99.3 \"Record\"",
+      "title": "Record",
+      "text": "Record means any information recorded in any way, including, but not limited to, handwriting, print, computer media, video or audio tape, film, microfilm, and microfiche.\n(Authority: 20 U.S.C. 1232g)",
+      "order": 73
+    },
+    {
+      "id": "34 CFR 99.3 \"Secretary\"",
+      "parent": "34 CFR 99.3",
+      "kind": "definition",
+      "label": "34 CFR 99.3 \"Secretary\"",
+      "title": "Secretary",
+      "text": "Secretary means the Secretary of the U.S. Department of Education or an official or employee of the Department of Education acting for the Secretary under a delegation of authority.\n(Authority: 20 U.S.C. 1232g)\nStudent, except as otherwise specifically provided in this part, means any individual who is or has been in attendance at an educational agency or institution and regarding whom the agency or institution maintains education records.",
+      "order": 74
+    },
+    {
+      "id": "34 CFR 99.4",
+      "parent": "34 CFR Part 99 Subpart A",
+      "kind": "section",
+      "label": "34 CFR 99.4",
+      "title": "What are the rights of parents?",
+      "text": "An educational agency or institution shall give full rights under the Act to either parent, unless the agency or institution has been provided with evidence that there is a court order, State statute, or legally binding document relating to such matters as divorce, separation, or custody that specifically revokes these rights.",
+      "order": 75
+    },
+    {
+      "id": "34 CFR 99.5",
+      "parent": "34 CFR Part 99 Subpart A",
+      "kind": "section",
+      "label": "34 CFR 99.5",
+      "title": "What are the rights of students?",
+      "order": 76,
+      "props": {
+        "source-note": "53 FR 11943, Apr. 11, 1988, as amended at 58 FR 3188, Jan. 7, 1993; 65 FR 41853, July 6, 2000; 73 FR 74852, Dec. 9, 2008"
+      }
+    },
+    {
+      "id": "34 CFR 99.5(a)",
+      "parent": "34 CFR 99.5",
+      "kind": "paragraph",
+      "label": "34 CFR 99.5(a)",
+      "order": 77
+    },
+    {
+      "id": "34 CFR 99.5(a)(1)",
+      "parent": "34 CFR 99.5(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.5(a)(1)",
+      "text": "When a student becomes an eligible student, the rights accorded to, and consent required of, parents under this part transfer from the parents to the student.",
+      "order": 78
+    },
+    {
+      "id": "34 CFR 99.5(a)(2)",
+      "parent": "34 CFR 99.5(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.5(a)(2)",
+      "text": "Nothing in this section prevents an educational agency or institution from disclosing education records, or personally identifiable information from education records, to a parent without the prior written consent of an eligible student if the disclosure meets the conditions in § 99.31(a)(8), § 99.31(a)(10), § 99.31(a)(15), or any other provision in § 99.31(a).",
+      "order": 79
+    },
+    {
+      "id": "34 CFR 99.5(b)",
+      "parent": "34 CFR 99.5",
+      "kind": "paragraph",
+      "label": "34 CFR 99.5(b)",
+      "text": "The Act and this part do not prevent educational agencies or institutions from giving students rights in addition to those given to parents.",
+      "order": 80
+    },
+    {
+      "id": "34 CFR 99.5(c)",
+      "parent": "34 CFR 99.5",
+      "kind": "paragraph",
+      "label": "34 CFR 99.5(c)",
+      "text": "An individual who is or has been a student at an educational institution and who applies for admission at another component of that institution does not have rights under this part with respect to records maintained by that other component, including records maintained in connection with the student's application for admission, unless the student is accepted and attends that other component of the institution.",
+      "order": 81
+    },
+    {
+      "id": "34 CFR 99.6",
+      "parent": "34 CFR Part 99 Subpart A",
+      "kind": "section",
+      "label": "34 CFR 99.6",
+      "title": "[Reserved]",
+      "order": 82
+    },
+    {
+      "id": "34 CFR 99.7",
+      "parent": "34 CFR Part 99 Subpart A",
+      "kind": "section",
+      "label": "34 CFR 99.7",
+      "title": "What must an educational agency or institution include in its annual notification?",
+      "order": 83,
+      "props": {
+        "source-note": "61 FR 59295, Nov. 21, 1996"
+      }
+    },
+    {
+      "id": "34 CFR 99.7(a)",
+      "parent": "34 CFR 99.7",
+      "kind": "paragraph",
+      "label": "34 CFR 99.7(a)",
+      "order": 84
+    },
+    {
+      "id": "34 CFR 99.7(a)(1)",
+      "parent": "34 CFR 99.7(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.7(a)(1)",
+      "text": "Each educational agency or institution shall annually notify parents of students currently in attendance, or eligible students currently in attendance, of their rights under the Act and this part.",
+      "order": 85
+    },
+    {
+      "id": "34 CFR 99.7(a)(2)",
+      "parent": "34 CFR 99.7(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.7(a)(2)",
+      "text": "The notice must inform parents or eligible students that they have the right to—",
+      "order": 86
+    },
+    {
+      "id": "34 CFR 99.7(a)(2)(i)",
+      "parent": "34 CFR 99.7(a)(2)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.7(a)(2)(i)",
+      "text": "Inspect and review the student's education records;",
+      "order": 87
+    },
+    {
+      "id": "34 CFR 99.7(a)(2)(ii)",
+      "parent": "34 CFR 99.7(a)(2)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.7(a)(2)(ii)",
+      "text": "Seek amendment of the student's education records that the parent or eligible student believes to be inaccurate, misleading, or otherwise in violation of the student's privacy rights;",
+      "order": 88
+    },
+    {
+      "id": "34 CFR 99.7(a)(2)(iii)",
+      "parent": "34 CFR 99.7(a)(2)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.7(a)(2)(iii)",
+      "text": "Consent to disclosures of personally identifiable information contained in the student's education records, except to the extent that the Act and § 99.31 authorize disclosure without consent; and",
+      "order": 89
+    },
+    {
+      "id": "34 CFR 99.7(a)(2)(iv)",
+      "parent": "34 CFR 99.7(a)(2)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.7(a)(2)(iv)",
+      "text": "File with the Department a complaint under §§ 99.63 and 99.64 concerning alleged failures by the educational agency or institution to comply with the requirements of the Act and this part.",
+      "order": 90
+    },
+    {
+      "id": "34 CFR 99.7(a)(3)",
+      "parent": "34 CFR 99.7(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.7(a)(3)",
+      "text": "The notice must include all of the following:",
+      "order": 91
+    },
+    {
+      "id": "34 CFR 99.7(a)(3)(i)",
+      "parent": "34 CFR 99.7(a)(3)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.7(a)(3)(i)",
+      "text": "The procedure for exercising the right to inspect and review education records.",
+      "order": 92
+    },
+    {
+      "id": "34 CFR 99.7(a)(3)(ii)",
+      "parent": "34 CFR 99.7(a)(3)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.7(a)(3)(ii)",
+      "text": "The procedure for requesting amendment of records under § 99.20.",
+      "order": 93
+    },
+    {
+      "id": "34 CFR 99.7(a)(3)(iii)",
+      "parent": "34 CFR 99.7(a)(3)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.7(a)(3)(iii)",
+      "text": "If the educational agency or institution has a policy of disclosing education records under § 99.31(a)(1), a specification of criteria for determining who constitutes a school official and what constitutes a legitimate educational interest.",
+      "order": 94
+    },
+    {
+      "id": "34 CFR 99.7(b)",
+      "parent": "34 CFR 99.7",
+      "kind": "paragraph",
+      "label": "34 CFR 99.7(b)",
+      "text": "An educational agency or institution may provide this notice by any means that are reasonably likely to inform the parents or eligible students of their rights.",
+      "order": 95
+    },
+    {
+      "id": "34 CFR 99.7(b)(1)",
+      "parent": "34 CFR 99.7(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.7(b)(1)",
+      "text": "An educational agency or institution shall effectively notify parents or eligible students who are disabled.",
+      "order": 96
+    },
+    {
+      "id": "34 CFR 99.7(b)(2)",
+      "parent": "34 CFR 99.7(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.7(b)(2)",
+      "text": "An agency or institution of elementary or secondary education shall effectively notify parents who have a primary or home language other than English.",
+      "order": 97
+    },
+    {
+      "id": "34 CFR 99.8",
+      "parent": "34 CFR Part 99 Subpart A",
+      "kind": "section",
+      "label": "34 CFR 99.8",
+      "title": "What provisions apply to records of a law enforcement unit?",
+      "order": 98,
+      "props": {
+        "source-note": "60 FR 3469, Jan. 17, 1995"
+      }
+    },
+    {
+      "id": "34 CFR 99.8(a)",
+      "parent": "34 CFR 99.8",
+      "kind": "paragraph",
+      "label": "34 CFR 99.8(a)",
+      "order": 99
+    },
+    {
+      "id": "34 CFR 99.8(a)(1)",
+      "parent": "34 CFR 99.8(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.8(a)(1)",
+      "text": "Law enforcement unit means any individual, office, department, division, or other component of an educational agency or institution, such as a unit of commissioned police officers or non-commissioned security guards, that is officially authorized or designated by that agency or institution to—",
+      "order": 100
+    },
+    {
+      "id": "34 CFR 99.8(a)(1)(i)",
+      "parent": "34 CFR 99.8(a)(1)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.8(a)(1)(i)",
+      "text": "Enforce any local, State, or Federal law, or refer to appropriate authorities a matter for enforcement of any local, State, or Federal law against any individual or organization other than the agency or institution itself; or",
+      "order": 101
+    },
+    {
+      "id": "34 CFR 99.8(a)(1)(ii)",
+      "parent": "34 CFR 99.8(a)(1)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.8(a)(1)(ii)",
+      "text": "Maintain the physical security and safety of the agency or institution.",
+      "order": 102
+    },
+    {
+      "id": "34 CFR 99.8(a)(2)",
+      "parent": "34 CFR 99.8(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.8(a)(2)",
+      "text": "A component of an educational agency or institution does not lose its status as a law enforcement unit if it also performs other, non-law enforcement functions for the agency or institution, including investigation of incidents or conduct that constitutes or leads to a disciplinary action or proceedings against the student.",
+      "order": 103
+    },
+    {
+      "id": "34 CFR 99.8(b)",
+      "parent": "34 CFR 99.8",
+      "kind": "paragraph",
+      "label": "34 CFR 99.8(b)",
+      "order": 104
+    },
+    {
+      "id": "34 CFR 99.8(b)(1)",
+      "parent": "34 CFR 99.8(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.8(b)(1)",
+      "text": "Records of a law enforcement unit means those records, files, documents, and other materials that are—",
+      "order": 105
+    },
+    {
+      "id": "34 CFR 99.8(b)(1)(i)",
+      "parent": "34 CFR 99.8(b)(1)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.8(b)(1)(i)",
+      "text": "Created by a law enforcement unit;",
+      "order": 106
+    },
+    {
+      "id": "34 CFR 99.8(b)(1)(ii)",
+      "parent": "34 CFR 99.8(b)(1)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.8(b)(1)(ii)",
+      "text": "Created for a law enforcement purpose; and",
+      "order": 107
+    },
+    {
+      "id": "34 CFR 99.8(b)(1)(iii)",
+      "parent": "34 CFR 99.8(b)(1)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.8(b)(1)(iii)",
+      "text": "Maintained by the law enforcement unit.",
+      "order": 108
+    },
+    {
+      "id": "34 CFR 99.8(b)(2)",
+      "parent": "34 CFR 99.8(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.8(b)(2)",
+      "text": "Records of a law enforcement unit does not mean—",
+      "order": 109
+    },
+    {
+      "id": "34 CFR 99.8(b)(2)(i)",
+      "parent": "34 CFR 99.8(b)(2)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.8(b)(2)(i)",
+      "text": "Records created by a law enforcement unit for a law enforcement purpose that are maintained by a component of the educational agency or institution other than the law enforcement unit; or",
+      "order": 110
+    },
+    {
+      "id": "34 CFR 99.8(b)(2)(ii)",
+      "parent": "34 CFR 99.8(b)(2)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.8(b)(2)(ii)",
+      "text": "Records created and maintained by a law enforcement unit exclusively for a non-law enforcement purpose, such as a disciplinary action or proceeding conducted by the educational agency or institution.",
+      "order": 111
+    },
+    {
+      "id": "34 CFR 99.8(c)",
+      "parent": "34 CFR 99.8",
+      "kind": "paragraph",
+      "label": "34 CFR 99.8(c)",
+      "order": 112
+    },
+    {
+      "id": "34 CFR 99.8(c)(1)",
+      "parent": "34 CFR 99.8(c)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.8(c)(1)",
+      "text": "Nothing in the Act prohibits an educational agency or institution from contacting its law enforcement unit, orally or in writing, for the purpose of asking that unit to investigate a possible violation of, or to enforce, any local, State, or Federal law.",
+      "order": 113
+    },
+    {
+      "id": "34 CFR 99.8(c)(2)",
+      "parent": "34 CFR 99.8(c)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.8(c)(2)",
+      "text": "Education records, and personally identifiable information contained in education records, do not lose their status as education records and remain subject to the Act, including the disclosure provisions of § 99.30, while in the possession of the law enforcement unit.",
+      "order": 114
+    },
+    {
+      "id": "34 CFR 99.8(d)",
+      "parent": "34 CFR 99.8",
+      "kind": "paragraph",
+      "label": "34 CFR 99.8(d)",
+      "text": "The Act neither requires nor prohibits the disclosure by an educational agency or institution of its law enforcement unit records.",
+      "order": 115
+    },
+    {
+      "id": "34 CFR Part 99 Subpart B",
+      "parent": "34 CFR Part 99",
+      "kind": "subpart",
+      "label": "34 CFR Part 99 Subpart B",
+      "title": "What Are the Rights of Inspection and Review of Education Records?",
+      "order": 116
+    },
+    {
+      "id": "34 CFR 99.10",
+      "parent": "34 CFR Part 99 Subpart B",
+      "kind": "section",
+      "label": "34 CFR 99.10",
+      "title": "What rights exist for a parent or eligible student to inspect and review education records?",
+      "order": 117,
+      "props": {
+        "source-note": "53 FR 11943, Apr. 11, 1988, as amended at 61 FR 59296, Nov. 21, 1996"
+      }
+    },
+    {
+      "id": "34 CFR 99.10(a)",
+      "parent": "34 CFR 99.10",
+      "kind": "paragraph",
+      "label": "34 CFR 99.10(a)",
+      "text": "Except as limited under § 99.12, a parent or eligible student must be given the opportunity to inspect and review the student's education records. This provision applies to—",
+      "order": 118
+    },
+    {
+      "id": "34 CFR 99.10(a)(1)",
+      "parent": "34 CFR 99.10(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.10(a)(1)",
+      "text": "Any educational agency or institution; and",
+      "order": 119
+    },
+    {
+      "id": "34 CFR 99.10(a)(2)",
+      "parent": "34 CFR 99.10(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.10(a)(2)",
+      "text": "Any State educational agency (SEA) and its components.",
+      "order": 120
+    },
+    {
+      "id": "34 CFR 99.10(a)(2)(i)",
+      "parent": "34 CFR 99.10(a)(2)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.10(a)(2)(i)",
+      "text": "For the purposes of subpart B of this part, an SEA and its components constitute an educational agency or institution.",
+      "order": 121
+    },
+    {
+      "id": "34 CFR 99.10(a)(2)(ii)",
+      "parent": "34 CFR 99.10(a)(2)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.10(a)(2)(ii)",
+      "text": "An SEA and its components are subject to subpart B of this part if the SEA maintains education records on students who are or have been in attendance at any school of an educational agency or institution subject to the Act and this part.",
+      "order": 122
+    },
+    {
+      "id": "34 CFR 99.10(b)",
+      "parent": "34 CFR 99.10",
+      "kind": "paragraph",
+      "label": "34 CFR 99.10(b)",
+      "text": "The educational agency or institution, or SEA or its component, shall comply with a request for access to records within a reasonable period of time, but not more than 45 days after it has received the request.",
+      "order": 123
+    },
+    {
+      "id": "34 CFR 99.10(c)",
+      "parent": "34 CFR 99.10",
+      "kind": "paragraph",
+      "label": "34 CFR 99.10(c)",
+      "text": "The educational agency or institution, or SEA or its component shall respond to reasonable requests for explanations and interpretations of the records.",
+      "order": 124
+    },
+    {
+      "id": "34 CFR 99.10(d)",
+      "parent": "34 CFR 99.10",
+      "kind": "paragraph",
+      "label": "34 CFR 99.10(d)",
+      "text": "If circumstances effectively prevent the parent or eligible student from exercising the right to inspect and review the student's education records, the educational agency or institution, or SEA or its component, shall—",
+      "order": 125
+    },
+    {
+      "id": "34 CFR 99.10(d)(1)",
+      "parent": "34 CFR 99.10(d)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.10(d)(1)",
+      "text": "Provide the parent or eligible student with a copy of the records requested; or",
+      "order": 126
+    },
+    {
+      "id": "34 CFR 99.10(d)(2)",
+      "parent": "34 CFR 99.10(d)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.10(d)(2)",
+      "text": "Make other arrangements for the parent or eligible student to inspect and review the requested records.",
+      "order": 127
+    },
+    {
+      "id": "34 CFR 99.10(e)",
+      "parent": "34 CFR 99.10",
+      "kind": "paragraph",
+      "label": "34 CFR 99.10(e)",
+      "text": "The educational agency or institution, or SEA or its component shall not destroy any education records if there is an outstanding request to inspect and review the records under this section.",
+      "order": 128
+    },
+    {
+      "id": "34 CFR 99.10(f)",
+      "parent": "34 CFR 99.10",
+      "kind": "paragraph",
+      "label": "34 CFR 99.10(f)",
+      "text": "While an education agency or institution is not required to give an eligible student access to treatment records under paragraph (b)(4) of the definition of Education records in § 99.3, the student may have those records reviewed by a physician or other appropriate professional of the student's choice.",
+      "order": 129
+    },
+    {
+      "id": "34 CFR 99.11",
+      "parent": "34 CFR Part 99 Subpart B",
+      "kind": "section",
+      "label": "34 CFR 99.11",
+      "title": "May an educational agency or institution charge a fee for copies of education records?",
+      "order": 130
+    },
+    {
+      "id": "34 CFR 99.11(a)",
+      "parent": "34 CFR 99.11",
+      "kind": "paragraph",
+      "label": "34 CFR 99.11(a)",
+      "text": "Unless the imposition of a fee effectively prevents a parent or eligible student from exercising the right to inspect and review the student's education records, an educational agency or institution may charge a fee for a copy of an education record which is made for the parent or eligible student.",
+      "order": 131
+    },
+    {
+      "id": "34 CFR 99.11(b)",
+      "parent": "34 CFR 99.11",
+      "kind": "paragraph",
+      "label": "34 CFR 99.11(b)",
+      "text": "An educational agency or institution may not charge a fee to search for or to retrieve the education records of a student.",
+      "order": 132
+    },
+    {
+      "id": "34 CFR 99.12",
+      "parent": "34 CFR Part 99 Subpart B",
+      "kind": "section",
+      "label": "34 CFR 99.12",
+      "title": "What limitations exist on the right to inspect and review records?",
+      "order": 133,
+      "props": {
+        "source-note": "53 FR 11943, Apr. 11, 1988, as amended at 61 FR 59296, Nov. 21, 1996"
+      }
+    },
+    {
+      "id": "34 CFR 99.12(a)",
+      "parent": "34 CFR 99.12",
+      "kind": "paragraph",
+      "label": "34 CFR 99.12(a)",
+      "text": "If the education records of a student contain information on more than one student, the parent or eligible student may inspect and review or be informed of only the specific information about that student.",
+      "order": 134
+    },
+    {
+      "id": "34 CFR 99.12(b)",
+      "parent": "34 CFR 99.12",
+      "kind": "paragraph",
+      "label": "34 CFR 99.12(b)",
+      "text": "A postsecondary institution does not have to permit a student to inspect and review education records that are:",
+      "order": 135
+    },
+    {
+      "id": "34 CFR 99.12(b)(1)",
+      "parent": "34 CFR 99.12(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.12(b)(1)",
+      "text": "Financial records, including any information those records contain, of his or her parents;",
+      "order": 136
+    },
+    {
+      "id": "34 CFR 99.12(b)(2)",
+      "parent": "34 CFR 99.12(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.12(b)(2)",
+      "text": "Confidential letters and confidential statements of recommendation placed in the education records of the student before January 1, 1975, as long as the statements are used only for the purposes for which they were specifically intended; and",
+      "order": 137
+    },
+    {
+      "id": "34 CFR 99.12(b)(3)",
+      "parent": "34 CFR 99.12(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.12(b)(3)",
+      "text": "Confidential letters and confidential statements of recommendation placed in the student's education records after January 1, 1975, if:",
+      "order": 138
+    },
+    {
+      "id": "34 CFR 99.12(b)(3)(i)",
+      "parent": "34 CFR 99.12(b)(3)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.12(b)(3)(i)",
+      "text": "The student has waived his or her right to inspect and review those letters and statements; and",
+      "order": 139
+    },
+    {
+      "id": "34 CFR 99.12(b)(3)(ii)",
+      "parent": "34 CFR 99.12(b)(3)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.12(b)(3)(ii)",
+      "text": "Those letters and statements are related to the student's:",
+      "order": 140
+    },
+    {
+      "id": "34 CFR 99.12(b)(3)(ii)(A)",
+      "parent": "34 CFR 99.12(b)(3)(ii)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.12(b)(3)(ii)(A)",
+      "text": "Admission to an educational institution;",
+      "order": 141
+    },
+    {
+      "id": "34 CFR 99.12(b)(3)(ii)(B)",
+      "parent": "34 CFR 99.12(b)(3)(ii)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.12(b)(3)(ii)(B)",
+      "text": "Application for employment; or",
+      "order": 142
+    },
+    {
+      "id": "34 CFR 99.12(b)(3)(ii)(C)",
+      "parent": "34 CFR 99.12(b)(3)(ii)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.12(b)(3)(ii)(C)",
+      "text": "Receipt of an honor or honorary recognition.",
+      "order": 143
+    },
+    {
+      "id": "34 CFR 99.12(c)",
+      "parent": "34 CFR 99.12",
+      "kind": "paragraph",
+      "label": "34 CFR 99.12(c)",
+      "order": 144
+    },
+    {
+      "id": "34 CFR 99.12(c)(1)",
+      "parent": "34 CFR 99.12(c)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.12(c)(1)",
+      "text": "A waiver under paragraph (b)(3)(i) of this section is valid only if:",
+      "order": 145
+    },
+    {
+      "id": "34 CFR 99.12(c)(1)(i)",
+      "parent": "34 CFR 99.12(c)(1)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.12(c)(1)(i)",
+      "text": "The educational agency or institution does not require the waiver as a condition for admission to or receipt of a service or benefit from the agency or institution; and",
+      "order": 146
+    },
+    {
+      "id": "34 CFR 99.12(c)(1)(ii)",
+      "parent": "34 CFR 99.12(c)(1)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.12(c)(1)(ii)",
+      "text": "The waiver is made in writing and signed by the student, regardless of age.",
+      "order": 147
+    },
+    {
+      "id": "34 CFR 99.12(c)(2)",
+      "parent": "34 CFR 99.12(c)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.12(c)(2)",
+      "text": "If a student has waived his or her rights under paragraph (b)(3)(i) of this section, the educational institution shall:",
+      "order": 148
+    },
+    {
+      "id": "34 CFR 99.12(c)(2)(i)",
+      "parent": "34 CFR 99.12(c)(2)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.12(c)(2)(i)",
+      "text": "Give the student, on request, the names of the individuals who provided the letters and statements of recommendation; and",
+      "order": 149
+    },
+    {
+      "id": "34 CFR 99.12(c)(2)(ii)",
+      "parent": "34 CFR 99.12(c)(2)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.12(c)(2)(ii)",
+      "text": "Use the letters and statements of recommendation only for the purpose for which they were intended.",
+      "order": 150
+    },
+    {
+      "id": "34 CFR 99.12(c)(3)",
+      "parent": "34 CFR 99.12(c)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.12(c)(3)",
+      "order": 151
+    },
+    {
+      "id": "34 CFR 99.12(c)(3)(i)",
+      "parent": "34 CFR 99.12(c)(3)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.12(c)(3)(i)",
+      "text": "A waiver under paragraph (b)(3)(i) of this section may be revoked with respect to any actions occurring after the revocation.",
+      "order": 152
+    },
+    {
+      "id": "34 CFR 99.12(c)(3)(ii)",
+      "parent": "34 CFR 99.12(c)(3)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.12(c)(3)(ii)",
+      "text": "A revocation under paragraph (c)(3)(i) of this section must be in writing.",
+      "order": 153
+    },
+    {
+      "id": "34 CFR Part 99 Subpart C",
+      "parent": "34 CFR Part 99",
+      "kind": "subpart",
+      "label": "34 CFR Part 99 Subpart C",
+      "title": "What Are the Procedures for Amending Education Records?",
+      "order": 154
+    },
+    {
+      "id": "34 CFR 99.20",
+      "parent": "34 CFR Part 99 Subpart C",
+      "kind": "section",
+      "label": "34 CFR 99.20",
+      "title": "How can a parent or eligible student request amendment of the student's education records?",
+      "order": 155,
+      "props": {
+        "source-note": "53 FR 11943, Apr. 11, 1988; 53 FR 19368, May 27, 1988, as amended at 61 FR 59296, Nov. 21, 1996"
+      }
+    },
+    {
+      "id": "34 CFR 99.20(a)",
+      "parent": "34 CFR 99.20",
+      "kind": "paragraph",
+      "label": "34 CFR 99.20(a)",
+      "text": "If a parent or eligible student believes the education records relating to the student contain information that is inaccurate, misleading, or in violation of the student's rights of privacy, he or she may ask the educational agency or institution to amend the record.",
+      "order": 156
+    },
+    {
+      "id": "34 CFR 99.20(b)",
+      "parent": "34 CFR 99.20",
+      "kind": "paragraph",
+      "label": "34 CFR 99.20(b)",
+      "text": "The educational agency or institution shall decide whether to amend the record as requested within a reasonable time after the agency or institution receives the request.",
+      "order": 157
+    },
+    {
+      "id": "34 CFR 99.20(c)",
+      "parent": "34 CFR 99.20",
+      "kind": "paragraph",
+      "label": "34 CFR 99.20(c)",
+      "text": "If the educational agency or institution decides not to amend the record as requested, it shall inform the parent or eligible student of its decision and of his or her right to a hearing under § 99.21.",
+      "order": 158
+    },
+    {
+      "id": "34 CFR 99.21",
+      "parent": "34 CFR Part 99 Subpart C",
+      "kind": "section",
+      "label": "34 CFR 99.21",
+      "title": "Under what conditions does a parent or eligible student have the right to a hearing?",
+      "order": 159,
+      "props": {
+        "source-note": "53 FR 11943, Apr. 11, 1988, as amended at 61 FR 59296, Nov. 21, 1996"
+      }
+    },
+    {
+      "id": "34 CFR 99.21(a)",
+      "parent": "34 CFR 99.21",
+      "kind": "paragraph",
+      "label": "34 CFR 99.21(a)",
+      "text": "An educational agency or institution shall give a parent or eligible student, on request, an opportunity for a hearing to challenge the content of the student's education records on the grounds that the information contained in the education records is inaccurate, misleading, or in violation of the privacy rights of the student.",
+      "order": 160
+    },
+    {
+      "id": "34 CFR 99.21(b)",
+      "parent": "34 CFR 99.21",
+      "kind": "paragraph",
+      "label": "34 CFR 99.21(b)",
+      "order": 161
+    },
+    {
+      "id": "34 CFR 99.21(b)(1)",
+      "parent": "34 CFR 99.21(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.21(b)(1)",
+      "text": "If, as a result of the hearing, the educational agency or institution decides that the information is inaccurate, misleading, or otherwise in violation of the privacy rights of the student, it shall:",
+      "order": 162
+    },
+    {
+      "id": "34 CFR 99.21(b)(1)(i)",
+      "parent": "34 CFR 99.21(b)(1)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.21(b)(1)(i)",
+      "text": "Amend the record accordingly; and",
+      "order": 163
+    },
+    {
+      "id": "34 CFR 99.21(b)(1)(ii)",
+      "parent": "34 CFR 99.21(b)(1)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.21(b)(1)(ii)",
+      "text": "Inform the parent or eligible student of the amendment in writing.",
+      "order": 164
+    },
+    {
+      "id": "34 CFR 99.21(b)(2)",
+      "parent": "34 CFR 99.21(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.21(b)(2)",
+      "text": "If, as a result of the hearing, the educational agency or institution decides that the information in the education record is not inaccurate, misleading, or otherwise in violation of the privacy rights of the student, it shall inform the parent or eligible student of the right to place a statement in the record commenting on the contested information in the record or stating why he or she disagrees with the decision of the agency or institution, or both.",
+      "order": 165
+    },
+    {
+      "id": "34 CFR 99.21(c)",
+      "parent": "34 CFR 99.21",
+      "kind": "paragraph",
+      "label": "34 CFR 99.21(c)",
+      "text": "If an educational agency or institution places a statement in the education records of a student under paragraph (b)(2) of this section, the agency or institution shall:",
+      "order": 166
+    },
+    {
+      "id": "34 CFR 99.21(c)(1)",
+      "parent": "34 CFR 99.21(c)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.21(c)(1)",
+      "text": "Maintain the statement with the contested part of the record for as long as the record is maintained; and",
+      "order": 167
+    },
+    {
+      "id": "34 CFR 99.21(c)(2)",
+      "parent": "34 CFR 99.21(c)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.21(c)(2)",
+      "text": "Disclose the statement whenever it discloses the portion of the record to which the statement relates.",
+      "order": 168
+    },
+    {
+      "id": "34 CFR 99.22",
+      "parent": "34 CFR Part 99 Subpart C",
+      "kind": "section",
+      "label": "34 CFR 99.22",
+      "title": "What minimum requirements exist for the conduct of a hearing?",
+      "text": "The hearing required by § 99.21 must meet, at a minimum, the following requirements:",
+      "order": 169
+    },
+    {
+      "id": "34 CFR 99.22(a)",
+      "parent": "34 CFR 99.22",
+      "kind": "paragraph",
+      "label": "34 CFR 99.22(a)",
+      "text": "The educational agency or institution shall hold the hearing within a reasonable time after it has received the request for the hearing from the parent or eligible student.",
+      "order": 170
+    },
+    {
+      "id": "34 CFR 99.22(b)",
+      "parent": "34 CFR 99.22",
+      "kind": "paragraph",
+      "label": "34 CFR 99.22(b)",
+      "text": "The educational agency or institution shall give the parent or eligible student notice of the date, time, and place, reasonably in advance of the hearing.",
+      "order": 171
+    },
+    {
+      "id": "34 CFR 99.22(c)",
+      "parent": "34 CFR 99.22",
+      "kind": "paragraph",
+      "label": "34 CFR 99.22(c)",
+      "text": "The hearing may be conducted by any individual, including an official of the educational agency or institution, who does not have a direct interest in the outcome of the hearing.",
+      "order": 172
+    },
+    {
+      "id": "34 CFR 99.22(d)",
+      "parent": "34 CFR 99.22",
+      "kind": "paragraph",
+      "label": "34 CFR 99.22(d)",
+      "text": "The educational agency or institution shall give the parent or eligible student a full and fair opportunity to present evidence relevant to the issues raised under § 99.21. The parent or eligible student may, at their own expense, be assisted or represented by one or more individuals of his or her own choice, including an attorney.",
+      "order": 173
+    },
+    {
+      "id": "34 CFR 99.22(e)",
+      "parent": "34 CFR 99.22",
+      "kind": "paragraph",
+      "label": "34 CFR 99.22(e)",
+      "text": "The educational agency or institution shall make its decision in writing within a reasonable period of time after the hearing.",
+      "order": 174
+    },
+    {
+      "id": "34 CFR 99.22(f)",
+      "parent": "34 CFR 99.22",
+      "kind": "paragraph",
+      "label": "34 CFR 99.22(f)",
+      "text": "The decision must be based solely on the evidence presented at the hearing, and must include a summary of the evidence and the reasons for the decision.",
+      "order": 175
+    },
+    {
+      "id": "34 CFR Part 99 Subpart D",
+      "parent": "34 CFR Part 99",
+      "kind": "subpart",
+      "label": "34 CFR Part 99 Subpart D",
+      "title": "May an Educational Agency or Institution Disclose Personally Identifiable Information From Education Records?",
+      "order": 176
+    },
+    {
+      "id": "34 CFR 99.30",
+      "parent": "34 CFR Part 99 Subpart D",
+      "kind": "section",
+      "label": "34 CFR 99.30",
+      "title": "Under what conditions is prior consent required to disclose information?",
+      "order": 177,
+      "props": {
+        "source-note": "53 FR 11943, Apr. 11, 1988, as amended at 58 FR 3189, Jan. 7, 1993; 69 FR 21671, Apr. 21, 2004"
+      }
+    },
+    {
+      "id": "34 CFR 99.30(a)",
+      "parent": "34 CFR 99.30",
+      "kind": "paragraph",
+      "label": "34 CFR 99.30(a)",
+      "text": "The parent or eligible student shall provide a signed and dated written consent before an educational agency or institution discloses personally identifiable information from the student's education records, except as provided in § 99.31.",
+      "order": 178
+    },
+    {
+      "id": "34 CFR 99.30(b)",
+      "parent": "34 CFR 99.30",
+      "kind": "paragraph",
+      "label": "34 CFR 99.30(b)",
+      "text": "The written consent must:",
+      "order": 179
+    },
+    {
+      "id": "34 CFR 99.30(b)(1)",
+      "parent": "34 CFR 99.30(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.30(b)(1)",
+      "text": "Specify the records that may be disclosed;",
+      "order": 180
+    },
+    {
+      "id": "34 CFR 99.30(b)(2)",
+      "parent": "34 CFR 99.30(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.30(b)(2)",
+      "text": "State the purpose of the disclosure; and",
+      "order": 181
+    },
+    {
+      "id": "34 CFR 99.30(b)(3)",
+      "parent": "34 CFR 99.30(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.30(b)(3)",
+      "text": "Identify the party or class of parties to whom the disclosure may be made.",
+      "order": 182
+    },
+    {
+      "id": "34 CFR 99.30(c)",
+      "parent": "34 CFR 99.30",
+      "kind": "paragraph",
+      "label": "34 CFR 99.30(c)",
+      "text": "When a disclosure is made under paragraph (a) of this section:",
+      "order": 183
+    },
+    {
+      "id": "34 CFR 99.30(c)(1)",
+      "parent": "34 CFR 99.30(c)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.30(c)(1)",
+      "text": "If a parent or eligible student so requests, the educational agency or institution shall provide him or her with a copy of the records disclosed; and",
+      "order": 184
+    },
+    {
+      "id": "34 CFR 99.30(c)(2)",
+      "parent": "34 CFR 99.30(c)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.30(c)(2)",
+      "text": "If the parent of a student who is not an eligible student so requests, the agency or institution shall provide the student with a copy of the records disclosed.",
+      "order": 185
+    },
+    {
+      "id": "34 CFR 99.30(d)",
+      "parent": "34 CFR 99.30",
+      "kind": "paragraph",
+      "label": "34 CFR 99.30(d)",
+      "text": "“Signed and dated written consent” under this part may include a record and signature in electronic form that—",
+      "order": 186
+    },
+    {
+      "id": "34 CFR 99.30(d)(1)",
+      "parent": "34 CFR 99.30(d)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.30(d)(1)",
+      "text": "Identifies and authenticates a particular person as the source of the electronic consent; and",
+      "order": 187
+    },
+    {
+      "id": "34 CFR 99.30(d)(2)",
+      "parent": "34 CFR 99.30(d)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.30(d)(2)",
+      "text": "Indicates such person's approval of the information contained in the electronic consent.",
+      "order": 188
+    },
+    {
+      "id": "34 CFR 99.31",
+      "parent": "34 CFR Part 99 Subpart D",
+      "kind": "section",
+      "label": "34 CFR 99.31",
+      "title": "Under what conditions is prior consent not required to disclose information?",
+      "order": 189,
+      "props": {
+        "source-note": "53 FR 11943, Apr. 11, 1988; 53 FR 19368, May 27, 1988, as amended at 58 FR 3189, Jan. 7, 1993; 61 FR 59296, Nov. 21, 1996; 65 FR 41853, July 6, 2000; 73 FR 74852, Dec. 9, 2008; 74 FR 401, Jan. 6, 2009; 76 FR 75641, Dec. 2, 2011"
+      }
+    },
+    {
+      "id": "34 CFR 99.31(a)",
+      "parent": "34 CFR 99.31",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)",
+      "text": "An educational agency or institution may disclose personally identifiable information from an education record of a student without the consent required by § 99.30 if the disclosure meets one or more of the following conditions:",
+      "order": 190
+    },
+    {
+      "id": "34 CFR 99.31(a)(1)",
+      "parent": "34 CFR 99.31(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(1)",
+      "order": 191
+    },
+    {
+      "id": "34 CFR 99.31(a)(1)(i)",
+      "parent": "34 CFR 99.31(a)(1)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(1)(i)",
+      "order": 192
+    },
+    {
+      "id": "34 CFR 99.31(a)(1)(i)(A)",
+      "parent": "34 CFR 99.31(a)(1)(i)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(1)(i)(A)",
+      "text": "The disclosure is to other school officials, including teachers, within the agency or institution whom the agency or institution has determined to have legitimate educational interests.",
+      "order": 193
+    },
+    {
+      "id": "34 CFR 99.31(a)(1)(i)(B)",
+      "parent": "34 CFR 99.31(a)(1)(i)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(1)(i)(B)",
+      "text": "A contractor, consultant, volunteer, or other party to whom an agency or institution has outsourced institutional services or functions may be considered a school official under this paragraph provided that the outside party—",
+      "order": 194
+    },
+    {
+      "id": "34 CFR 99.31(a)(1)(i)(B)(1)",
+      "parent": "34 CFR 99.31(a)(1)(i)(B)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(1)(i)(B)(1)",
+      "text": "Performs an institutional service or function for which the agency or institution would otherwise use employees;",
+      "order": 195
+    },
+    {
+      "id": "34 CFR 99.31(a)(1)(i)(B)(2)",
+      "parent": "34 CFR 99.31(a)(1)(i)(B)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(1)(i)(B)(2)",
+      "text": "Is under the direct control of the agency or institution with respect to the use and maintenance of education records; and",
+      "order": 196
+    },
+    {
+      "id": "34 CFR 99.31(a)(1)(i)(B)(3)",
+      "parent": "34 CFR 99.31(a)(1)(i)(B)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(1)(i)(B)(3)",
+      "text": "Is subject to the requirements of § 99.33(a) governing the use and redisclosure of personally identifiable information from education records.",
+      "order": 197
+    },
+    {
+      "id": "34 CFR 99.31(a)(1)(ii)",
+      "parent": "34 CFR 99.31(a)(1)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(1)(ii)",
+      "text": "An educational agency or institution must use reasonable methods to ensure that school officials obtain access to only those education records in which they have legitimate educational interests. An educational agency or institution that does not use physical or technological access controls must ensure that its administrative policy for controlling access to education records is effective and that it remains in compliance with the legitimate educational interest requirement in paragraph (a)(1)(i)(A) of this section.",
+      "order": 198
+    },
+    {
+      "id": "34 CFR 99.31(a)(2)",
+      "parent": "34 CFR 99.31(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(2)",
+      "text": "The disclosure is, subject to the requirements of § 99.34, to officials of another school, school system, or institution of postsecondary education where the student seeks or intends to enroll, or where the student is already enrolled so long as the disclosure is for purposes related to the student's enrollment or transfer.\nNote:\nSection 4155(b) of the No Child Left Behind Act of 2001, 20 U.S.C. 7165(b), requires each State to assure the Secretary of Education that it has a procedure in place to facilitate the transfer of disciplinary records with respect to a suspension or expulsion of a student by a local educational agency to any private or public elementary or secondary school in which the student is subsequently enrolled or seeks, intends, or is instructed to enroll.",
+      "order": 199
+    },
+    {
+      "id": "34 CFR 99.31(a)(3)",
+      "parent": "34 CFR 99.31(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(3)",
+      "text": "The disclosure is, subject to the requirements of § 99.35, to authorized representatives of—",
+      "order": 200
+    },
+    {
+      "id": "34 CFR 99.31(a)(3)(i)",
+      "parent": "34 CFR 99.31(a)(3)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(3)(i)",
+      "text": "The Comptroller General of the United States;",
+      "order": 201
+    },
+    {
+      "id": "34 CFR 99.31(a)(3)(ii)",
+      "parent": "34 CFR 99.31(a)(3)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(3)(ii)",
+      "text": "The Attorney General of the United States;",
+      "order": 202
+    },
+    {
+      "id": "34 CFR 99.31(a)(3)(iii)",
+      "parent": "34 CFR 99.31(a)(3)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(3)(iii)",
+      "text": "The Secretary; or",
+      "order": 203
+    },
+    {
+      "id": "34 CFR 99.31(a)(3)(iv)",
+      "parent": "34 CFR 99.31(a)(3)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(3)(iv)",
+      "text": "State and local educational authorities.",
+      "order": 204
+    },
+    {
+      "id": "34 CFR 99.31(a)(4)",
+      "parent": "34 CFR 99.31(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(4)",
+      "order": 205
+    },
+    {
+      "id": "34 CFR 99.31(a)(4)(i)",
+      "parent": "34 CFR 99.31(a)(4)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(4)(i)",
+      "text": "The disclosure is in connection with financial aid for which the student has applied or which the student has received, if the information is necessary for such purposes as to:",
+      "order": 206
+    },
+    {
+      "id": "34 CFR 99.31(a)(4)(i)(A)",
+      "parent": "34 CFR 99.31(a)(4)(i)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(4)(i)(A)",
+      "text": "Determine eligibility for the aid;",
+      "order": 207
+    },
+    {
+      "id": "34 CFR 99.31(a)(4)(i)(B)",
+      "parent": "34 CFR 99.31(a)(4)(i)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(4)(i)(B)",
+      "text": "Determine the amount of the aid;",
+      "order": 208
+    },
+    {
+      "id": "34 CFR 99.31(a)(4)(i)(C)",
+      "parent": "34 CFR 99.31(a)(4)(i)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(4)(i)(C)",
+      "text": "Determine the conditions for the aid; or",
+      "order": 209
+    },
+    {
+      "id": "34 CFR 99.31(a)(4)(i)(D)",
+      "parent": "34 CFR 99.31(a)(4)(i)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(4)(i)(D)",
+      "text": "Enforce the terms and conditions of the aid.",
+      "order": 210
+    },
+    {
+      "id": "34 CFR 99.31(a)(4)(ii)",
+      "parent": "34 CFR 99.31(a)(4)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(4)(ii)",
+      "text": "As used in paragraph (a)(4)(i) of this section, financial aid means a payment of funds provided to an individual (or a payment in kind of tangible or intangible property to the individual) that is conditioned on the individual's attendance at an educational agency or institution.\n(Authority: 20 U.S.C. 1232g(b)(1)(D))",
+      "order": 211
+    },
+    {
+      "id": "34 CFR 99.31(a)(5)",
+      "parent": "34 CFR 99.31(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(5)",
+      "order": 212
+    },
+    {
+      "id": "34 CFR 99.31(a)(5)(i)",
+      "parent": "34 CFR 99.31(a)(5)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(5)(i)",
+      "text": "The disclosure is to State and local officials or authorities to whom this information is specifically—",
+      "order": 213
+    },
+    {
+      "id": "34 CFR 99.31(a)(5)(i)(A)",
+      "parent": "34 CFR 99.31(a)(5)(i)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(5)(i)(A)",
+      "text": "Allowed to be reported or disclosed pursuant to State statute adopted before November 19, 1974, if the allowed reporting or disclosure concerns the juvenile justice system and the system's ability to effectively serve the student whose records are released; or",
+      "order": 214
+    },
+    {
+      "id": "34 CFR 99.31(a)(5)(i)(B)",
+      "parent": "34 CFR 99.31(a)(5)(i)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(5)(i)(B)",
+      "text": "Allowed to be reported or disclosed pursuant to State statute adopted after November 19, 1974, subject to the requirements of § 99.38.",
+      "order": 215
+    },
+    {
+      "id": "34 CFR 99.31(a)(5)(ii)",
+      "parent": "34 CFR 99.31(a)(5)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(5)(ii)",
+      "text": "Paragraph (a)(5)(i) of this section does not prevent a State from further limiting the number or type of State or local officials to whom disclosures may be made under that paragraph.",
+      "order": 216
+    },
+    {
+      "id": "34 CFR 99.31(a)(6)",
+      "parent": "34 CFR 99.31(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(6)",
+      "order": 217
+    },
+    {
+      "id": "34 CFR 99.31(a)(6)(i)",
+      "parent": "34 CFR 99.31(a)(6)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(6)(i)",
+      "text": "The disclosure is to organizations conducting studies for, or on behalf of, educational agencies or institutions to:",
+      "order": 218
+    },
+    {
+      "id": "34 CFR 99.31(a)(6)(i)(A)",
+      "parent": "34 CFR 99.31(a)(6)(i)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(6)(i)(A)",
+      "text": "Develop, validate, or administer predictive tests;",
+      "order": 219
+    },
+    {
+      "id": "34 CFR 99.31(a)(6)(i)(B)",
+      "parent": "34 CFR 99.31(a)(6)(i)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(6)(i)(B)",
+      "text": "Administer student aid programs; or",
+      "order": 220
+    },
+    {
+      "id": "34 CFR 99.31(a)(6)(i)(C)",
+      "parent": "34 CFR 99.31(a)(6)(i)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(6)(i)(C)",
+      "text": "Improve instruction.",
+      "order": 221
+    },
+    {
+      "id": "34 CFR 99.31(a)(6)(ii)",
+      "parent": "34 CFR 99.31(a)(6)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(6)(ii)",
+      "text": "Nothing in the Act or this part prevents a State or local educational authority or agency headed by an official listed in paragraph (a)(3) of this section from entering into agreements with organizations conducting studies under paragraph (a)(6)(i) of this section and redisclosing personally identifiable information from education records on behalf of educational agencies and institutions that disclosed the information to the State or local educational authority or agency headed by an official listed in paragraph (a)(3) of this section in accordance with the requirements of § 99.33(b).",
+      "order": 222
+    },
+    {
+      "id": "34 CFR 99.31(a)(6)(iii)",
+      "parent": "34 CFR 99.31(a)(6)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(6)(iii)",
+      "text": "An educational agency or institution may disclose personally identifiable information under paragraph (a)(6)(i) of this section, and a State or local educational authority or agency headed by an official listed in paragraph (a)(3) of this section may redisclose personally identifiable information under paragraph (a)(6)(i) and (a)(6)(ii) of this section, only if—",
+      "order": 223
+    },
+    {
+      "id": "34 CFR 99.31(a)(6)(iii)(A)",
+      "parent": "34 CFR 99.31(a)(6)(iii)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(6)(iii)(A)",
+      "text": "The study is conducted in a manner that does not permit personal identification of parents and students by individuals other than representatives of the organization that have legitimate interests in the information;",
+      "order": 224
+    },
+    {
+      "id": "34 CFR 99.31(a)(6)(iii)(B)",
+      "parent": "34 CFR 99.31(a)(6)(iii)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(6)(iii)(B)",
+      "text": "The information is destroyed when no longer needed for the purposes for which the study was conducted; and",
+      "order": 225
+    },
+    {
+      "id": "34 CFR 99.31(a)(6)(iii)(C)",
+      "parent": "34 CFR 99.31(a)(6)(iii)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(6)(iii)(C)",
+      "text": "The educational agency or institution or the State or local educational authority or agency headed by an official listed in paragraph (a)(3) of this section enters into a written agreement with the organization that—",
+      "order": 226
+    },
+    {
+      "id": "34 CFR 99.31(a)(6)(iii)(C)(1)",
+      "parent": "34 CFR 99.31(a)(6)(iii)(C)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(6)(iii)(C)(1)",
+      "text": "Specifies the purpose, scope, and duration of the study or studies and the information to be disclosed;",
+      "order": 227
+    },
+    {
+      "id": "34 CFR 99.31(a)(6)(iii)(C)(2)",
+      "parent": "34 CFR 99.31(a)(6)(iii)(C)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(6)(iii)(C)(2)",
+      "text": "Requires the organization to use personally identifiable information from education records only to meet the purpose or purposes of the study as stated in the written agreement;",
+      "order": 228
+    },
+    {
+      "id": "34 CFR 99.31(a)(6)(iii)(C)(3)",
+      "parent": "34 CFR 99.31(a)(6)(iii)(C)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(6)(iii)(C)(3)",
+      "text": "Requires the organization to conduct the study in a manner that does not permit personal identification of parents and students, as defined in this part, by anyone other than representatives of the organization with legitimate interests;\nand",
+      "order": 229
+    },
+    {
+      "id": "34 CFR 99.31(a)(6)(iii)(C)(4)",
+      "parent": "34 CFR 99.31(a)(6)(iii)(C)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(6)(iii)(C)(4)",
+      "text": "Requires the organization to destroy all personally identifiable information when the information is no longer needed for the purposes for which the study was conducted and specifies the time period in which the information must be destroyed.",
+      "order": 230
+    },
+    {
+      "id": "34 CFR 99.31(a)(6)(iv)",
+      "parent": "34 CFR 99.31(a)(6)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(6)(iv)",
+      "text": "An educational agency or institution or State or local educational authority or Federal agency headed by an official listed in paragraph (a)(3) of this section is not required to initiate a study or agree with or endorse the conclusions or results of the study.",
+      "order": 231
+    },
+    {
+      "id": "34 CFR 99.31(a)(6)(v)",
+      "parent": "34 CFR 99.31(a)(6)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(6)(v)",
+      "text": "For the purposes of paragraph (a)(6) of this section, the term organization includes, but is not limited to, Federal, State, and local agencies, and independent organizations.",
+      "order": 232
+    },
+    {
+      "id": "34 CFR 99.31(a)(7)",
+      "parent": "34 CFR 99.31(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(7)",
+      "text": "The disclosure is to accrediting organizations to carry out their accrediting functions.",
+      "order": 233
+    },
+    {
+      "id": "34 CFR 99.31(a)(8)",
+      "parent": "34 CFR 99.31(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(8)",
+      "text": "The disclosure is to parents, as defined in § 99.3, of a dependent student, as defined in section 152 of the Internal Revenue Code of 1986.",
+      "order": 234
+    },
+    {
+      "id": "34 CFR 99.31(a)(9)",
+      "parent": "34 CFR 99.31(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(9)",
+      "order": 235
+    },
+    {
+      "id": "34 CFR 99.31(a)(9)(i)",
+      "parent": "34 CFR 99.31(a)(9)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(9)(i)",
+      "text": "The disclosure is to comply with a judicial order or lawfully issued subpoena.",
+      "order": 236
+    },
+    {
+      "id": "34 CFR 99.31(a)(9)(ii)",
+      "parent": "34 CFR 99.31(a)(9)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(9)(ii)",
+      "text": "The educational agency or institution may disclose information under paragraph (a)(9)(i) of this section only if the agency or institution makes a reasonable effort to notify the parent or eligible student of the order or subpoena in advance of compliance, so that the parent or eligible student may seek protective action, unless the disclosure is in compliance with—",
+      "order": 237
+    },
+    {
+      "id": "34 CFR 99.31(a)(9)(ii)(A)",
+      "parent": "34 CFR 99.31(a)(9)(ii)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(9)(ii)(A)",
+      "text": "A Federal grand jury subpoena and the court has ordered that the existence or the contents of the subpoena or the information furnished in response to the subpoena not be disclosed;",
+      "order": 238
+    },
+    {
+      "id": "34 CFR 99.31(a)(9)(ii)(B)",
+      "parent": "34 CFR 99.31(a)(9)(ii)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(9)(ii)(B)",
+      "text": "Any other subpoena issued for a law enforcement purpose and the court or other issuing agency has ordered that the existence or the contents of the subpoena or the information furnished in response to the subpoena not be disclosed; or",
+      "order": 239
+    },
+    {
+      "id": "34 CFR 99.31(a)(9)(ii)(C)",
+      "parent": "34 CFR 99.31(a)(9)(ii)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(9)(ii)(C)",
+      "text": "An ex parte court order obtained by the United States Attorney General (or designee not lower than an Assistant Attorney General) concerning investigations or prosecutions of an offense listed in 18 U.S.C. 2332b(g)(5)(B) or an act of domestic or international terrorism as defined in 18 U.S.C. 2331.",
+      "order": 240
+    },
+    {
+      "id": "34 CFR 99.31(a)(9)(iii)",
+      "parent": "34 CFR 99.31(a)(9)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(9)(iii)",
+      "order": 241
+    },
+    {
+      "id": "34 CFR 99.31(a)(9)(iii)(A)",
+      "parent": "34 CFR 99.31(a)(9)(iii)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(9)(iii)(A)",
+      "text": "If an educational agency or institution initiates legal action against a parent or student, the educational agency or institution may disclose to the court, without a court order or subpoena, the education records of the student that are relevant for the educational agency or institution to proceed with the legal action as plaintiff.",
+      "order": 242
+    },
+    {
+      "id": "34 CFR 99.31(a)(9)(iii)(B)",
+      "parent": "34 CFR 99.31(a)(9)(iii)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(9)(iii)(B)",
+      "text": "If a parent or eligible student initiates legal action against an educational agency or institution, the educational agency or institution may disclose to the court, without a court order or subpoena, the student's education records that are relevant for the educational agency or institution to defend itself.",
+      "order": 243
+    },
+    {
+      "id": "34 CFR 99.31(a)(10)",
+      "parent": "34 CFR 99.31(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(10)",
+      "text": "The disclosure is in connection with a health or safety emergency, under the conditions described in § 99.36.",
+      "order": 244
+    },
+    {
+      "id": "34 CFR 99.31(a)(11)",
+      "parent": "34 CFR 99.31(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(11)",
+      "text": "The disclosure is information the educational agency or institution has designated as “directory information”, under the conditions described in § 99.37.",
+      "order": 245
+    },
+    {
+      "id": "34 CFR 99.31(a)(12)",
+      "parent": "34 CFR 99.31(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(12)",
+      "text": "The disclosure is to the parent of a student who is not an eligible student or to the student.",
+      "order": 246
+    },
+    {
+      "id": "34 CFR 99.31(a)(13)",
+      "parent": "34 CFR 99.31(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(13)",
+      "text": "The disclosure, subject to the requirements in § 99.39, is to a victim of an alleged perpetrator of a crime of violence or a non-forcible sex offense. The disclosure may only include the final results of the disciplinary proceeding conducted by the institution of postsecondary education with respect to that alleged crime or offense. The institution may disclose the final results of the disciplinary proceeding, regardless of whether the institution concluded a violation was committed.",
+      "order": 247
+    },
+    {
+      "id": "34 CFR 99.31(a)(14)",
+      "parent": "34 CFR 99.31(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(14)",
+      "order": 248
+    },
+    {
+      "id": "34 CFR 99.31(a)(14)(i)",
+      "parent": "34 CFR 99.31(a)(14)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(14)(i)",
+      "text": "The disclosure, subject to the requirements in § 99.39, is in connection with a disciplinary proceeding at an institution of postsecondary education. The institution must not disclose the final results of the disciplinary proceeding unless it determines that—",
+      "order": 249
+    },
+    {
+      "id": "34 CFR 99.31(a)(14)(i)(A)",
+      "parent": "34 CFR 99.31(a)(14)(i)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(14)(i)(A)",
+      "text": "The student is an alleged perpetrator of a crime of violence or non-forcible sex offense; and",
+      "order": 250
+    },
+    {
+      "id": "34 CFR 99.31(a)(14)(i)(B)",
+      "parent": "34 CFR 99.31(a)(14)(i)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(14)(i)(B)",
+      "text": "With respect to the allegation made against him or her, the student has committed a violation of the institution's rules or policies.",
+      "order": 251
+    },
+    {
+      "id": "34 CFR 99.31(a)(14)(ii)",
+      "parent": "34 CFR 99.31(a)(14)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(14)(ii)",
+      "text": "The institution may not disclose the name of any other student, including a victim or witness, without the prior written consent of the other student.",
+      "order": 252
+    },
+    {
+      "id": "34 CFR 99.31(a)(14)(iii)",
+      "parent": "34 CFR 99.31(a)(14)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(14)(iii)",
+      "text": "This section applies only to disciplinary proceedings in which the final results were reached on or after October 7, 1998.",
+      "order": 253
+    },
+    {
+      "id": "34 CFR 99.31(a)(15)",
+      "parent": "34 CFR 99.31(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(15)",
+      "order": 254
+    },
+    {
+      "id": "34 CFR 99.31(a)(15)(i)",
+      "parent": "34 CFR 99.31(a)(15)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(15)(i)",
+      "text": "The disclosure is to a parent of a student at an institution of postsecondary education regarding the student's violation of any Federal, State, or local law, or of any rule or policy of the institution, governing the use or possession of alcohol or a controlled substance if—",
+      "order": 255
+    },
+    {
+      "id": "34 CFR 99.31(a)(15)(i)(A)",
+      "parent": "34 CFR 99.31(a)(15)(i)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(15)(i)(A)",
+      "text": "The institution determines that the student has committed a disciplinary violation with respect to that use or possession; and",
+      "order": 256
+    },
+    {
+      "id": "34 CFR 99.31(a)(15)(i)(B)",
+      "parent": "34 CFR 99.31(a)(15)(i)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(15)(i)(B)",
+      "text": "The student is under the age of 21 at the time of the disclosure to the parent.",
+      "order": 257
+    },
+    {
+      "id": "34 CFR 99.31(a)(15)(ii)",
+      "parent": "34 CFR 99.31(a)(15)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(15)(ii)",
+      "text": "Paragraph (a)(15) of this section does not supersede any provision of State law that prohibits an institution of postsecondary education from disclosing information.",
+      "order": 258
+    },
+    {
+      "id": "34 CFR 99.31(a)(16)",
+      "parent": "34 CFR 99.31(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(a)(16)",
+      "text": "The disclosure concerns sex offenders and other individuals required to register under section 170101 of the Violent Crime Control and Law Enforcement Act of 1994, 42 U.S.C. 14071, and the information was provided to the educational agency or institution under 42 U.S.C. 14071 and applicable Federal guidelines.",
+      "order": 259
+    },
+    {
+      "id": "34 CFR 99.31(b)",
+      "parent": "34 CFR 99.31",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(b)",
+      "order": 260
+    },
+    {
+      "id": "34 CFR 99.31(b)(1)",
+      "parent": "34 CFR 99.31(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(b)(1)",
+      "title": "De-identified records and information",
+      "text": "An educational agency or institution, or a party that has received education records or information from education records under this part, may release the records or information without the consent required by § 99.30 after the removal of all personally identifiable information provided that the educational agency or institution or other party has made a reasonable determination that a student's identity is not personally identifiable, whether through single or multiple releases, and taking into account other reasonably available information.",
+      "order": 261
+    },
+    {
+      "id": "34 CFR 99.31(b)(2)",
+      "parent": "34 CFR 99.31(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(b)(2)",
+      "text": "An educational agency or institution, or a party that has received education records or information from education records under this part, may release de-identified student level data from education records for the purpose of education research by attaching a code to each record that may allow the recipient to match information received from the same source, provided that—",
+      "order": 262
+    },
+    {
+      "id": "34 CFR 99.31(b)(2)(i)",
+      "parent": "34 CFR 99.31(b)(2)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(b)(2)(i)",
+      "text": "An educational agency or institution or other party that releases de-identified data under paragraph (b)(2) of this section does not disclose any information about how it generates and assigns a record code, or that would allow a recipient to identify a student based on a record code;",
+      "order": 263
+    },
+    {
+      "id": "34 CFR 99.31(b)(2)(ii)",
+      "parent": "34 CFR 99.31(b)(2)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(b)(2)(ii)",
+      "text": "The record code is used for no purpose other than identifying a de-identified record for purposes of education research and cannot be used to ascertain personally identifiable information about a student; and",
+      "order": 264
+    },
+    {
+      "id": "34 CFR 99.31(b)(2)(iii)",
+      "parent": "34 CFR 99.31(b)(2)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(b)(2)(iii)",
+      "text": "The record code is not based on a student's social security number or other personal information.",
+      "order": 265
+    },
+    {
+      "id": "34 CFR 99.31(c)",
+      "parent": "34 CFR 99.31",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(c)",
+      "text": "An educational agency or institution must use reasonable methods to identify and authenticate the identity of parents, students, school officials, and any other parties to whom the agency or institution discloses personally identifiable information from education records.",
+      "order": 266
+    },
+    {
+      "id": "34 CFR 99.31(d)",
+      "parent": "34 CFR 99.31",
+      "kind": "paragraph",
+      "label": "34 CFR 99.31(d)",
+      "text": "Paragraphs (a) and (b) of this section do not require an educational agency or institution or any other party to disclose education records or information from education records to any party except for parties under paragraph (a)(12) of this section.",
+      "order": 267
+    },
+    {
+      "id": "34 CFR 99.32",
+      "parent": "34 CFR Part 99 Subpart D",
+      "kind": "section",
+      "label": "34 CFR 99.32",
+      "title": "What recordkeeping requirements exist concerning requests and disclosures?",
+      "order": 268,
+      "props": {
+        "source-note": "53 FR 11943, Apr. 11, 1988, as amended at 61 FR 59297, Nov. 21, 1996; 73 FR 74853, Dec. 9, 2008"
+      }
+    },
+    {
+      "id": "34 CFR 99.32(a)",
+      "parent": "34 CFR 99.32",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(a)",
+      "order": 269
+    },
+    {
+      "id": "34 CFR 99.32(a)(1)",
+      "parent": "34 CFR 99.32(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(a)(1)",
+      "text": "An educational agency or institution must maintain a record of each request for access to and each disclosure of personally identifiable information from the education records of each student, as well as the names of State and local educational authorities and Federal officials and agencies listed in § 99.31(a)(3) that may make further disclosures of personally identifiable information from the student's education records without consent under § 99.33(b).",
+      "order": 270
+    },
+    {
+      "id": "34 CFR 99.32(a)(2)",
+      "parent": "34 CFR 99.32(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(a)(2)",
+      "text": "The agency or institution shall maintain the record with the education records of the student as long as the records are maintained.",
+      "order": 271
+    },
+    {
+      "id": "34 CFR 99.32(a)(3)",
+      "parent": "34 CFR 99.32(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(a)(3)",
+      "text": "For each request or disclosure the record must include:",
+      "order": 272
+    },
+    {
+      "id": "34 CFR 99.32(a)(3)(i)",
+      "parent": "34 CFR 99.32(a)(3)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(a)(3)(i)",
+      "text": "The parties who have requested or received personally identifiable information from the education records; and",
+      "order": 273
+    },
+    {
+      "id": "34 CFR 99.32(a)(3)(ii)",
+      "parent": "34 CFR 99.32(a)(3)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(a)(3)(ii)",
+      "text": "The legitimate interests the parties had in requesting or obtaining the information.",
+      "order": 274
+    },
+    {
+      "id": "34 CFR 99.32(a)(4)",
+      "parent": "34 CFR 99.32(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(a)(4)",
+      "text": "An educational agency or institution must obtain a copy of the record of further disclosures maintained under paragraph (b)(2) of this section and make it available in response to a parent's or eligible student's request to review the record required under paragraph (a)(1) of this section.",
+      "order": 275
+    },
+    {
+      "id": "34 CFR 99.32(a)(5)",
+      "parent": "34 CFR 99.32(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(a)(5)",
+      "text": "An educational agency or institution must record the following information when it discloses personally identifiable information from education records under the health or safety emergency exception in § 99.31(a)(10) and § 99.36:",
+      "order": 276
+    },
+    {
+      "id": "34 CFR 99.32(a)(5)(i)",
+      "parent": "34 CFR 99.32(a)(5)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(a)(5)(i)",
+      "text": "The articulable and significant threat to the health or safety of a student or other individuals that formed the basis for the disclosure; and",
+      "order": 277
+    },
+    {
+      "id": "34 CFR 99.32(a)(5)(ii)",
+      "parent": "34 CFR 99.32(a)(5)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(a)(5)(ii)",
+      "text": "The parties to whom the agency or institution disclosed the information.",
+      "order": 278
+    },
+    {
+      "id": "34 CFR 99.32(b)",
+      "parent": "34 CFR 99.32",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(b)",
+      "order": 279
+    },
+    {
+      "id": "34 CFR 99.32(b)(1)",
+      "parent": "34 CFR 99.32(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(b)(1)",
+      "text": "Except as provided in paragraph (b)(2) of this section, if an educational agency or institution discloses personally identifiable information from education records with the understanding authorized under § 99.33(b), the record of the disclosure required under this section must include:",
+      "order": 280
+    },
+    {
+      "id": "34 CFR 99.32(b)(1)(i)",
+      "parent": "34 CFR 99.32(b)(1)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(b)(1)(i)",
+      "text": "The names of the additional parties to which the receiving party may disclose the information on behalf of the educational agency or institution; and",
+      "order": 281
+    },
+    {
+      "id": "34 CFR 99.32(b)(1)(ii)",
+      "parent": "34 CFR 99.32(b)(1)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(b)(1)(ii)",
+      "text": "The legitimate interests under § 99.31 which each of the additional parties has in requesting or obtaining the information.",
+      "order": 282
+    },
+    {
+      "id": "34 CFR 99.32(b)(2)",
+      "parent": "34 CFR 99.32(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(b)(2)",
+      "order": 283
+    },
+    {
+      "id": "34 CFR 99.32(b)(2)(i)",
+      "parent": "34 CFR 99.32(b)(2)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(b)(2)(i)",
+      "text": "A State or local educational authority or Federal official or agency listed in § 99.31(a)(3) that makes further disclosures of information from education records under § 99.33(b) must record the names of the additional parties to which it discloses information on behalf of an educational agency or institution and their legitimate interests in the information under § 99.31 if the information was received from:",
+      "order": 284
+    },
+    {
+      "id": "34 CFR 99.32(b)(2)(i)(A)",
+      "parent": "34 CFR 99.32(b)(2)(i)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(b)(2)(i)(A)",
+      "text": "An educational agency or institution that has not recorded the further disclosures under paragraph (b)(1) of this section; or",
+      "order": 285
+    },
+    {
+      "id": "34 CFR 99.32(b)(2)(i)(B)",
+      "parent": "34 CFR 99.32(b)(2)(i)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(b)(2)(i)(B)",
+      "text": "Another State or local educational authority or Federal official or agency listed in § 99.31(a)(3).",
+      "order": 286
+    },
+    {
+      "id": "34 CFR 99.32(b)(2)(ii)",
+      "parent": "34 CFR 99.32(b)(2)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(b)(2)(ii)",
+      "text": "A State or local educational authority or Federal official or agency that records further disclosures of information under paragraph (b)(2)(i) of this section may maintain the record by the student's class, school, district, or other appropriate grouping rather than by the name of the student.",
+      "order": 287
+    },
+    {
+      "id": "34 CFR 99.32(b)(2)(iii)",
+      "parent": "34 CFR 99.32(b)(2)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(b)(2)(iii)",
+      "text": "Upon request of an educational agency or institution, a State or local educational authority or Federal official or agency listed in § 99.31(a)(3) that maintains a record of further disclosures under paragraph (b)(2)(i) of this section must provide a copy of the record of further disclosures to the educational agency or institution within a reasonable period of time not to exceed 30 days.",
+      "order": 288
+    },
+    {
+      "id": "34 CFR 99.32(c)",
+      "parent": "34 CFR 99.32",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(c)",
+      "text": "The following parties may inspect the record relating to each student:",
+      "order": 289
+    },
+    {
+      "id": "34 CFR 99.32(c)(1)",
+      "parent": "34 CFR 99.32(c)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(c)(1)",
+      "text": "The parent or eligible student.",
+      "order": 290
+    },
+    {
+      "id": "34 CFR 99.32(c)(2)",
+      "parent": "34 CFR 99.32(c)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(c)(2)",
+      "text": "The school official or his or her assistants who are responsible for the custody of the records.",
+      "order": 291
+    },
+    {
+      "id": "34 CFR 99.32(c)(3)",
+      "parent": "34 CFR 99.32(c)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(c)(3)",
+      "text": "Those parties authorized in § 99.31(a) (1) and (3) for the purposes of auditing the recordkeeping procedures of the educational agency or institution.",
+      "order": 292
+    },
+    {
+      "id": "34 CFR 99.32(d)",
+      "parent": "34 CFR 99.32",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(d)",
+      "text": "Paragraph (a) of this section does not apply if the request was from, or the disclosure was to:",
+      "order": 293
+    },
+    {
+      "id": "34 CFR 99.32(d)(1)",
+      "parent": "34 CFR 99.32(d)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(d)(1)",
+      "text": "The parent or eligible student;",
+      "order": 294
+    },
+    {
+      "id": "34 CFR 99.32(d)(2)",
+      "parent": "34 CFR 99.32(d)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(d)(2)",
+      "text": "A school official under § 99.31(a)(1);",
+      "order": 295
+    },
+    {
+      "id": "34 CFR 99.32(d)(3)",
+      "parent": "34 CFR 99.32(d)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(d)(3)",
+      "text": "A party with written consent from the parent or eligible student;",
+      "order": 296
+    },
+    {
+      "id": "34 CFR 99.32(d)(4)",
+      "parent": "34 CFR 99.32(d)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(d)(4)",
+      "text": "A party seeking directory information; or",
+      "order": 297
+    },
+    {
+      "id": "34 CFR 99.32(d)(5)",
+      "parent": "34 CFR 99.32(d)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.32(d)(5)",
+      "text": "A party seeking or receiving records in accordance with § 99.31(a)(9)(ii)(A) through (C).",
+      "order": 298
+    },
+    {
+      "id": "34 CFR 99.33",
+      "parent": "34 CFR Part 99 Subpart D",
+      "kind": "section",
+      "label": "34 CFR 99.33",
+      "title": "What limitations apply to the redisclosure of information?",
+      "order": 299,
+      "props": {
+        "source-note": "53 FR 11943, Apr. 11, 1988, as amended at 61 FR 59297, Nov. 21, 1996; 65 FR 41853, July 6, 2000; 73 FR 74853, Dec. 9, 2008; 76 FR 75642, Dec. 2, 2011"
+      }
+    },
+    {
+      "id": "34 CFR 99.33(a)",
+      "parent": "34 CFR 99.33",
+      "kind": "paragraph",
+      "label": "34 CFR 99.33(a)",
+      "order": 300
+    },
+    {
+      "id": "34 CFR 99.33(a)(1)",
+      "parent": "34 CFR 99.33(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.33(a)(1)",
+      "text": "An educational agency or institution may disclose personally identifiable information from an education record only on the condition that the party to whom the information is disclosed will not disclose the information to any other party without the prior consent of the parent or eligible student.",
+      "order": 301
+    },
+    {
+      "id": "34 CFR 99.33(a)(2)",
+      "parent": "34 CFR 99.33(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.33(a)(2)",
+      "text": "The officers, employees, and agents of a party that receives information under paragraph (a)(1) of this section may use the information, but only for the purposes for which the disclosure was made.",
+      "order": 302
+    },
+    {
+      "id": "34 CFR 99.33(b)",
+      "parent": "34 CFR 99.33",
+      "kind": "paragraph",
+      "label": "34 CFR 99.33(b)",
+      "order": 303
+    },
+    {
+      "id": "34 CFR 99.33(b)(1)",
+      "parent": "34 CFR 99.33(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.33(b)(1)",
+      "text": "Paragraph (a) of this section does not prevent an educational agency or institution from disclosing personally identifiable information with the understanding that the party receiving the information may make further disclosures of the information on behalf of the educational agency or institution if—",
+      "order": 304
+    },
+    {
+      "id": "34 CFR 99.33(b)(1)(i)",
+      "parent": "34 CFR 99.33(b)(1)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.33(b)(1)(i)",
+      "text": "The disclosures meet the requirements of § 99.31; and",
+      "order": 305
+    },
+    {
+      "id": "34 CFR 99.33(b)(1)(ii)",
+      "parent": "34 CFR 99.33(b)(1)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.33(b)(1)(ii)",
+      "order": 306
+    },
+    {
+      "id": "34 CFR 99.33(b)(1)(ii)(A)",
+      "parent": "34 CFR 99.33(b)(1)(ii)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.33(b)(1)(ii)(A)",
+      "text": "The educational agency or institution has complied with the requirements of § 99.32(b); or",
+      "order": 307
+    },
+    {
+      "id": "34 CFR 99.33(b)(1)(ii)(B)",
+      "parent": "34 CFR 99.33(b)(1)(ii)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.33(b)(1)(ii)(B)",
+      "text": "A State or local educational authority or Federal official or agency listed in § 99.31(a)(3) has complied with the requirements of § 99.32(b)(2).",
+      "order": 308
+    },
+    {
+      "id": "34 CFR 99.33(b)(2)",
+      "parent": "34 CFR 99.33(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.33(b)(2)",
+      "text": "A party that receives a court order or lawfully issued subpoena and rediscloses personally identifiable information from education records on behalf of an educational agency or institution in response to that order or subpoena under § 99.31(a)(9) must provide the notification required under § 99.31(a)(9)(ii).",
+      "order": 309
+    },
+    {
+      "id": "34 CFR 99.33(c)",
+      "parent": "34 CFR 99.33",
+      "kind": "paragraph",
+      "label": "34 CFR 99.33(c)",
+      "text": "Paragraph (a) of this section does not apply to disclosures under §§ 99.31(a)(8), (9), (11), (12), (14), (15), and (16), and to information that postsecondary institutions are required to disclose under the Jeanne Clery Disclosure of Campus Security Policy and Campus Crime Statistics Act, 20 U.S.C. 1092(f) (Clery Act), to the accuser and accused regarding the outcome of any campus disciplinary proceeding brought alleging a sexual offense.",
+      "order": 310
+    },
+    {
+      "id": "34 CFR 99.33(d)",
+      "parent": "34 CFR 99.33",
+      "kind": "paragraph",
+      "label": "34 CFR 99.33(d)",
+      "text": "An educational agency or institution must inform a party to whom disclosure is made of the requirements of paragraph (a) of this section except for disclosures made under §§ 99.31(a)(8), (9), (11), (12), (14), (15), and (16), and to information that postsecondary institutions are required to disclose under the Clery Act to the accuser and accused regarding the outcome of any campus disciplinary proceeding brought alleging a sexual offense.",
+      "order": 311
+    },
+    {
+      "id": "34 CFR 99.34",
+      "parent": "34 CFR Part 99 Subpart D",
+      "kind": "section",
+      "label": "34 CFR 99.34",
+      "title": "What conditions apply to disclosure of information to other educational agencies or institutions?",
+      "order": 312,
+      "props": {
+        "source-note": "53 FR 11943, Apr. 11, 1988, as amended at 61 FR 59297, Nov. 21, 1996; 73 FR 74854, Dec. 9, 2008"
+      }
+    },
+    {
+      "id": "34 CFR 99.34(a)",
+      "parent": "34 CFR 99.34",
+      "kind": "paragraph",
+      "label": "34 CFR 99.34(a)",
+      "text": "An educational agency or institution that discloses an education record under § 99.31(a)(2) shall:",
+      "order": 313
+    },
+    {
+      "id": "34 CFR 99.34(a)(1)",
+      "parent": "34 CFR 99.34(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.34(a)(1)",
+      "text": "Make a reasonable attempt to notify the parent or eligible student at the last known address of the parent or eligible student, unless:",
+      "order": 314
+    },
+    {
+      "id": "34 CFR 99.34(a)(1)(i)",
+      "parent": "34 CFR 99.34(a)(1)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.34(a)(1)(i)",
+      "text": "The disclosure is initiated by the parent or eligible student; or",
+      "order": 315
+    },
+    {
+      "id": "34 CFR 99.34(a)(1)(ii)",
+      "parent": "34 CFR 99.34(a)(1)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.34(a)(1)(ii)",
+      "text": "The annual notification of the agency or institution under § 99.7 includes a notice that the agency or institution forwards education records to other agencies or institutions that have requested the records and in which the student seeks or intends to enroll or is already enrolled so long as the disclosure is for purposes related to the student's enrollment or transfer;",
+      "order": 316
+    },
+    {
+      "id": "34 CFR 99.34(a)(2)",
+      "parent": "34 CFR 99.34(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.34(a)(2)",
+      "text": "Give the parent or eligible student, upon request, a copy of the record that was disclosed; and",
+      "order": 317
+    },
+    {
+      "id": "34 CFR 99.34(a)(3)",
+      "parent": "34 CFR 99.34(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.34(a)(3)",
+      "text": "Give the parent or eligible student, upon request, an opportunity for a hearing under subpart C.",
+      "order": 318
+    },
+    {
+      "id": "34 CFR 99.34(b)",
+      "parent": "34 CFR 99.34",
+      "kind": "paragraph",
+      "label": "34 CFR 99.34(b)",
+      "text": "An educational agency or institution may disclose an education record of a student in attendance to another educational agency or institution if:",
+      "order": 319
+    },
+    {
+      "id": "34 CFR 99.34(b)(1)",
+      "parent": "34 CFR 99.34(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.34(b)(1)",
+      "text": "The student is enrolled in or receives services from the other agency or institution; and",
+      "order": 320
+    },
+    {
+      "id": "34 CFR 99.34(b)(2)",
+      "parent": "34 CFR 99.34(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.34(b)(2)",
+      "text": "The disclosure meets the requirements of paragraph (a) of this section.",
+      "order": 321
+    },
+    {
+      "id": "34 CFR 99.35",
+      "parent": "34 CFR Part 99 Subpart D",
+      "kind": "section",
+      "label": "34 CFR 99.35",
+      "title": "What conditions apply to disclosure of information for Federal or State program purposes?",
+      "order": 322,
+      "props": {
+        "source-note": "53 FR 11943, Apr. 11, 1988, as amended at 73 FR 74854, Dec. 9, 2008; 76 FR 75642, Dec. 2, 2011"
+      }
+    },
+    {
+      "id": "34 CFR 99.35(a)",
+      "parent": "34 CFR 99.35",
+      "kind": "paragraph",
+      "label": "34 CFR 99.35(a)",
+      "order": 323
+    },
+    {
+      "id": "34 CFR 99.35(a)(1)",
+      "parent": "34 CFR 99.35(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.35(a)(1)",
+      "text": "Authorized representatives of the officials or agencies headed by officials listed in § 99.31(a)(3) may have access to education records in connection with an audit or evaluation of Federal or State supported education programs, or for the enforcement of or compliance with Federal legal requirements that relate to those programs.",
+      "order": 324
+    },
+    {
+      "id": "34 CFR 99.35(a)(2)",
+      "parent": "34 CFR 99.35(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.35(a)(2)",
+      "text": "The State or local educational authority or agency headed by an official listed in § 99.31(a)(3) is responsible for using reasonable methods to ensure to the greatest extent practicable that any entity or individual designated as its authorized representative—",
+      "order": 325
+    },
+    {
+      "id": "34 CFR 99.35(a)(2)(i)",
+      "parent": "34 CFR 99.35(a)(2)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.35(a)(2)(i)",
+      "text": "Uses personally identifiable information only to carry out an audit or evaluation of Federal- or State-supported education programs, or for the enforcement of or compliance with Federal legal requirements related to these programs;",
+      "order": 326
+    },
+    {
+      "id": "34 CFR 99.35(a)(2)(ii)",
+      "parent": "34 CFR 99.35(a)(2)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.35(a)(2)(ii)",
+      "text": "Protects the personally identifiable information from further disclosures or other uses, except as authorized in paragraph (b)(1) of this section; and",
+      "order": 327
+    },
+    {
+      "id": "34 CFR 99.35(a)(2)(iii)",
+      "parent": "34 CFR 99.35(a)(2)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.35(a)(2)(iii)",
+      "text": "Destroys the personally identifiable information in accordance with the requirements of paragraphs (b) and (c) of this section.",
+      "order": 328
+    },
+    {
+      "id": "34 CFR 99.35(a)(3)",
+      "parent": "34 CFR 99.35(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.35(a)(3)",
+      "text": "The State or local educational authority or agency headed by an official listed in § 99.31(a)(3) must use a written agreement to designate any authorized representative, other than an employee. The written agreement must—",
+      "order": 329
+    },
+    {
+      "id": "34 CFR 99.35(a)(3)(i)",
+      "parent": "34 CFR 99.35(a)(3)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.35(a)(3)(i)",
+      "text": "Designate the individual or entity as an authorized representative;",
+      "order": 330
+    },
+    {
+      "id": "34 CFR 99.35(a)(3)(ii)",
+      "parent": "34 CFR 99.35(a)(3)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.35(a)(3)(ii)",
+      "text": "Specify—",
+      "order": 331
+    },
+    {
+      "id": "34 CFR 99.35(a)(3)(ii)(A)",
+      "parent": "34 CFR 99.35(a)(3)(ii)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.35(a)(3)(ii)(A)",
+      "text": "The personally identifiable information from education records to be disclosed;",
+      "order": 332
+    },
+    {
+      "id": "34 CFR 99.35(a)(3)(ii)(B)",
+      "parent": "34 CFR 99.35(a)(3)(ii)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.35(a)(3)(ii)(B)",
+      "text": "That the purpose for which the personally identifiable information from education records is disclosed to the authorized representative is to carry out an audit or evaluation of Federal- or State-supported education programs, or to enforce or to comply with Federal legal requirements that relate to those programs; and",
+      "order": 333
+    },
+    {
+      "id": "34 CFR 99.35(a)(3)(ii)(C)",
+      "parent": "34 CFR 99.35(a)(3)(ii)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.35(a)(3)(ii)(C)",
+      "text": "A description of the activity with sufficient specificity to make clear that the work falls within the exception of § 99.31(a)(3), including a description of how the personally identifiable information from education records will be used;",
+      "order": 334
+    },
+    {
+      "id": "34 CFR 99.35(a)(3)(iii)",
+      "parent": "34 CFR 99.35(a)(3)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.35(a)(3)(iii)",
+      "text": "Require the authorized representative to destroy personally identifiable information from education records when the information is no longer needed for the purpose specified;",
+      "order": 335
+    },
+    {
+      "id": "34 CFR 99.35(a)(3)(iv)",
+      "parent": "34 CFR 99.35(a)(3)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.35(a)(3)(iv)",
+      "text": "Specify the time period in which the information must be destroyed; and",
+      "order": 336
+    },
+    {
+      "id": "34 CFR 99.35(a)(3)(v)",
+      "parent": "34 CFR 99.35(a)(3)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.35(a)(3)(v)",
+      "text": "Establish policies and procedures, consistent with the Act and other Federal and State confidentiality and privacy provisions, to protect personally identifiable information from education records from further disclosure (except back to the disclosing entity) and unauthorized use, including limiting use of personally identifiable information from education records to only authorized representatives with legitimate interests in the audit or evaluation of a Federal- or State-supported education program or for compliance or enforcement of Federal legal requirements related to these programs.",
+      "order": 337
+    },
+    {
+      "id": "34 CFR 99.35(b)",
+      "parent": "34 CFR 99.35",
+      "kind": "paragraph",
+      "label": "34 CFR 99.35(b)",
+      "text": "Information that is collected under paragraph (a) of this section must—",
+      "order": 338
+    },
+    {
+      "id": "34 CFR 99.35(b)(1)",
+      "parent": "34 CFR 99.35(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.35(b)(1)",
+      "text": "Be protected in a manner that does not permit personal identification of individuals by anyone other than the State or local educational authority or agency headed by an official listed in § 99.31(a)(3) and their authorized representatives, except that the State or local educational authority or agency headed by an official listed in § 99.31(a)(3) may make further disclosures of personally identifiable information from education records on behalf of the educational agency or institution in accordance with the requirements of § 99.33(b); and",
+      "order": 339
+    },
+    {
+      "id": "34 CFR 99.35(b)(2)",
+      "parent": "34 CFR 99.35(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.35(b)(2)",
+      "text": "Be destroyed when no longer needed for the purposes listed in paragraph (a) of this section.",
+      "order": 340
+    },
+    {
+      "id": "34 CFR 99.35(c)",
+      "parent": "34 CFR 99.35",
+      "kind": "paragraph",
+      "label": "34 CFR 99.35(c)",
+      "text": "Paragraph (b) of this section does not apply if:",
+      "order": 341
+    },
+    {
+      "id": "34 CFR 99.35(c)(1)",
+      "parent": "34 CFR 99.35(c)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.35(c)(1)",
+      "text": "The parent or eligible student has given written consent for the disclosure under § 99.30; or",
+      "order": 342
+    },
+    {
+      "id": "34 CFR 99.35(c)(2)",
+      "parent": "34 CFR 99.35(c)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.35(c)(2)",
+      "text": "The collection of personally identifiable information is specifically authorized by Federal law.",
+      "order": 343
+    },
+    {
+      "id": "34 CFR 99.36",
+      "parent": "34 CFR Part 99 Subpart D",
+      "kind": "section",
+      "label": "34 CFR 99.36",
+      "title": "What conditions apply to disclosure of information in health and safety emergencies?",
+      "order": 344,
+      "props": {
+        "source-note": "53 FR 11943, Apr. 11, 1988; 53 FR 19368, May 27, 1988, as amended at 61 FR 59297, Nov. 21, 1996; 73 FR 74854, Dec. 9, 2008"
+      }
+    },
+    {
+      "id": "34 CFR 99.36(a)",
+      "parent": "34 CFR 99.36",
+      "kind": "paragraph",
+      "label": "34 CFR 99.36(a)",
+      "text": "An educational agency or institution may disclose personally identifiable information from an education record to appropriate parties, including parents of an eligible student, in connection with an emergency if knowledge of the information is necessary to protect the health or safety of the student or other individuals.",
+      "order": 345
+    },
+    {
+      "id": "34 CFR 99.36(b)",
+      "parent": "34 CFR 99.36",
+      "kind": "paragraph",
+      "label": "34 CFR 99.36(b)",
+      "text": "Nothing in this Act or this part shall prevent an educational agency or institution from—",
+      "order": 346
+    },
+    {
+      "id": "34 CFR 99.36(b)(1)",
+      "parent": "34 CFR 99.36(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.36(b)(1)",
+      "text": "Including in the education records of a student appropriate information concerning disciplinary action taken against the student for conduct that posed a significant risk to the safety or well-being of that student, other students, or other members of the school community;",
+      "order": 347
+    },
+    {
+      "id": "34 CFR 99.36(b)(2)",
+      "parent": "34 CFR 99.36(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.36(b)(2)",
+      "text": "Disclosing appropriate information maintained under paragraph (b)(1) of this section to teachers and school officials within the agency or institution who the agency or institution has determined have legitimate educational interests in the behavior of the student; or",
+      "order": 348
+    },
+    {
+      "id": "34 CFR 99.36(b)(3)",
+      "parent": "34 CFR 99.36(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.36(b)(3)",
+      "text": "Disclosing appropriate information maintained under paragraph (b)(1) of this section to teachers and school officials in other schools who have been determined to have legitimate educational interests in the behavior of the student.",
+      "order": 349
+    },
+    {
+      "id": "34 CFR 99.36(c)",
+      "parent": "34 CFR 99.36",
+      "kind": "paragraph",
+      "label": "34 CFR 99.36(c)",
+      "text": "In making a determination under paragraph (a) of this section, an educational agency or institution may take into account the totality of the circumstances pertaining to a threat to the health or safety of a student or other individuals. If the educational agency or institution determines that there is an articulable and significant threat to the health or safety of a student or other individuals, it may disclose information from education records to any person whose knowledge of the information is necessary to protect the health or safety of the student or other individuals. If, based on the information available at the time of the determination, there is a rational basis for the determination, the Department will not substitute its judgment for that of the educational agency or institution in evaluating the circumstances and making its determination.",
+      "order": 350
+    },
+    {
+      "id": "34 CFR 99.37",
+      "parent": "34 CFR Part 99 Subpart D",
+      "kind": "section",
+      "label": "34 CFR 99.37",
+      "title": "What conditions apply to disclosing directory information?",
+      "order": 351,
+      "props": {
+        "source-note": "53 FR 11943, Apr. 11, 1988, as amended at 73 FR 74854, Dec. 9, 2008; 76 FR 75642, Dec. 2, 2011"
+      }
+    },
+    {
+      "id": "34 CFR 99.37(a)",
+      "parent": "34 CFR 99.37",
+      "kind": "paragraph",
+      "label": "34 CFR 99.37(a)",
+      "text": "An educational agency or institution may disclose directory information if it has given public notice to parents of students in attendance and eligible students in attendance at the agency or institution of:",
+      "order": 352
+    },
+    {
+      "id": "34 CFR 99.37(a)(1)",
+      "parent": "34 CFR 99.37(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.37(a)(1)",
+      "text": "The types of personally identifiable information that the agency or institution has designated as directory information;",
+      "order": 353
+    },
+    {
+      "id": "34 CFR 99.37(a)(2)",
+      "parent": "34 CFR 99.37(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.37(a)(2)",
+      "text": "A parent's or eligible student's right to refuse to let the agency or institution designate any or all of those types of information about the student as directory information; and",
+      "order": 354
+    },
+    {
+      "id": "34 CFR 99.37(a)(3)",
+      "parent": "34 CFR 99.37(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.37(a)(3)",
+      "text": "The period of time within which a parent or eligible student has to notify the agency or institution in writing that he or she does not want any or all of those types of information about the student designated as directory information.",
+      "order": 355
+    },
+    {
+      "id": "34 CFR 99.37(b)",
+      "parent": "34 CFR 99.37",
+      "kind": "paragraph",
+      "label": "34 CFR 99.37(b)",
+      "text": "An educational agency or institution may disclose directory information about former students without complying with the notice and opt out conditions in paragraph (a) of this section. However, the agency or institution must continue to honor any valid request to opt out of the disclosure of directory information made while a student was in attendance unless the student rescinds the opt out request.",
+      "order": 356
+    },
+    {
+      "id": "34 CFR 99.37(c)",
+      "parent": "34 CFR 99.37",
+      "kind": "paragraph",
+      "label": "34 CFR 99.37(c)",
+      "text": "A parent or eligible student may not use the right under paragraph (a)(2) of this section to opt out of directory information disclosures to—",
+      "order": 357
+    },
+    {
+      "id": "34 CFR 99.37(c)(1)",
+      "parent": "34 CFR 99.37(c)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.37(c)(1)",
+      "text": "Prevent an educational agency or institution from disclosing or requiring a student to disclose the student's name, identifier, or institutional email address in a class in which the student is enrolled; or",
+      "order": 358
+    },
+    {
+      "id": "34 CFR 99.37(c)(2)",
+      "parent": "34 CFR 99.37(c)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.37(c)(2)",
+      "text": "Prevent an educational agency or institution from requiring a student to wear, to display publicly, or to disclose a student ID card or badge that exhibits information that may be designated as directory information under § 99.3 and that has been properly designated by the educational agency or institution as directory information in the public notice provided under paragraph (a)(1) of this section.",
+      "order": 359
+    },
+    {
+      "id": "34 CFR 99.37(d)",
+      "parent": "34 CFR 99.37",
+      "kind": "paragraph",
+      "label": "34 CFR 99.37(d)",
+      "text": "In its public notice to parents and eligible students in attendance at the agency or institution that is described in paragraph (a) of this section, an educational agency or institution may specify that disclosure of directory information will be limited to specific parties, for specific purposes, or both. When an educational agency or institution specifies that disclosure of directory information will be limited to specific parties, for specific purposes, or both, the educational agency or institution must limit its directory information disclosures to those specified in its public notice that is described in paragraph (a) of this section.",
+      "order": 360
+    },
+    {
+      "id": "34 CFR 99.37(e)",
+      "parent": "34 CFR 99.37",
+      "kind": "paragraph",
+      "label": "34 CFR 99.37(e)",
+      "text": "An educational agency or institution may not disclose or confirm directory information without meeting the written consent requirements in § 99.30 if a student's social security number or other non-directory information is used alone or combined with other data elements to identify or help identify the student or the student's records.",
+      "order": 361
+    },
+    {
+      "id": "34 CFR 99.38",
+      "parent": "34 CFR Part 99 Subpart D",
+      "kind": "section",
+      "label": "34 CFR 99.38",
+      "title": "What conditions apply to disclosure of information as permitted by State statute adopted after November 19, 1974, concerning the juvenile justice system?",
+      "order": 362,
+      "props": {
+        "source-note": "61 FR 59297, Nov. 21, 1996"
+      }
+    },
+    {
+      "id": "34 CFR 99.38(a)",
+      "parent": "34 CFR 99.38",
+      "kind": "paragraph",
+      "label": "34 CFR 99.38(a)",
+      "text": "If reporting or disclosure allowed by State statute concerns the juvenile justice system and the system's ability to effectively serve, prior to adjudication, the student whose records are released, an educational agency or institution may disclose education records under § 99.31(a)(5)(i)(B).",
+      "order": 363
+    },
+    {
+      "id": "34 CFR 99.38(b)",
+      "parent": "34 CFR 99.38",
+      "kind": "paragraph",
+      "label": "34 CFR 99.38(b)",
+      "text": "The officials and authorities to whom the records are disclosed shall certify in writing to the educational agency or institution that the information will not be disclosed to any other party, except as provided under State law, without the prior written consent of the parent of the student.",
+      "order": 364
+    },
+    {
+      "id": "34 CFR 99.39",
+      "parent": "34 CFR Part 99 Subpart D",
+      "kind": "section",
+      "label": "34 CFR 99.39",
+      "title": "What definitions apply to the nonconsensual disclosure of records by postsecondary educational institutions in connection with disciplinary proceedings concerning crimes of violence or non-forcible sex offenses?",
+      "text": "As used in this part:\nAlleged perpetrator of a crime of violence is a student who is alleged to have committed acts that would, if proven, constitute any of the following offenses or attempts to commit the following offenses that are defined in appendix A to this part:\nArson\nAssault offenses\nBurglary\nCriminal homicide—manslaughter by negligence\nCriminal homicide—murder and nonnegligent manslaughter\nDestruction/damage/vandalism of property\nKidnapping/abduction\nRobbery\nForcible sex offenses.",
+      "order": 365,
+      "props": {
+        "source-note": "65 FR 41853, July 6, 2000"
+      }
+    },
+    {
+      "id": "34 CFR 99.39 \"Alleged perpetrator of a nonforcible sex offense\"",
+      "parent": "34 CFR 99.39",
+      "kind": "definition",
+      "label": "34 CFR 99.39 \"Alleged perpetrator of a nonforcible sex offense\"",
+      "title": "Alleged perpetrator of a nonforcible sex offense",
+      "text": "Alleged perpetrator of a nonforcible sex offense means a student who is alleged to have committed acts that, if proven, would constitute statutory rape or incest. These offenses are defined in appendix A to this part.",
+      "order": 366
+    },
+    {
+      "id": "34 CFR 99.39 \"Final results\"",
+      "parent": "34 CFR 99.39",
+      "kind": "definition",
+      "label": "34 CFR 99.39 \"Final results\"",
+      "title": "Final results",
+      "text": "Final results means a decision or determination, made by an honor court or council, committee, commission, or other entity authorized to resolve disciplinary matters within the institution. The disclosure of final results must include only the name of the student, the violation committed, and any sanction imposed by the institution against the student.",
+      "order": 367
+    },
+    {
+      "id": "34 CFR 99.39 \"Sanction imposed\"",
+      "parent": "34 CFR 99.39",
+      "kind": "definition",
+      "label": "34 CFR 99.39 \"Sanction imposed\"",
+      "title": "Sanction imposed",
+      "text": "Sanction imposed means a description of the disciplinary action taken by the institution, the date of its imposition, and its duration.",
+      "order": 368
+    },
+    {
+      "id": "34 CFR 99.39 \"Violation committed\"",
+      "parent": "34 CFR 99.39",
+      "kind": "definition",
+      "label": "34 CFR 99.39 \"Violation committed\"",
+      "title": "Violation committed",
+      "text": "Violation committed means the institutional rules or code sections that were violated and any essential findings supporting the institution's conclusion that the violation was committed.",
+      "order": 369
+    },
+    {
+      "id": "34 CFR Part 99 Subpart E",
+      "parent": "34 CFR Part 99",
+      "kind": "subpart",
+      "label": "34 CFR Part 99 Subpart E",
+      "title": "What Are the Enforcement Procedures?",
+      "order": 370
+    },
+    {
+      "id": "34 CFR 99.60",
+      "parent": "34 CFR Part 99 Subpart E",
+      "kind": "section",
+      "label": "34 CFR 99.60",
+      "title": "What functions has the Secretary delegated to the Office and to the Office of Administrative Law Judges?",
+      "order": 371,
+      "props": {
+        "source-note": "53 FR 11943, Apr. 11, 1988, as amended at 58 FR 3189, Jan. 7, 1993; 82 FR 6253, Jan. 19, 2017"
+      }
+    },
+    {
+      "id": "34 CFR 99.60(a)",
+      "parent": "34 CFR 99.60",
+      "kind": "paragraph",
+      "label": "34 CFR 99.60(a)",
+      "text": "For the purposes of this subpart, Office means the Office of the Chief Privacy Officer, U.S. Department of Education.",
+      "order": 372
+    },
+    {
+      "id": "34 CFR 99.60(b)",
+      "parent": "34 CFR 99.60",
+      "kind": "paragraph",
+      "label": "34 CFR 99.60(b)",
+      "text": "The Secretary designates the Office to:",
+      "order": 373
+    },
+    {
+      "id": "34 CFR 99.60(b)(1)",
+      "parent": "34 CFR 99.60(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.60(b)(1)",
+      "text": "Investigate, process, and review complaints and violations under the Act and this part; and",
+      "order": 374
+    },
+    {
+      "id": "34 CFR 99.60(b)(2)",
+      "parent": "34 CFR 99.60(b)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.60(b)(2)",
+      "text": "Provide technical assistance to ensure compliance with the Act and this part.",
+      "order": 375
+    },
+    {
+      "id": "34 CFR 99.60(c)",
+      "parent": "34 CFR 99.60",
+      "kind": "paragraph",
+      "label": "34 CFR 99.60(c)",
+      "text": "The Secretary designates the Office of Administrative Law Judges to act as the Review Board required under the Act to enforce the Act with respect to all applicable programs. The term applicable program is defined in section 400 of the General Education Provisions Act.",
+      "order": 376
+    },
+    {
+      "id": "34 CFR 99.61",
+      "parent": "34 CFR Part 99 Subpart E",
+      "kind": "section",
+      "label": "34 CFR 99.61",
+      "title": "What responsibility does an educational agency or institution, a recipient of Department funds, or a third party outside of an educational agency or institution have concerning conflict with State or local laws?",
+      "text": "If an educational agency or institution determines that it cannot comply with the Act or this part due to a conflict with State or local law, it must notify the Office within 45 days, giving the text and citation of the conflicting law. If another recipient of Department funds under any program administered by the Secretary or a third party to which personally identifiable information from education records has been non-consensually disclosed determines that it cannot comply with the Act or this part due to a conflict with State or local law, it also must notify the Office within 45 days, giving the text and citation of the conflicting law.",
+      "order": 377,
+      "props": {
+        "source-note": "76 FR 75642, Dec. 2, 2011"
+      }
+    },
+    {
+      "id": "34 CFR 99.62",
+      "parent": "34 CFR Part 99 Subpart E",
+      "kind": "section",
+      "label": "34 CFR 99.62",
+      "title": "What information must an educational agency or institution or other recipient of Department funds submit to the Office?",
+      "text": "The Office may require an educational agency or institution, other recipient of Department funds under any program administered by the Secretary to which personally identifiable information from education records is non-consensually disclosed, or any third party outside of an educational agency or institution to which personally identifiable information from education records is non-consensually disclosed to submit reports, information on policies and procedures, annual notifications, training materials, or other information necessary to carry out the Office's enforcement responsibilities under the Act or this part.",
+      "order": 378,
+      "props": {
+        "source-note": "76 FR 75643, Dec. 2, 2011"
+      }
+    },
+    {
+      "id": "34 CFR 99.63",
+      "parent": "34 CFR Part 99 Subpart E",
+      "kind": "section",
+      "label": "34 CFR 99.63",
+      "title": "Where are complaints filed?",
+      "text": "A parent or eligible student may file a written complaint with the Office regarding an alleged violation under the Act and this part. The Office's address is: Family Policy Compliance Office, U.S. Department of Education, 400 Maryland Avenue, SW., Washington, DC 20202.",
+      "order": 379,
+      "props": {
+        "source-note": "65 FR 41854, July 6, 2000, as amended at 73 FR 74854, Dec. 9, 2008"
+      }
+    },
+    {
+      "id": "34 CFR 99.64",
+      "parent": "34 CFR Part 99 Subpart E",
+      "kind": "section",
+      "label": "34 CFR 99.64",
+      "title": "What is the investigation procedure?",
+      "order": 380,
+      "props": {
+        "source-note": "53 FR 11943, Apr. 11, 1988, as amended at 58 FR 3189, Jan. 7, 1993; 65 FR 41854, July 6, 2000; 73 FR 74854, Dec. 9, 2008; 76 FR 75643, Dec. 2, 2011"
+      }
+    },
+    {
+      "id": "34 CFR 99.64(a)",
+      "parent": "34 CFR 99.64",
+      "kind": "paragraph",
+      "label": "34 CFR 99.64(a)",
+      "text": "A complaint must contain specific allegations of fact giving reasonable cause to believe that a violation of the Act or this part has occurred. A complaint does not have to allege that a violation is based on a policy or practice of the educational agency or institution, other recipient of Department funds under any program administered by the Secretary, or any third party outside of an educational agency or institution.",
+      "order": 381
+    },
+    {
+      "id": "34 CFR 99.64(b)",
+      "parent": "34 CFR 99.64",
+      "kind": "paragraph",
+      "label": "34 CFR 99.64(b)",
+      "text": "The Office investigates a timely complaint filed by a parent or eligible student, or conducts its own investigation when no complaint has been filed or a complaint has been withdrawn, to determine whether an educational agency or institution or other recipient of Department funds under any program administered by the Secretary has failed to comply with a provision of the Act or this part. If the Office determines that an educational agency or institution or other recipient of Department funds under any program administered by the Secretary has failed to comply with a provision of the Act or this part, it may also determine whether the failure to comply is based on a policy or practice of the agency or institution or other recipient. The Office also investigates a timely complaint filed by a parent or eligible student, or conducts its own investigation when no complaint has been filed or a complaint has been withdrawn, to determine whether a third party outside of the educational agency or institution has failed to comply with the provisions of § 99.31(a)(6)(iii)(B) or has improperly redisclosed personally identifiable information from education records in violation of § 99.33.",
+      "order": 382
+    },
+    {
+      "id": "34 CFR 99.64(c)",
+      "parent": "34 CFR 99.64",
+      "kind": "paragraph",
+      "label": "34 CFR 99.64(c)",
+      "text": "A timely complaint is defined as an allegation of a violation of the Act that is submitted to the Office within 180 days of the date of the alleged violation or of the date that the complainant knew or reasonably should have known of the alleged violation.",
+      "order": 383
+    },
+    {
+      "id": "34 CFR 99.64(d)",
+      "parent": "34 CFR 99.64",
+      "kind": "paragraph",
+      "label": "34 CFR 99.64(d)",
+      "text": "The Office may extend the time limit in this section for good cause shown.",
+      "order": 384
+    },
+    {
+      "id": "34 CFR 99.65",
+      "parent": "34 CFR Part 99 Subpart E",
+      "kind": "section",
+      "label": "34 CFR 99.65",
+      "title": "What is the content of the notice of investigation issued by the Office?",
+      "order": 385,
+      "props": {
+        "source-note": "73 FR 74855, Dec. 9, 2008, as amended at 76 FR 75643, Dec. 2, 2011"
+      }
+    },
+    {
+      "id": "34 CFR 99.65(a)",
+      "parent": "34 CFR 99.65",
+      "kind": "paragraph",
+      "label": "34 CFR 99.65(a)",
+      "text": "The Office notifies in writing the complainant, if any, and the educational agency or institution, the recipient of Department funds under any program administered by the Secretary, or the third party outside of an educational agency or institution if it initiates an investigation under § 99.64(b). The written notice—",
+      "order": 386
+    },
+    {
+      "id": "34 CFR 99.65(a)(1)",
+      "parent": "34 CFR 99.65(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.65(a)(1)",
+      "text": "Includes the substance of the allegations against the educational agency or institution, other recipient, or third party; and",
+      "order": 387
+    },
+    {
+      "id": "34 CFR 99.65(a)(2)",
+      "parent": "34 CFR 99.65(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.65(a)(2)",
+      "text": "Directs the agency or institution, other recipient, or third party to submit a written response and other relevant information, as set forth in § 99.62, within a specified period of time, including information about its policies and practices regarding education records.",
+      "order": 388
+    },
+    {
+      "id": "34 CFR 99.65(b)",
+      "parent": "34 CFR 99.65",
+      "kind": "paragraph",
+      "label": "34 CFR 99.65(b)",
+      "text": "The Office notifies the complainant if it does not initiate an investigation because the complaint fails to meet the requirements of § 99.64.",
+      "order": 389
+    },
+    {
+      "id": "34 CFR 99.66",
+      "parent": "34 CFR Part 99 Subpart E",
+      "kind": "section",
+      "label": "34 CFR 99.66",
+      "title": "What are the responsibilities of the Office in the enforcement process?",
+      "order": 390,
+      "props": {
+        "source-note": "76 FR 75643, Dec. 2, 2011"
+      }
+    },
+    {
+      "id": "34 CFR 99.66(a)",
+      "parent": "34 CFR 99.66",
+      "kind": "paragraph",
+      "label": "34 CFR 99.66(a)",
+      "text": "The Office reviews a complaint, if any, information submitted by the educational agency or institution, other recipient of Department funds under any program administered by the Secretary, or third party outside of an educational agency or institution, and any other relevant information. The Office may permit the parties to submit further written or oral arguments or information.",
+      "order": 391
+    },
+    {
+      "id": "34 CFR 99.66(b)",
+      "parent": "34 CFR 99.66",
+      "kind": "paragraph",
+      "label": "34 CFR 99.66(b)",
+      "text": "Following its investigation, the Office provides to the complainant, if any, and the educational agency or institution, other recipient, or third party a written notice of its findings and the basis for its findings.",
+      "order": 392
+    },
+    {
+      "id": "34 CFR 99.66(c)",
+      "parent": "34 CFR 99.66",
+      "kind": "paragraph",
+      "label": "34 CFR 99.66(c)",
+      "text": "If the Office finds that an educational agency or institution or other recipient has not complied with a provision of the Act or this part, it may also find that the failure to comply was based on a policy or practice of the agency or institution or other recipient. A notice of findings issued under paragraph (b) of this section to an educational agency or institution, or other recipient that has not complied with a provision of the Act or this part—",
+      "order": 393
+    },
+    {
+      "id": "34 CFR 99.66(c)(1)",
+      "parent": "34 CFR 99.66(c)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.66(c)(1)",
+      "text": "Includes a statement of the specific steps that the agency or institution or other recipient must take to comply; and",
+      "order": 394
+    },
+    {
+      "id": "34 CFR 99.66(c)(2)",
+      "parent": "34 CFR 99.66(c)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.66(c)(2)",
+      "text": "Provides a reasonable period of time, given all of the circumstances of the case, during which the educational agency or institution or other recipient may comply voluntarily.",
+      "order": 395
+    },
+    {
+      "id": "34 CFR 99.66(d)",
+      "parent": "34 CFR 99.66",
+      "kind": "paragraph",
+      "label": "34 CFR 99.66(d)",
+      "text": "If the Office finds that a third party outside of an educational agency or institution has not complied with the provisions of § 99.31(a)(6)(iii)(B) or has improperly redisclosed personally identifiable information from education records in violation of § 99.33, the Office's notice of findings issued under paragraph (b) of this section—",
+      "order": 396
+    },
+    {
+      "id": "34 CFR 99.66(d)(1)",
+      "parent": "34 CFR 99.66(d)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.66(d)(1)",
+      "text": "Includes a statement of the specific steps that the third party outside of the educational agency or institution must take to comply; and",
+      "order": 397
+    },
+    {
+      "id": "34 CFR 99.66(d)(2)",
+      "parent": "34 CFR 99.66(d)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.66(d)(2)",
+      "text": "Provides a reasonable period of time, given all of the circumstances of the case, during which the third party may comply voluntarily.",
+      "order": 398
+    },
+    {
+      "id": "34 CFR 99.67",
+      "parent": "34 CFR Part 99 Subpart E",
+      "kind": "section",
+      "label": "34 CFR 99.67",
+      "title": "How does the Secretary enforce decisions?",
+      "order": 399,
+      "props": {
+        "source-note": "76 FR 75643, Dec. 2, 2011"
+      }
+    },
+    {
+      "id": "34 CFR 99.67(a)",
+      "parent": "34 CFR 99.67",
+      "kind": "paragraph",
+      "label": "34 CFR 99.67(a)",
+      "text": "If an educational agency or institution or other recipient of Department funds under any program administered by the Secretary does not comply during the period of time set under § 99.66(c), the Secretary may take any legally available enforcement action in accordance with the Act, including, but not limited to, the following enforcement actions available in accordance with part D of the General Education Provisions Act—",
+      "order": 400
+    },
+    {
+      "id": "34 CFR 99.67(a)(1)",
+      "parent": "34 CFR 99.67(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.67(a)(1)",
+      "text": "Withhold further payments under any applicable program;",
+      "order": 401
+    },
+    {
+      "id": "34 CFR 99.67(a)(2)",
+      "parent": "34 CFR 99.67(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.67(a)(2)",
+      "text": "Issue a complaint to compel compliance through a cease and desist order; or",
+      "order": 402
+    },
+    {
+      "id": "34 CFR 99.67(a)(3)",
+      "parent": "34 CFR 99.67(a)",
+      "kind": "paragraph",
+      "label": "34 CFR 99.67(a)(3)",
+      "text": "Terminate eligibility to receive funding under any applicable program.",
+      "order": 403
+    },
+    {
+      "id": "34 CFR 99.67(b)",
+      "parent": "34 CFR 99.67",
+      "kind": "paragraph",
+      "label": "34 CFR 99.67(b)",
+      "text": "If, after an investigation under § 99.66, the Secretary finds that an educational agency or institution, other recipient, or third party has complied voluntarily with the Act or this part, the Secretary provides the complainant and the agency or institution, other recipient, or third party with written notice of the decision and the basis for the decision.",
+      "order": 404
+    },
+    {
+      "id": "34 CFR 99.67(c)",
+      "parent": "34 CFR 99.67",
+      "kind": "paragraph",
+      "label": "34 CFR 99.67(c)",
+      "text": "If the Office finds that a third party, outside the educational agency or institution, violates § 99.31(a)(6)(iii)(B), then the educational agency or institution from which the personally identifiable information originated may not allow the third party found to be responsible for the violation of § 99.31(a)(6)(iii)(B) access to personally identifiable information from education records for at least five years.",
+      "order": 405
+    },
+    {
+      "id": "34 CFR 99.67(d)",
+      "parent": "34 CFR 99.67",
+      "kind": "paragraph",
+      "label": "34 CFR 99.67(d)",
+      "text": "If the Office finds that a State or local educational authority, a Federal agency headed by an official listed in § 99.31(a)(3), or an authorized representative of a State or local educational authority or a Federal agency headed by an official listed in § 99.31(a)(3), improperly rediscloses personally identifiable information from education records, then the educational agency or institution from which the personally identifiable information originated may not allow the third party found to be responsible for the improper redisclosure access to personally identifiable information from education records for at least five years.",
+      "order": 406
+    },
+    {
+      "id": "34 CFR 99.67(e)",
+      "parent": "34 CFR 99.67",
+      "kind": "paragraph",
+      "label": "34 CFR 99.67(e)",
+      "text": "If the Office finds that a third party, outside the educational agency or institution, improperly rediscloses personally identifiable information from education records in violation of § 99.33 or fails to provide the notification required under § 99.33(b)(2), then the educational agency or institution from which the personally identifiable information originated may not allow the third party found to be responsible for the violation access to personally identifiable information from education records for at least five years.",
+      "order": 407
+    },
+    {
+      "id": "34 CFR Part 99, Appendix A",
+      "parent": "34 CFR Part 99",
+      "kind": "appendix",
+      "label": "34 CFR Part 99, Appendix A",
+      "title": "Crimes of Violence Definitions",
+      "order": 408,
+      "props": {
+        "source-note": "65 FR 41854, July 6, 2000"
+      }
+    },
+    {
+      "id": "34 CFR Part 99, Appendix A, Arson",
+      "parent": "34 CFR Part 99, Appendix A",
+      "kind": "heading",
+      "label": "34 CFR Part 99, Appendix A, Arson",
+      "title": "Arson",
+      "text": "Any willful or malicious burning or attempt to burn, with or without intent to defraud, a dwelling house, public building, motor vehicle or aircraft, personal property of another, etc.",
+      "order": 409
+    },
+    {
+      "id": "34 CFR Part 99, Appendix A, AssaultOffenses",
+      "parent": "34 CFR Part 99, Appendix A",
+      "kind": "heading",
+      "label": "34 CFR Part 99, Appendix A, AssaultOffenses",
+      "title": "Assault Offenses",
+      "text": "An unlawful attack by one person upon another.\nNote:\nBy definition there can be no “attempted” assaults, only “completed” assaults.\n(a) Aggravated Assault. An unlawful attack by one person upon another for the purpose of inflicting severe or aggravated bodily injury. This type of assault usually is accompanied by the use of a weapon or by means likely to produce death or great bodily harm. (It is not necessary that injury result from an aggravated assault when a gun, knife, or other weapon is used which could and probably would result in serious injury if the crime were successfully completed.)\n(b) Simple Assault. An unlawful physical attack by one person upon another where neither the offender displays a weapon, nor the victim suffers obvious severe or aggravated bodily injury involving apparent broken bones, loss of teeth, possible internal injury, severe laceration, or loss of consciousness.\n(c) Intimidation. To unlawfully place another person in reasonable fear of bodily harm through the use of threatening words or other conduct, or both, but without displaying a weapon or subjecting the victim to actual physical attack.\nNote:\nThis offense includes stalking.",
+      "order": 410
+    },
+    {
+      "id": "34 CFR Part 99, Appendix A, Burglary",
+      "parent": "34 CFR Part 99, Appendix A",
+      "kind": "heading",
+      "label": "34 CFR Part 99, Appendix A, Burglary",
+      "title": "Burglary",
+      "text": "The unlawful entry into a building or other structure with the intent to commit a felony or a theft.",
+      "order": 411
+    },
+    {
+      "id": "34 CFR Part 99, Appendix A, CriminalHomicideManslaug",
+      "parent": "34 CFR Part 99, Appendix A",
+      "kind": "heading",
+      "label": "34 CFR Part 99, Appendix A, CriminalHomicideManslaug",
+      "title": "Criminal Homicide—Manslaughter by Negligence",
+      "text": "The killing of another person through gross negligence.",
+      "order": 412
+    },
+    {
+      "id": "34 CFR Part 99, Appendix A, CriminalHomicideMurderan",
+      "parent": "34 CFR Part 99, Appendix A",
+      "kind": "heading",
+      "label": "34 CFR Part 99, Appendix A, CriminalHomicideMurderan",
+      "title": "Criminal Homicide—Murder and Nonnegligent Manslaughter",
+      "text": "The willful (nonnegligent) killing of one human being by another.",
+      "order": 413
+    },
+    {
+      "id": "34 CFR Part 99, Appendix A, DestructionDamageVandali",
+      "parent": "34 CFR Part 99, Appendix A",
+      "kind": "heading",
+      "label": "34 CFR Part 99, Appendix A, DestructionDamageVandali",
+      "title": "Destruction/Damage/Vandalism of Property",
+      "text": "To willfully or maliciously destroy, damage, deface, or otherwise injure real or personal property without the consent of the owner or the person having custody or control of it.",
+      "order": 414
+    },
+    {
+      "id": "34 CFR Part 99, Appendix A, KidnappingAbduction",
+      "parent": "34 CFR Part 99, Appendix A",
+      "kind": "heading",
+      "label": "34 CFR Part 99, Appendix A, KidnappingAbduction",
+      "title": "Kidnapping/Abduction",
+      "text": "The unlawful seizure, transportation, or detention of a person, or any combination of these actions, against his or her will, or of a minor without the consent of his or her custodial parent(s) or legal guardian.\nNote:\nKidnapping/Abduction includes hostage taking.",
+      "order": 415
+    },
+    {
+      "id": "34 CFR Part 99, Appendix A, Robbery",
+      "parent": "34 CFR Part 99, Appendix A",
+      "kind": "heading",
+      "label": "34 CFR Part 99, Appendix A, Robbery",
+      "title": "Robbery",
+      "text": "The taking of, or attempting to take, anything of value under confrontational circumstances from the control, custody, or care of a person or persons by force or threat of force or violence or by putting the victim in fear.\nNote:\nCarjackings are robbery offenses where a motor vehicle is taken through force or threat of force.",
+      "order": 416
+    },
+    {
+      "id": "34 CFR Part 99, Appendix A, SexOffensesForcible",
+      "parent": "34 CFR Part 99, Appendix A",
+      "kind": "heading",
+      "label": "34 CFR Part 99, Appendix A, SexOffensesForcible",
+      "title": "Sex Offenses, Forcible",
+      "text": "Any sexual act directed against another person, forcibly or against that person's will, or both; or not forcibly or against the person's will where the victim is incapable of giving consent.\n(a) Forcible Rape (Except “Statutory Rape”). The carnal knowledge of a person, forcibly or against that person's will, or both; or not forcibly or against the person's will where the victim is incapable of giving consent because of his or her temporary or permanent mental or physical incapacity (or because of his or her youth).\n(b) Forcible Sodomy. Oral or anal sexual intercourse with another person, forcibly or against that person's will, or both; or not forcibly or against the person's will where the victim is incapable of giving consent because of his or her youth or because of his or her temporary or permanent mental or physical incapacity.\n(c) Sexual Assault With An Object. To use an object or instrument to unlawfully penetrate, however slightly, the genital or anal opening of the body of another person, forcibly or against that person's will, or both; or not forcibly or against the person's will where the victim is incapable of giving consent because of his or her youth or because of his or her temporary or permanent mental or physical incapacity.\nNote:\nAn “object” or “instrument” is anything used by the offender other than the offender's genitalia. Examples are a finger, bottle, handgun, stick, etc.\n(d) Forcible Fondling. The touching of the private body parts of another person for the purpose of sexual gratification, forcibly or against that person's will, or both; or not forcibly or against the person's will where the victim is incapable of giving consent because of his or her youth or because of his or her temporary or permanent mental or physical incapacity.\nNote:\nForcible Fondling includes “Indecent Liberties” and “Child Molesting.”",
+      "order": 417
+    },
+    {
+      "id": "34 CFR Part 99, Appendix A, NonforcibleSexOffensesEx",
+      "parent": "34 CFR Part 99, Appendix A",
+      "kind": "heading",
+      "label": "34 CFR Part 99, Appendix A, NonforcibleSexOffensesEx",
+      "title": "Nonforcible Sex Offenses (Except “Prostitution Offenses”)",
+      "text": "Unlawful, nonforcible sexual intercourse.\n(a) Incest. Nonforcible sexual intercourse between persons who are related to each other within the degrees wherein marriage is prohibited by law.\n(b) Statutory Rape. Nonforcible sexual intercourse with a person who is under the statutory age of consent.",
+      "order": 418
+    }
+  ]
+}

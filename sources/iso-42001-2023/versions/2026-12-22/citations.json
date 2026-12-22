@@ -1,0 +1,568 @@
+{
+  "source": "iso-42001-2023",
+  "version": "2026-12-22",
+  "edition": "2023",
+  "upstream": {
+    "url": "https://www.iso.org/standard/42001",
+    "sha256": "18b82d0f72a41bf98eaf8756413c14c2694222d5dfd3f8602f4b53cdef6c8263",
+    "retrievedAt": "2026-12-22T21:42:18.7601838+00:00",
+    "publisherVersion": "Curated in manual-citations.json, version 2026-12-22."
+  },
+  "items": [
+    {
+      "id": "a-2",
+      "kind": "theme",
+      "label": "A.2",
+      "title": "AI policies",
+      "order": 1,
+      "props": {
+        "code": "A.2",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-2-2",
+      "parent": "a-2",
+      "kind": "control",
+      "label": "A.2.2",
+      "title": "AI policy",
+      "order": 2,
+      "props": {
+        "code": "A.2.2",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-2-3",
+      "parent": "a-2",
+      "kind": "control",
+      "label": "A.2.3",
+      "title": "Fit with other organizational policies",
+      "order": 3,
+      "props": {
+        "code": "A.2.3",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-2-4",
+      "parent": "a-2",
+      "kind": "control",
+      "label": "A.2.4",
+      "title": "Review of the AI policy",
+      "order": 4,
+      "props": {
+        "code": "A.2.4",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-3",
+      "kind": "theme",
+      "label": "A.3",
+      "title": "Internal organization",
+      "order": 5,
+      "props": {
+        "code": "A.3",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-3-2",
+      "parent": "a-3",
+      "kind": "control",
+      "label": "A.3.2",
+      "title": "AI roles and responsibilities",
+      "order": 6,
+      "props": {
+        "code": "A.3.2",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-3-3",
+      "parent": "a-3",
+      "kind": "control",
+      "label": "A.3.3",
+      "title": "Reporting of concerns",
+      "order": 7,
+      "props": {
+        "code": "A.3.3",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-4",
+      "kind": "theme",
+      "label": "A.4",
+      "title": "Resources for AI systems",
+      "order": 8,
+      "props": {
+        "code": "A.4",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-4-2",
+      "parent": "a-4",
+      "kind": "control",
+      "label": "A.4.2",
+      "title": "Resource documentation",
+      "order": 9,
+      "props": {
+        "code": "A.4.2",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-4-3",
+      "parent": "a-4",
+      "kind": "control",
+      "label": "A.4.3",
+      "title": "Data resources",
+      "order": 10,
+      "props": {
+        "code": "A.4.3",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-4-4",
+      "parent": "a-4",
+      "kind": "control",
+      "label": "A.4.4",
+      "title": "Tooling resources",
+      "order": 11,
+      "props": {
+        "code": "A.4.4",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-4-5",
+      "parent": "a-4",
+      "kind": "control",
+      "label": "A.4.5",
+      "title": "System and computing resources",
+      "order": 12,
+      "props": {
+        "code": "A.4.5",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-4-6",
+      "parent": "a-4",
+      "kind": "control",
+      "label": "A.4.6",
+      "title": "Human resources",
+      "order": 13,
+      "props": {
+        "code": "A.4.6",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-5",
+      "kind": "theme",
+      "label": "A.5",
+      "title": "Assessing impacts of AI systems",
+      "order": 14,
+      "props": {
+        "code": "A.5",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-5-2",
+      "parent": "a-5",
+      "kind": "control",
+      "label": "A.5.2",
+      "title": "Impact assessment process",
+      "order": 15,
+      "props": {
+        "code": "A.5.2",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-5-3",
+      "parent": "a-5",
+      "kind": "control",
+      "label": "A.5.3",
+      "title": "Impact assessment records",
+      "order": 16,
+      "props": {
+        "code": "A.5.3",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-5-4",
+      "parent": "a-5",
+      "kind": "control",
+      "label": "A.5.4",
+      "title": "Impact on individuals and groups",
+      "order": 17,
+      "props": {
+        "code": "A.5.4",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-5-5",
+      "parent": "a-5",
+      "kind": "control",
+      "label": "A.5.5",
+      "title": "Impact on society",
+      "order": 18,
+      "props": {
+        "code": "A.5.5",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-6",
+      "kind": "theme",
+      "label": "A.6",
+      "title": "AI system life cycle",
+      "order": 19,
+      "props": {
+        "code": "A.6",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-6-1-2",
+      "parent": "a-6",
+      "kind": "control",
+      "label": "A.6.1.2",
+      "title": "Objectives for responsible development",
+      "order": 20,
+      "props": {
+        "code": "A.6.1.2",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-6-1-3",
+      "parent": "a-6",
+      "kind": "control",
+      "label": "A.6.1.3",
+      "title": "Processes for responsible design and development",
+      "order": 21,
+      "props": {
+        "code": "A.6.1.3",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-6-2-2",
+      "parent": "a-6",
+      "kind": "control",
+      "label": "A.6.2.2",
+      "title": "Requirements and specification",
+      "order": 22,
+      "props": {
+        "code": "A.6.2.2",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-6-2-3",
+      "parent": "a-6",
+      "kind": "control",
+      "label": "A.6.2.3",
+      "title": "Design and development records",
+      "order": 23,
+      "props": {
+        "code": "A.6.2.3",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-6-2-4",
+      "parent": "a-6",
+      "kind": "control",
+      "label": "A.6.2.4",
+      "title": "Verification and validation",
+      "order": 24,
+      "props": {
+        "code": "A.6.2.4",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-6-2-5",
+      "parent": "a-6",
+      "kind": "control",
+      "label": "A.6.2.5",
+      "title": "Deployment",
+      "order": 25,
+      "props": {
+        "code": "A.6.2.5",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-6-2-6",
+      "parent": "a-6",
+      "kind": "control",
+      "label": "A.6.2.6",
+      "title": "Operation and monitoring",
+      "order": 26,
+      "props": {
+        "code": "A.6.2.6",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-6-2-7",
+      "parent": "a-6",
+      "kind": "control",
+      "label": "A.6.2.7",
+      "title": "Technical documentation",
+      "order": 27,
+      "props": {
+        "code": "A.6.2.7",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-6-2-8",
+      "parent": "a-6",
+      "kind": "control",
+      "label": "A.6.2.8",
+      "title": "Event logs",
+      "order": 28,
+      "props": {
+        "code": "A.6.2.8",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-7",
+      "kind": "theme",
+      "label": "A.7",
+      "title": "Data for AI systems",
+      "order": 29,
+      "props": {
+        "code": "A.7",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-7-2",
+      "parent": "a-7",
+      "kind": "control",
+      "label": "A.7.2",
+      "title": "Data for development and enhancement",
+      "order": 30,
+      "props": {
+        "code": "A.7.2",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-7-3",
+      "parent": "a-7",
+      "kind": "control",
+      "label": "A.7.3",
+      "title": "Acquiring data",
+      "order": 31,
+      "props": {
+        "code": "A.7.3",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-7-4",
+      "parent": "a-7",
+      "kind": "control",
+      "label": "A.7.4",
+      "title": "Data quality",
+      "order": 32,
+      "props": {
+        "code": "A.7.4",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-7-5",
+      "parent": "a-7",
+      "kind": "control",
+      "label": "A.7.5",
+      "title": "Data provenance",
+      "order": 33,
+      "props": {
+        "code": "A.7.5",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-7-6",
+      "parent": "a-7",
+      "kind": "control",
+      "label": "A.7.6",
+      "title": "Data preparation",
+      "order": 34,
+      "props": {
+        "code": "A.7.6",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-8",
+      "kind": "theme",
+      "label": "A.8",
+      "title": "Information for interested parties",
+      "order": 35,
+      "props": {
+        "code": "A.8",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-8-2",
+      "parent": "a-8",
+      "kind": "control",
+      "label": "A.8.2",
+      "title": "System documentation and user information",
+      "order": 36,
+      "props": {
+        "code": "A.8.2",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-8-3",
+      "parent": "a-8",
+      "kind": "control",
+      "label": "A.8.3",
+      "title": "External reporting",
+      "order": 37,
+      "props": {
+        "code": "A.8.3",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-8-4",
+      "parent": "a-8",
+      "kind": "control",
+      "label": "A.8.4",
+      "title": "Communicating incidents",
+      "order": 38,
+      "props": {
+        "code": "A.8.4",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-8-5",
+      "parent": "a-8",
+      "kind": "control",
+      "label": "A.8.5",
+      "title": "Information owed to interested parties",
+      "order": 39,
+      "props": {
+        "code": "A.8.5",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-9",
+      "kind": "theme",
+      "label": "A.9",
+      "title": "Use of AI systems",
+      "order": 40,
+      "props": {
+        "code": "A.9",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-9-2",
+      "parent": "a-9",
+      "kind": "control",
+      "label": "A.9.2",
+      "title": "Processes for responsible use",
+      "order": 41,
+      "props": {
+        "code": "A.9.2",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-9-3",
+      "parent": "a-9",
+      "kind": "control",
+      "label": "A.9.3",
+      "title": "Objectives for responsible use",
+      "order": 42,
+      "props": {
+        "code": "A.9.3",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-9-4",
+      "parent": "a-9",
+      "kind": "control",
+      "label": "A.9.4",
+      "title": "Intended use",
+      "order": 43,
+      "props": {
+        "code": "A.9.4",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-10",
+      "kind": "theme",
+      "label": "A.10",
+      "title": "Third-party and customer relationships",
+      "order": 44,
+      "props": {
+        "code": "A.10",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-10-2",
+      "parent": "a-10",
+      "kind": "control",
+      "label": "A.10.2",
+      "title": "Allocating responsibilities",
+      "order": 45,
+      "props": {
+        "code": "A.10.2",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-10-3",
+      "parent": "a-10",
+      "kind": "control",
+      "label": "A.10.3",
+      "title": "Suppliers",
+      "order": 46,
+      "props": {
+        "code": "A.10.3",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    },
+    {
+      "id": "a-10-4",
+      "parent": "a-10",
+      "kind": "control",
+      "label": "A.10.4",
+      "title": "Customers",
+      "order": 47,
+      "props": {
+        "code": "A.10.4",
+        "url": "https://www.iso.org/standard/42001"
+      }
+    }
+  ]
+}

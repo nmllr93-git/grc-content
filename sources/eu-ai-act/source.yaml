@@ -1,0 +1,18 @@
+id: eu-ai-act
+name: "Artificial Intelligence Act (Regulation (EU) 2024/1689)"
+short-name: "AI Act"
+owner: European Parliament and Council of the European Union
+jurisdiction: EU (and anyone placing AI systems on the EU market or whose AI output is used there)
+content-level: full
+status: active
+edition: "2024/1689 (consolidated 27 July 2026)"
+official-url: https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+license: "EU legal text, reuse allowed with acknowledgement of the source (Commission Decision 2011/833/EU; EUR-Lex legal notice). Source: EUR-Lex, (c) European Union, https://eur-lex.europa.eu. Only the Official Journal text is authentic; no EU endorsement implied."
+notes: "Consolidated text of 27 July 2026, which includes Regulation (EU) 2026/1744 (Digital Omnibus on AI). Recitals come from the 2024 Official Journal text. Obligations start on different dates: see Article 113. Annex points and article paragraphs and points are the mapping level; recitals and definitions are context only. When EUR-Lex refuses the automated request, sync reads the same document from the EU Publications Office (Cellar). Sync runs on the self-hosted runner."
+loader:
+  type: eurlex
+  url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727
+  recitals-url: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689
+  cite-prefix: AI Act
+mappable:
+  rule: requirement-text
