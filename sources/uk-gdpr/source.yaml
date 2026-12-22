@@ -1,0 +1,16 @@
+id: uk-gdpr
+name: "UK General Data Protection Regulation (UK GDPR)"
+short-name: "UK GDPR"
+owner: UK Parliament (legislation.gov.uk)
+jurisdiction: United Kingdom (and anyone processing personal data of people there)
+content-level: full
+status: active
+official-url: https://www.legislation.gov.uk/eur/2016/679/contents
+license: "Contains public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Source: legislation.gov.uk, Crown and database right."
+notes: "The retained EU regulation as amended for the UK (including the Data (Use and Access) Act 2025 changes in force). Provisions the UK has omitted stay in the tree, marked withdrawn. The Data Protection Act 2018 is not included. Map to article paragraphs and points. Never save the raw XML in the repo: its note ids look like API keys to GitHub's push check."
+loader:
+  type: uk-legislation
+  url: https://www.legislation.gov.uk/eur/2016/679/data.xml
+  cite-prefix: UK GDPR
+mappable:
+  rule: requirement-text
